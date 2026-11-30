@@ -1,8 +1,8 @@
 {
   "schemaVersion": "1.0",
   "clientArtifact": true,
-  "runId": "46314467431",
-  "generatedAt": "2026-11-29T22:08:36.304Z",
+  "runId": "46348501837",
+  "generatedAt": "2026-11-30T03:57:55.824Z",
   "automation": {
     "registry": "data/accounts.json",
     "companyFacts": "data/company-intelligence.json",
@@ -532,7 +532,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-07-31",
-        "ageDays": 121
+        "ageDays": 122
       }
     },
     {
@@ -850,7 +850,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-08-29",
-        "ageDays": 92
+        "ageDays": 93
       }
     },
     {
@@ -1548,7 +1548,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-09-02",
-        "ageDays": 88
+        "ageDays": 89
       }
     },
     {
@@ -1832,7 +1832,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-08-29",
-        "ageDays": 92
+        "ageDays": 93
       }
     },
     {
@@ -2588,7 +2588,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-08-27",
-        "ageDays": 94
+        "ageDays": 95
       }
     },
     {
@@ -2696,17 +2696,7 @@
             "sourceId": "ms-google-asic-2026-08"
           }
         ],
-        "painAxes": [
-          {
-            "id": "logic-boundary",
-            "label": "로직 경계",
-            "mentions": 1,
-            "trend": "up",
-            "productIds": [
-              "custom-hbm"
-            ]
-          }
-        ],
+        "painAxes": [],
         "supplierRelations": [],
         "decisionFocus": []
       },
@@ -2736,9 +2726,7 @@
       },
       "executiveLens": {
         "question": "HBM 구매 주체·I/O 인터페이스·최종 패키징 책임 확인 · 매출 총액보다 부가가치·수율 부담·운전자본 검토",
-        "painSignals": [
-          "로직 경계"
-        ],
+        "painSignals": [],
         "riskSignals": [],
         "recommendedProducts": [],
         "actions": [
@@ -3140,15 +3128,7 @@
         ],
         "basis": "기준선"
       },
-      "evidence": [
-        {
-          "title": "Google, MediaTek과 손잡고 새로운 TPU 맞춤형 HBM5 기본 칩 홍보, 한국 지배력 약화 우려",
-          "source": "technews.tw",
-          "sourceClass": "authoritative-media",
-          "url": "https://technews.tw/2026/11/28/google-partners-with-mediatek-to-advance-new-tpu-custom-hbm5-base-die",
-          "date": "2026-11-28"
-        }
-      ],
+      "evidence": [],
       "sources": [
         {
           "id": "ms-google-asic-2026-08",
@@ -3169,7 +3149,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-08-29",
-        "ageDays": 92
+        "ageDays": 93
       }
     },
     {
@@ -4054,7 +4034,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-08-27",
-        "ageDays": 94
+        "ageDays": 95
       }
     },
     {
@@ -4616,7 +4596,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-08-27",
-        "ageDays": 94
+        "ageDays": 95
       }
     },
     {
@@ -4745,7 +4725,27 @@
             "sourceId": "apple-pcc-expanding-2026"
           }
         ],
-        "painAxes": [],
+        "painAxes": [
+          {
+            "id": "capacity",
+            "label": "용량",
+            "mentions": 1,
+            "trend": "up",
+            "productIds": [
+              "ai-d-b",
+              "ai-n-d"
+            ]
+          },
+          {
+            "id": "package-foundry",
+            "label": "패키징·파운드리",
+            "mentions": 1,
+            "trend": "up",
+            "productIds": [
+              "custom-hbm"
+            ]
+          }
+        ],
         "supplierRelations": [],
         "decisionFocus": []
       },
@@ -4804,9 +4804,18 @@
       },
       "executiveLens": {
         "question": "Workload Placement · Energy/Task · Privacy · On-device 용량",
-        "painSignals": [],
-        "riskSignals": [],
-        "recommendedProducts": [],
+        "painSignals": [
+          "용량",
+          "패키징·파운드리"
+        ],
+        "riskSignals": [
+          "가격 정책"
+        ],
+        "recommendedProducts": [
+          "ai-d-b",
+          "ai-n-d",
+          "custom-hbm"
+        ],
         "actions": [
           {
             "phase": "DIAGNOSE",
@@ -4900,13 +4909,13 @@
           {
             "key": "tech:Silicon Photonics",
             "label": "Silicon Photonics",
-            "headline": "Apple, 맞춤형 칩용 광학 패키징 채용으로 실리콘 포토닉스 경쟁에 돌입",
-            "url": "https://www.digitimes.com/news/a20261123PD222/apple-photonics-silicon-packaging-chips.html",
+            "headline": "주간 뉴스 정리: 메모리 거대 기업이 다년간 계약을 체결했습니다. 인텔 18A, 수율 70% 달성",
+            "url": "https://www.digitimes.com/news/a20261130VL200/weekly-news-roundup-micron-samsung-sk-hynix-intel-capacity-demand-2026.html",
             "source": "digitimes.com",
-            "asOf": "2026-11-23",
+            "asOf": "2026-11-30",
             "firstSeen": "2026-11-23",
-            "lastSeen": "2026-11-23",
-            "seenCount": 1
+            "lastSeen": "2026-11-30",
+            "seenCount": 2
           },
           {
             "key": "tech:2nm",
@@ -4941,16 +4950,17 @@
           "productAxis": "System",
           "stage": "EXPLORE",
           "gate": "Energy/Task · 상호운용성",
-          "hold": "관측",
+          "hold": "반복",
           "firstSeen": "2026-11-23",
-          "lastSeen": "2026-11-23",
-          "evidenceCount": 1,
+          "lastSeen": "2026-11-30",
+          "evidenceCount": 2,
           "evidenceIds": [
-            "12990h7"
+            "12990h7",
+            "166se8l"
           ],
-          "evidence": "Apple, 맞춤형 칩용 광학 패키징 채용으로 실리콘 포토닉스 경쟁에 돌입",
+          "evidence": "주간 뉴스 정리: 메모리 거대 기업이 다년간 계약을 체결했습니다. 인텔 18A, 수율 70% 달성",
           "source": "digitimes.com",
-          "url": "https://www.digitimes.com/news/a20261123PD222/apple-photonics-silicon-packaging-chips.html"
+          "url": "https://www.digitimes.com/news/a20261130VL200/weekly-news-roundup-micron-samsung-sk-hynix-intel-capacity-demand-2026.html"
         },
         {
           "technology": "2nm",
@@ -4996,7 +5006,22 @@
           "basis": "memory-lens"
         }
       ],
-      "evidence": [],
+      "evidence": [
+        {
+          "title": "주간 뉴스 정리: 메모리 거대 기업이 다년간 계약을 체결 · 인텔 18A, 수율 70% 달성",
+          "source": "digitimes.com",
+          "sourceClass": "authoritative-media",
+          "url": "https://www.digitimes.com/news/a20261130vl200/weekly-news-roundup-micron-samsung-sk-hynix-intel-capacity-demand-2026.html",
+          "date": "2026-11-30"
+        },
+        {
+          "title": "비메모리 공급업체에 대한 Apple의 가격 인하 요청이 거부되어 DRAM 비용 급증이 공급망 교섭력에 영향을 미침",
+          "source": "technews.tw",
+          "sourceClass": "authoritative-media",
+          "url": "https://technews.tw/2026/11/30/apple-pressures-component-suppliers-over-memory-costs",
+          "date": "2026-11-30"
+        }
+      ],
       "sources": [
         {
           "id": "apple-ai-infra",
@@ -5041,7 +5066,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-07-08",
-        "ageDays": 144
+        "ageDays": 145
       }
     },
     {
@@ -5277,7 +5302,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-08-29",
-        "ageDays": 92
+        "ageDays": 93
       }
     },
     {
@@ -5395,17 +5420,7 @@
             "sourceId": "google-cloud-next26-tpu8"
           }
         ],
-        "painAxes": [
-          {
-            "id": "logic-boundary",
-            "label": "로직 경계",
-            "mentions": 1,
-            "trend": "up",
-            "productIds": [
-              "custom-hbm"
-            ]
-          }
-        ],
+        "painAxes": [],
         "supplierRelations": [
           {
             "supplierId": "samsung",
@@ -5555,13 +5570,9 @@
       },
       "executiveLens": {
         "question": "칩당 HBM × 인증 물량 × 공급 배분으로 기회 산정 · v10 Compute KGD·I/O·HBM·패키징의 책임과 수율 확정",
-        "painSignals": [
-          "로직 경계"
-        ],
+        "painSignals": [],
         "riskSignals": [],
-        "recommendedProducts": [
-          "custom-hbm"
-        ],
+        "recommendedProducts": [],
         "actions": [
           {
             "phase": "DIAGNOSE",
@@ -6234,15 +6245,7 @@
           }
         ]
       },
-      "evidence": [
-        {
-          "title": "Google, MediaTek과 손잡고 새로운 TPU 맞춤형 HBM5 기본 칩 홍보, 한국 지배력 약화 우려",
-          "source": "technews.tw",
-          "sourceClass": "authoritative-media",
-          "url": "https://technews.tw/2026/11/28/google-partners-with-mediatek-to-advance-new-tpu-custom-hbm5-base-die",
-          "date": "2026-11-28"
-        }
-      ],
+      "evidence": [],
       "sources": [
         {
           "id": "google-cloud-tpu",
@@ -6321,7 +6324,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-08-27",
-        "ageDays": 94
+        "ageDays": 95
       }
     },
     {
@@ -6842,7 +6845,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-08-27",
-        "ageDays": 94
+        "ageDays": 95
       }
     },
     {
@@ -6952,7 +6955,27 @@
             "sourceId": "microsoft-ai-infra"
           }
         ],
-        "painAxes": [],
+        "painAxes": [
+          {
+            "id": "capacity",
+            "label": "용량",
+            "mentions": 1,
+            "trend": "up",
+            "productIds": [
+              "ai-d-b",
+              "ai-n-d"
+            ]
+          },
+          {
+            "id": "package-foundry",
+            "label": "패키징·파운드리",
+            "mentions": 1,
+            "trend": "up",
+            "productIds": [
+              "custom-hbm"
+            ]
+          }
+        ],
         "supplierRelations": [
           {
             "supplierId": "skhynix",
@@ -7004,9 +7027,16 @@
       },
       "executiveLens": {
         "question": "Model Portability · Region Ramp · TCO",
-        "painSignals": [],
+        "painSignals": [
+          "용량",
+          "패키징·파운드리"
+        ],
         "riskSignals": [],
-        "recommendedProducts": [],
+        "recommendedProducts": [
+          "ai-d-b",
+          "ai-n-d",
+          "custom-hbm"
+        ],
         "actions": [
           {
             "phase": "DIAGNOSE",
@@ -7145,6 +7175,17 @@
         "quotes": [],
         "tech": [
           {
+            "key": "tech:CoWoS",
+            "label": "CoWoS",
+            "headline": "주간 뉴스 정리: 메모리 거대 기업이 다년간 계약을 체결했습니다. 인텔 18A, 수율 70% 달성",
+            "url": "https://www.digitimes.com/news/a20261130VL200/weekly-news-roundup-micron-samsung-sk-hynix-intel-capacity-demand-2026.html",
+            "source": "digitimes.com",
+            "asOf": "2026-11-30",
+            "firstSeen": "2026-11-23",
+            "lastSeen": "2026-11-30",
+            "seenCount": 2
+          },
+          {
             "key": "tech:HBM4",
             "label": "HBM4",
             "headline": "OCP 2026에 등장한 Microsoft Maia 300",
@@ -7154,17 +7195,6 @@
             "firstSeen": "2026-07-21",
             "lastSeen": "2026-10-27",
             "seenCount": 2
-          },
-          {
-            "key": "tech:CoWoS",
-            "label": "CoWoS",
-            "headline": "CSP가 TSMC CoWoS에 대한 대안을 모색함에 따라 Microsoft, Google은 Intel EMIB로 전환합니다.",
-            "url": "https://www.digitimes.com/news/a20261123PD209/intel-microsoft-cowos-google-tsmc.html",
-            "source": "digitimes.com",
-            "asOf": "2026-11-23",
-            "firstSeen": "2026-11-23",
-            "lastSeen": "2026-11-23",
-            "seenCount": 1
           }
         ],
         "stances": [
@@ -7184,6 +7214,25 @@
       },
       "derivedDemand": [
         {
+          "technology": "CoWoS",
+          "systemShift": "패키징 용량이 가속기 출하 상한을 결정",
+          "memoryNeed": "HBM 매칭 스택을 패키지 일정과 하나로 묶어 확보",
+          "productAxis": "HBM · Package",
+          "stage": "SCALE",
+          "gate": "Package Capacity · Ramp 일정",
+          "hold": "반복",
+          "firstSeen": "2026-11-23",
+          "lastSeen": "2026-11-30",
+          "evidenceCount": 2,
+          "evidenceIds": [
+            "1c9msl5",
+            "166se8l"
+          ],
+          "evidence": "주간 뉴스 정리: 메모리 거대 기업이 다년간 계약을 체결했습니다. 인텔 18A, 수율 70% 달성",
+          "source": "digitimes.com",
+          "url": "https://www.digitimes.com/news/a20261130VL200/weekly-news-roundup-micron-samsung-sk-hynix-intel-capacity-demand-2026.html"
+        },
+        {
           "technology": "HBM4",
           "systemShift": "가속기 세대 전환으로 스택당 대역폭과 적층 높이가 함께 상승",
           "memoryNeed": "대역폭·용량·열·수율을 같은 일정으로 동시 확보",
@@ -7201,24 +7250,6 @@
           "evidence": "OCP 2026에 등장한 Microsoft Maia 300",
           "source": "servethehome.com",
           "url": "https://www.servethehome.com/microsoft-maia-300-shown-at-ocp-2026/"
-        },
-        {
-          "technology": "CoWoS",
-          "systemShift": "패키징 용량이 가속기 출하 상한을 결정",
-          "memoryNeed": "HBM 매칭 스택을 패키지 일정과 하나로 묶어 확보",
-          "productAxis": "HBM · Package",
-          "stage": "SCALE",
-          "gate": "Package Capacity · Ramp 일정",
-          "hold": "관측",
-          "firstSeen": "2026-11-23",
-          "lastSeen": "2026-11-23",
-          "evidenceCount": 1,
-          "evidenceIds": [
-            "1c9msl5"
-          ],
-          "evidence": "CSP가 TSMC CoWoS에 대한 대안을 모색함에 따라 Microsoft, Google은 Intel EMIB로 전환합니다.",
-          "source": "digitimes.com",
-          "url": "https://www.digitimes.com/news/a20261123PD209/intel-microsoft-cowos-google-tsmc.html"
         }
       ],
       "silicon": {
@@ -7291,6 +7322,37 @@
       ],
       "strategyOpportunities": [
         {
+          "id": "microsoft:cowos:training-bandwidth",
+          "accountId": "microsoft",
+          "account": "Microsoft",
+          "layer": "end-customer",
+          "status": "validated",
+          "statusLabel": "반복 근거",
+          "signal": "CoWoS · 반복",
+          "systemShift": "패키징 용량이 가속기 출하 상한을 결정",
+          "painPoint": "Microsoft · 학습 축에서 대역폭과 Collective 처리량이 스텝 시간을 지배",
+          "memoryRequirement": "HBM 매칭 스택을 패키지 일정과 하나로 묶어 확보",
+          "productAxis": "HBM · Package",
+          "solution": "HBM4·HBM4E 매칭 스택 확보 · iHBM 열관리 · Hybrid Bonding R&D를 상용화 단계와 분리",
+          "products": [
+            "HBM4",
+            "HBM4E",
+            "iHBM 열관리",
+            "Hybrid Bonding · R&D"
+          ],
+          "newBiz": "세대 Ramp 선행 물량 약정 · 공동 개발",
+          "economics": "Bandwidth/$ · 스텝당 시간",
+          "executionGate": "Package Capacity · Ramp 일정",
+          "stage": "SCALE",
+          "evidence": {
+            "title": "주간 뉴스 정리: 메모리 거대 기업이 다년간 계약을 체결했습니다. 인텔 18A, 수율 70% 달성",
+            "source": "digitimes.com",
+            "url": "https://www.digitimes.com/news/a20261130VL200/weekly-news-roundup-micron-samsung-sk-hynix-intel-capacity-demand-2026.html",
+            "asOf": "2026-11-30",
+            "count": 2
+          }
+        },
+        {
           "id": "microsoft:hbm4:dual-axis",
           "accountId": "microsoft",
           "account": "Microsoft",
@@ -7318,37 +7380,6 @@
             "url": "https://www.servethehome.com/microsoft-maia-300-shown-at-ocp-2026/",
             "asOf": "2026-10-27",
             "count": 2
-          }
-        },
-        {
-          "id": "microsoft:cowos:training-bandwidth",
-          "accountId": "microsoft",
-          "account": "Microsoft",
-          "layer": "end-customer",
-          "status": "watch",
-          "statusLabel": "추가 검증",
-          "signal": "CoWoS · 관측",
-          "systemShift": "패키징 용량이 가속기 출하 상한을 결정",
-          "painPoint": "Microsoft · 학습 축에서 대역폭과 Collective 처리량이 스텝 시간을 지배",
-          "memoryRequirement": "HBM 매칭 스택을 패키지 일정과 하나로 묶어 확보",
-          "productAxis": "HBM · Package",
-          "solution": "HBM4·HBM4E 매칭 스택 확보 · iHBM 열관리 · Hybrid Bonding R&D를 상용화 단계와 분리",
-          "products": [
-            "HBM4",
-            "HBM4E",
-            "iHBM 열관리",
-            "Hybrid Bonding · R&D"
-          ],
-          "newBiz": "세대 Ramp 선행 물량 약정 · 공동 개발",
-          "economics": "Bandwidth/$ · 스텝당 시간",
-          "executionGate": "Package Capacity · Ramp 일정",
-          "stage": "SCALE",
-          "evidence": {
-            "title": "CSP가 TSMC CoWoS에 대한 대안을 모색함에 따라 Microsoft, Google은 Intel EMIB로 전환합니다.",
-            "source": "digitimes.com",
-            "url": "https://www.digitimes.com/news/a20261123PD209/intel-microsoft-cowos-google-tsmc.html",
-            "asOf": "2026-11-23",
-            "count": 1
           }
         }
       ],
@@ -7402,7 +7433,15 @@
           }
         ]
       },
-      "evidence": [],
+      "evidence": [
+        {
+          "title": "주간 뉴스 정리: 메모리 거대 기업이 다년간 계약을 체결 · 인텔 18A, 수율 70% 달성",
+          "source": "digitimes.com",
+          "sourceClass": "authoritative-media",
+          "url": "https://www.digitimes.com/news/a20261130vl200/weekly-news-roundup-micron-samsung-sk-hynix-intel-capacity-demand-2026.html",
+          "date": "2026-11-30"
+        }
+      ],
       "sources": [
         {
           "id": "microsoft-ai-infra",
@@ -7439,7 +7478,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-08-27",
-        "ageDays": 94
+        "ageDays": 95
       }
     },
     {
@@ -7563,19 +7602,19 @@
             "id": "capacity",
             "label": "용량",
             "mentions": 1,
-            "trend": "down",
+            "trend": "up",
             "productIds": [
               "ai-d-b",
               "ai-n-d"
             ]
           },
           {
-            "id": "power-thermal",
-            "label": "전력·열",
+            "id": "package-foundry",
+            "label": "패키징·파운드리",
             "mentions": 1,
             "trend": "up",
             "productIds": [
-              "ai-d-o"
+              "custom-hbm"
             ]
           }
         ],
@@ -7680,13 +7719,13 @@
         "question": "Qualification · Ramp · Package Capacity",
         "painSignals": [
           "용량",
-          "전력·열"
+          "패키징·파운드리"
         ],
         "riskSignals": [],
         "recommendedProducts": [
           "ai-d-b",
           "ai-n-d",
-          "ai-d-o"
+          "custom-hbm"
         ],
         "actions": [
           {
@@ -8290,14 +8329,7 @@
           }
         ],
         "capexBasis": "기준선",
-        "commentBasis": "기준선",
-        "observed": {
-          "headline": "Phison CEO says AI giants won't slow despite Nvidia turmoil, scraps Taoyuan plans over Micron labor dispute",
-          "url": "https://www.digitimes.com/news/a20261120PD201/phison-ceo-nvidia-micron-investment.html",
-          "date": "2026-11-20",
-          "source": "digitimes",
-          "observedCount": 1
-        }
+        "commentBasis": "기준선"
       },
       "signals": {
         "capex": [],
@@ -8381,6 +8413,17 @@
             "seenCount": 2
           },
           {
+            "key": "tech:Silicon Photonics",
+            "label": "Silicon Photonics",
+            "headline": "주간 뉴스 정리: 메모리 거대 기업이 다년간 계약을 체결했습니다. 인텔 18A, 수율 70% 달성",
+            "url": "https://www.digitimes.com/news/a20261130VL200/weekly-news-roundup-micron-samsung-sk-hynix-intel-capacity-demand-2026.html",
+            "source": "digitimes.com",
+            "asOf": "2026-11-30",
+            "firstSeen": "2026-11-30",
+            "lastSeen": "2026-11-30",
+            "seenCount": 1
+          },
+          {
             "key": "tech:eSSD",
             "label": "eSSD",
             "headline": "Jensen Huang은 여전히 GPU 부족의 인질로 남아 있는 중국의 기업용 SSD 복구와 함께 Nvidia로 돌아왔습니다.",
@@ -8422,17 +8465,6 @@
             "asOf": "2026-10-23",
             "firstSeen": "2026-10-23",
             "lastSeen": "2026-10-23",
-            "seenCount": 1
-          },
-          {
-            "key": "tech:KV Cache",
-            "label": "KV Cache",
-            "headline": "NVIDIA Vera Rubin: 대규모 상황 AI 추론에서 메모리 병목 현상 해결",
-            "url": "https://www.techinsights.com/blog/nvidia-vera-rubin-solving-memory-bottleneck-large-context-ai-inference",
-            "source": "TechInsights",
-            "asOf": "2026-08-20",
-            "firstSeen": "2026-08-20",
-            "lastSeen": "2026-08-20",
             "seenCount": 1
           }
         ],
@@ -8666,6 +8698,24 @@
           "url": "https://www.chinaflashmarket.com/newsflash/38662"
         },
         {
+          "technology": "Silicon Photonics",
+          "systemShift": "데이터 이동 방식이 전기에서 광으로 이동",
+          "memoryNeed": "이동 비용이 낮아진 만큼 용량 계층의 위치가 재조정",
+          "productAxis": "System",
+          "stage": "EXPLORE",
+          "gate": "Energy/Task · 상호운용성",
+          "hold": "관측",
+          "firstSeen": "2026-11-30",
+          "lastSeen": "2026-11-30",
+          "evidenceCount": 1,
+          "evidenceIds": [
+            "166se8l"
+          ],
+          "evidence": "주간 뉴스 정리: 메모리 거대 기업이 다년간 계약을 체결했습니다. 인텔 18A, 수율 70% 달성",
+          "source": "digitimes.com",
+          "url": "https://www.digitimes.com/news/a20261130VL200/weekly-news-roundup-micron-samsung-sk-hynix-intel-capacity-demand-2026.html"
+        },
+        {
           "technology": "eSSD",
           "systemShift": "데이터 로딩이 가속기 활용률을 제한",
           "memoryNeed": "고속 저장 계층으로 로딩 병목 완화",
@@ -8736,24 +8786,6 @@
           "evidence": "Jen-Hsun Huang: 2029년까지 메모리 과잉은 없을 것이며 중국 기업과의 협력에 열려 있습니다.",
           "source": "technews.tw",
           "url": "https://technews.tw/2026/10/23/memory-oversupply-is-unlikely-before-2029/"
-        },
-        {
-          "technology": "KV Cache",
-          "systemShift": "세션별 캐시 용량이 가속기 메모리를 잠식",
-          "memoryNeed": "HBM 밖으로 뺄 수 있는 용량 계층",
-          "productAxis": "AI-DRAM · CXL",
-          "stage": "POC",
-          "gate": "P99 · Cache Hit · Cost/Task",
-          "hold": "관측",
-          "firstSeen": "2026-08-20",
-          "lastSeen": "2026-08-20",
-          "evidenceCount": 1,
-          "evidenceIds": [
-            "0lkhab0"
-          ],
-          "evidence": "NVIDIA Vera Rubin: 대규모 상황 AI 추론에서 메모리 병목 현상 해결",
-          "source": "TechInsights",
-          "url": "https://www.techinsights.com/blog/nvidia-vera-rubin-solving-memory-bottleneck-large-context-ai-inference"
         }
       ],
       "silicon": {
@@ -9148,25 +9180,11 @@
           "date": "2026-07-25"
         },
         {
-          "title": "2027년 공급이 주요 관심사가 되면서 AI 불확실성에도 불구하고 아날로그 IC 부족은 지속",
+          "title": "주간 뉴스 정리: 메모리 거대 기업이 다년간 계약을 체결 · 인텔 18A, 수율 70% 달성",
           "source": "digitimes.com",
           "sourceClass": "authoritative-media",
-          "url": "https://www.digitimes.com/news/a20261126pd208/analog-ic-capacity-financing-2027.html",
-          "date": "2026-11-27"
-        },
-        {
-          "title": "Kioxia와 Huida는 SSD를 사용하여 GPU 메모리 용량을 확장하여 1PB를 초과하고 2조 벡터 처리를 지원",
-          "source": "finance.technews.tw",
-          "sourceClass": "authoritative-media",
-          "url": "https://finance.technews.tw/2026/11/27/kioxia-and-nvidia-collaborate-to-expand-gpu-memory-capacity-via-ssds",
-          "date": "2026-11-27"
-        },
-        {
-          "title": "Phison CEO says AI giants won't slow despite Nvidia turmoil, scraps Taoyuan plans over Micron labor dispute",
-          "source": "digitimes",
-          "sourceClass": "authoritative-media",
-          "url": "https://www.digitimes.com/news/a20261120pd201/phison-ceo-nvidia-micron-investment.html",
-          "date": "2026-11-20"
+          "url": "https://www.digitimes.com/news/a20261130vl200/weekly-news-roundup-micron-samsung-sk-hynix-intel-capacity-demand-2026.html",
+          "date": "2026-11-30"
         },
         {
           "title": "\"DRAM 대부\" Kau, TSMC DRAM 소문을 거부하고 2년 내 CXMT의 10Fab 램프로 인한 과잉 위험 경고",
@@ -9328,7 +9346,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-10-13",
-        "ageDays": 47
+        "ageDays": 48
       }
     },
     {
@@ -10019,7 +10037,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-08-27",
-        "ageDays": 94
+        "ageDays": 95
       }
     },
     {
@@ -10297,7 +10315,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-09-10",
-        "ageDays": 80
+        "ageDays": 81
       }
     },
     {
@@ -10658,7 +10676,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-08-27",
-        "ageDays": 94
+        "ageDays": 95
       }
     },
     {
@@ -10945,15 +10963,7 @@
           }
         ]
       },
-      "evidence": [
-        {
-          "title": "SanDisk의 초고속 Optimus GX Pro 8100 2TB NVMe SSD가 21% 할인되고 GB당 $0.18센트",
-          "source": "tomshardware.com",
-          "sourceClass": "authoritative-media",
-          "url": "https://www.tomshardware.com/pc-components/sandisks-lightning-fast-optimus-gx-pro-8100-2tb-nvme-ssd-is-21-percent-off-and-usd0-18-cents-per-gb-usd349-for-a-pcie-5-0-m-2-ssd-is-about-as-good-as-it-gets-for-black-friday",
-          "date": "2026-11-27"
-        }
-      ],
+      "evidence": [],
       "sources": [
         {
           "id": "tesla-ai",
@@ -10966,7 +10976,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-08-27",
-        "ageDays": 94
+        "ageDays": 95
       }
     },
     {
@@ -11079,7 +11089,27 @@
             "sourceId": "nvidia-coherent-2026"
           }
         ],
-        "painAxes": [],
+        "painAxes": [
+          {
+            "id": "capacity",
+            "label": "용량",
+            "mentions": 1,
+            "trend": "up",
+            "productIds": [
+              "ai-d-b",
+              "ai-n-d"
+            ]
+          },
+          {
+            "id": "package-foundry",
+            "label": "패키징·파운드리",
+            "mentions": 1,
+            "trend": "up",
+            "productIds": [
+              "custom-hbm"
+            ]
+          }
+        ],
         "supplierRelations": [],
         "decisionFocus": []
       },
@@ -11103,7 +11133,10 @@
       },
       "executiveLens": {
         "question": "Bandwidth/W · Yield · US Capacity · Qualification",
-        "painSignals": [],
+        "painSignals": [
+          "용량",
+          "패키징·파운드리"
+        ],
         "riskSignals": [],
         "recommendedProducts": [],
         "actions": [
@@ -11199,13 +11232,13 @@
           {
             "key": "tech:Silicon Photonics",
             "label": "Silicon Photonics",
-            "headline": "Hiwin Mikrosystem's 3Q26 revenue jumps 77% as CPO test orders extend visibility to mid-2027",
-            "url": "https://www.digitimes.com/news/a20261126PD202/hiwin-technologies-cpo-profit-revenue-2026-testing.html",
+            "headline": "주간 뉴스 정리: 메모리 거대 기업이 다년간 계약을 체결했습니다. 인텔 18A, 수율 70% 달성",
+            "url": "https://www.digitimes.com/news/a20261130VL200/weekly-news-roundup-micron-samsung-sk-hynix-intel-capacity-demand-2026.html",
             "source": "digitimes.com",
-            "asOf": "2026-11-26",
+            "asOf": "2026-11-30",
             "firstSeen": "2026-10-17",
-            "lastSeen": "2026-11-26",
-            "seenCount": 11
+            "lastSeen": "2026-11-30",
+            "seenCount": 12
           },
           {
             "key": "tech:CPO",
@@ -11231,8 +11264,8 @@
           "gate": "Energy/Task · 상호운용성",
           "hold": "지속",
           "firstSeen": "2026-10-17",
-          "lastSeen": "2026-11-26",
-          "evidenceCount": 11,
+          "lastSeen": "2026-11-30",
+          "evidenceCount": 12,
           "evidenceIds": [
             "0x8jxps",
             "0pap1z3",
@@ -11244,11 +11277,12 @@
             "0spazn2",
             "1tz1p8c",
             "12990h7",
-            "1rc0vl8"
+            "1rc0vl8",
+            "166se8l"
           ],
-          "evidence": "Hiwin Mikrosystem's 3Q26 revenue jumps 77% as CPO test orders extend visibility to mid-2027",
+          "evidence": "주간 뉴스 정리: 메모리 거대 기업이 다년간 계약을 체결했습니다. 인텔 18A, 수율 70% 달성",
           "source": "digitimes.com",
-          "url": "https://www.digitimes.com/news/a20261126PD202/hiwin-technologies-cpo-profit-revenue-2026-testing.html"
+          "url": "https://www.digitimes.com/news/a20261130VL200/weekly-news-roundup-micron-samsung-sk-hynix-intel-capacity-demand-2026.html"
         },
         {
           "technology": "CPO",
@@ -11299,11 +11333,11 @@
           "executionGate": "Energy/Task · 상호운용성",
           "stage": "EXPLORE",
           "evidence": {
-            "title": "Hiwin Mikrosystem's 3Q26 revenue jumps 77% as CPO test orders extend visibility to mid-2027",
+            "title": "주간 뉴스 정리: 메모리 거대 기업이 다년간 계약을 체결했습니다. 인텔 18A, 수율 70% 달성",
             "source": "digitimes.com",
-            "url": "https://www.digitimes.com/news/a20261126PD202/hiwin-technologies-cpo-profit-revenue-2026-testing.html",
-            "asOf": "2026-11-26",
-            "count": 11
+            "url": "https://www.digitimes.com/news/a20261130VL200/weekly-news-roundup-micron-samsung-sk-hynix-intel-capacity-demand-2026.html",
+            "asOf": "2026-11-30",
+            "count": 12
           }
         },
         {
@@ -11389,6 +11423,13 @@
           "sourceClass": "public",
           "url": "https://nvidianews.nvidia.com/news/nvidia-and-coherent-announce-strategic-partnership-to-develop-optics-technology-to-scale-next-generation-data-center-architecture",
           "date": "2026-03-02"
+        },
+        {
+          "title": "주간 뉴스 정리: 메모리 거대 기업이 다년간 계약을 체결 · 인텔 18A, 수율 70% 달성",
+          "source": "digitimes.com",
+          "sourceClass": "authoritative-media",
+          "url": "https://www.digitimes.com/news/a20261130vl200/weekly-news-roundup-micron-samsung-sk-hynix-intel-capacity-demand-2026.html",
+          "date": "2026-11-30"
         }
       ],
       "sources": [
@@ -11404,7 +11445,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-08-29",
-        "ageDays": 92
+        "ageDays": 93
       }
     },
     {
@@ -11529,10 +11570,30 @@
           {
             "id": "package-foundry",
             "label": "패키징·파운드리",
-            "mentions": 1,
+            "mentions": 2,
             "trend": "up",
             "productIds": [
               "custom-hbm"
+            ]
+          },
+          {
+            "id": "bandwidth",
+            "label": "대역폭",
+            "mentions": 1,
+            "trend": "up",
+            "productIds": [
+              "custom-hbm",
+              "ai-n-b"
+            ]
+          },
+          {
+            "id": "capacity",
+            "label": "용량",
+            "mentions": 1,
+            "trend": "up",
+            "productIds": [
+              "ai-d-b",
+              "ai-n-d"
             ]
           }
         ],
@@ -11575,7 +11636,9 @@
       "executiveLens": {
         "question": "Node Slot · Yield · Package Allocation",
         "painSignals": [
-          "패키징·파운드리"
+          "패키징·파운드리",
+          "대역폭",
+          "용량"
         ],
         "riskSignals": [],
         "recommendedProducts": [],
@@ -11773,13 +11836,24 @@
           {
             "key": "tech:3nm",
             "label": "3nm",
-            "headline": "TSMC의 3nm와 CoWoS는 모두 빡빡하고 AI 생산 능력을 위한 경쟁이 가열되고 있습니다.",
-            "url": "https://finance.technews.tw/2026/11/28/the-battle-for-ai-production-capacity-intensifies/",
-            "source": "finance.technews.tw",
-            "asOf": "2026-11-28",
+            "headline": "SKHY, 맞춤형 HBM 확장 위해 TSMC 3nm 인재 노린다",
+            "url": "https://www.digitimes.com/news/a20261130PD208/sk-hynix-hbm-3nm-tsmc-talent.html",
+            "source": "digitimes.com",
+            "asOf": "2026-11-30",
             "firstSeen": "2026-08-25",
-            "lastSeen": "2026-11-28",
-            "seenCount": 12
+            "lastSeen": "2026-11-30",
+            "seenCount": 13
+          },
+          {
+            "key": "tech:CoWoS",
+            "label": "CoWoS",
+            "headline": "주간 뉴스 정리: 메모리 거대 기업이 다년간 계약을 체결했습니다. 인텔 18A, 수율 70% 달성",
+            "url": "https://www.digitimes.com/news/a20261130VL200/weekly-news-roundup-micron-samsung-sk-hynix-intel-capacity-demand-2026.html",
+            "source": "digitimes.com",
+            "asOf": "2026-11-30",
+            "firstSeen": "2026-11-18",
+            "lastSeen": "2026-11-30",
+            "seenCount": 7
           },
           {
             "key": "tech:2nm",
@@ -11791,17 +11865,6 @@
             "firstSeen": "2026-09-15",
             "lastSeen": "2026-11-24",
             "seenCount": 7
-          },
-          {
-            "key": "tech:CoWoS",
-            "label": "CoWoS",
-            "headline": "TSMC의 3nm와 CoWoS는 모두 빡빡하고 AI 생산 능력을 위한 경쟁이 가열되고 있습니다.",
-            "url": "https://finance.technews.tw/2026/11/28/the-battle-for-ai-production-capacity-intensifies/",
-            "source": "finance.technews.tw",
-            "asOf": "2026-11-28",
-            "firstSeen": "2026-11-18",
-            "lastSeen": "2026-11-28",
-            "seenCount": 6
           },
           {
             "key": "tech:Custom HBM",
@@ -11824,6 +11887,17 @@
             "firstSeen": "2026-08-25",
             "lastSeen": "2026-10-28",
             "seenCount": 2
+          },
+          {
+            "key": "tech:HBF",
+            "label": "HBF",
+            "headline": "SKHY, 맞춤형 HBM 확장 위해 TSMC 3nm 인재 노린다",
+            "url": "https://www.digitimes.com/news/a20261130PD208/sk-hynix-hbm-3nm-tsmc-talent.html",
+            "source": "digitimes.com",
+            "asOf": "2026-11-30",
+            "firstSeen": "2026-11-30",
+            "lastSeen": "2026-11-30",
+            "seenCount": 1
           }
         ],
         "stances": [
@@ -11899,8 +11973,8 @@
           "gate": "공급 확실성 · 물량 약정",
           "hold": "지속",
           "firstSeen": "2026-08-25",
-          "lastSeen": "2026-11-28",
-          "evidenceCount": 12,
+          "lastSeen": "2026-11-30",
+          "evidenceCount": 13,
           "evidenceIds": [
             "0wd2d4f",
             "0o0ayvo",
@@ -11913,11 +11987,12 @@
             "01jl2rz",
             "0r8jdnc",
             "1312ti8",
-            "0i10fbo"
+            "0i10fbo",
+            "0sl0qr4"
           ],
-          "evidence": "TSMC의 3nm와 CoWoS는 모두 빡빡하고 AI 생산 능력을 위한 경쟁이 가열되고 있습니다.",
-          "source": "finance.technews.tw",
-          "url": "https://finance.technews.tw/2026/11/28/the-battle-for-ai-production-capacity-intensifies/"
+          "evidence": "SKHY, 맞춤형 HBM 확장 위해 TSMC 3nm 인재 노린다",
+          "source": "digitimes.com",
+          "url": "https://www.digitimes.com/news/a20261130PD208/sk-hynix-hbm-3nm-tsmc-talent.html"
         },
         {
           "technology": "CoWoS",
@@ -11928,19 +12003,20 @@
           "gate": "Package Capacity · Ramp 일정",
           "hold": "지속",
           "firstSeen": "2026-11-18",
-          "lastSeen": "2026-11-28",
-          "evidenceCount": 6,
+          "lastSeen": "2026-11-30",
+          "evidenceCount": 7,
           "evidenceIds": [
             "14nkqu2",
             "1tz1p8c",
             "17kbgdy",
             "14jhoo6",
             "1c9msl5",
-            "0i10fbo"
+            "0i10fbo",
+            "166se8l"
           ],
-          "evidence": "TSMC의 3nm와 CoWoS는 모두 빡빡하고 AI 생산 능력을 위한 경쟁이 가열되고 있습니다.",
-          "source": "finance.technews.tw",
-          "url": "https://finance.technews.tw/2026/11/28/the-battle-for-ai-production-capacity-intensifies/"
+          "evidence": "주간 뉴스 정리: 메모리 거대 기업이 다년간 계약을 체결했습니다. 인텔 18A, 수율 70% 달성",
+          "source": "digitimes.com",
+          "url": "https://www.digitimes.com/news/a20261130VL200/weekly-news-roundup-micron-samsung-sk-hynix-intel-capacity-demand-2026.html"
         },
         {
           "technology": "2nm",
@@ -12005,6 +12081,24 @@
           "evidence": "Skymizer는 Egis와 협력하여 12nm 및 6nm AI 가속기 개발",
           "source": "digitimes.com",
           "url": "https://www.digitimes.com/news/a20261027PD246/skymizer-startup-12nm-6nm-egistec.html"
+        },
+        {
+          "technology": "HBF",
+          "systemShift": "Context 데이터가 HBM 용량을 넘어서며 별도 계층이 필요",
+          "memoryNeed": "Hot·Warm·Cold 수명별 용량 계층",
+          "productAxis": "AI-NAND",
+          "stage": "POC",
+          "gate": "Lighthouse Workload · 상호운용성 · Cost/Query",
+          "hold": "관측",
+          "firstSeen": "2026-11-30",
+          "lastSeen": "2026-11-30",
+          "evidenceCount": 1,
+          "evidenceIds": [
+            "0sl0qr4"
+          ],
+          "evidence": "SKHY, 맞춤형 HBM 확장 위해 TSMC 3nm 인재 노린다",
+          "source": "digitimes.com",
+          "url": "https://www.digitimes.com/news/a20261130PD208/sk-hynix-hbm-3nm-tsmc-talent.html"
         }
       ],
       "painPoints": [
@@ -12036,11 +12130,11 @@
           "executionGate": "공급 확실성 · 물량 약정",
           "stage": "SCALE",
           "evidence": {
-            "title": "TSMC의 3nm와 CoWoS는 모두 빡빡하고 AI 생산 능력을 위한 경쟁이 가열되고 있습니다.",
-            "source": "finance.technews.tw",
-            "url": "https://finance.technews.tw/2026/11/28/the-battle-for-ai-production-capacity-intensifies/",
-            "asOf": "2026-11-28",
-            "count": 12
+            "title": "SKHY, 맞춤형 HBM 확장 위해 TSMC 3nm 인재 노린다",
+            "source": "digitimes.com",
+            "url": "https://www.digitimes.com/news/a20261130PD208/sk-hynix-hbm-3nm-tsmc-talent.html",
+            "asOf": "2026-11-30",
+            "count": 13
           }
         },
         {
@@ -12064,11 +12158,39 @@
           "executionGate": "Package Capacity · Ramp 일정",
           "stage": "SCALE",
           "evidence": {
-            "title": "TSMC의 3nm와 CoWoS는 모두 빡빡하고 AI 생산 능력을 위한 경쟁이 가열되고 있습니다.",
-            "source": "finance.technews.tw",
-            "url": "https://finance.technews.tw/2026/11/28/the-battle-for-ai-production-capacity-intensifies/",
-            "asOf": "2026-11-28",
-            "count": 6
+            "title": "주간 뉴스 정리: 메모리 거대 기업이 다년간 계약을 체결했습니다. 인텔 18A, 수율 70% 달성",
+            "source": "digitimes.com",
+            "url": "https://www.digitimes.com/news/a20261130VL200/weekly-news-roundup-micron-samsung-sk-hynix-intel-capacity-demand-2026.html",
+            "asOf": "2026-11-30",
+            "count": 7
+          }
+        },
+        {
+          "id": "tsmc:hbf:foundry-package",
+          "accountId": "tsmc",
+          "account": "TSMC",
+          "layer": "foundry-package",
+          "status": "watch",
+          "statusLabel": "추가 검증",
+          "signal": "HBF · 관측",
+          "systemShift": "Context 데이터가 HBM 용량을 넘어서며 별도 계층이 필요",
+          "painPoint": "Context 데이터가 HBM 용량을 넘어서며 별도 계층이 필요가 Package Yield·Capacity 일정과 동시에 걸림",
+          "memoryRequirement": "Hot·Warm·Cold 수명별 용량 계층",
+          "productAxis": "AI-NAND",
+          "solution": "AI-NAND와 Logic·Package 공정의 공동 Ramp 계획",
+          "products": [
+            "AI-NAND"
+          ],
+          "newBiz": "Known-good-die·Package Capacity 연동 공급",
+          "economics": "Package Throughput · Yield · Ramp Lead Time",
+          "executionGate": "Lighthouse Workload · 상호운용성 · Cost/Query",
+          "stage": "POC",
+          "evidence": {
+            "title": "SKHY, 맞춤형 HBM 확장 위해 TSMC 3nm 인재 노린다",
+            "source": "digitimes.com",
+            "url": "https://www.digitimes.com/news/a20261130PD208/sk-hynix-hbm-3nm-tsmc-talent.html",
+            "asOf": "2026-11-30",
+            "count": 1
           }
         },
         {
@@ -12097,34 +12219,6 @@
             "url": "https://www.digitimes.com/news/a20261124VL226/tsmc-texas-arizona-investment-manufacturing.html",
             "asOf": "2026-11-24",
             "count": 7
-          }
-        },
-        {
-          "id": "tsmc:custom-hbm:foundry-package",
-          "accountId": "tsmc",
-          "account": "TSMC",
-          "layer": "foundry-package",
-          "status": "watch",
-          "statusLabel": "추가 검증",
-          "signal": "Custom HBM · 반복",
-          "systemShift": "XPU별 PPA 목표가 표준 스택으로 충족되지 않음",
-          "painPoint": "XPU별 PPA 목표가 표준 스택으로 충족되지 않음가 Package Yield·Capacity 일정과 동시에 걸림",
-          "memoryRequirement": "Base Die 단계부터 고객 사양에 맞춘 공동 설계",
-          "productAxis": "Custom HBM",
-          "solution": "Custom HBM와 Logic·Package 공정의 공동 Ramp 계획",
-          "products": [
-            "Custom HBM"
-          ],
-          "newBiz": "Known-good-die·Package Capacity 연동 공급",
-          "economics": "Package Throughput · Yield · Ramp Lead Time",
-          "executionGate": "NRE 회수 · 확정 물량 · Margin",
-          "stage": "QUALIFY",
-          "evidence": {
-            "title": "삼성, 메타용 맞춤형 HBM 개발, 2nm 공정 채택",
-            "source": "digitimes.com",
-            "url": "https://www.digitimes.com/news/a20261117PD225/samsung-hbm-meta-2nm-nvidia.html",
-            "asOf": "2026-11-17",
-            "count": 4
           }
         }
       ],
@@ -12225,11 +12319,18 @@
       },
       "evidence": [
         {
-          "title": "TSMC의 3nm와 CoWoS는 모두 빡빡하고 AI 생산 능력을 위한 경쟁이 가열되고 있음",
-          "source": "finance.technews.tw",
+          "title": "주간 뉴스 정리: 메모리 거대 기업이 다년간 계약을 체결 · 인텔 18A, 수율 70% 달성",
+          "source": "digitimes.com",
           "sourceClass": "authoritative-media",
-          "url": "https://finance.technews.tw/2026/11/28/the-battle-for-ai-production-capacity-intensifies",
-          "date": "2026-11-28"
+          "url": "https://www.digitimes.com/news/a20261130vl200/weekly-news-roundup-micron-samsung-sk-hynix-intel-capacity-demand-2026.html",
+          "date": "2026-11-30"
+        },
+        {
+          "title": "SKHY, 맞춤형 HBM 확장 위해 TSMC 3nm 인재 노린다",
+          "source": "digitimes.com",
+          "sourceClass": "authoritative-media",
+          "url": "https://www.digitimes.com/news/a20261130pd208/sk-hynix-hbm-3nm-tsmc-talent.html",
+          "date": "2026-11-30"
         },
         {
           "title": "\"DRAM 대부\" Kau, TSMC DRAM 소문을 거부하고 2년 내 CXMT의 10Fab 램프로 인한 과잉 위험 경고",
@@ -12275,7 +12376,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-10-13",
-        "ageDays": 47
+        "ageDays": 48
       }
     },
     {
@@ -12815,7 +12916,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-08-29",
-        "ageDays": 92
+        "ageDays": 93
       }
     },
     {
@@ -13674,7 +13775,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-10-13",
-        "ageDays": 47
+        "ageDays": 48
       }
     },
     {
@@ -14661,7 +14762,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-10-08",
-        "ageDays": 52
+        "ageDays": 53
       }
     },
     {
@@ -15345,13 +15446,13 @@
           {
             "key": "tech:HBF",
             "label": "HBF",
-            "headline": "동일한 팹, 다른 경로: Kioxia와 Sandisk가 HBF에서 갈라짐",
-            "url": "https://www.blocksandfiles.com/flash/2026/11/03/same-fab-different-paths-kioxia-and-sandisk-diverge-on-hbf/5307156",
-            "source": "blocksandfiles.com",
-            "asOf": "2026-11-03",
+            "headline": "SKHY, 맞춤형 HBM 확장 위해 TSMC 3nm 인재 노린다",
+            "url": "https://www.digitimes.com/news/a20261130PD208/sk-hynix-hbm-3nm-tsmc-talent.html",
+            "source": "digitimes.com",
+            "asOf": "2026-11-30",
             "firstSeen": "2026-08-24",
-            "lastSeen": "2026-11-03",
-            "seenCount": 10
+            "lastSeen": "2026-11-30",
+            "seenCount": 11
           },
           {
             "key": "tech:HBM4",
@@ -15389,13 +15490,13 @@
           {
             "key": "tech:3nm",
             "label": "3nm",
-            "headline": "SKHY, 마이크론 채용 확대로 TSMC 3nm 전문지식 확보",
-            "url": "https://www.digitimes.com/news/a20261126VL224/sk-hynix-tsmc-micron-3nm-hbm.html",
+            "headline": "SKHY, 맞춤형 HBM 확장 위해 TSMC 3nm 인재 노린다",
+            "url": "https://www.digitimes.com/news/a20261130PD208/sk-hynix-hbm-3nm-tsmc-talent.html",
             "source": "digitimes.com",
-            "asOf": "2026-11-26",
+            "asOf": "2026-11-30",
             "firstSeen": "2026-10-19",
-            "lastSeen": "2026-11-26",
-            "seenCount": 2
+            "lastSeen": "2026-11-30",
+            "seenCount": 3
           },
           {
             "key": "tech:Hybrid Bonding",
@@ -15529,6 +15630,34 @@
       },
       "derivedDemand": [
         {
+          "technology": "HBF",
+          "systemShift": "Context 데이터가 HBM 용량을 넘어서며 별도 계층이 필요",
+          "memoryNeed": "Hot·Warm·Cold 수명별 용량 계층",
+          "productAxis": "AI-NAND",
+          "stage": "POC",
+          "gate": "Lighthouse Workload · 상호운용성 · Cost/Query",
+          "hold": "지속",
+          "firstSeen": "2026-08-24",
+          "lastSeen": "2026-11-30",
+          "evidenceCount": 11,
+          "evidenceIds": [
+            "0gftxol",
+            "0fv1za0",
+            "1etr26h",
+            "0g51kyz",
+            "1ejrghi",
+            "0ua1xwd",
+            "04mscny",
+            "0mv3g4i",
+            "0o7c4j5",
+            "1t0k2ik",
+            "0sl0qr4"
+          ],
+          "evidence": "SKHY, 맞춤형 HBM 확장 위해 TSMC 3nm 인재 노린다",
+          "source": "digitimes.com",
+          "url": "https://www.digitimes.com/news/a20261130PD208/sk-hynix-hbm-3nm-tsmc-talent.html"
+        },
+        {
           "technology": "HBM4",
           "systemShift": "가속기 세대 전환으로 스택당 대역폭과 적층 높이가 함께 상승",
           "memoryNeed": "대역폭·용량·열·수율을 같은 일정으로 동시 확보",
@@ -15576,33 +15705,6 @@
           "url": "https://www.digitimes.com/news/a20261113VL225/samsung-sk-hynix-ssd-data-center-infrastructure-demand.html"
         },
         {
-          "technology": "HBF",
-          "systemShift": "Context 데이터가 HBM 용량을 넘어서며 별도 계층이 필요",
-          "memoryNeed": "Hot·Warm·Cold 수명별 용량 계층",
-          "productAxis": "AI-NAND",
-          "stage": "POC",
-          "gate": "Lighthouse Workload · 상호운용성 · Cost/Query",
-          "hold": "지속",
-          "firstSeen": "2026-08-24",
-          "lastSeen": "2026-11-03",
-          "evidenceCount": 10,
-          "evidenceIds": [
-            "0gftxol",
-            "0fv1za0",
-            "1etr26h",
-            "0g51kyz",
-            "1ejrghi",
-            "0ua1xwd",
-            "04mscny",
-            "0mv3g4i",
-            "0o7c4j5",
-            "1t0k2ik"
-          ],
-          "evidence": "동일한 팹, 다른 경로: Kioxia와 Sandisk가 HBF에서 갈라짐",
-          "source": "blocksandfiles.com",
-          "url": "https://www.blocksandfiles.com/flash/2026/11/03/same-fab-different-paths-kioxia-and-sandisk-diverge-on-hbf/5307156"
-        },
-        {
           "technology": "3nm",
           "systemShift": "직전 세대 공정에서 대량 생산 구간이 형성",
           "memoryNeed": "현행 세대 물량의 안정 공급",
@@ -15611,15 +15713,16 @@
           "gate": "공급 확실성 · 물량 약정",
           "hold": "반복",
           "firstSeen": "2026-10-19",
-          "lastSeen": "2026-11-26",
-          "evidenceCount": 2,
+          "lastSeen": "2026-11-30",
+          "evidenceCount": 3,
           "evidenceIds": [
             "01jl2rz",
-            "1312ti8"
+            "1312ti8",
+            "0sl0qr4"
           ],
-          "evidence": "SKHY, 마이크론 채용 확대로 TSMC 3nm 전문지식 확보",
+          "evidence": "SKHY, 맞춤형 HBM 확장 위해 TSMC 3nm 인재 노린다",
           "source": "digitimes.com",
-          "url": "https://www.digitimes.com/news/a20261126VL224/sk-hynix-tsmc-micron-3nm-hbm.html"
+          "url": "https://www.digitimes.com/news/a20261130PD208/sk-hynix-hbm-3nm-tsmc-talent.html"
         },
         {
           "technology": "Hybrid Bonding",
@@ -15970,7 +16073,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-10-13",
-        "ageDays": 47
+        "ageDays": 48
       }
     },
     {
@@ -16440,7 +16543,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-09-09",
-        "ageDays": 81
+        "ageDays": 82
       }
     },
     {
@@ -16704,7 +16807,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-09-02",
-        "ageDays": 88
+        "ageDays": 89
       }
     },
     {
@@ -16948,7 +17051,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-08-29",
-        "ageDays": 92
+        "ageDays": 93
       }
     },
     {
@@ -17267,7 +17370,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-08-11",
-        "ageDays": 110
+        "ageDays": 111
       }
     },
     {
@@ -17524,7 +17627,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-08-29",
-        "ageDays": 92
+        "ageDays": 93
       }
     },
     {
@@ -17752,7 +17855,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-05-26",
-        "ageDays": 187
+        "ageDays": 188
       }
     },
     {
@@ -17962,7 +18065,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-03-16",
-        "ageDays": 258
+        "ageDays": 259
       }
     },
     {
@@ -18215,7 +18318,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-08-24",
-        "ageDays": 97
+        "ageDays": 98
       }
     },
     {
@@ -18494,7 +18597,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-06-01",
-        "ageDays": 181
+        "ageDays": 182
       }
     },
     {
@@ -18717,7 +18820,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-07-31",
-        "ageDays": 121
+        "ageDays": 122
       }
     },
     {
@@ -19019,7 +19122,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-10-13",
-        "ageDays": 47
+        "ageDays": 48
       }
     },
     {
@@ -19243,7 +19346,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-07-31",
-        "ageDays": 121
+        "ageDays": 122
       }
     },
     {
@@ -19452,7 +19555,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-07-31",
-        "ageDays": 121
+        "ageDays": 122
       }
     },
     {
@@ -19703,7 +19806,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-07-31",
-        "ageDays": 121
+        "ageDays": 122
       }
     }
   ],

@@ -1,12 +1,12 @@
 {
   "schemaVersion": "1.0",
   "clientArtifact": true,
-  "runId": "46314467431",
-  "generatedAt": "2026-11-29T22:08:36.304Z",
+  "runId": "46348501837",
+  "generatedAt": "2026-11-30T03:57:55.824Z",
   "coverage": {
     "companiesObserved": 36,
     "companiesWithDerivedDemand": 28,
-    "derivedRequirements": 102,
+    "derivedRequirements": 103,
     "rules": 40,
     "unmappedTechnologies": []
   },
@@ -227,6 +227,34 @@
     "skhynix": {
       "requirements": [
         {
+          "technology": "HBF",
+          "systemShift": "Context 데이터가 HBM 용량을 넘어서며 별도 계층이 필요",
+          "memoryNeed": "Hot·Warm·Cold 수명별 용량 계층",
+          "productAxis": "AI-NAND",
+          "stage": "POC",
+          "gate": "Lighthouse Workload · 상호운용성 · Cost/Query",
+          "hold": "지속",
+          "firstSeen": "2026-08-24",
+          "lastSeen": "2026-11-30",
+          "evidenceCount": 11,
+          "evidenceIds": [
+            "0gftxol",
+            "0fv1za0",
+            "1etr26h",
+            "0g51kyz",
+            "1ejrghi",
+            "0ua1xwd",
+            "04mscny",
+            "0mv3g4i",
+            "0o7c4j5",
+            "1t0k2ik",
+            "0sl0qr4"
+          ],
+          "evidence": "SKHY, 맞춤형 HBM 확장 위해 TSMC 3nm 인재 노린다",
+          "source": "digitimes.com",
+          "url": "https://www.digitimes.com/news/a20261130PD208/sk-hynix-hbm-3nm-tsmc-talent.html"
+        },
+        {
           "technology": "HBM4",
           "systemShift": "가속기 세대 전환으로 스택당 대역폭과 적층 높이가 함께 상승",
           "memoryNeed": "대역폭·용량·열·수율을 같은 일정으로 동시 확보",
@@ -274,33 +302,6 @@
           "url": "https://www.digitimes.com/news/a20261113VL225/samsung-sk-hynix-ssd-data-center-infrastructure-demand.html"
         },
         {
-          "technology": "HBF",
-          "systemShift": "Context 데이터가 HBM 용량을 넘어서며 별도 계층이 필요",
-          "memoryNeed": "Hot·Warm·Cold 수명별 용량 계층",
-          "productAxis": "AI-NAND",
-          "stage": "POC",
-          "gate": "Lighthouse Workload · 상호운용성 · Cost/Query",
-          "hold": "지속",
-          "firstSeen": "2026-08-24",
-          "lastSeen": "2026-11-03",
-          "evidenceCount": 10,
-          "evidenceIds": [
-            "0gftxol",
-            "0fv1za0",
-            "1etr26h",
-            "0g51kyz",
-            "1ejrghi",
-            "0ua1xwd",
-            "04mscny",
-            "0mv3g4i",
-            "0o7c4j5",
-            "1t0k2ik"
-          ],
-          "evidence": "동일한 팹, 다른 경로: Kioxia와 Sandisk가 HBF에서 갈라짐",
-          "source": "blocksandfiles.com",
-          "url": "https://www.blocksandfiles.com/flash/2026/11/03/same-fab-different-paths-kioxia-and-sandisk-diverge-on-hbf/5307156"
-        },
-        {
           "technology": "3nm",
           "systemShift": "직전 세대 공정에서 대량 생산 구간이 형성",
           "memoryNeed": "현행 세대 물량의 안정 공급",
@@ -309,15 +310,16 @@
           "gate": "공급 확실성 · 물량 약정",
           "hold": "반복",
           "firstSeen": "2026-10-19",
-          "lastSeen": "2026-11-26",
-          "evidenceCount": 2,
+          "lastSeen": "2026-11-30",
+          "evidenceCount": 3,
           "evidenceIds": [
             "01jl2rz",
-            "1312ti8"
+            "1312ti8",
+            "0sl0qr4"
           ],
-          "evidence": "SKHY, 마이크론 채용 확대로 TSMC 3nm 전문지식 확보",
+          "evidence": "SKHY, 맞춤형 HBM 확장 위해 TSMC 3nm 인재 노린다",
           "source": "digitimes.com",
-          "url": "https://www.digitimes.com/news/a20261126VL224/sk-hynix-tsmc-micron-3nm-hbm.html"
+          "url": "https://www.digitimes.com/news/a20261130PD208/sk-hynix-hbm-3nm-tsmc-talent.html"
         },
         {
           "technology": "Hybrid Bonding",
@@ -464,8 +466,8 @@
           "gate": "공급 확실성 · 물량 약정",
           "hold": "지속",
           "firstSeen": "2026-08-25",
-          "lastSeen": "2026-11-28",
-          "evidenceCount": 12,
+          "lastSeen": "2026-11-30",
+          "evidenceCount": 13,
           "evidenceIds": [
             "0wd2d4f",
             "0o0ayvo",
@@ -478,11 +480,12 @@
             "01jl2rz",
             "0r8jdnc",
             "1312ti8",
-            "0i10fbo"
+            "0i10fbo",
+            "0sl0qr4"
           ],
-          "evidence": "TSMC의 3nm와 CoWoS는 모두 빡빡하고 AI 생산 능력을 위한 경쟁이 가열되고 있습니다.",
-          "source": "finance.technews.tw",
-          "url": "https://finance.technews.tw/2026/11/28/the-battle-for-ai-production-capacity-intensifies/"
+          "evidence": "SKHY, 맞춤형 HBM 확장 위해 TSMC 3nm 인재 노린다",
+          "source": "digitimes.com",
+          "url": "https://www.digitimes.com/news/a20261130PD208/sk-hynix-hbm-3nm-tsmc-talent.html"
         },
         {
           "technology": "CoWoS",
@@ -493,19 +496,20 @@
           "gate": "Package Capacity · Ramp 일정",
           "hold": "지속",
           "firstSeen": "2026-11-18",
-          "lastSeen": "2026-11-28",
-          "evidenceCount": 6,
+          "lastSeen": "2026-11-30",
+          "evidenceCount": 7,
           "evidenceIds": [
             "14nkqu2",
             "1tz1p8c",
             "17kbgdy",
             "14jhoo6",
             "1c9msl5",
-            "0i10fbo"
+            "0i10fbo",
+            "166se8l"
           ],
-          "evidence": "TSMC의 3nm와 CoWoS는 모두 빡빡하고 AI 생산 능력을 위한 경쟁이 가열되고 있습니다.",
-          "source": "finance.technews.tw",
-          "url": "https://finance.technews.tw/2026/11/28/the-battle-for-ai-production-capacity-intensifies/"
+          "evidence": "주간 뉴스 정리: 메모리 거대 기업이 다년간 계약을 체결했습니다. 인텔 18A, 수율 70% 달성",
+          "source": "digitimes.com",
+          "url": "https://www.digitimes.com/news/a20261130VL200/weekly-news-roundup-micron-samsung-sk-hynix-intel-capacity-demand-2026.html"
         },
         {
           "technology": "2nm",
@@ -570,6 +574,24 @@
           "evidence": "Skymizer는 Egis와 협력하여 12nm 및 6nm AI 가속기 개발",
           "source": "digitimes.com",
           "url": "https://www.digitimes.com/news/a20261027PD246/skymizer-startup-12nm-6nm-egistec.html"
+        },
+        {
+          "technology": "HBF",
+          "systemShift": "Context 데이터가 HBM 용량을 넘어서며 별도 계층이 필요",
+          "memoryNeed": "Hot·Warm·Cold 수명별 용량 계층",
+          "productAxis": "AI-NAND",
+          "stage": "POC",
+          "gate": "Lighthouse Workload · 상호운용성 · Cost/Query",
+          "hold": "관측",
+          "firstSeen": "2026-11-30",
+          "lastSeen": "2026-11-30",
+          "evidenceCount": 1,
+          "evidenceIds": [
+            "0sl0qr4"
+          ],
+          "evidence": "SKHY, 맞춤형 HBM 확장 위해 TSMC 3nm 인재 노린다",
+          "source": "digitimes.com",
+          "url": "https://www.digitimes.com/news/a20261130PD208/sk-hynix-hbm-3nm-tsmc-talent.html"
         }
       ]
     },
@@ -741,6 +763,24 @@
           "url": "https://www.chinaflashmarket.com/newsflash/38662"
         },
         {
+          "technology": "Silicon Photonics",
+          "systemShift": "데이터 이동 방식이 전기에서 광으로 이동",
+          "memoryNeed": "이동 비용이 낮아진 만큼 용량 계층의 위치가 재조정",
+          "productAxis": "System",
+          "stage": "EXPLORE",
+          "gate": "Energy/Task · 상호운용성",
+          "hold": "관측",
+          "firstSeen": "2026-11-30",
+          "lastSeen": "2026-11-30",
+          "evidenceCount": 1,
+          "evidenceIds": [
+            "166se8l"
+          ],
+          "evidence": "주간 뉴스 정리: 메모리 거대 기업이 다년간 계약을 체결했습니다. 인텔 18A, 수율 70% 달성",
+          "source": "digitimes.com",
+          "url": "https://www.digitimes.com/news/a20261130VL200/weekly-news-roundup-micron-samsung-sk-hynix-intel-capacity-demand-2026.html"
+        },
+        {
           "technology": "eSSD",
           "systemShift": "데이터 로딩이 가속기 활용률을 제한",
           "memoryNeed": "고속 저장 계층으로 로딩 병목 완화",
@@ -811,24 +851,6 @@
           "evidence": "Jen-Hsun Huang: 2029년까지 메모리 과잉은 없을 것이며 중국 기업과의 협력에 열려 있습니다.",
           "source": "technews.tw",
           "url": "https://technews.tw/2026/10/23/memory-oversupply-is-unlikely-before-2029/"
-        },
-        {
-          "technology": "KV Cache",
-          "systemShift": "세션별 캐시 용량이 가속기 메모리를 잠식",
-          "memoryNeed": "HBM 밖으로 뺄 수 있는 용량 계층",
-          "productAxis": "AI-DRAM · CXL",
-          "stage": "POC",
-          "gate": "P99 · Cache Hit · Cost/Task",
-          "hold": "관측",
-          "firstSeen": "2026-08-20",
-          "lastSeen": "2026-08-20",
-          "evidenceCount": 1,
-          "evidenceIds": [
-            "0lkhab0"
-          ],
-          "evidence": "NVIDIA Vera Rubin: 대규모 상황 AI 추론에서 메모리 병목 현상 해결",
-          "source": "TechInsights",
-          "url": "https://www.techinsights.com/blog/nvidia-vera-rubin-solving-memory-bottleneck-large-context-ai-inference"
         }
       ]
     },
@@ -1246,6 +1268,25 @@
     "microsoft": {
       "requirements": [
         {
+          "technology": "CoWoS",
+          "systemShift": "패키징 용량이 가속기 출하 상한을 결정",
+          "memoryNeed": "HBM 매칭 스택을 패키지 일정과 하나로 묶어 확보",
+          "productAxis": "HBM · Package",
+          "stage": "SCALE",
+          "gate": "Package Capacity · Ramp 일정",
+          "hold": "반복",
+          "firstSeen": "2026-11-23",
+          "lastSeen": "2026-11-30",
+          "evidenceCount": 2,
+          "evidenceIds": [
+            "1c9msl5",
+            "166se8l"
+          ],
+          "evidence": "주간 뉴스 정리: 메모리 거대 기업이 다년간 계약을 체결했습니다. 인텔 18A, 수율 70% 달성",
+          "source": "digitimes.com",
+          "url": "https://www.digitimes.com/news/a20261130VL200/weekly-news-roundup-micron-samsung-sk-hynix-intel-capacity-demand-2026.html"
+        },
+        {
           "technology": "HBM4",
           "systemShift": "가속기 세대 전환으로 스택당 대역폭과 적층 높이가 함께 상승",
           "memoryNeed": "대역폭·용량·열·수율을 같은 일정으로 동시 확보",
@@ -1263,24 +1304,6 @@
           "evidence": "OCP 2026에 등장한 Microsoft Maia 300",
           "source": "servethehome.com",
           "url": "https://www.servethehome.com/microsoft-maia-300-shown-at-ocp-2026/"
-        },
-        {
-          "technology": "CoWoS",
-          "systemShift": "패키징 용량이 가속기 출하 상한을 결정",
-          "memoryNeed": "HBM 매칭 스택을 패키지 일정과 하나로 묶어 확보",
-          "productAxis": "HBM · Package",
-          "stage": "SCALE",
-          "gate": "Package Capacity · Ramp 일정",
-          "hold": "관측",
-          "firstSeen": "2026-11-23",
-          "lastSeen": "2026-11-23",
-          "evidenceCount": 1,
-          "evidenceIds": [
-            "1c9msl5"
-          ],
-          "evidence": "CSP가 TSMC CoWoS에 대한 대안을 모색함에 따라 Microsoft, Google은 Intel EMIB로 전환합니다.",
-          "source": "digitimes.com",
-          "url": "https://www.digitimes.com/news/a20261123PD209/intel-microsoft-cowos-google-tsmc.html"
         }
       ]
     },
@@ -1337,19 +1360,20 @@
           "productAxis": "HBM · Package",
           "stage": "SCALE",
           "gate": "Package Capacity · Ramp 일정",
-          "hold": "반복",
+          "hold": "지속",
           "firstSeen": "2026-08-27",
-          "lastSeen": "2026-11-23",
-          "evidenceCount": 4,
+          "lastSeen": "2026-11-30",
+          "evidenceCount": 5,
           "evidenceIds": [
             "0a4x56d",
             "0kpfn7r",
             "0fvk44g",
-            "1c9msl5"
+            "1c9msl5",
+            "166se8l"
           ],
-          "evidence": "CSP가 TSMC CoWoS에 대한 대안을 모색함에 따라 Microsoft, Google은 Intel EMIB로 전환합니다.",
+          "evidence": "주간 뉴스 정리: 메모리 거대 기업이 다년간 계약을 체결했습니다. 인텔 18A, 수율 70% 달성",
           "source": "digitimes.com",
-          "url": "https://www.digitimes.com/news/a20261123PD209/intel-microsoft-cowos-google-tsmc.html"
+          "url": "https://www.digitimes.com/news/a20261130VL200/weekly-news-roundup-micron-samsung-sk-hynix-intel-capacity-demand-2026.html"
         },
         {
           "technology": "Silicon Photonics",
@@ -1847,8 +1871,8 @@
           "gate": "Energy/Task · 상호운용성",
           "hold": "지속",
           "firstSeen": "2026-10-17",
-          "lastSeen": "2026-11-26",
-          "evidenceCount": 11,
+          "lastSeen": "2026-11-30",
+          "evidenceCount": 12,
           "evidenceIds": [
             "0x8jxps",
             "0pap1z3",
@@ -1860,11 +1884,12 @@
             "0spazn2",
             "1tz1p8c",
             "12990h7",
-            "1rc0vl8"
+            "1rc0vl8",
+            "166se8l"
           ],
-          "evidence": "Hiwin Mikrosystem's 3Q26 revenue jumps 77% as CPO test orders extend visibility to mid-2027",
+          "evidence": "주간 뉴스 정리: 메모리 거대 기업이 다년간 계약을 체결했습니다. 인텔 18A, 수율 70% 달성",
           "source": "digitimes.com",
-          "url": "https://www.digitimes.com/news/a20261126PD202/hiwin-technologies-cpo-profit-revenue-2026-testing.html"
+          "url": "https://www.digitimes.com/news/a20261130VL200/weekly-news-roundup-micron-samsung-sk-hynix-intel-capacity-demand-2026.html"
         },
         {
           "technology": "CPO",
@@ -1918,16 +1943,17 @@
           "productAxis": "System",
           "stage": "EXPLORE",
           "gate": "Energy/Task · 상호운용성",
-          "hold": "관측",
+          "hold": "반복",
           "firstSeen": "2026-11-23",
-          "lastSeen": "2026-11-23",
-          "evidenceCount": 1,
+          "lastSeen": "2026-11-30",
+          "evidenceCount": 2,
           "evidenceIds": [
-            "12990h7"
+            "12990h7",
+            "166se8l"
           ],
-          "evidence": "Apple, 맞춤형 칩용 광학 패키징 채용으로 실리콘 포토닉스 경쟁에 돌입",
+          "evidence": "주간 뉴스 정리: 메모리 거대 기업이 다년간 계약을 체결했습니다. 인텔 18A, 수율 70% 달성",
           "source": "digitimes.com",
-          "url": "https://www.digitimes.com/news/a20261123PD222/apple-photonics-silicon-packaging-chips.html"
+          "url": "https://www.digitimes.com/news/a20261130VL200/weekly-news-roundup-micron-samsung-sk-hynix-intel-capacity-demand-2026.html"
         },
         {
           "technology": "2nm",
@@ -2225,7 +2251,7 @@
         "skhynix",
         "tsmc"
       ],
-      "weight": 32
+      "weight": 33
     },
     {
       "memoryNeed": "Base Die 단계부터 고객 사양에 맞춘 공동 설계",
@@ -2266,7 +2292,7 @@
         "nvidia",
         "tsmc"
       ],
-      "weight": 16
+      "weight": 19
     },
     {
       "memoryNeed": "Base Die·Bonding·Package Capacity를 사양과 동시에 잠금",
@@ -2295,15 +2321,16 @@
       "technologies": [
         "HBF"
       ],
-      "accountCount": 5,
+      "accountCount": 6,
       "accounts": [
         "gigabyte",
         "kioxia",
         "samsung",
         "sandisk",
-        "skhynix"
+        "skhynix",
+        "tsmc"
       ],
-      "weight": 19
+      "weight": 20
     },
     {
       "memoryNeed": "저전력 우선의 메모리 구성",
@@ -2376,21 +2403,21 @@
       "weight": 12
     },
     {
-      "memoryNeed": "적층 구조와 인터페이스를 고객 로드맵과 함께 선정",
-      "productAxis": "HBM",
+      "memoryNeed": "이동 비용이 낮아진 만큼 용량 계층의 위치가 재조정",
+      "productAxis": "System",
       "stage": "EXPLORE",
-      "gate": "Architecture Freeze 전 공동 정의",
+      "gate": "Energy/Task · 상호운용성",
       "technologies": [
-        "HBM5"
+        "Silicon Photonics"
       ],
       "accountCount": 4,
       "accounts": [
-        "google",
-        "mediatek",
-        "samsung",
-        "skhynix"
+        "apple",
+        "coherent",
+        "intel",
+        "nvidia"
       ],
-      "weight": 7
+      "weight": 12
     }
   ]
 }
