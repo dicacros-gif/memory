@@ -1,14 +1,14 @@
 {
   "schemaVersion": "1.1",
-  "runId": "46348501837",
-  "generatedAt": "2026-11-30T03:57:55.824Z",
-  "expiresAt": "2026-12-01T05:57:54.085Z",
+  "runId": "46391055930",
+  "generatedAt": "2026-11-30T09:49:26.748Z",
+  "expiresAt": "2026-12-01T11:49:24.690Z",
   "clientArtifact": true,
   "decisionIntelligence": {
     "schemaVersion": "1.3",
     "status": "pass",
-    "generatedAt": "2026-11-30T03:56:30.267Z",
-    "runId": "46348501837",
+    "generatedAt": "2026-11-30T09:47:58.597Z",
+    "runId": "46391055930",
     "refreshTrigger": "full",
     "metrics": [
       {
@@ -122,7 +122,46 @@
     ],
     "eventTriggers": [
       {
-        "id": "d64fbf603ababbadf9db",
+        "id": "29362550bc4b1c7c1673",
+        "ruleId": "capacity-commitment",
+        "label": "CapEx·Capacity·장기 물량",
+        "priority": "quarterly",
+        "sourceId": "vllm-kv-offloading",
+        "source": "vLLM KV Offloading",
+        "sourceClass": "official",
+        "title": "KV Offloading Usage Guide - vLLM",
+        "url": "https://docs.vllm.ai/en/latest/features/kv_offloading_usage",
+        "publishedAt": "2026-01-08",
+        "changed": true
+      },
+      {
+        "id": "ed0e52881e781018aecf",
+        "ruleId": "partner-codesign",
+        "label": "Customer·Foundry Co-Design",
+        "priority": "immediate",
+        "sourceId": "vllm-kv-offloading",
+        "source": "vLLM KV Offloading",
+        "sourceClass": "official",
+        "title": "KV Offloading Usage Guide - vLLM",
+        "url": "https://docs.vllm.ai/en/latest/features/kv_offloading_usage",
+        "publishedAt": "2026-01-08",
+        "changed": true
+      },
+      {
+        "id": "7678f95e198f8b468479",
+        "ruleId": "customer-silicon-roadmap",
+        "label": "Customer Silicon · Memory Requirement",
+        "priority": "immediate",
+        "sourceId": "vllm-kv-offloading",
+        "source": "vLLM KV Offloading",
+        "sourceClass": "official",
+        "title": "KV Offloading Usage Guide - vLLM",
+        "url": "https://docs.vllm.ai/en/latest/features/kv_offloading_usage",
+        "publishedAt": "2026-01-08",
+        "changed": true
+      },
+      {
+        "id": "dff57348873b43ac1df8",
         "ruleId": "partner-codesign",
         "label": "Customer·Foundry Co-Design",
         "priority": "immediate",
@@ -134,7 +173,7 @@
         "changed": true
       },
       {
-        "id": "f2244202b7970aae5354",
+        "id": "eb4f168190781a3a450f",
         "ruleId": "customer-silicon-roadmap",
         "label": "Customer Silicon · Memory Requirement",
         "priority": "immediate",
@@ -235,50 +274,11 @@
         "url": "https://news.skhynix.com/en/hbf-at-fms-2026",
         "publishedAt": "2026-08-04",
         "changed": false
-      },
-      {
-        "id": "03d1894ebe386b1c4d1d",
-        "ruleId": "partner-codesign",
-        "label": "Customer·Foundry Co-Design",
-        "priority": "immediate",
-        "sourceId": "skhynix-newsroom",
-        "source": "SK hynix Newsroom",
-        "sourceClass": "official",
-        "title": "SK hynix Unveils First HBF Standard Specifications with Sandisk, Presenting AI Memory Solutions at ‘FMS 2026’",
-        "url": "https://news.skhynix.com/en/hbf-at-fms-2026",
-        "publishedAt": "2026-08-04",
-        "changed": false
-      },
-      {
-        "id": "d68f89e9a3676800c266",
-        "ruleId": "earnings-release",
-        "label": "분기 실적·어닝콜",
-        "priority": "immediate",
-        "sourceId": "skhynix-newsroom",
-        "source": "SK hynix Newsroom",
-        "sourceClass": "official",
-        "title": "SK hynix Announces 2Q26 Financial Results",
-        "url": "https://news.skhynix.com/en/q2-2026-business-results",
-        "publishedAt": "2026-07-29",
-        "changed": false
-      },
-      {
-        "id": "fa5f7151388fbece7d36",
-        "ruleId": "hbm4-production-stage",
-        "label": "HBM4 Sample → Qualification → Ramp",
-        "priority": "immediate",
-        "sourceId": "skhynix-newsroom",
-        "source": "SK hynix Newsroom",
-        "sourceClass": "official",
-        "title": "SK hynix Announces 2Q26 Financial Results",
-        "url": "https://news.skhynix.com/en/q2-2026-business-results",
-        "publishedAt": "2026-07-29",
-        "changed": false
       }
     ],
     "claimEvents": {
       "schemaVersion": "1.1",
-      "generatedAt": "2026-11-30T03:56:30.267Z",
+      "generatedAt": "2026-11-30T09:47:58.597Z",
       "stats": {
         "eligibleDocuments": 40,
         "structuredEvents": 38,
@@ -854,8 +854,8 @@
             "refreshMode": "poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-11-30T03:56:23.001Z",
-            "lastUsefulObservationAt": "2026-11-30T03:56:23.001Z",
+            "lastSuccessAt": "2026-11-30T09:47:54.579Z",
+            "lastUsefulObservationAt": "2026-11-30T09:47:54.579Z",
             "usefulObservation": true,
             "eventYield": 3
           },
@@ -866,8 +866,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-11-30T03:56:23.001Z",
-            "lastUsefulObservationAt": "2026-11-30T03:56:23.001Z",
+            "lastSuccessAt": "2026-11-30T09:47:54.579Z",
+            "lastUsefulObservationAt": "2026-11-30T09:47:54.579Z",
             "usefulObservation": true,
             "eventYield": 0
           },
@@ -878,7 +878,7 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-11-30T03:56:23.001Z",
+            "lastSuccessAt": "2026-11-30T09:47:54.579Z",
             "usefulObservation": false,
             "eventYield": 0
           },
@@ -889,8 +889,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-11-30T03:56:23.001Z",
-            "lastUsefulObservationAt": "2026-11-30T03:56:23.001Z",
+            "lastSuccessAt": "2026-11-30T09:47:54.579Z",
+            "lastUsefulObservationAt": "2026-11-30T09:47:54.579Z",
             "usefulObservation": true,
             "eventYield": 1
           },
@@ -901,8 +901,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-11-30T03:56:23.001Z",
-            "lastUsefulObservationAt": "2026-11-30T03:56:23.001Z",
+            "lastSuccessAt": "2026-11-30T09:47:54.579Z",
+            "lastUsefulObservationAt": "2026-11-30T09:47:54.579Z",
             "usefulObservation": true,
             "eventYield": 2
           },
@@ -913,8 +913,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-11-30T03:56:23.001Z",
-            "lastUsefulObservationAt": "2026-11-30T03:56:23.001Z",
+            "lastSuccessAt": "2026-11-30T09:47:54.579Z",
+            "lastUsefulObservationAt": "2026-11-30T09:47:54.579Z",
             "usefulObservation": true,
             "eventYield": 1
           },
@@ -925,7 +925,7 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-11-30T03:56:23.001Z",
+            "lastSuccessAt": "2026-11-30T09:47:54.579Z",
             "usefulObservation": false,
             "eventYield": 0
           },
@@ -936,8 +936,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-11-30T03:56:23.001Z",
-            "lastUsefulObservationAt": "2026-11-30T03:56:23.001Z",
+            "lastSuccessAt": "2026-11-30T09:47:54.579Z",
+            "lastUsefulObservationAt": "2026-11-30T09:47:54.579Z",
             "usefulObservation": true,
             "eventYield": 3
           },
@@ -948,8 +948,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-11-30T03:56:23.001Z",
-            "lastUsefulObservationAt": "2026-11-30T03:56:23.001Z",
+            "lastSuccessAt": "2026-11-30T09:47:54.579Z",
+            "lastUsefulObservationAt": "2026-11-30T09:47:54.579Z",
             "usefulObservation": true,
             "eventYield": 1
           },
@@ -960,8 +960,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-11-30T03:56:23.001Z",
-            "lastUsefulObservationAt": "2026-11-30T03:56:23.001Z",
+            "lastSuccessAt": "2026-11-30T09:47:54.579Z",
+            "lastUsefulObservationAt": "2026-11-30T09:47:54.579Z",
             "usefulObservation": true,
             "eventYield": 1
           },
@@ -972,8 +972,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-11-30T03:56:23.001Z",
-            "lastUsefulObservationAt": "2026-11-30T03:56:23.001Z",
+            "lastSuccessAt": "2026-11-30T09:47:54.579Z",
+            "lastUsefulObservationAt": "2026-11-30T09:47:54.579Z",
             "usefulObservation": true,
             "eventYield": 2
           },
@@ -984,8 +984,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-11-30T03:56:23.001Z",
-            "lastUsefulObservationAt": "2026-11-30T03:56:23.001Z",
+            "lastSuccessAt": "2026-11-30T09:47:54.579Z",
+            "lastUsefulObservationAt": "2026-11-30T09:47:54.579Z",
             "usefulObservation": true,
             "eventYield": 2
           },
@@ -996,8 +996,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-11-30T03:56:23.001Z",
-            "lastUsefulObservationAt": "2026-11-30T03:56:23.001Z",
+            "lastSuccessAt": "2026-11-30T09:47:54.579Z",
+            "lastUsefulObservationAt": "2026-11-30T09:47:54.579Z",
             "usefulObservation": true,
             "eventYield": 3
           },
@@ -1008,8 +1008,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-11-30T03:56:23.001Z",
-            "lastUsefulObservationAt": "2026-11-30T03:56:23.001Z",
+            "lastSuccessAt": "2026-11-30T09:47:54.579Z",
+            "lastUsefulObservationAt": "2026-11-30T09:47:54.579Z",
             "usefulObservation": true,
             "eventYield": 1
           },
@@ -1020,8 +1020,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-11-30T03:56:23.001Z",
-            "lastUsefulObservationAt": "2026-11-30T03:56:23.001Z",
+            "lastSuccessAt": "2026-11-30T09:47:54.579Z",
+            "lastUsefulObservationAt": "2026-11-30T09:47:54.579Z",
             "usefulObservation": true,
             "eventYield": 1
           },
@@ -1032,7 +1032,7 @@
             "refreshMode": "poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-11-30T03:56:23.001Z",
+            "lastSuccessAt": "2026-11-30T09:47:54.579Z",
             "usefulObservation": false,
             "eventYield": 0
           },
@@ -1043,8 +1043,8 @@
             "refreshMode": "poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-11-30T03:56:23.001Z",
-            "lastUsefulObservationAt": "2026-11-30T03:56:23.001Z",
+            "lastSuccessAt": "2026-11-30T09:47:54.579Z",
+            "lastUsefulObservationAt": "2026-11-30T09:47:54.579Z",
             "usefulObservation": true,
             "eventYield": 2
           },
@@ -1055,8 +1055,8 @@
             "refreshMode": "poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-11-30T03:56:23.001Z",
-            "lastUsefulObservationAt": "2026-11-30T03:56:23.001Z",
+            "lastSuccessAt": "2026-11-30T09:47:54.579Z",
+            "lastUsefulObservationAt": "2026-11-30T09:47:54.579Z",
             "usefulObservation": true,
             "eventYield": 1
           },
@@ -1067,8 +1067,8 @@
             "refreshMode": "poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-11-30T03:56:23.001Z",
-            "lastUsefulObservationAt": "2026-11-30T03:56:23.001Z",
+            "lastSuccessAt": "2026-11-30T09:47:54.579Z",
+            "lastUsefulObservationAt": "2026-11-30T09:47:54.579Z",
             "usefulObservation": true,
             "eventYield": 0
           },
@@ -1079,7 +1079,7 @@
             "refreshMode": "poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-11-30T03:56:23.001Z",
+            "lastSuccessAt": "2026-11-30T09:47:54.579Z",
             "usefulObservation": false,
             "eventYield": 0
           },
@@ -1090,8 +1090,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-11-30T03:56:23.001Z",
-            "lastUsefulObservationAt": "2026-11-30T03:56:23.001Z",
+            "lastSuccessAt": "2026-11-30T09:47:54.579Z",
+            "lastUsefulObservationAt": "2026-11-30T09:47:54.579Z",
             "usefulObservation": true,
             "eventYield": 1
           },
@@ -1102,8 +1102,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-11-30T03:56:23.001Z",
-            "lastUsefulObservationAt": "2026-11-30T03:56:23.001Z",
+            "lastSuccessAt": "2026-11-30T09:47:54.579Z",
+            "lastUsefulObservationAt": "2026-11-30T09:47:54.579Z",
             "usefulObservation": true,
             "eventYield": 1
           },
@@ -1114,7 +1114,7 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-11-30T03:56:23.001Z",
+            "lastSuccessAt": "2026-11-30T09:47:54.579Z",
             "usefulObservation": false,
             "eventYield": 0
           },
@@ -1125,8 +1125,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-11-30T03:56:23.001Z",
-            "lastUsefulObservationAt": "2026-11-30T03:56:23.001Z",
+            "lastSuccessAt": "2026-11-30T09:47:54.579Z",
+            "lastUsefulObservationAt": "2026-11-30T09:47:54.579Z",
             "usefulObservation": true,
             "eventYield": 1
           },
@@ -1137,8 +1137,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-11-30T03:56:23.001Z",
-            "lastUsefulObservationAt": "2026-11-30T03:56:23.001Z",
+            "lastSuccessAt": "2026-11-30T09:47:54.579Z",
+            "lastUsefulObservationAt": "2026-11-30T09:47:54.579Z",
             "usefulObservation": true,
             "eventYield": 1
           },
@@ -1159,8 +1159,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-11-30T03:56:23.001Z",
-            "lastUsefulObservationAt": "2026-11-30T03:56:23.001Z",
+            "lastSuccessAt": "2026-11-30T09:47:54.579Z",
+            "lastUsefulObservationAt": "2026-11-30T09:47:54.579Z",
             "usefulObservation": true,
             "eventYield": 1
           },
@@ -1171,7 +1171,7 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched-metadata",
             "attempts": 1,
-            "lastSuccessAt": "2026-11-30T03:56:23.001Z",
+            "lastSuccessAt": "2026-11-30T09:47:54.579Z",
             "usefulObservation": false,
             "eventYield": 0
           },
@@ -1182,8 +1182,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-11-30T03:56:23.001Z",
-            "lastUsefulObservationAt": "2026-11-30T03:56:23.001Z",
+            "lastSuccessAt": "2026-11-30T09:47:54.579Z",
+            "lastUsefulObservationAt": "2026-11-30T09:47:54.579Z",
             "usefulObservation": true,
             "eventYield": 1
           },
@@ -1194,7 +1194,7 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-11-30T03:56:23.001Z",
+            "lastSuccessAt": "2026-11-30T09:47:54.579Z",
             "usefulObservation": false,
             "eventYield": 0
           },
@@ -1205,8 +1205,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-11-30T03:56:23.001Z",
-            "lastUsefulObservationAt": "2026-11-30T03:56:23.001Z",
+            "lastSuccessAt": "2026-11-30T09:47:54.579Z",
+            "lastUsefulObservationAt": "2026-11-30T09:47:54.579Z",
             "usefulObservation": true,
             "eventYield": 1
           },
@@ -1217,8 +1217,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-11-30T03:56:23.001Z",
-            "lastUsefulObservationAt": "2026-11-30T03:56:23.001Z",
+            "lastSuccessAt": "2026-11-30T09:47:54.579Z",
+            "lastUsefulObservationAt": "2026-11-30T09:47:54.579Z",
             "usefulObservation": true,
             "eventYield": 1
           },
@@ -1229,8 +1229,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-11-30T03:56:23.001Z",
-            "lastUsefulObservationAt": "2026-11-30T03:56:23.001Z",
+            "lastSuccessAt": "2026-11-30T09:47:54.579Z",
+            "lastUsefulObservationAt": "2026-11-30T09:47:54.579Z",
             "usefulObservation": true,
             "eventYield": 0
           },
@@ -1241,8 +1241,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-11-30T03:56:23.001Z",
-            "lastUsefulObservationAt": "2026-11-30T03:56:23.001Z",
+            "lastSuccessAt": "2026-11-30T09:47:54.579Z",
+            "lastUsefulObservationAt": "2026-11-30T09:47:54.579Z",
             "usefulObservation": true,
             "eventYield": 1
           },
@@ -1253,8 +1253,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-11-30T03:56:23.001Z",
-            "lastUsefulObservationAt": "2026-11-30T03:56:23.001Z",
+            "lastSuccessAt": "2026-11-30T09:47:54.579Z",
+            "lastUsefulObservationAt": "2026-11-30T09:47:54.579Z",
             "usefulObservation": true,
             "eventYield": 0
           },
@@ -1265,8 +1265,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-11-30T03:56:23.001Z",
-            "lastUsefulObservationAt": "2026-11-30T03:56:23.001Z",
+            "lastSuccessAt": "2026-11-30T09:47:54.579Z",
+            "lastUsefulObservationAt": "2026-11-30T09:47:54.579Z",
             "usefulObservation": true,
             "eventYield": 1
           },
@@ -1277,8 +1277,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-11-30T03:56:23.001Z",
-            "lastUsefulObservationAt": "2026-11-30T03:56:23.001Z",
+            "lastSuccessAt": "2026-11-30T09:47:54.579Z",
+            "lastUsefulObservationAt": "2026-11-30T09:47:54.579Z",
             "usefulObservation": true,
             "eventYield": 2
           },
@@ -1289,7 +1289,7 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-11-30T03:56:23.001Z",
+            "lastSuccessAt": "2026-11-30T09:47:54.579Z",
             "usefulObservation": false,
             "eventYield": 0
           },
@@ -1324,7 +1324,7 @@
           "decisionStage": "CUSTOMER_QUALIFICATION",
           "deliverable": "Customer Fact Base · Pain Map · Requirement Matrix · Memory Proposal",
           "status": "DECISION_READY",
-          "updatedAt": "2026-11-30T03:56:30.267Z",
+          "updatedAt": "2026-11-30T09:47:58.597Z",
           "whatChanged": "HBM4 상업화 신호를 고객별 Custom Qualification·계약 Gate로 전환할 것인가",
           "latestSignal": "NVIDIA’s Supply Commitments Soar to $279B as Memory Costs Surge; New NVHBM Boosts Bandwidth 30%",
           "sourceStage": "COMMERCIAL_SHIPMENT",
@@ -1454,7 +1454,7 @@
           "decisionStage": "ARCHITECTURE_BENCHMARK",
           "deliverable": "Workload Trace · Bottleneck Tree · Architecture Benchmark · TCO",
           "status": "DECISION_READY",
-          "updatedAt": "2026-11-30T03:56:30.267Z",
+          "updatedAt": "2026-11-30T09:47:58.597Z",
           "whatChanged": "KV Cache 지배 병목을 HBM·Host DRAM/CXL·eSSD 계층화로 낮출 것인가",
           "latestSignal": "뉴스 아카이브 | 솔리다임 뉴스룸",
           "sourceStage": "COMMERCIAL_SHIPMENT",
@@ -1584,7 +1584,7 @@
           "decisionStage": "BUSINESS_CASE",
           "deliverable": "Tech/Market Insight · Opportunity Thesis · Partner Screen · Business Case",
           "status": "DECISION_READY",
-          "updatedAt": "2026-11-30T03:56:30.267Z",
+          "updatedAt": "2026-11-30T09:47:58.597Z",
           "whatChanged": "RAG·Agentic AI의 Memory Tier를 CXL Pool·AI-N/HBF 서비스로 확장할 것인가",
           "latestSignal": "뉴스 아카이브 | 솔리다임 뉴스룸",
           "sourceStage": "DISCLOSED",
@@ -1711,7 +1711,7 @@
           "decisionStage": "SCALE_GATE",
           "deliverable": "Partner Model · Execution Roadmap · RACI · KPI/Trigger/Kill Dashboard",
           "status": "DECISION_READY",
-          "updatedAt": "2026-11-30T03:56:30.267Z",
+          "updatedAt": "2026-11-30T09:47:58.597Z",
           "whatChanged": "전력·냉각·Fabric·Storage Gate를 통과한 Rack Cell만 파트너와 확장할 것인가",
           "latestSignal": "OpenAI and Broadcom unveil LLM-optimized inference chip | OpenAI",
           "sourceStage": "ANNOUNCED",
@@ -1838,7 +1838,7 @@
       "catalogCoverage": {
         "configured": 147,
         "observed": 8,
-        "fresh": 4,
+        "fresh": 5,
         "observationRatePct": 5.4,
         "officialConfigured": 123,
         "officialObserved": 0,
@@ -2100,10 +2100,10 @@
         "documents": 157,
         "chunks": 602,
         "added": 0,
-        "changed": 1,
-        "unchanged": 39,
+        "changed": 2,
+        "unchanged": 38,
         "retained": 117,
-        "reindexed": 1
+        "reindexed": 2
       },
       "packs": [
         {
@@ -2299,8 +2299,8 @@
               "source": "LLM Serving Systems Research",
               "sourceClass": "research",
               "url": "https://arxiv.org/abs/2309.06180",
-              "indexedAt": "2026-11-30T03:56:30.267Z",
-              "sourceChangeDetectedAt": "2026-11-30T03:56:23.001Z",
+              "indexedAt": "2026-11-30T09:47:58.597Z",
+              "sourceChangeDetectedAt": "2026-11-30T09:47:54.579Z",
               "stale": false
             }
           ]
@@ -2318,8 +2318,8 @@
               "sourceClass": "official",
               "url": "https://docs.vllm.ai/en/latest/features/kv_offloading_usage",
               "publishedAt": "2026-01-08",
-              "indexedAt": "2026-11-26T18:35:36.201Z",
-              "sourceChangeDetectedAt": "2026-11-26T18:35:30.195Z",
+              "indexedAt": "2026-11-30T09:47:58.597Z",
+              "sourceChangeDetectedAt": "2026-11-30T09:47:54.579Z",
               "stale": false
             },
             {
@@ -2454,8 +2454,8 @@
               "sourceClass": "official",
               "url": "https://docs.vllm.ai/en/latest/features/kv_offloading_usage",
               "publishedAt": "2026-01-08",
-              "indexedAt": "2026-11-26T18:35:36.201Z",
-              "sourceChangeDetectedAt": "2026-11-26T18:35:30.195Z",
+              "indexedAt": "2026-11-30T09:47:58.597Z",
+              "sourceChangeDetectedAt": "2026-11-30T09:47:54.579Z",
               "stale": false
             }
           ]
@@ -2497,10 +2497,10 @@
         "previousPct": 95.9
       },
       "timestamps": {
-        "sourceChangeDetectedAt": "2026-11-30T03:56:23.001Z",
-        "indexedAt": "2026-11-30T03:56:30.267Z"
+        "sourceChangeDetectedAt": "2026-11-30T09:47:54.579Z",
+        "indexedAt": "2026-11-30T09:47:58.597Z"
       },
-      "generatedAt": "2026-11-30T03:56:30.267Z"
+      "generatedAt": "2026-11-30T09:47:58.597Z"
     },
     "evaluation": {
       "framework": "grounded-retrieval-quality-loop",
@@ -2519,7 +2519,7 @@
   },
   "strategyBoard": {
     "schemaVersion": "1.0",
-    "generatedAt": "2026-11-30T03:57:55.824Z",
+    "generatedAt": "2026-11-30T09:49:26.748Z",
     "status": "evidence-connected",
     "tech": {
       "eyebrow": "TECH & MARKET INSIGHTS",
@@ -3096,8 +3096,8 @@
             },
             "servesAccounts": [],
             "buyingCriteria": [],
-            "mentions": 0,
-            "sourceCount": 0,
+            "mentions": 1,
+            "sourceCount": 1,
             "officialEvidenceCount": 0,
             "weekly": [
               {
@@ -3130,7 +3130,7 @@
               },
               {
                 "week": "2026-11-30",
-                "count": 0
+                "count": 1
               }
             ],
             "painAxes": [
@@ -3143,8 +3143,8 @@
                   "custom-hbm",
                   "ai-n-b"
                 ],
-                "mentions": 0,
-                "sourceCount": 0,
+                "mentions": 1,
+                "sourceCount": 1,
                 "weekly": [
                   {
                     "week": "2026-10-12",
@@ -3176,12 +3176,82 @@
                   },
                   {
                     "week": "2026-11-30",
-                    "count": 0
+                    "count": 1
                   }
                 ],
-                "trend": "flat",
-                "delta": 0,
-                "risingTwoWeeks": false
+                "trend": "up",
+                "delta": 1,
+                "risingTwoWeeks": false,
+                "latest": {
+                  "id": "251075d593fb62d4efb6",
+                  "title": "Google은 맞춤형 HBM5 디자인을 위해 MediaTek을 활용가능",
+                  "summary": "Google could tap MediaTek to design the logic base die for custom fifth-generation high-bandwidth memory (HBM5) in its tenth-generation tensor processing unit (TPU), a task traditionally handled by memory manufacturers",
+                  "text": "digitimes.com hbm google could tap mediatek for custom hbm5 design google could tap mediatek to design the logic base die for custom fifth-generation high-bandwidth memory (hbm5) in its tenth-generation tensor processing unit (tpu), a task traditionally handled by memory manufacturers. google은 맞춤형 hbm5 디자인을 위해 mediatek을 활용가능 · google could tap mediatek to design the logic base die for custom fifth-generation high-bandwidth memory (hbm5) in its tenth-generation tensor processing unit (tpu), a task traditionally handled by memory manufacturers",
+                  "source": "digitimes.com",
+                  "sourceClass": "authoritative-media",
+                  "origin": "live-crawl",
+                  "url": "https://www.digitimes.com/news/a20261130vl209/google-design-mediatek-hbm-accelerator.html",
+                  "date": "2026-11-30"
+                }
+              },
+              {
+                "id": "logic-boundary",
+                "index": "5",
+                "label": "로직 경계",
+                "accent": "#C26262",
+                "productIds": [
+                  "custom-hbm"
+                ],
+                "mentions": 1,
+                "sourceCount": 1,
+                "weekly": [
+                  {
+                    "week": "2026-10-12",
+                    "count": 0
+                  },
+                  {
+                    "week": "2026-10-19",
+                    "count": 0
+                  },
+                  {
+                    "week": "2026-10-26",
+                    "count": 0
+                  },
+                  {
+                    "week": "2026-11-02",
+                    "count": 0
+                  },
+                  {
+                    "week": "2026-11-09",
+                    "count": 0
+                  },
+                  {
+                    "week": "2026-11-16",
+                    "count": 0
+                  },
+                  {
+                    "week": "2026-11-23",
+                    "count": 0
+                  },
+                  {
+                    "week": "2026-11-30",
+                    "count": 1
+                  }
+                ],
+                "trend": "up",
+                "delta": 1,
+                "risingTwoWeeks": false,
+                "latest": {
+                  "id": "251075d593fb62d4efb6",
+                  "title": "Google은 맞춤형 HBM5 디자인을 위해 MediaTek을 활용가능",
+                  "summary": "Google could tap MediaTek to design the logic base die for custom fifth-generation high-bandwidth memory (HBM5) in its tenth-generation tensor processing unit (TPU), a task traditionally handled by memory manufacturers",
+                  "text": "digitimes.com hbm google could tap mediatek for custom hbm5 design google could tap mediatek to design the logic base die for custom fifth-generation high-bandwidth memory (hbm5) in its tenth-generation tensor processing unit (tpu), a task traditionally handled by memory manufacturers. google은 맞춤형 hbm5 디자인을 위해 mediatek을 활용가능 · google could tap mediatek to design the logic base die for custom fifth-generation high-bandwidth memory (hbm5) in its tenth-generation tensor processing unit (tpu), a task traditionally handled by memory manufacturers",
+                  "source": "digitimes.com",
+                  "sourceClass": "authoritative-media",
+                  "origin": "live-crawl",
+                  "url": "https://www.digitimes.com/news/a20261130vl209/google-design-mediatek-hbm-accelerator.html",
+                  "date": "2026-11-30"
+                }
               },
               {
                 "id": "capacity",
@@ -3285,54 +3355,6 @@
                 "index": "4",
                 "label": "패키징·파운드리",
                 "accent": "#B48E46",
-                "productIds": [
-                  "custom-hbm"
-                ],
-                "mentions": 0,
-                "sourceCount": 0,
-                "weekly": [
-                  {
-                    "week": "2026-10-12",
-                    "count": 0
-                  },
-                  {
-                    "week": "2026-10-19",
-                    "count": 0
-                  },
-                  {
-                    "week": "2026-10-26",
-                    "count": 0
-                  },
-                  {
-                    "week": "2026-11-02",
-                    "count": 0
-                  },
-                  {
-                    "week": "2026-11-09",
-                    "count": 0
-                  },
-                  {
-                    "week": "2026-11-16",
-                    "count": 0
-                  },
-                  {
-                    "week": "2026-11-23",
-                    "count": 0
-                  },
-                  {
-                    "week": "2026-11-30",
-                    "count": 0
-                  }
-                ],
-                "trend": "flat",
-                "delta": 0,
-                "risingTwoWeeks": false
-              },
-              {
-                "id": "logic-boundary",
-                "index": "5",
-                "label": "로직 경계",
-                "accent": "#C26262",
                 "productIds": [
                   "custom-hbm"
                 ],
@@ -3590,7 +3612,15 @@
               "bandwidthMultiplier": 2.67,
               "capacityMultiplier": 2.02
             },
-            "evidenceStream": [],
+            "evidenceStream": [
+              {
+                "title": "Google은 맞춤형 HBM5 디자인을 위해 MediaTek을 활용가능",
+                "source": "digitimes.com",
+                "sourceClass": "authoritative-media",
+                "url": "https://www.digitimes.com/news/a20261130vl209/google-design-mediatek-hbm-accelerator.html",
+                "date": "2026-11-30"
+              }
+            ],
             "chipStage": "TPU7x 제공 · TPU 8t/8i 발표",
             "stageLedger": {
               "stage": "UNVERIFIED",
@@ -4922,8 +4952,8 @@
             },
             "servesAccounts": [],
             "buyingCriteria": [],
-            "mentions": 2,
-            "sourceCount": 2,
+            "mentions": 1,
+            "sourceCount": 1,
             "officialEvidenceCount": 0,
             "weekly": [
               {
@@ -4956,7 +4986,7 @@
               },
               {
                 "week": "2026-11-30",
-                "count": 2
+                "count": 1
               }
             ],
             "painAxes": [
@@ -5231,8 +5261,8 @@
                 "index": "1",
                 "label": "가격 정책",
                 "productIds": [],
-                "mentions": 1,
-                "sourceCount": 1,
+                "mentions": 0,
+                "sourceCount": 0,
                 "weekly": [
                   {
                     "week": "2026-10-12",
@@ -5264,22 +5294,12 @@
                   },
                   {
                     "week": "2026-11-30",
-                    "count": 1
+                    "count": 0
                   }
                 ],
-                "trend": "up",
-                "delta": 1,
-                "risingTwoWeeks": false,
-                "latest": {
-                  "id": "ded0784c549a10ad56f8",
-                  "title": "비메모리 공급업체에 대한 Apple의 가격 인하 요청이 거부되어 DRAM 비용 급증이 공급망 교섭력에 영향을 미침",
-                  "summary": "애플은 D램 가격 상승으로 인한 압박을 흡수하기 위해 최근 비메모리 부품 공급업체에 가격 인하를 요청했지만, 일부 공급업체가 양보를 거부하기 시작하면서 공급망에서 애플의 협상력이 도전에 직면해 있음을 시사",
-                  "source": "technews.tw",
-                  "sourceClass": "authoritative-media",
-                  "origin": "live-crawl",
-                  "url": "https://technews.tw/2026/11/30/apple-pressures-component-suppliers-over-memory-costs",
-                  "date": "2026-11-30"
-                }
+                "trend": "flat",
+                "delta": 0,
+                "risingTwoWeeks": false
               },
               {
                 "id": "one-stop",
@@ -5427,13 +5447,6 @@
                 "source": "digitimes.com",
                 "sourceClass": "authoritative-media",
                 "url": "https://www.digitimes.com/news/a20261130vl200/weekly-news-roundup-micron-samsung-sk-hynix-intel-capacity-demand-2026.html",
-                "date": "2026-11-30"
-              },
-              {
-                "title": "비메모리 공급업체에 대한 Apple의 가격 인하 요청이 거부되어 DRAM 비용 급증이 공급망 교섭력에 영향을 미침",
-                "source": "technews.tw",
-                "sourceClass": "authoritative-media",
-                "url": "https://technews.tw/2026/11/30/apple-pressures-component-suppliers-over-memory-costs",
                 "date": "2026-11-30"
               }
             ],
@@ -5519,7 +5532,7 @@
             },
             "servesAccounts": [],
             "buyingCriteria": [],
-            "mentions": 2,
+            "mentions": 3,
             "sourceCount": 2,
             "officialEvidenceCount": 0,
             "weekly": [
@@ -5545,7 +5558,7 @@
               },
               {
                 "week": "2026-11-16",
-                "count": 0
+                "count": 1
               },
               {
                 "week": "2026-11-23",
@@ -5566,7 +5579,7 @@
                   "ai-d-b",
                   "ai-n-d"
                 ],
-                "mentions": 1,
+                "mentions": 2,
                 "sourceCount": 1,
                 "weekly": [
                   {
@@ -5591,7 +5604,7 @@
                   },
                   {
                     "week": "2026-11-16",
-                    "count": 0
+                    "count": 1
                   },
                   {
                     "week": "2026-11-23",
@@ -6015,6 +6028,13 @@
                 "sourceClass": "authoritative-media",
                 "url": "https://www.digitimes.com/news/a20261130vl200/weekly-news-roundup-micron-samsung-sk-hynix-intel-capacity-demand-2026.html",
                 "date": "2026-11-30"
+              },
+              {
+                "title": "Phison CEO says AI giants won't slow despite Nvidia turmoil, scraps Taoyuan plans over Micron labor dispute",
+                "source": "digitimes",
+                "sourceClass": "authoritative-media",
+                "url": "https://www.digitimes.com/news/a20261120pd201/phison-ceo-nvidia-micron-investment.html",
+                "date": "2026-11-20"
               },
               {
                 "title": "\"DRAM 대부\" Kau, TSMC DRAM 소문을 거부하고 2년 내 CXMT의 10Fab 램프로 인한 과잉 위험 경고",
@@ -7497,8 +7517,8 @@
             },
             "servesAccounts": [],
             "buyingCriteria": [],
-            "mentions": 0,
-            "sourceCount": 0,
+            "mentions": 1,
+            "sourceCount": 1,
             "officialEvidenceCount": 0,
             "weekly": [
               {
@@ -7531,7 +7551,7 @@
               },
               {
                 "week": "2026-11-30",
-                "count": 0
+                "count": 1
               }
             ],
             "painAxes": [
@@ -7544,8 +7564,8 @@
                   "custom-hbm",
                   "ai-n-b"
                 ],
-                "mentions": 0,
-                "sourceCount": 0,
+                "mentions": 1,
+                "sourceCount": 1,
                 "weekly": [
                   {
                     "week": "2026-10-12",
@@ -7577,12 +7597,82 @@
                   },
                   {
                     "week": "2026-11-30",
-                    "count": 0
+                    "count": 1
                   }
                 ],
-                "trend": "flat",
-                "delta": 0,
-                "risingTwoWeeks": false
+                "trend": "up",
+                "delta": 1,
+                "risingTwoWeeks": false,
+                "latest": {
+                  "id": "251075d593fb62d4efb6",
+                  "title": "Google은 맞춤형 HBM5 디자인을 위해 MediaTek을 활용가능",
+                  "summary": "Google could tap MediaTek to design the logic base die for custom fifth-generation high-bandwidth memory (HBM5) in its tenth-generation tensor processing unit (TPU), a task traditionally handled by memory manufacturers",
+                  "text": "digitimes.com hbm google could tap mediatek for custom hbm5 design google could tap mediatek to design the logic base die for custom fifth-generation high-bandwidth memory (hbm5) in its tenth-generation tensor processing unit (tpu), a task traditionally handled by memory manufacturers. google은 맞춤형 hbm5 디자인을 위해 mediatek을 활용가능 · google could tap mediatek to design the logic base die for custom fifth-generation high-bandwidth memory (hbm5) in its tenth-generation tensor processing unit (tpu), a task traditionally handled by memory manufacturers",
+                  "source": "digitimes.com",
+                  "sourceClass": "authoritative-media",
+                  "origin": "live-crawl",
+                  "url": "https://www.digitimes.com/news/a20261130vl209/google-design-mediatek-hbm-accelerator.html",
+                  "date": "2026-11-30"
+                }
+              },
+              {
+                "id": "logic-boundary",
+                "index": "5",
+                "label": "로직 경계",
+                "accent": "#C26262",
+                "productIds": [
+                  "custom-hbm"
+                ],
+                "mentions": 1,
+                "sourceCount": 1,
+                "weekly": [
+                  {
+                    "week": "2026-10-12",
+                    "count": 0
+                  },
+                  {
+                    "week": "2026-10-19",
+                    "count": 0
+                  },
+                  {
+                    "week": "2026-10-26",
+                    "count": 0
+                  },
+                  {
+                    "week": "2026-11-02",
+                    "count": 0
+                  },
+                  {
+                    "week": "2026-11-09",
+                    "count": 0
+                  },
+                  {
+                    "week": "2026-11-16",
+                    "count": 0
+                  },
+                  {
+                    "week": "2026-11-23",
+                    "count": 0
+                  },
+                  {
+                    "week": "2026-11-30",
+                    "count": 1
+                  }
+                ],
+                "trend": "up",
+                "delta": 1,
+                "risingTwoWeeks": false,
+                "latest": {
+                  "id": "251075d593fb62d4efb6",
+                  "title": "Google은 맞춤형 HBM5 디자인을 위해 MediaTek을 활용가능",
+                  "summary": "Google could tap MediaTek to design the logic base die for custom fifth-generation high-bandwidth memory (HBM5) in its tenth-generation tensor processing unit (TPU), a task traditionally handled by memory manufacturers",
+                  "text": "digitimes.com hbm google could tap mediatek for custom hbm5 design google could tap mediatek to design the logic base die for custom fifth-generation high-bandwidth memory (hbm5) in its tenth-generation tensor processing unit (tpu), a task traditionally handled by memory manufacturers. google은 맞춤형 hbm5 디자인을 위해 mediatek을 활용가능 · google could tap mediatek to design the logic base die for custom fifth-generation high-bandwidth memory (hbm5) in its tenth-generation tensor processing unit (tpu), a task traditionally handled by memory manufacturers",
+                  "source": "digitimes.com",
+                  "sourceClass": "authoritative-media",
+                  "origin": "live-crawl",
+                  "url": "https://www.digitimes.com/news/a20261130vl209/google-design-mediatek-hbm-accelerator.html",
+                  "date": "2026-11-30"
+                }
               },
               {
                 "id": "capacity",
@@ -7686,54 +7776,6 @@
                 "index": "4",
                 "label": "패키징·파운드리",
                 "accent": "#B48E46",
-                "productIds": [
-                  "custom-hbm"
-                ],
-                "mentions": 0,
-                "sourceCount": 0,
-                "weekly": [
-                  {
-                    "week": "2026-10-12",
-                    "count": 0
-                  },
-                  {
-                    "week": "2026-10-19",
-                    "count": 0
-                  },
-                  {
-                    "week": "2026-10-26",
-                    "count": 0
-                  },
-                  {
-                    "week": "2026-11-02",
-                    "count": 0
-                  },
-                  {
-                    "week": "2026-11-09",
-                    "count": 0
-                  },
-                  {
-                    "week": "2026-11-16",
-                    "count": 0
-                  },
-                  {
-                    "week": "2026-11-23",
-                    "count": 0
-                  },
-                  {
-                    "week": "2026-11-30",
-                    "count": 0
-                  }
-                ],
-                "trend": "flat",
-                "delta": 0,
-                "risingTwoWeeks": false
-              },
-              {
-                "id": "logic-boundary",
-                "index": "5",
-                "label": "로직 경계",
-                "accent": "#C26262",
                 "productIds": [
                   "custom-hbm"
                 ],
@@ -7991,7 +8033,15 @@
               "bandwidthMultiplier": 2.67,
               "capacityMultiplier": 2.02
             },
-            "evidenceStream": [],
+            "evidenceStream": [
+              {
+                "title": "Google은 맞춤형 HBM5 디자인을 위해 MediaTek을 활용가능",
+                "source": "digitimes.com",
+                "sourceClass": "authoritative-media",
+                "url": "https://www.digitimes.com/news/a20261130vl209/google-design-mediatek-hbm-accelerator.html",
+                "date": "2026-11-30"
+              }
+            ],
             "chipStage": "TPU7x 제공 · TPU 8t/8i 발표",
             "stageLedger": {
               "stage": "UNVERIFIED",
@@ -9897,16 +9947,16 @@
             {
               "id": "bandwidth",
               "label": "대역폭",
-              "mentions": 0
+              "mentions": 1
+            },
+            {
+              "id": "logic-boundary",
+              "label": "로직 경계",
+              "mentions": 1
             },
             {
               "id": "capacity",
               "label": "용량",
-              "mentions": 0
-            },
-            {
-              "id": "power-thermal",
-              "label": "전력·열",
               "mentions": 0
             }
           ]
@@ -9938,16 +9988,16 @@
                 {
                   "id": "bandwidth",
                   "label": "대역폭",
-                  "mentions": 0
+                  "mentions": 1
+                },
+                {
+                  "id": "logic-boundary",
+                  "label": "로직 경계",
+                  "mentions": 1
                 },
                 {
                   "id": "capacity",
                   "label": "용량",
-                  "mentions": 0
-                },
-                {
-                  "id": "power-thermal",
-                  "label": "전력·열",
                   "mentions": 0
                 }
               ]
@@ -10005,6 +10055,11 @@
             "rollup": {
               "topPainAxes": [
                 {
+                  "id": "bandwidth",
+                  "label": "대역폭",
+                  "mentions": 1
+                },
+                {
                   "id": "capacity",
                   "label": "용량",
                   "mentions": 1
@@ -10013,11 +10068,6 @@
                   "id": "package-foundry",
                   "label": "패키징·파운드리",
                   "mentions": 1
-                },
-                {
-                  "id": "bandwidth",
-                  "label": "대역폭",
-                  "mentions": 0
                 }
               ]
             },
@@ -10534,16 +10584,16 @@
               {
                 "id": "bandwidth",
                 "label": "대역폭",
-                "mentions": 0
+                "mentions": 1
+              },
+              {
+                "id": "logic-boundary",
+                "label": "로직 경계",
+                "mentions": 1
               },
               {
                 "id": "capacity",
                 "label": "용량",
-                "mentions": 0
-              },
-              {
-                "id": "power-thermal",
-                "label": "전력·열",
                 "mentions": 0
               }
             ]
@@ -10565,6 +10615,11 @@
             ],
             "topPainAxes": [
               {
+                "id": "bandwidth",
+                "label": "대역폭",
+                "mentions": 1
+              },
+              {
                 "id": "capacity",
                 "label": "용량",
                 "mentions": 1
@@ -10573,11 +10628,6 @@
                 "id": "package-foundry",
                 "label": "패키징·파운드리",
                 "mentions": 1
-              },
-              {
-                "id": "bandwidth",
-                "label": "대역폭",
-                "mentions": 0
               }
             ]
           },
@@ -10593,16 +10643,16 @@
               {
                 "id": "bandwidth",
                 "label": "대역폭",
-                "mentions": 0
+                "mentions": 1
+              },
+              {
+                "id": "logic-boundary",
+                "label": "로직 경계",
+                "mentions": 1
               },
               {
                 "id": "capacity",
                 "label": "용량",
-                "mentions": 0
-              },
-              {
-                "id": "power-thermal",
-                "label": "전력·열",
                 "mentions": 0
               }
             ]
@@ -10645,16 +10695,16 @@
               {
                 "id": "bandwidth",
                 "label": "대역폭",
-                "mentions": 0
+                "mentions": 1
+              },
+              {
+                "id": "logic-boundary",
+                "label": "로직 경계",
+                "mentions": 1
               },
               {
                 "id": "capacity",
                 "label": "용량",
-                "mentions": 0
-              },
-              {
-                "id": "power-thermal",
-                "label": "전력·열",
                 "mentions": 0
               }
             ]
@@ -11111,7 +11161,7 @@
           },
           "servesAccounts": [],
           "buyingCriteria": [],
-          "mentions": 2,
+          "mentions": 3,
           "sourceCount": 2,
           "officialEvidenceCount": 0,
           "weekly": [
@@ -11137,7 +11187,7 @@
             },
             {
               "week": "2026-11-16",
-              "count": 0
+              "count": 1
             },
             {
               "week": "2026-11-23",
@@ -11158,7 +11208,7 @@
                 "ai-d-b",
                 "ai-n-d"
               ],
-              "mentions": 1,
+              "mentions": 2,
               "sourceCount": 1,
               "weekly": [
                 {
@@ -11183,7 +11233,7 @@
                 },
                 {
                   "week": "2026-11-16",
-                  "count": 0
+                  "count": 1
                 },
                 {
                   "week": "2026-11-23",
@@ -11607,6 +11657,13 @@
               "sourceClass": "authoritative-media",
               "url": "https://www.digitimes.com/news/a20261130vl200/weekly-news-roundup-micron-samsung-sk-hynix-intel-capacity-demand-2026.html",
               "date": "2026-11-30"
+            },
+            {
+              "title": "Phison CEO says AI giants won't slow despite Nvidia turmoil, scraps Taoyuan plans over Micron labor dispute",
+              "source": "digitimes",
+              "sourceClass": "authoritative-media",
+              "url": "https://www.digitimes.com/news/a20261120pd201/phison-ceo-nvidia-micron-investment.html",
+              "date": "2026-11-20"
             },
             {
               "title": "\"DRAM 대부\" Kau, TSMC DRAM 소문을 거부하고 2년 내 CXMT의 10Fab 램프로 인한 과잉 위험 경고",
@@ -12422,8 +12479,8 @@
           },
           "servesAccounts": [],
           "buyingCriteria": [],
-          "mentions": 0,
-          "sourceCount": 0,
+          "mentions": 1,
+          "sourceCount": 1,
           "officialEvidenceCount": 0,
           "weekly": [
             {
@@ -12456,7 +12513,7 @@
             },
             {
               "week": "2026-11-30",
-              "count": 0
+              "count": 1
             }
           ],
           "painAxes": [
@@ -12469,8 +12526,8 @@
                 "custom-hbm",
                 "ai-n-b"
               ],
-              "mentions": 0,
-              "sourceCount": 0,
+              "mentions": 1,
+              "sourceCount": 1,
               "weekly": [
                 {
                   "week": "2026-10-12",
@@ -12502,12 +12559,82 @@
                 },
                 {
                   "week": "2026-11-30",
-                  "count": 0
+                  "count": 1
                 }
               ],
-              "trend": "flat",
-              "delta": 0,
-              "risingTwoWeeks": false
+              "trend": "up",
+              "delta": 1,
+              "risingTwoWeeks": false,
+              "latest": {
+                "id": "251075d593fb62d4efb6",
+                "title": "Google은 맞춤형 HBM5 디자인을 위해 MediaTek을 활용가능",
+                "summary": "Google could tap MediaTek to design the logic base die for custom fifth-generation high-bandwidth memory (HBM5) in its tenth-generation tensor processing unit (TPU), a task traditionally handled by memory manufacturers",
+                "text": "digitimes.com hbm google could tap mediatek for custom hbm5 design google could tap mediatek to design the logic base die for custom fifth-generation high-bandwidth memory (hbm5) in its tenth-generation tensor processing unit (tpu), a task traditionally handled by memory manufacturers. google은 맞춤형 hbm5 디자인을 위해 mediatek을 활용가능 · google could tap mediatek to design the logic base die for custom fifth-generation high-bandwidth memory (hbm5) in its tenth-generation tensor processing unit (tpu), a task traditionally handled by memory manufacturers",
+                "source": "digitimes.com",
+                "sourceClass": "authoritative-media",
+                "origin": "live-crawl",
+                "url": "https://www.digitimes.com/news/a20261130vl209/google-design-mediatek-hbm-accelerator.html",
+                "date": "2026-11-30"
+              }
+            },
+            {
+              "id": "logic-boundary",
+              "index": "5",
+              "label": "로직 경계",
+              "accent": "#C26262",
+              "productIds": [
+                "custom-hbm"
+              ],
+              "mentions": 1,
+              "sourceCount": 1,
+              "weekly": [
+                {
+                  "week": "2026-10-12",
+                  "count": 0
+                },
+                {
+                  "week": "2026-10-19",
+                  "count": 0
+                },
+                {
+                  "week": "2026-10-26",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-02",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-09",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-16",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-23",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-30",
+                  "count": 1
+                }
+              ],
+              "trend": "up",
+              "delta": 1,
+              "risingTwoWeeks": false,
+              "latest": {
+                "id": "251075d593fb62d4efb6",
+                "title": "Google은 맞춤형 HBM5 디자인을 위해 MediaTek을 활용가능",
+                "summary": "Google could tap MediaTek to design the logic base die for custom fifth-generation high-bandwidth memory (HBM5) in its tenth-generation tensor processing unit (TPU), a task traditionally handled by memory manufacturers",
+                "text": "digitimes.com hbm google could tap mediatek for custom hbm5 design google could tap mediatek to design the logic base die for custom fifth-generation high-bandwidth memory (hbm5) in its tenth-generation tensor processing unit (tpu), a task traditionally handled by memory manufacturers. google은 맞춤형 hbm5 디자인을 위해 mediatek을 활용가능 · google could tap mediatek to design the logic base die for custom fifth-generation high-bandwidth memory (hbm5) in its tenth-generation tensor processing unit (tpu), a task traditionally handled by memory manufacturers",
+                "source": "digitimes.com",
+                "sourceClass": "authoritative-media",
+                "origin": "live-crawl",
+                "url": "https://www.digitimes.com/news/a20261130vl209/google-design-mediatek-hbm-accelerator.html",
+                "date": "2026-11-30"
+              }
             },
             {
               "id": "capacity",
@@ -12611,54 +12738,6 @@
               "index": "4",
               "label": "패키징·파운드리",
               "accent": "#B48E46",
-              "productIds": [
-                "custom-hbm"
-              ],
-              "mentions": 0,
-              "sourceCount": 0,
-              "weekly": [
-                {
-                  "week": "2026-10-12",
-                  "count": 0
-                },
-                {
-                  "week": "2026-10-19",
-                  "count": 0
-                },
-                {
-                  "week": "2026-10-26",
-                  "count": 0
-                },
-                {
-                  "week": "2026-11-02",
-                  "count": 0
-                },
-                {
-                  "week": "2026-11-09",
-                  "count": 0
-                },
-                {
-                  "week": "2026-11-16",
-                  "count": 0
-                },
-                {
-                  "week": "2026-11-23",
-                  "count": 0
-                },
-                {
-                  "week": "2026-11-30",
-                  "count": 0
-                }
-              ],
-              "trend": "flat",
-              "delta": 0,
-              "risingTwoWeeks": false
-            },
-            {
-              "id": "logic-boundary",
-              "index": "5",
-              "label": "로직 경계",
-              "accent": "#C26262",
               "productIds": [
                 "custom-hbm"
               ],
@@ -12916,7 +12995,15 @@
             "bandwidthMultiplier": 2.67,
             "capacityMultiplier": 2.02
           },
-          "evidenceStream": [],
+          "evidenceStream": [
+            {
+              "title": "Google은 맞춤형 HBM5 디자인을 위해 MediaTek을 활용가능",
+              "source": "digitimes.com",
+              "sourceClass": "authoritative-media",
+              "url": "https://www.digitimes.com/news/a20261130vl209/google-design-mediatek-hbm-accelerator.html",
+              "date": "2026-11-30"
+            }
+          ],
           "chipStage": "TPU7x 제공 · TPU 8t/8i 발표",
           "stageLedger": {
             "stage": "UNVERIFIED",
@@ -16563,8 +16650,8 @@
           },
           "servesAccounts": [],
           "buyingCriteria": [],
-          "mentions": 2,
-          "sourceCount": 2,
+          "mentions": 1,
+          "sourceCount": 1,
           "officialEvidenceCount": 0,
           "weekly": [
             {
@@ -16597,7 +16684,7 @@
             },
             {
               "week": "2026-11-30",
-              "count": 2
+              "count": 1
             }
           ],
           "painAxes": [
@@ -16872,8 +16959,8 @@
               "index": "1",
               "label": "가격 정책",
               "productIds": [],
-              "mentions": 1,
-              "sourceCount": 1,
+              "mentions": 0,
+              "sourceCount": 0,
               "weekly": [
                 {
                   "week": "2026-10-12",
@@ -16905,22 +16992,12 @@
                 },
                 {
                   "week": "2026-11-30",
-                  "count": 1
+                  "count": 0
                 }
               ],
-              "trend": "up",
-              "delta": 1,
-              "risingTwoWeeks": false,
-              "latest": {
-                "id": "ded0784c549a10ad56f8",
-                "title": "비메모리 공급업체에 대한 Apple의 가격 인하 요청이 거부되어 DRAM 비용 급증이 공급망 교섭력에 영향을 미침",
-                "summary": "애플은 D램 가격 상승으로 인한 압박을 흡수하기 위해 최근 비메모리 부품 공급업체에 가격 인하를 요청했지만, 일부 공급업체가 양보를 거부하기 시작하면서 공급망에서 애플의 협상력이 도전에 직면해 있음을 시사",
-                "source": "technews.tw",
-                "sourceClass": "authoritative-media",
-                "origin": "live-crawl",
-                "url": "https://technews.tw/2026/11/30/apple-pressures-component-suppliers-over-memory-costs",
-                "date": "2026-11-30"
-              }
+              "trend": "flat",
+              "delta": 0,
+              "risingTwoWeeks": false
             },
             {
               "id": "one-stop",
@@ -17068,13 +17145,6 @@
               "source": "digitimes.com",
               "sourceClass": "authoritative-media",
               "url": "https://www.digitimes.com/news/a20261130vl200/weekly-news-roundup-micron-samsung-sk-hynix-intel-capacity-demand-2026.html",
-              "date": "2026-11-30"
-            },
-            {
-              "title": "비메모리 공급업체에 대한 Apple의 가격 인하 요청이 거부되어 DRAM 비용 급증이 공급망 교섭력에 영향을 미침",
-              "source": "technews.tw",
-              "sourceClass": "authoritative-media",
-              "url": "https://technews.tw/2026/11/30/apple-pressures-component-suppliers-over-memory-costs",
               "date": "2026-11-30"
             }
           ],
@@ -20514,8 +20584,8 @@
             "source": "TSMC 3DFabric",
             "url": "https://3dfabric.tsmc.com/english/dedicatedFoundry/technology/3DFabric.htm"
           },
-          "mentions": 3,
-          "sourceCount": 2,
+          "mentions": 5,
+          "sourceCount": 3,
           "officialEvidenceCount": 0,
           "weekly": [
             {
@@ -20548,7 +20618,7 @@
             },
             {
               "week": "2026-11-30",
-              "count": 2
+              "count": 4
             }
           ],
           "painAxes": [
@@ -20559,6 +20629,65 @@
               "accent": "#B48E46",
               "productIds": [
                 "custom-hbm"
+              ],
+              "mentions": 3,
+              "sourceCount": 2,
+              "weekly": [
+                {
+                  "week": "2026-10-12",
+                  "count": 0
+                },
+                {
+                  "week": "2026-10-19",
+                  "count": 0
+                },
+                {
+                  "week": "2026-10-26",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-02",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-09",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-16",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-23",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-30",
+                  "count": 3
+                }
+              ],
+              "trend": "up",
+              "delta": 3,
+              "risingTwoWeeks": false,
+              "latest": {
+                "id": "14dff5c0924a37bd3b40",
+                "title": "미국 수출 통제로 현지화 가속화! 중국 패키징 제조사, 2.5D 기술과 TSMC 간 격차 좁혀졌다",
+                "summary": "TSMC는 현재 CoWoS 기술로 고급 AI 칩 패키징 시장을 장악하고 있으며, 미국의 수출 규제 강화와 인공지능(AI) 하드웨어 수요 폭증에 따라 중국도 TSMC와의 기술 격차를 점차 좁힐 것이라는 보도가 나왔다",
+                "source": "technews.tw",
+                "sourceClass": "authoritative-media",
+                "origin": "live-crawl",
+                "url": "https://technews.tw/2026/11/30/xinde-semiconductor-osat-advanced-packaging",
+                "date": "2026-11-30"
+              }
+            },
+            {
+              "id": "bandwidth",
+              "index": "1",
+              "label": "대역폭",
+              "accent": "#447BA6",
+              "productIds": [
+                "custom-hbm",
+                "ai-n-b"
               ],
               "mentions": 2,
               "sourceCount": 1,
@@ -20600,74 +20729,14 @@
               "delta": 2,
               "risingTwoWeeks": false,
               "latest": {
-                "id": "8c9ae24d890e1c6c75b7",
-                "title": "주간 뉴스 정리: 메모리 거대 기업이 다년간 계약을 체결 · 인텔 18A, 수율 70% 달성",
-                "summary": "This week's coverage (November 23 to November 29) highlights how AI-driven demand is encouraging memory makers and customers to sign multi-year agreements, deposits, and capacity commitments; Intel reported improved 18A yields and outlined its 14A roadmap, while Microsoft selected Intel's EMIB packaging as cloud providers seek alternatives to constrained TSMC CoWoS capacity. Apple is hiring for silicon photonics, Taiwan is monitoring market volatility, Tata Electronics is preparing Assam expansion, and Nvidia's China uncertainty threatens projected GDDR7 demand",
-                "text": "digitimes.com packaging weekly news roundup: memory giants strike multi-year deals; intel 18a hits 70% yield this week's coverage (november 23 to november 29) highlights how ai-driven demand is encouraging memory makers and customers to sign multi-year agreements, deposits, and capacity commitments; intel reported improved 18a yields and outlined its 14a roadmap, while microsoft selected intel's emib packaging as cloud providers seek alternatives to constrained tsmc cowos capacity. apple is hiring for silicon photonics, taiwan is monitoring market volatility, tata electronics is preparing assam expansion, and nvidia's china uncertainty threatens projected gddr7 demand. 주간 뉴스 정리: 메모리 거대 기업이 다년간 계약을 체결 · 인텔 18a, 수율 70% 달성 this week's coverage (november 23 to november 29) highlights how ai-driven demand is encouraging memory makers and customers to sign multi-year agreements, deposits, and capacity commitments; intel reported improved 18a yields and outlined its 14a roadmap, while microsoft selected intel's emib packaging as cloud providers seek alternatives to constrained tsmc cowos capacity. apple is hiring for silicon photonics, taiwan is monitoring market volatility, tata electronics is preparing assam expansion, and nvidia's china uncertainty threatens projected gddr7 demand",
+                "id": "251075d593fb62d4efb6",
+                "title": "Google은 맞춤형 HBM5 디자인을 위해 MediaTek을 활용가능",
+                "summary": "Google could tap MediaTek to design the logic base die for custom fifth-generation high-bandwidth memory (HBM5) in its tenth-generation tensor processing unit (TPU), a task traditionally handled by memory manufacturers",
+                "text": "digitimes.com hbm google could tap mediatek for custom hbm5 design google could tap mediatek to design the logic base die for custom fifth-generation high-bandwidth memory (hbm5) in its tenth-generation tensor processing unit (tpu), a task traditionally handled by memory manufacturers. google은 맞춤형 hbm5 디자인을 위해 mediatek을 활용가능 · google could tap mediatek to design the logic base die for custom fifth-generation high-bandwidth memory (hbm5) in its tenth-generation tensor processing unit (tpu), a task traditionally handled by memory manufacturers",
                 "source": "digitimes.com",
                 "sourceClass": "authoritative-media",
                 "origin": "live-crawl",
-                "url": "https://www.digitimes.com/news/a20261130vl200/weekly-news-roundup-micron-samsung-sk-hynix-intel-capacity-demand-2026.html",
-                "date": "2026-11-30"
-              }
-            },
-            {
-              "id": "bandwidth",
-              "index": "1",
-              "label": "대역폭",
-              "accent": "#447BA6",
-              "productIds": [
-                "custom-hbm",
-                "ai-n-b"
-              ],
-              "mentions": 1,
-              "sourceCount": 1,
-              "weekly": [
-                {
-                  "week": "2026-10-12",
-                  "count": 0
-                },
-                {
-                  "week": "2026-10-19",
-                  "count": 0
-                },
-                {
-                  "week": "2026-10-26",
-                  "count": 0
-                },
-                {
-                  "week": "2026-11-02",
-                  "count": 0
-                },
-                {
-                  "week": "2026-11-09",
-                  "count": 0
-                },
-                {
-                  "week": "2026-11-16",
-                  "count": 0
-                },
-                {
-                  "week": "2026-11-23",
-                  "count": 0
-                },
-                {
-                  "week": "2026-11-30",
-                  "count": 1
-                }
-              ],
-              "trend": "up",
-              "delta": 1,
-              "risingTwoWeeks": false,
-              "latest": {
-                "id": "e7e4bd745819cf2f942f",
-                "title": "SKHY, 맞춤형 HBM 확장 위해 TSMC 3nm 인재 노린다",
-                "summary": "SK Hynix launched a November 2026 recruitment campaign focused on high-bandwidth memory (HBM), high-bandwidth flash memory (HBF), and artificial intelligence research, seeking engineers with advanced semiconductor process experience, including TSMC 3nm expertise. The hiring effort covers 14 positions in South Korea as the memory maker expands development of customized products and technologies designed for future AI systems",
-                "text": "digitimes.com hbm sk hynix targets tsmc 3nm talent for customized hbm expansion sk hynix launched a november 2026 recruitment campaign focused on high-bandwidth memory (hbm), high-bandwidth flash memory (hbf), and artificial intelligence research, seeking engineers with advanced semiconductor process experience, including tsmc 3nm expertise. the hiring effort covers 14 positions in south korea as the memory maker expands development of customized products and technologies designed for future ai systems. skhy, 맞춤형 hbm 확장 위해 tsmc 3nm 인재 노린다 sk hynix launched a november 2026 recruitment campaign focused on high-bandwidth memory (hbm), high-bandwidth flash memory (hbf), and artificial intelligence research, seeking engineers with advanced semiconductor process experience, including tsmc 3nm expertise. the hiring effort covers 14 positions in south korea as the memory maker expands development of customized products and technologies designed for future ai systems",
-                "source": "digitimes.com",
-                "sourceClass": "authoritative-media",
-                "origin": "live-crawl",
-                "url": "https://www.digitimes.com/news/a20261130pd208/sk-hynix-hbm-3nm-tsmc-talent.html",
+                "url": "https://www.digitimes.com/news/a20261130vl209/google-design-mediatek-hbm-accelerator.html",
                 "date": "2026-11-30"
               }
             },
@@ -20732,6 +20801,582 @@
               }
             },
             {
+              "id": "logic-boundary",
+              "index": "5",
+              "label": "로직 경계",
+              "accent": "#C26262",
+              "productIds": [
+                "custom-hbm"
+              ],
+              "mentions": 1,
+              "sourceCount": 1,
+              "weekly": [
+                {
+                  "week": "2026-10-12",
+                  "count": 0
+                },
+                {
+                  "week": "2026-10-19",
+                  "count": 0
+                },
+                {
+                  "week": "2026-10-26",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-02",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-09",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-16",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-23",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-30",
+                  "count": 1
+                }
+              ],
+              "trend": "up",
+              "delta": 1,
+              "risingTwoWeeks": false,
+              "latest": {
+                "id": "251075d593fb62d4efb6",
+                "title": "Google은 맞춤형 HBM5 디자인을 위해 MediaTek을 활용가능",
+                "summary": "Google could tap MediaTek to design the logic base die for custom fifth-generation high-bandwidth memory (HBM5) in its tenth-generation tensor processing unit (TPU), a task traditionally handled by memory manufacturers",
+                "text": "digitimes.com hbm google could tap mediatek for custom hbm5 design google could tap mediatek to design the logic base die for custom fifth-generation high-bandwidth memory (hbm5) in its tenth-generation tensor processing unit (tpu), a task traditionally handled by memory manufacturers. google은 맞춤형 hbm5 디자인을 위해 mediatek을 활용가능 · google could tap mediatek to design the logic base die for custom fifth-generation high-bandwidth memory (hbm5) in its tenth-generation tensor processing unit (tpu), a task traditionally handled by memory manufacturers",
+                "source": "digitimes.com",
+                "sourceClass": "authoritative-media",
+                "origin": "live-crawl",
+                "url": "https://www.digitimes.com/news/a20261130vl209/google-design-mediatek-hbm-accelerator.html",
+                "date": "2026-11-30"
+              }
+            },
+            {
+              "id": "power-thermal",
+              "index": "3",
+              "label": "전력·열",
+              "accent": "#30A59D",
+              "productIds": [
+                "ai-d-o"
+              ],
+              "mentions": 0,
+              "sourceCount": 0,
+              "weekly": [
+                {
+                  "week": "2026-10-12",
+                  "count": 0
+                },
+                {
+                  "week": "2026-10-19",
+                  "count": 0
+                },
+                {
+                  "week": "2026-10-26",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-02",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-09",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-16",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-23",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-30",
+                  "count": 0
+                }
+              ],
+              "trend": "flat",
+              "delta": 0,
+              "risingTwoWeeks": false
+            }
+          ],
+          "whyLost": [
+            {
+              "id": "pricing",
+              "index": "1",
+              "label": "가격 정책",
+              "productIds": [],
+              "mentions": 0,
+              "sourceCount": 0,
+              "weekly": [
+                {
+                  "week": "2026-10-12",
+                  "count": 0
+                },
+                {
+                  "week": "2026-10-19",
+                  "count": 0
+                },
+                {
+                  "week": "2026-10-26",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-02",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-09",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-16",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-23",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-30",
+                  "count": 0
+                }
+              ],
+              "trend": "flat",
+              "delta": 0,
+              "risingTwoWeeks": false
+            },
+            {
+              "id": "one-stop",
+              "index": "2",
+              "label": "원스톱 통합",
+              "productIds": [],
+              "mentions": 0,
+              "sourceCount": 0,
+              "weekly": [
+                {
+                  "week": "2026-10-12",
+                  "count": 0
+                },
+                {
+                  "week": "2026-10-19",
+                  "count": 0
+                },
+                {
+                  "week": "2026-10-26",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-02",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-09",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-16",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-23",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-30",
+                  "count": 0
+                }
+              ],
+              "trend": "flat",
+              "delta": 0,
+              "risingTwoWeeks": false
+            },
+            {
+              "id": "spec-gate",
+              "index": "3",
+              "label": "스펙 게이트",
+              "productIds": [],
+              "mentions": 0,
+              "sourceCount": 0,
+              "weekly": [
+                {
+                  "week": "2026-10-12",
+                  "count": 0
+                },
+                {
+                  "week": "2026-10-19",
+                  "count": 0
+                },
+                {
+                  "week": "2026-10-26",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-02",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-09",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-16",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-23",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-30",
+                  "count": 0
+                }
+              ],
+              "trend": "flat",
+              "delta": 0,
+              "risingTwoWeeks": false
+            },
+            {
+              "id": "diversification",
+              "index": "4",
+              "label": "의도적 다변화",
+              "productIds": [],
+              "mentions": 0,
+              "sourceCount": 0,
+              "weekly": [
+                {
+                  "week": "2026-10-12",
+                  "count": 0
+                },
+                {
+                  "week": "2026-10-19",
+                  "count": 0
+                },
+                {
+                  "week": "2026-10-26",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-02",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-09",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-16",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-23",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-30",
+                  "count": 0
+                }
+              ],
+              "trend": "flat",
+              "delta": 0,
+              "risingTwoWeeks": false
+            }
+          ],
+          "generationProgression": {
+            "status": "insufficient",
+            "generations": []
+          },
+          "evidenceStream": [
+            {
+              "title": "미국 수출 통제로 현지화 가속화! 중국 패키징 제조사, 2.5D 기술과 TSMC 간 격차 좁혀졌다",
+              "source": "technews.tw",
+              "sourceClass": "authoritative-media",
+              "url": "https://technews.tw/2026/11/30/xinde-semiconductor-osat-advanced-packaging",
+              "date": "2026-11-30"
+            },
+            {
+              "title": "Google은 맞춤형 HBM5 디자인을 위해 MediaTek을 활용가능",
+              "source": "digitimes.com",
+              "sourceClass": "authoritative-media",
+              "url": "https://www.digitimes.com/news/a20261130vl209/google-design-mediatek-hbm-accelerator.html",
+              "date": "2026-11-30"
+            },
+            {
+              "title": "주간 뉴스 정리: 메모리 거대 기업이 다년간 계약을 체결 · 인텔 18A, 수율 70% 달성",
+              "source": "digitimes.com",
+              "sourceClass": "authoritative-media",
+              "url": "https://www.digitimes.com/news/a20261130vl200/weekly-news-roundup-micron-samsung-sk-hynix-intel-capacity-demand-2026.html",
+              "date": "2026-11-30"
+            },
+            {
+              "title": "SKHY, 맞춤형 HBM 확장 위해 TSMC 3nm 인재 노린다",
+              "source": "digitimes.com",
+              "sourceClass": "authoritative-media",
+              "url": "https://www.digitimes.com/news/a20261130pd208/sk-hynix-hbm-3nm-tsmc-talent.html",
+              "date": "2026-11-30"
+            }
+          ],
+          "chipStage": "공식 플랫폼",
+          "chipPortfolio": [],
+          "stageLedger": {
+            "stage": "UNVERIFIED",
+            "label": "고객 제안 단계 검토"
+          }
+        },
+        {
+          "id": "mediatek",
+          "layer": "asic-partner",
+          "servesAccounts": [
+            "google"
+          ],
+          "focus": false,
+          "demandClass": "ecosystem",
+          "group": "design-ecosystem",
+          "company": "MediaTek",
+          "chip": "TPU 8t·v9 통합 · v10 I/O·패키징 (브로커 추정)",
+          "aliases": [
+            "mediatek",
+            "미디어텍",
+            "聯發科"
+          ],
+          "baseline": [
+            {
+              "label": "ROLE",
+              "value": "TPU 매출 2027E 130–150억 달러 → 2028E 430–450억 달러 전망 · MediaTek 인식 매출 기준, 확정 수주 아님 (MS 2026-08-24 pp.3–4)",
+              "sourceId": "ms-google-asic-2026-08",
+              "source": {
+                "id": "ms-google-asic-2026-08",
+                "name": "Morgan Stanley · AI Supply Chain: Google ASIC (2026-08-24)",
+                "url": "https://www.morganstanley.com/research"
+              }
+            }
+          ],
+          "stage": "고객 제안 단계 검토",
+          "pain": "Google 보유 Compute KGD와 I/O·Memory I/O·3D IC 통합 · 매출 성장보다 블록별 설계 책임·패키징 수율이 실행 변수",
+          "memory": "v10 인식 ASP 약 1.8만 달러 가정은 Google 소유 Compute KGD 제외 · 설계 수수료·HBM 가격으로 해석 금지 (MS 2026-08-24 pp.1–4 추정)",
+          "gate": "HBM 구매 주체·I/O 인터페이스·최종 패키징 책임 확인 · 매출 총액보다 부가가치·수율 부담·운전자본 검토",
+          "evidence": {
+            "status": "research-monitoring",
+            "label": "RESEARCH",
+            "source": "Morgan Stanley · AI Supply Chain: Google ASIC (2026-08-24)",
+            "url": "https://www.morganstanley.com/research"
+          },
+          "buyingCriteria": [],
+          "mentions": 1,
+          "sourceCount": 1,
+          "officialEvidenceCount": 0,
+          "weekly": [
+            {
+              "week": "2026-10-12",
+              "count": 0
+            },
+            {
+              "week": "2026-10-19",
+              "count": 0
+            },
+            {
+              "week": "2026-10-26",
+              "count": 0
+            },
+            {
+              "week": "2026-11-02",
+              "count": 0
+            },
+            {
+              "week": "2026-11-09",
+              "count": 0
+            },
+            {
+              "week": "2026-11-16",
+              "count": 0
+            },
+            {
+              "week": "2026-11-23",
+              "count": 0
+            },
+            {
+              "week": "2026-11-30",
+              "count": 1
+            }
+          ],
+          "painAxes": [
+            {
+              "id": "bandwidth",
+              "index": "1",
+              "label": "대역폭",
+              "accent": "#447BA6",
+              "productIds": [
+                "custom-hbm",
+                "ai-n-b"
+              ],
+              "mentions": 1,
+              "sourceCount": 1,
+              "weekly": [
+                {
+                  "week": "2026-10-12",
+                  "count": 0
+                },
+                {
+                  "week": "2026-10-19",
+                  "count": 0
+                },
+                {
+                  "week": "2026-10-26",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-02",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-09",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-16",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-23",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-30",
+                  "count": 1
+                }
+              ],
+              "trend": "up",
+              "delta": 1,
+              "risingTwoWeeks": false,
+              "latest": {
+                "id": "251075d593fb62d4efb6",
+                "title": "Google은 맞춤형 HBM5 디자인을 위해 MediaTek을 활용가능",
+                "summary": "Google could tap MediaTek to design the logic base die for custom fifth-generation high-bandwidth memory (HBM5) in its tenth-generation tensor processing unit (TPU), a task traditionally handled by memory manufacturers",
+                "text": "digitimes.com hbm google could tap mediatek for custom hbm5 design google could tap mediatek to design the logic base die for custom fifth-generation high-bandwidth memory (hbm5) in its tenth-generation tensor processing unit (tpu), a task traditionally handled by memory manufacturers. google은 맞춤형 hbm5 디자인을 위해 mediatek을 활용가능 · google could tap mediatek to design the logic base die for custom fifth-generation high-bandwidth memory (hbm5) in its tenth-generation tensor processing unit (tpu), a task traditionally handled by memory manufacturers",
+                "source": "digitimes.com",
+                "sourceClass": "authoritative-media",
+                "origin": "live-crawl",
+                "url": "https://www.digitimes.com/news/a20261130vl209/google-design-mediatek-hbm-accelerator.html",
+                "date": "2026-11-30"
+              }
+            },
+            {
+              "id": "logic-boundary",
+              "index": "5",
+              "label": "로직 경계",
+              "accent": "#C26262",
+              "productIds": [
+                "custom-hbm"
+              ],
+              "mentions": 1,
+              "sourceCount": 1,
+              "weekly": [
+                {
+                  "week": "2026-10-12",
+                  "count": 0
+                },
+                {
+                  "week": "2026-10-19",
+                  "count": 0
+                },
+                {
+                  "week": "2026-10-26",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-02",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-09",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-16",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-23",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-30",
+                  "count": 1
+                }
+              ],
+              "trend": "up",
+              "delta": 1,
+              "risingTwoWeeks": false,
+              "latest": {
+                "id": "251075d593fb62d4efb6",
+                "title": "Google은 맞춤형 HBM5 디자인을 위해 MediaTek을 활용가능",
+                "summary": "Google could tap MediaTek to design the logic base die for custom fifth-generation high-bandwidth memory (HBM5) in its tenth-generation tensor processing unit (TPU), a task traditionally handled by memory manufacturers",
+                "text": "digitimes.com hbm google could tap mediatek for custom hbm5 design google could tap mediatek to design the logic base die for custom fifth-generation high-bandwidth memory (hbm5) in its tenth-generation tensor processing unit (tpu), a task traditionally handled by memory manufacturers. google은 맞춤형 hbm5 디자인을 위해 mediatek을 활용가능 · google could tap mediatek to design the logic base die for custom fifth-generation high-bandwidth memory (hbm5) in its tenth-generation tensor processing unit (tpu), a task traditionally handled by memory manufacturers",
+                "source": "digitimes.com",
+                "sourceClass": "authoritative-media",
+                "origin": "live-crawl",
+                "url": "https://www.digitimes.com/news/a20261130vl209/google-design-mediatek-hbm-accelerator.html",
+                "date": "2026-11-30"
+              }
+            },
+            {
+              "id": "capacity",
+              "index": "2",
+              "label": "용량",
+              "accent": "#3E7198",
+              "productIds": [
+                "ai-d-b",
+                "ai-n-d"
+              ],
+              "mentions": 0,
+              "sourceCount": 0,
+              "weekly": [
+                {
+                  "week": "2026-10-12",
+                  "count": 0
+                },
+                {
+                  "week": "2026-10-19",
+                  "count": 0
+                },
+                {
+                  "week": "2026-10-26",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-02",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-09",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-16",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-23",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-30",
+                  "count": 0
+                }
+              ],
+              "trend": "flat",
+              "delta": 0,
+              "risingTwoWeeks": false
+            },
+            {
               "id": "power-thermal",
               "index": "3",
               "label": "전력·열",
@@ -20780,10 +21425,10 @@
               "risingTwoWeeks": false
             },
             {
-              "id": "logic-boundary",
-              "index": "5",
-              "label": "로직 경계",
-              "accent": "#C26262",
+              "id": "package-foundry",
+              "index": "4",
+              "label": "패키징·파운드리",
+              "accent": "#B48E46",
               "productIds": [
                 "custom-hbm"
               ],
@@ -21016,541 +21661,13 @@
           },
           "evidenceStream": [
             {
-              "title": "주간 뉴스 정리: 메모리 거대 기업이 다년간 계약을 체결 · 인텔 18A, 수율 70% 달성",
+              "title": "Google은 맞춤형 HBM5 디자인을 위해 MediaTek을 활용가능",
               "source": "digitimes.com",
               "sourceClass": "authoritative-media",
-              "url": "https://www.digitimes.com/news/a20261130vl200/weekly-news-roundup-micron-samsung-sk-hynix-intel-capacity-demand-2026.html",
+              "url": "https://www.digitimes.com/news/a20261130vl209/google-design-mediatek-hbm-accelerator.html",
               "date": "2026-11-30"
-            },
-            {
-              "title": "SKHY, 맞춤형 HBM 확장 위해 TSMC 3nm 인재 노린다",
-              "source": "digitimes.com",
-              "sourceClass": "authoritative-media",
-              "url": "https://www.digitimes.com/news/a20261130pd208/sk-hynix-hbm-3nm-tsmc-talent.html",
-              "date": "2026-11-30"
-            },
-            {
-              "title": "\"DRAM 대부\" Kau, TSMC DRAM 소문을 거부하고 2년 내 CXMT의 10Fab 램프로 인한 과잉 위험 경고",
-              "source": "TrendForce",
-              "sourceClass": "news",
-              "url": "https://www.trendforce.com/news/2026/11/11/news-dram-godfather-kau-rejects-tsmc-dram-rumors-warns-of-supply-glut-as-cxmts-10-fabs-ramp-up-within-2-years",
-              "date": "2026-11-11"
             }
           ],
-          "chipStage": "공식 플랫폼",
-          "chipPortfolio": [],
-          "stageLedger": {
-            "stage": "UNVERIFIED",
-            "label": "고객 제안 단계 검토"
-          }
-        },
-        {
-          "id": "mediatek",
-          "layer": "asic-partner",
-          "servesAccounts": [
-            "google"
-          ],
-          "focus": false,
-          "demandClass": "ecosystem",
-          "group": "design-ecosystem",
-          "company": "MediaTek",
-          "chip": "TPU 8t·v9 통합 · v10 I/O·패키징 (브로커 추정)",
-          "aliases": [
-            "mediatek",
-            "미디어텍",
-            "聯發科"
-          ],
-          "baseline": [
-            {
-              "label": "ROLE",
-              "value": "TPU 매출 2027E 130–150억 달러 → 2028E 430–450억 달러 전망 · MediaTek 인식 매출 기준, 확정 수주 아님 (MS 2026-08-24 pp.3–4)",
-              "sourceId": "ms-google-asic-2026-08",
-              "source": {
-                "id": "ms-google-asic-2026-08",
-                "name": "Morgan Stanley · AI Supply Chain: Google ASIC (2026-08-24)",
-                "url": "https://www.morganstanley.com/research"
-              }
-            }
-          ],
-          "stage": "고객 제안 단계 검토",
-          "pain": "Google 보유 Compute KGD와 I/O·Memory I/O·3D IC 통합 · 매출 성장보다 블록별 설계 책임·패키징 수율이 실행 변수",
-          "memory": "v10 인식 ASP 약 1.8만 달러 가정은 Google 소유 Compute KGD 제외 · 설계 수수료·HBM 가격으로 해석 금지 (MS 2026-08-24 pp.1–4 추정)",
-          "gate": "HBM 구매 주체·I/O 인터페이스·최종 패키징 책임 확인 · 매출 총액보다 부가가치·수율 부담·운전자본 검토",
-          "evidence": {
-            "status": "research-monitoring",
-            "label": "RESEARCH",
-            "source": "Morgan Stanley · AI Supply Chain: Google ASIC (2026-08-24)",
-            "url": "https://www.morganstanley.com/research"
-          },
-          "buyingCriteria": [],
-          "mentions": 0,
-          "sourceCount": 0,
-          "officialEvidenceCount": 0,
-          "weekly": [
-            {
-              "week": "2026-10-12",
-              "count": 0
-            },
-            {
-              "week": "2026-10-19",
-              "count": 0
-            },
-            {
-              "week": "2026-10-26",
-              "count": 0
-            },
-            {
-              "week": "2026-11-02",
-              "count": 0
-            },
-            {
-              "week": "2026-11-09",
-              "count": 0
-            },
-            {
-              "week": "2026-11-16",
-              "count": 0
-            },
-            {
-              "week": "2026-11-23",
-              "count": 0
-            },
-            {
-              "week": "2026-11-30",
-              "count": 0
-            }
-          ],
-          "painAxes": [
-            {
-              "id": "bandwidth",
-              "index": "1",
-              "label": "대역폭",
-              "accent": "#447BA6",
-              "productIds": [
-                "custom-hbm",
-                "ai-n-b"
-              ],
-              "mentions": 0,
-              "sourceCount": 0,
-              "weekly": [
-                {
-                  "week": "2026-10-12",
-                  "count": 0
-                },
-                {
-                  "week": "2026-10-19",
-                  "count": 0
-                },
-                {
-                  "week": "2026-10-26",
-                  "count": 0
-                },
-                {
-                  "week": "2026-11-02",
-                  "count": 0
-                },
-                {
-                  "week": "2026-11-09",
-                  "count": 0
-                },
-                {
-                  "week": "2026-11-16",
-                  "count": 0
-                },
-                {
-                  "week": "2026-11-23",
-                  "count": 0
-                },
-                {
-                  "week": "2026-11-30",
-                  "count": 0
-                }
-              ],
-              "trend": "flat",
-              "delta": 0,
-              "risingTwoWeeks": false
-            },
-            {
-              "id": "capacity",
-              "index": "2",
-              "label": "용량",
-              "accent": "#3E7198",
-              "productIds": [
-                "ai-d-b",
-                "ai-n-d"
-              ],
-              "mentions": 0,
-              "sourceCount": 0,
-              "weekly": [
-                {
-                  "week": "2026-10-12",
-                  "count": 0
-                },
-                {
-                  "week": "2026-10-19",
-                  "count": 0
-                },
-                {
-                  "week": "2026-10-26",
-                  "count": 0
-                },
-                {
-                  "week": "2026-11-02",
-                  "count": 0
-                },
-                {
-                  "week": "2026-11-09",
-                  "count": 0
-                },
-                {
-                  "week": "2026-11-16",
-                  "count": 0
-                },
-                {
-                  "week": "2026-11-23",
-                  "count": 0
-                },
-                {
-                  "week": "2026-11-30",
-                  "count": 0
-                }
-              ],
-              "trend": "flat",
-              "delta": 0,
-              "risingTwoWeeks": false
-            },
-            {
-              "id": "power-thermal",
-              "index": "3",
-              "label": "전력·열",
-              "accent": "#30A59D",
-              "productIds": [
-                "ai-d-o"
-              ],
-              "mentions": 0,
-              "sourceCount": 0,
-              "weekly": [
-                {
-                  "week": "2026-10-12",
-                  "count": 0
-                },
-                {
-                  "week": "2026-10-19",
-                  "count": 0
-                },
-                {
-                  "week": "2026-10-26",
-                  "count": 0
-                },
-                {
-                  "week": "2026-11-02",
-                  "count": 0
-                },
-                {
-                  "week": "2026-11-09",
-                  "count": 0
-                },
-                {
-                  "week": "2026-11-16",
-                  "count": 0
-                },
-                {
-                  "week": "2026-11-23",
-                  "count": 0
-                },
-                {
-                  "week": "2026-11-30",
-                  "count": 0
-                }
-              ],
-              "trend": "flat",
-              "delta": 0,
-              "risingTwoWeeks": false
-            },
-            {
-              "id": "package-foundry",
-              "index": "4",
-              "label": "패키징·파운드리",
-              "accent": "#B48E46",
-              "productIds": [
-                "custom-hbm"
-              ],
-              "mentions": 0,
-              "sourceCount": 0,
-              "weekly": [
-                {
-                  "week": "2026-10-12",
-                  "count": 0
-                },
-                {
-                  "week": "2026-10-19",
-                  "count": 0
-                },
-                {
-                  "week": "2026-10-26",
-                  "count": 0
-                },
-                {
-                  "week": "2026-11-02",
-                  "count": 0
-                },
-                {
-                  "week": "2026-11-09",
-                  "count": 0
-                },
-                {
-                  "week": "2026-11-16",
-                  "count": 0
-                },
-                {
-                  "week": "2026-11-23",
-                  "count": 0
-                },
-                {
-                  "week": "2026-11-30",
-                  "count": 0
-                }
-              ],
-              "trend": "flat",
-              "delta": 0,
-              "risingTwoWeeks": false
-            },
-            {
-              "id": "logic-boundary",
-              "index": "5",
-              "label": "로직 경계",
-              "accent": "#C26262",
-              "productIds": [
-                "custom-hbm"
-              ],
-              "mentions": 0,
-              "sourceCount": 0,
-              "weekly": [
-                {
-                  "week": "2026-10-12",
-                  "count": 0
-                },
-                {
-                  "week": "2026-10-19",
-                  "count": 0
-                },
-                {
-                  "week": "2026-10-26",
-                  "count": 0
-                },
-                {
-                  "week": "2026-11-02",
-                  "count": 0
-                },
-                {
-                  "week": "2026-11-09",
-                  "count": 0
-                },
-                {
-                  "week": "2026-11-16",
-                  "count": 0
-                },
-                {
-                  "week": "2026-11-23",
-                  "count": 0
-                },
-                {
-                  "week": "2026-11-30",
-                  "count": 0
-                }
-              ],
-              "trend": "flat",
-              "delta": 0,
-              "risingTwoWeeks": false
-            }
-          ],
-          "whyLost": [
-            {
-              "id": "pricing",
-              "index": "1",
-              "label": "가격 정책",
-              "productIds": [],
-              "mentions": 0,
-              "sourceCount": 0,
-              "weekly": [
-                {
-                  "week": "2026-10-12",
-                  "count": 0
-                },
-                {
-                  "week": "2026-10-19",
-                  "count": 0
-                },
-                {
-                  "week": "2026-10-26",
-                  "count": 0
-                },
-                {
-                  "week": "2026-11-02",
-                  "count": 0
-                },
-                {
-                  "week": "2026-11-09",
-                  "count": 0
-                },
-                {
-                  "week": "2026-11-16",
-                  "count": 0
-                },
-                {
-                  "week": "2026-11-23",
-                  "count": 0
-                },
-                {
-                  "week": "2026-11-30",
-                  "count": 0
-                }
-              ],
-              "trend": "flat",
-              "delta": 0,
-              "risingTwoWeeks": false
-            },
-            {
-              "id": "one-stop",
-              "index": "2",
-              "label": "원스톱 통합",
-              "productIds": [],
-              "mentions": 0,
-              "sourceCount": 0,
-              "weekly": [
-                {
-                  "week": "2026-10-12",
-                  "count": 0
-                },
-                {
-                  "week": "2026-10-19",
-                  "count": 0
-                },
-                {
-                  "week": "2026-10-26",
-                  "count": 0
-                },
-                {
-                  "week": "2026-11-02",
-                  "count": 0
-                },
-                {
-                  "week": "2026-11-09",
-                  "count": 0
-                },
-                {
-                  "week": "2026-11-16",
-                  "count": 0
-                },
-                {
-                  "week": "2026-11-23",
-                  "count": 0
-                },
-                {
-                  "week": "2026-11-30",
-                  "count": 0
-                }
-              ],
-              "trend": "flat",
-              "delta": 0,
-              "risingTwoWeeks": false
-            },
-            {
-              "id": "spec-gate",
-              "index": "3",
-              "label": "스펙 게이트",
-              "productIds": [],
-              "mentions": 0,
-              "sourceCount": 0,
-              "weekly": [
-                {
-                  "week": "2026-10-12",
-                  "count": 0
-                },
-                {
-                  "week": "2026-10-19",
-                  "count": 0
-                },
-                {
-                  "week": "2026-10-26",
-                  "count": 0
-                },
-                {
-                  "week": "2026-11-02",
-                  "count": 0
-                },
-                {
-                  "week": "2026-11-09",
-                  "count": 0
-                },
-                {
-                  "week": "2026-11-16",
-                  "count": 0
-                },
-                {
-                  "week": "2026-11-23",
-                  "count": 0
-                },
-                {
-                  "week": "2026-11-30",
-                  "count": 0
-                }
-              ],
-              "trend": "flat",
-              "delta": 0,
-              "risingTwoWeeks": false
-            },
-            {
-              "id": "diversification",
-              "index": "4",
-              "label": "의도적 다변화",
-              "productIds": [],
-              "mentions": 0,
-              "sourceCount": 0,
-              "weekly": [
-                {
-                  "week": "2026-10-12",
-                  "count": 0
-                },
-                {
-                  "week": "2026-10-19",
-                  "count": 0
-                },
-                {
-                  "week": "2026-10-26",
-                  "count": 0
-                },
-                {
-                  "week": "2026-11-02",
-                  "count": 0
-                },
-                {
-                  "week": "2026-11-09",
-                  "count": 0
-                },
-                {
-                  "week": "2026-11-16",
-                  "count": 0
-                },
-                {
-                  "week": "2026-11-23",
-                  "count": 0
-                },
-                {
-                  "week": "2026-11-30",
-                  "count": 0
-                }
-              ],
-              "trend": "flat",
-              "delta": 0,
-              "risingTwoWeeks": false
-            }
-          ],
-          "generationProgression": {
-            "status": "insufficient",
-            "generations": []
-          },
-          "evidenceStream": [],
           "chipStage": "브로커 추정",
           "chipPortfolio": [],
           "stageLedger": {
@@ -22618,7 +22735,7 @@
       "competitiveDynamics": {
         "eyebrow": "COMPETITIVE DYNAMICS · VALUE CHAIN",
         "description": "AI 수요 → 가속기 → ASIC → 파운드리·패키징 → 네트워크 → 메모리 → OEM/ODM · 공식 원문 관계만",
-        "updatedAt": "2026-11-30T03:57:55.824Z",
+        "updatedAt": "2026-11-30T09:49:26.748Z",
         "defaultView": "skhynixVerified",
         "views": {
           "skhynixVerified": {
@@ -23280,7 +23397,14 @@
                 "stage": "고객 제안 단계 검토",
                 "demandClass": "asic",
                 "servesAccounts": [],
-                "evidenceCount": 0,
+                "latestSignal": {
+                  "title": "Google은 맞춤형 HBM5 디자인을 위해 MediaTek을 활용가능",
+                  "source": "digitimes.com",
+                  "sourceClass": "authoritative-media",
+                  "url": "https://www.digitimes.com/news/a20261130vl209/google-design-mediatek-hbm-accelerator.html",
+                  "date": "2026-11-30"
+                },
+                "evidenceCount": 1,
                 "accent": "#30A59D",
                 "logo": "https://www.google.com/s2/favicons?domain_url=https%3A%2F%2Fgoogle.com&sz=128",
                 "source": {
@@ -23594,7 +23718,7 @@
                   "url": "https://www.digitimes.com/news/a20261130vl200/weekly-news-roundup-micron-samsung-sk-hynix-intel-capacity-demand-2026.html",
                   "date": "2026-11-30"
                 },
-                "evidenceCount": 2,
+                "evidenceCount": 1,
                 "accent": "#647785",
                 "logo": "https://www.google.com/s2/favicons?domain_url=https%3A%2F%2Fapple.com&sz=128",
                 "source": {
@@ -23774,7 +23898,7 @@
                   "url": "https://www.digitimes.com/news/a20261130vl200/weekly-news-roundup-micron-samsung-sk-hynix-intel-capacity-demand-2026.html",
                   "date": "2026-11-30"
                 },
-                "evidenceCount": 2,
+                "evidenceCount": 3,
                 "accent": "#447BA6",
                 "logo": "https://www.google.com/s2/favicons?domain_url=https%3A%2F%2Fnvidia.com&sz=128",
                 "source": {
@@ -24047,13 +24171,13 @@
                   "Marvell"
                 ],
                 "latestSignal": {
-                  "title": "주간 뉴스 정리: 메모리 거대 기업이 다년간 계약을 체결 · 인텔 18A, 수율 70% 달성",
-                  "source": "digitimes.com",
+                  "title": "미국 수출 통제로 현지화 가속화! 중국 패키징 제조사, 2.5D 기술과 TSMC 간 격차 좁혀졌다",
+                  "source": "technews.tw",
                   "sourceClass": "authoritative-media",
-                  "url": "https://www.digitimes.com/news/a20261130vl200/weekly-news-roundup-micron-samsung-sk-hynix-intel-capacity-demand-2026.html",
+                  "url": "https://technews.tw/2026/11/30/xinde-semiconductor-osat-advanced-packaging",
                   "date": "2026-11-30"
                 },
-                "evidenceCount": 3,
+                "evidenceCount": 4,
                 "accent": "#647785",
                 "logo": "https://www.google.com/s2/favicons?domain_url=https%3A%2F%2Ftsmc.com&sz=128",
                 "source": {
@@ -24670,7 +24794,7 @@
               "url": "https://www.digitimes.com/news/a20261130vl200/weekly-news-roundup-micron-samsung-sk-hynix-intel-capacity-demand-2026.html",
               "date": "2026-11-30"
             },
-            "evidenceCount": 2,
+            "evidenceCount": 3,
             "accent": "#447BA6",
             "logo": "https://www.google.com/s2/favicons?domain_url=https%3A%2F%2Fnvidia.com&sz=128",
             "source": {
@@ -24773,7 +24897,14 @@
             "stage": "고객 제안 단계 검토",
             "demandClass": "asic",
             "servesAccounts": [],
-            "evidenceCount": 0,
+            "latestSignal": {
+              "title": "Google은 맞춤형 HBM5 디자인을 위해 MediaTek을 활용가능",
+              "source": "digitimes.com",
+              "sourceClass": "authoritative-media",
+              "url": "https://www.digitimes.com/news/a20261130vl209/google-design-mediatek-hbm-accelerator.html",
+              "date": "2026-11-30"
+            },
+            "evidenceCount": 1,
             "accent": "#30A59D",
             "logo": "https://www.google.com/s2/favicons?domain_url=https%3A%2F%2Fgoogle.com&sz=128",
             "source": {
@@ -25087,7 +25218,7 @@
               "url": "https://www.digitimes.com/news/a20261130vl200/weekly-news-roundup-micron-samsung-sk-hynix-intel-capacity-demand-2026.html",
               "date": "2026-11-30"
             },
-            "evidenceCount": 2,
+            "evidenceCount": 1,
             "accent": "#647785",
             "logo": "https://www.google.com/s2/favicons?domain_url=https%3A%2F%2Fapple.com&sz=128",
             "source": {
@@ -25397,13 +25528,13 @@
               "Marvell"
             ],
             "latestSignal": {
-              "title": "주간 뉴스 정리: 메모리 거대 기업이 다년간 계약을 체결 · 인텔 18A, 수율 70% 달성",
-              "source": "digitimes.com",
+              "title": "미국 수출 통제로 현지화 가속화! 중국 패키징 제조사, 2.5D 기술과 TSMC 간 격차 좁혀졌다",
+              "source": "technews.tw",
               "sourceClass": "authoritative-media",
-              "url": "https://www.digitimes.com/news/a20261130vl200/weekly-news-roundup-micron-samsung-sk-hynix-intel-capacity-demand-2026.html",
+              "url": "https://technews.tw/2026/11/30/xinde-semiconductor-osat-advanced-packaging",
               "date": "2026-11-30"
             },
-            "evidenceCount": 3,
+            "evidenceCount": 4,
             "accent": "#647785",
             "logo": "https://www.google.com/s2/favicons?domain_url=https%3A%2F%2Ftsmc.com&sz=128",
             "source": {
@@ -27938,7 +28069,7 @@
                 "ai-d-b",
                 "ai-n-d"
               ],
-              "mentions": 1,
+              "mentions": 2,
               "sourceCount": 1,
               "weekly": [
                 {
@@ -27963,7 +28094,7 @@
                 },
                 {
                   "week": "2026-11-16",
-                  "count": 0
+                  "count": 1
                 },
                 {
                   "week": "2026-11-23",
@@ -28086,7 +28217,7 @@
               "id": "deal:nvidia:capacity-commitment:2026-11-30:https-www-digitimes-com-news-a20261130vl200-weekly-news-roundup-micron-samsung-sk-hynix-intel-capacity-demand-2026-html",
               "kind": "deal-event",
               "headline": "주간 뉴스 정리: 메모리 거대 기업이 다년간 계약을 체결 · 인텔 18A, 수율 70% 달성",
-              "isNew": true
+              "isNew": false
             }
           ],
           "evidence": [
@@ -28096,6 +28227,13 @@
               "sourceClass": "authoritative-media",
               "url": "https://www.digitimes.com/news/a20261130vl200/weekly-news-roundup-micron-samsung-sk-hynix-intel-capacity-demand-2026.html",
               "date": "2026-11-30"
+            },
+            {
+              "title": "Phison CEO says AI giants won't slow despite Nvidia turmoil, scraps Taoyuan plans over Micron labor dispute",
+              "source": "digitimes",
+              "sourceClass": "authoritative-media",
+              "url": "https://www.digitimes.com/news/a20261120pd201/phison-ceo-nvidia-micron-investment.html",
+              "date": "2026-11-20"
             },
             {
               "title": "\"DRAM 대부\" Kau, TSMC DRAM 소문을 거부하고 2년 내 CXMT의 10Fab 램프로 인한 과잉 위험 경고",
@@ -28128,7 +28266,127 @@
           "headline": "Google · 7세대 Ironwood · 8세대 TPU 8t(학습)·8i(추론)",
           "layer": "end-customer",
           "decisionQuestion": "칩당 HBM × 인증 물량 × 공급 배분으로 기회 산정 · v10 Compute KGD·I/O·HBM·패키징의 책임과 수율 확정",
-          "topPainAxes": [],
+          "topPainAxes": [
+            {
+              "id": "bandwidth",
+              "index": "1",
+              "label": "대역폭",
+              "accent": "#447BA6",
+              "productIds": [
+                "custom-hbm",
+                "ai-n-b"
+              ],
+              "mentions": 1,
+              "sourceCount": 1,
+              "weekly": [
+                {
+                  "week": "2026-10-12",
+                  "count": 0
+                },
+                {
+                  "week": "2026-10-19",
+                  "count": 0
+                },
+                {
+                  "week": "2026-10-26",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-02",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-09",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-16",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-23",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-30",
+                  "count": 1
+                }
+              ],
+              "trend": "up",
+              "delta": 1,
+              "risingTwoWeeks": false,
+              "latest": {
+                "id": "251075d593fb62d4efb6",
+                "title": "Google은 맞춤형 HBM5 디자인을 위해 MediaTek을 활용가능",
+                "summary": "Google could tap MediaTek to design the logic base die for custom fifth-generation high-bandwidth memory (HBM5) in its tenth-generation tensor processing unit (TPU), a task traditionally handled by memory manufacturers",
+                "text": "digitimes.com hbm google could tap mediatek for custom hbm5 design google could tap mediatek to design the logic base die for custom fifth-generation high-bandwidth memory (hbm5) in its tenth-generation tensor processing unit (tpu), a task traditionally handled by memory manufacturers. google은 맞춤형 hbm5 디자인을 위해 mediatek을 활용가능 · google could tap mediatek to design the logic base die for custom fifth-generation high-bandwidth memory (hbm5) in its tenth-generation tensor processing unit (tpu), a task traditionally handled by memory manufacturers",
+                "source": "digitimes.com",
+                "sourceClass": "authoritative-media",
+                "origin": "live-crawl",
+                "url": "https://www.digitimes.com/news/a20261130vl209/google-design-mediatek-hbm-accelerator.html",
+                "date": "2026-11-30"
+              }
+            },
+            {
+              "id": "logic-boundary",
+              "index": "5",
+              "label": "로직 경계",
+              "accent": "#C26262",
+              "productIds": [
+                "custom-hbm"
+              ],
+              "mentions": 1,
+              "sourceCount": 1,
+              "weekly": [
+                {
+                  "week": "2026-10-12",
+                  "count": 0
+                },
+                {
+                  "week": "2026-10-19",
+                  "count": 0
+                },
+                {
+                  "week": "2026-10-26",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-02",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-09",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-16",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-23",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-30",
+                  "count": 1
+                }
+              ],
+              "trend": "up",
+              "delta": 1,
+              "risingTwoWeeks": false,
+              "latest": {
+                "id": "251075d593fb62d4efb6",
+                "title": "Google은 맞춤형 HBM5 디자인을 위해 MediaTek을 활용가능",
+                "summary": "Google could tap MediaTek to design the logic base die for custom fifth-generation high-bandwidth memory (HBM5) in its tenth-generation tensor processing unit (TPU), a task traditionally handled by memory manufacturers",
+                "text": "digitimes.com hbm google could tap mediatek for custom hbm5 design google could tap mediatek to design the logic base die for custom fifth-generation high-bandwidth memory (hbm5) in its tenth-generation tensor processing unit (tpu), a task traditionally handled by memory manufacturers. google은 맞춤형 hbm5 디자인을 위해 mediatek을 활용가능 · google could tap mediatek to design the logic base die for custom fifth-generation high-bandwidth memory (hbm5) in its tenth-generation tensor processing unit (tpu), a task traditionally handled by memory manufacturers",
+                "source": "digitimes.com",
+                "sourceClass": "authoritative-media",
+                "origin": "live-crawl",
+                "url": "https://www.digitimes.com/news/a20261130vl209/google-design-mediatek-hbm-accelerator.html",
+                "date": "2026-11-30"
+              }
+            }
+          ],
           "whyLost": [],
           "generationProgression": {
             "status": "measured",
@@ -28161,11 +28419,22 @@
             "bandwidthMultiplier": 2.67,
             "capacityMultiplier": 2.02
           },
-          "recommendedProductIds": [],
+          "recommendedProductIds": [
+            "custom-hbm",
+            "ai-n-b"
+          ],
           "dealEvents": [],
           "supplierAlerts": [],
           "whatChanged": [],
-          "evidence": []
+          "evidence": [
+            {
+              "title": "Google은 맞춤형 HBM5 디자인을 위해 MediaTek을 활용가능",
+              "source": "digitimes.com",
+              "sourceClass": "authoritative-media",
+              "url": "https://www.digitimes.com/news/a20261130vl209/google-design-mediatek-hbm-accelerator.html",
+              "date": "2026-11-30"
+            }
+          ]
         },
         {
           "accountId": "microsoft",
@@ -28527,63 +28796,7 @@
               }
             }
           ],
-          "whyLost": [
-            {
-              "id": "pricing",
-              "index": "1",
-              "label": "가격 정책",
-              "productIds": [],
-              "mentions": 1,
-              "sourceCount": 1,
-              "weekly": [
-                {
-                  "week": "2026-10-12",
-                  "count": 0
-                },
-                {
-                  "week": "2026-10-19",
-                  "count": 0
-                },
-                {
-                  "week": "2026-10-26",
-                  "count": 0
-                },
-                {
-                  "week": "2026-11-02",
-                  "count": 0
-                },
-                {
-                  "week": "2026-11-09",
-                  "count": 0
-                },
-                {
-                  "week": "2026-11-16",
-                  "count": 0
-                },
-                {
-                  "week": "2026-11-23",
-                  "count": 0
-                },
-                {
-                  "week": "2026-11-30",
-                  "count": 1
-                }
-              ],
-              "trend": "up",
-              "delta": 1,
-              "risingTwoWeeks": false,
-              "latest": {
-                "id": "ded0784c549a10ad56f8",
-                "title": "비메모리 공급업체에 대한 Apple의 가격 인하 요청이 거부되어 DRAM 비용 급증이 공급망 교섭력에 영향을 미침",
-                "summary": "애플은 D램 가격 상승으로 인한 압박을 흡수하기 위해 최근 비메모리 부품 공급업체에 가격 인하를 요청했지만, 일부 공급업체가 양보를 거부하기 시작하면서 공급망에서 애플의 협상력이 도전에 직면해 있음을 시사",
-                "source": "technews.tw",
-                "sourceClass": "authoritative-media",
-                "origin": "live-crawl",
-                "url": "https://technews.tw/2026/11/30/apple-pressures-component-suppliers-over-memory-costs",
-                "date": "2026-11-30"
-              }
-            }
-          ],
+          "whyLost": [],
           "generationProgression": {
             "status": "insufficient",
             "generations": []
@@ -28602,13 +28815,6 @@
               "source": "digitimes.com",
               "sourceClass": "authoritative-media",
               "url": "https://www.digitimes.com/news/a20261130vl200/weekly-news-roundup-micron-samsung-sk-hynix-intel-capacity-demand-2026.html",
-              "date": "2026-11-30"
-            },
-            {
-              "title": "비메모리 공급업체에 대한 Apple의 가격 인하 요청이 거부되어 DRAM 비용 급증이 공급망 교섭력에 영향을 미침",
-              "source": "technews.tw",
-              "sourceClass": "authoritative-media",
-              "url": "https://technews.tw/2026/11/30/apple-pressures-component-suppliers-over-memory-costs",
               "date": "2026-11-30"
             }
           ]
@@ -28761,7 +28967,7 @@
           },
           "servesAccounts": [],
           "buyingCriteria": [],
-          "mentions": 2,
+          "mentions": 3,
           "sourceCount": 2,
           "officialEvidenceCount": 0,
           "weekly": [
@@ -28787,7 +28993,7 @@
             },
             {
               "week": "2026-11-16",
-              "count": 0
+              "count": 1
             },
             {
               "week": "2026-11-23",
@@ -28808,7 +29014,7 @@
                 "ai-d-b",
                 "ai-n-d"
               ],
-              "mentions": 1,
+              "mentions": 2,
               "sourceCount": 1,
               "weekly": [
                 {
@@ -28833,7 +29039,7 @@
                 },
                 {
                   "week": "2026-11-16",
-                  "count": 0
+                  "count": 1
                 },
                 {
                   "week": "2026-11-23",
@@ -29257,6 +29463,13 @@
               "sourceClass": "authoritative-media",
               "url": "https://www.digitimes.com/news/a20261130vl200/weekly-news-roundup-micron-samsung-sk-hynix-intel-capacity-demand-2026.html",
               "date": "2026-11-30"
+            },
+            {
+              "title": "Phison CEO says AI giants won't slow despite Nvidia turmoil, scraps Taoyuan plans over Micron labor dispute",
+              "source": "digitimes",
+              "sourceClass": "authoritative-media",
+              "url": "https://www.digitimes.com/news/a20261120pd201/phison-ceo-nvidia-micron-investment.html",
+              "date": "2026-11-20"
             },
             {
               "title": "\"DRAM 대부\" Kau, TSMC DRAM 소문을 거부하고 2년 내 CXMT의 10Fab 램프로 인한 과잉 위험 경고",
@@ -30072,8 +30285,8 @@
           },
           "servesAccounts": [],
           "buyingCriteria": [],
-          "mentions": 0,
-          "sourceCount": 0,
+          "mentions": 1,
+          "sourceCount": 1,
           "officialEvidenceCount": 0,
           "weekly": [
             {
@@ -30106,7 +30319,7 @@
             },
             {
               "week": "2026-11-30",
-              "count": 0
+              "count": 1
             }
           ],
           "painAxes": [
@@ -30119,8 +30332,8 @@
                 "custom-hbm",
                 "ai-n-b"
               ],
-              "mentions": 0,
-              "sourceCount": 0,
+              "mentions": 1,
+              "sourceCount": 1,
               "weekly": [
                 {
                   "week": "2026-10-12",
@@ -30152,12 +30365,82 @@
                 },
                 {
                   "week": "2026-11-30",
-                  "count": 0
+                  "count": 1
                 }
               ],
-              "trend": "flat",
-              "delta": 0,
-              "risingTwoWeeks": false
+              "trend": "up",
+              "delta": 1,
+              "risingTwoWeeks": false,
+              "latest": {
+                "id": "251075d593fb62d4efb6",
+                "title": "Google은 맞춤형 HBM5 디자인을 위해 MediaTek을 활용가능",
+                "summary": "Google could tap MediaTek to design the logic base die for custom fifth-generation high-bandwidth memory (HBM5) in its tenth-generation tensor processing unit (TPU), a task traditionally handled by memory manufacturers",
+                "text": "digitimes.com hbm google could tap mediatek for custom hbm5 design google could tap mediatek to design the logic base die for custom fifth-generation high-bandwidth memory (hbm5) in its tenth-generation tensor processing unit (tpu), a task traditionally handled by memory manufacturers. google은 맞춤형 hbm5 디자인을 위해 mediatek을 활용가능 · google could tap mediatek to design the logic base die for custom fifth-generation high-bandwidth memory (hbm5) in its tenth-generation tensor processing unit (tpu), a task traditionally handled by memory manufacturers",
+                "source": "digitimes.com",
+                "sourceClass": "authoritative-media",
+                "origin": "live-crawl",
+                "url": "https://www.digitimes.com/news/a20261130vl209/google-design-mediatek-hbm-accelerator.html",
+                "date": "2026-11-30"
+              }
+            },
+            {
+              "id": "logic-boundary",
+              "index": "5",
+              "label": "로직 경계",
+              "accent": "#C26262",
+              "productIds": [
+                "custom-hbm"
+              ],
+              "mentions": 1,
+              "sourceCount": 1,
+              "weekly": [
+                {
+                  "week": "2026-10-12",
+                  "count": 0
+                },
+                {
+                  "week": "2026-10-19",
+                  "count": 0
+                },
+                {
+                  "week": "2026-10-26",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-02",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-09",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-16",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-23",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-30",
+                  "count": 1
+                }
+              ],
+              "trend": "up",
+              "delta": 1,
+              "risingTwoWeeks": false,
+              "latest": {
+                "id": "251075d593fb62d4efb6",
+                "title": "Google은 맞춤형 HBM5 디자인을 위해 MediaTek을 활용가능",
+                "summary": "Google could tap MediaTek to design the logic base die for custom fifth-generation high-bandwidth memory (HBM5) in its tenth-generation tensor processing unit (TPU), a task traditionally handled by memory manufacturers",
+                "text": "digitimes.com hbm google could tap mediatek for custom hbm5 design google could tap mediatek to design the logic base die for custom fifth-generation high-bandwidth memory (hbm5) in its tenth-generation tensor processing unit (tpu), a task traditionally handled by memory manufacturers. google은 맞춤형 hbm5 디자인을 위해 mediatek을 활용가능 · google could tap mediatek to design the logic base die for custom fifth-generation high-bandwidth memory (hbm5) in its tenth-generation tensor processing unit (tpu), a task traditionally handled by memory manufacturers",
+                "source": "digitimes.com",
+                "sourceClass": "authoritative-media",
+                "origin": "live-crawl",
+                "url": "https://www.digitimes.com/news/a20261130vl209/google-design-mediatek-hbm-accelerator.html",
+                "date": "2026-11-30"
+              }
             },
             {
               "id": "capacity",
@@ -30261,54 +30544,6 @@
               "index": "4",
               "label": "패키징·파운드리",
               "accent": "#B48E46",
-              "productIds": [
-                "custom-hbm"
-              ],
-              "mentions": 0,
-              "sourceCount": 0,
-              "weekly": [
-                {
-                  "week": "2026-10-12",
-                  "count": 0
-                },
-                {
-                  "week": "2026-10-19",
-                  "count": 0
-                },
-                {
-                  "week": "2026-10-26",
-                  "count": 0
-                },
-                {
-                  "week": "2026-11-02",
-                  "count": 0
-                },
-                {
-                  "week": "2026-11-09",
-                  "count": 0
-                },
-                {
-                  "week": "2026-11-16",
-                  "count": 0
-                },
-                {
-                  "week": "2026-11-23",
-                  "count": 0
-                },
-                {
-                  "week": "2026-11-30",
-                  "count": 0
-                }
-              ],
-              "trend": "flat",
-              "delta": 0,
-              "risingTwoWeeks": false
-            },
-            {
-              "id": "logic-boundary",
-              "index": "5",
-              "label": "로직 경계",
-              "accent": "#C26262",
               "productIds": [
                 "custom-hbm"
               ],
@@ -30566,7 +30801,15 @@
             "bandwidthMultiplier": 2.67,
             "capacityMultiplier": 2.02
           },
-          "evidenceStream": [],
+          "evidenceStream": [
+            {
+              "title": "Google은 맞춤형 HBM5 디자인을 위해 MediaTek을 활용가능",
+              "source": "digitimes.com",
+              "sourceClass": "authoritative-media",
+              "url": "https://www.digitimes.com/news/a20261130vl209/google-design-mediatek-hbm-accelerator.html",
+              "date": "2026-11-30"
+            }
+          ],
           "chipStage": "TPU7x 제공 · TPU 8t/8i 발표",
           "stageLedger": {
             "stage": "UNVERIFIED",
@@ -34213,8 +34456,8 @@
           },
           "servesAccounts": [],
           "buyingCriteria": [],
-          "mentions": 2,
-          "sourceCount": 2,
+          "mentions": 1,
+          "sourceCount": 1,
           "officialEvidenceCount": 0,
           "weekly": [
             {
@@ -34247,7 +34490,7 @@
             },
             {
               "week": "2026-11-30",
-              "count": 2
+              "count": 1
             }
           ],
           "painAxes": [
@@ -34522,8 +34765,8 @@
               "index": "1",
               "label": "가격 정책",
               "productIds": [],
-              "mentions": 1,
-              "sourceCount": 1,
+              "mentions": 0,
+              "sourceCount": 0,
               "weekly": [
                 {
                   "week": "2026-10-12",
@@ -34555,22 +34798,12 @@
                 },
                 {
                   "week": "2026-11-30",
-                  "count": 1
+                  "count": 0
                 }
               ],
-              "trend": "up",
-              "delta": 1,
-              "risingTwoWeeks": false,
-              "latest": {
-                "id": "ded0784c549a10ad56f8",
-                "title": "비메모리 공급업체에 대한 Apple의 가격 인하 요청이 거부되어 DRAM 비용 급증이 공급망 교섭력에 영향을 미침",
-                "summary": "애플은 D램 가격 상승으로 인한 압박을 흡수하기 위해 최근 비메모리 부품 공급업체에 가격 인하를 요청했지만, 일부 공급업체가 양보를 거부하기 시작하면서 공급망에서 애플의 협상력이 도전에 직면해 있음을 시사",
-                "source": "technews.tw",
-                "sourceClass": "authoritative-media",
-                "origin": "live-crawl",
-                "url": "https://technews.tw/2026/11/30/apple-pressures-component-suppliers-over-memory-costs",
-                "date": "2026-11-30"
-              }
+              "trend": "flat",
+              "delta": 0,
+              "risingTwoWeeks": false
             },
             {
               "id": "one-stop",
@@ -34718,13 +34951,6 @@
               "source": "digitimes.com",
               "sourceClass": "authoritative-media",
               "url": "https://www.digitimes.com/news/a20261130vl200/weekly-news-roundup-micron-samsung-sk-hynix-intel-capacity-demand-2026.html",
-              "date": "2026-11-30"
-            },
-            {
-              "title": "비메모리 공급업체에 대한 Apple의 가격 인하 요청이 거부되어 DRAM 비용 급증이 공급망 교섭력에 영향을 미침",
-              "source": "technews.tw",
-              "sourceClass": "authoritative-media",
-              "url": "https://technews.tw/2026/11/30/apple-pressures-component-suppliers-over-memory-costs",
               "date": "2026-11-30"
             }
           ],
@@ -40087,7 +40313,7 @@
       ],
       "whatChanged": {
         "windowDays": 7,
-        "generatedAt": "2026-11-30T03:56:30.627Z",
+        "generatedAt": "2026-11-30T09:47:59.031Z",
         "items": [
           {
             "accountId": "nvidia",
@@ -40101,26 +40327,11 @@
             "id": "deal:nvidia:capacity-commitment:2026-11-30:https-www-digitimes-com-news-a20261130vl200-weekly-news-roundup-micron-samsung-sk-hynix-intel-capacity-demand-2026-html",
             "kind": "deal-event",
             "headline": "주간 뉴스 정리: 메모리 거대 기업이 다년간 계약을 체결 · 인텔 18A, 수율 70% 달성",
-            "isNew": true
+            "isNew": false
           }
         ],
-        "newItems": [
-          {
-            "accountId": "nvidia",
-            "status": "market-estimate",
-            "evidenceStage": "reported",
-            "eventType": "capacity-commitment",
-            "source": "digitimes.com",
-            "sourceUrl": "https://www.digitimes.com/news/a20261130vl200/weekly-news-roundup-micron-samsung-sk-hynix-intel-capacity-demand-2026.html",
-            "asOf": "2026-11-30",
-            "evidenceSpan": "주간 뉴스 정리: 메모리 거대 기업이 다년간 계약을 체결 · 인텔 18A, 수율 70% 달성",
-            "id": "deal:nvidia:capacity-commitment:2026-11-30:https-www-digitimes-com-news-a20261130vl200-weekly-news-roundup-micron-samsung-sk-hynix-intel-capacity-demand-2026-html",
-            "kind": "deal-event",
-            "headline": "주간 뉴스 정리: 메모리 거대 기업이 다년간 계약을 체결 · 인텔 18A, 수율 70% 달성",
-            "isNew": true
-          }
-        ],
-        "newCount": 1,
+        "newItems": [],
+        "newCount": 0,
         "recentIds": [
           "deal:nvidia:capacity-commitment:2026-11-30:https-www-digitimes-com-news-a20261130vl200-weekly-news-roundup-micron-samsung-sk-hynix-intel-capacity-demand-2026-html"
         ],
@@ -40281,9 +40492,9 @@
         "ageDays": 0
       },
       {
-        "title": "SKHY, 맞춤형 HBM 확장 위해 TSMC 3nm 인재 노린다",
-        "summary": "SK Hynix launched a November 2026 recruitment campaign focused on high-bandwidth memory (HBM), high-bandwidth flash memory (HBF), and artificial intelligence research, seeking eng…",
-        "url": "https://www.digitimes.com/news/a20261130PD208/sk-hynix-hbm-3nm-tsmc-talent.html",
+        "title": "Google은 맞춤형 HBM5 디자인을 위해 MediaTek을 활용가능",
+        "summary": "Google could tap MediaTek to design the logic base die for custom fifth-generation high-bandwidth memory (HBM5) in its tenth-generation tensor processing unit (TPU), a task tradit…",
+        "url": "https://www.digitimes.com/news/a20261130VL209/google-design-mediatek-hbm-accelerator.html",
         "source": "digitimes.com",
         "publishedAt": "2026-11-30",
         "sourceClass": "authoritative-media",
@@ -40298,44 +40509,11 @@
         "ageDays": 0
       },
       {
-        "title": "비메모리 공급업체에 대한 Apple의 가격 인하 요청이 거부되어 DRAM 비용 급증이 공급망 교섭력에 영향을 미침",
-        "summary": "애플은 D램 가격 상승으로 인한 압박을 흡수하기 위해 최근 비메모리 부품 공급업체에 가격 인하를 요청했지만, 일부 공급업체가 양보를 거부하기 시작하면서 공급망에서 애플의 협상력이 도전에 직면해 있음을 시사",
-        "url": "https://technews.tw/2026/11/30/apple-pressures-component-suppliers-over-memory-costs/",
-        "source": "technews.tw",
-        "publishedAt": "2026-11-30",
-        "sourceClass": "authoritative-media",
-        "evidenceLevel": "Watch",
-        "topics": [
-          {
-            "id": "accelerator",
-            "label": "ACCELERATOR / MEMORY"
-          }
-        ],
-        "freshness": "fresh",
-        "ageDays": 0
-      },
-      {
-        "title": "히로시마 공장 본격 가동 마이크론 : 2027년 DRAM 수급 타이트해질 것",
-        "url": "https://technews.tw/2026/11/30/micron-hiroshima-factory-full-production-dram-supply-demand-tighten-2027/",
-        "source": "technews.tw",
-        "publishedAt": "2026-11-30",
-        "sourceClass": "authoritative-media",
-        "evidenceLevel": "Watch",
-        "topics": [
-          {
-            "id": "accelerator",
-            "label": "ACCELERATOR / MEMORY"
-          }
-        ],
-        "freshness": "fresh",
-        "ageDays": 0
-      },
-      {
-        "title": "WinWay는 2027년 용량 두 배 증가가 여전히 AI 수요를 충족시키지 못할 것이라고 말함",
-        "summary": "Test interface supplier WinWay Technology said strong global semiconductor demand for AI, high-performance computing (HPC), and ASICs pushed its cumulative revenue for the first t…",
-        "url": "https://www.digitimes.com/news/a20261127PD222/demand-capacity-2027-supplier-2026.html",
+        "title": "마이크론, 2027년과 2028년 DRAM 공급 부족 경고",
+        "summary": "마이크론 테크놀로지(Micron Technology)는 2027년과 2028년에 DRAM 공급이 2026년보다 더욱 타이트해질 것으로 예상하고 있으며 구매자들은 올해 요청한 물량의 약 절반만을 확보했다고 일본 사업부 대표가 말했음",
+        "url": "https://www.digitimes.com/news/a20261130VL208/micron-dram-capacity-2027.html",
         "source": "digitimes.com",
-        "publishedAt": "2026-11-29",
+        "publishedAt": "2026-11-30",
         "sourceClass": "authoritative-media",
         "evidenceLevel": "Watch",
         "topics": [
@@ -40345,7 +40523,41 @@
           }
         ],
         "freshness": "fresh",
-        "ageDays": 1
+        "ageDays": 0
+      },
+      {
+        "title": "삼성전자, AI SSD 수요 예상 초과",
+        "summary": "삼성전자는 인공지능(AI) 데이터센터에 사용되는 기업용 솔리드스테이트드라이브(SSD) 수요가 예상을 크게 뛰어넘어 더 빠른 스토리지 채택이 가속화되고 고용량 드라이브에 대한 수요가 늘어나고 있다고 밝혔다",
+        "url": "https://www.digitimes.com/news/a20261130VL205/samsung-ssd-pcie-demand-data.html",
+        "source": "digitimes.com",
+        "publishedAt": "2026-11-30",
+        "sourceClass": "authoritative-media",
+        "evidenceLevel": "Watch",
+        "topics": [
+          {
+            "id": "accelerator",
+            "label": "ACCELERATOR / MEMORY"
+          }
+        ],
+        "freshness": "fresh",
+        "ageDays": 0
+      },
+      {
+        "title": "한국 수출 1조 달러 돌파, 세계 평균 성장률의 거의 두 배",
+        "summary": "2026년 우리나라 누적 수출이 처음으로 1조 달러를 돌파하며 역사적인 이정표를 세웠음 · 분석가들은 지난 60여년 동안 수출이 세계 평균의 두 배 가까이 성장해 경제성장의 핵심 동력이 되었다고 말했지만, 한국이 수출 모멘텀을 유지하려면 반도체를 넘어선 차세대 수출 제품을 개발하고 국제 무역 위험을 극복해야 한다고 경고",
+        "url": "https://www.digitimes.com/news/a20261130PD219/south-korea-exports-economic-growth-2026.html",
+        "source": "digitimes.com",
+        "publishedAt": "2026-11-30",
+        "sourceClass": "authoritative-media",
+        "evidenceLevel": "Watch",
+        "topics": [
+          {
+            "id": "rag",
+            "label": "RAG / VECTOR"
+          }
+        ],
+        "freshness": "fresh",
+        "ageDays": 0
       }
     ],
     "reportPolicy": {
@@ -40537,12 +40749,12 @@
           "marvell-custom-hbm"
         ],
         "currentSignal": {
-          "title": "KIOXIA, 1,800만 개 이상의 무작위 읽기 IOPS를 갖춘 GP2 시리즈 SSD 발표",
+          "title": "삼성전자, AI SSD 수요 예상 초과",
           "decision": "NAND 계약가·웨이퍼 가격·eSSD 고객 신호를 분리해 Dalian/Solidigm의 제품 믹스와 가격 방어를 결정",
-          "source": "servethehome.com",
-          "url": "https://www.servethehome.com/kioxia-gp2-series-ssd/",
-          "publishedAt": "2026-11-27",
-          "evidenceLevel": "Watch"
+          "source": "digitimes.com",
+          "url": "https://www.digitimes.com/news/a20261130VL205/samsung-ssd-pcie-demand-data.html",
+          "publishedAt": "2026-11-30",
+          "evidenceLevel": "Reported"
         }
       },
       {
@@ -40589,7 +40801,7 @@
           "decision": "GSM·HBM Business·MSR과 외부 파트너의 결정을 LTA·Qualification·Capacity·90일 실행으로 연결",
           "source": "Broadcom × Meta MTIA",
           "url": "https://investors.broadcom.com/node/64236/pdf",
-          "publishedAt": "2026-11-30T03:57:55.824Z",
+          "publishedAt": "2026-11-30T09:49:26.748Z",
           "evidenceLevel": "Official baseline"
         }
       }
@@ -40632,8 +40844,8 @@
       },
       "enabled": true
     },
-    "runId": "46348501837",
-    "generatedAt": "2026-11-30T03:57:55.824Z",
+    "runId": "46391055930",
+    "generatedAt": "2026-11-30T09:49:26.748Z",
     "liveEvidenceCount": 3,
     "automation": {
       "taxonomy": "three-pillar-mece",
@@ -40971,8 +41183,8 @@
         "gate": "Thermal · Reliability · Density · Supply · Commercial Ramp"
       }
     ],
-    "runId": "46348501837",
-    "generatedAt": "2026-11-30T03:57:55.824Z",
+    "runId": "46391055930",
+    "generatedAt": "2026-11-30T09:49:26.748Z",
     "sources": [
       {
         "id": "skhynix-dtf-2026",
@@ -41744,8 +41956,8 @@
       "scheduleHours": 6,
       "failClosed": true
     },
-    "generatedAt": "2026-11-30T03:57:55.824Z",
-    "runId": "46348501837"
+    "generatedAt": "2026-11-30T09:49:26.748Z",
+    "runId": "46391055930"
   },
   "workloadOptimization": {
     "title": "Data Center Workload Optimization · Bottleneck-to-PoC",
@@ -41991,7 +42203,7 @@
         "retrievalStatus": "pass",
         "citationCoveragePct": 100,
         "trackCoveragePct": 100,
-        "indexedAt": "2026-11-30T03:56:30.267Z"
+        "indexedAt": "2026-11-30T09:47:58.597Z"
       }
     },
     "sources": [
@@ -42128,8 +42340,8 @@
       }
     ],
     "currentSignals": [],
-    "generatedAt": "2026-11-30T03:57:55.824Z",
-    "runId": "46348501837"
+    "generatedAt": "2026-11-30T09:49:26.748Z",
+    "runId": "46391055930"
   },
   "agentCouncil": {
     "title": "AI Infra Planning Agent Council",
@@ -42157,11 +42369,11 @@
           "pending": true,
           "title": "HBM·AI 서버",
           "summary": "고객별 Workload 요구를 HBM·Base-Die·Package·Capacity 공동설계와 수익성으로 어떻게 연결할 것인가?",
-          "publishedAt": "2026-11-30T03:57:55.824Z",
+          "publishedAt": "2026-11-30T09:49:26.748Z",
           "evidenceLevel": "Watch",
           "sourceClass": "unclassified"
         },
-        "evidenceCount": 2,
+        "evidenceCount": 4,
         "signals": [
           [
             "EXECUTIVE DECISION",
@@ -42282,9 +42494,9 @@
           "pending": true,
           "title": "Agentic Inference를 Serving SW × Data Placement로 판단",
           "summary": "Compute·Memory·Network·Serving SW 가운데 무엇이 SLO-constrained Goodput을 제한하며, 어떤 조합이 고객 경제성을 개선하는가?",
-          "publishedAt": "2026-11-30T03:57:55.824Z"
+          "publishedAt": "2026-11-30T09:49:26.748Z"
         },
-        "evidenceCount": 7,
+        "evidenceCount": 6,
         "signals": [
           [
             "EXECUTIVE DECISION",
@@ -42404,9 +42616,9 @@
           "pending": true,
           "title": "eSSD를 AI 추론의 독립 성장축으로 운영",
           "summary": "RAG의 Index·Cache·Document 경로에서 DRAM/CXL과 TLC/QLC eSSD를 어떻게 배치해야 P99 · 신뢰성·Cost/Query가 개선되는가?",
-          "publishedAt": "2026-11-30T03:57:55.824Z"
+          "publishedAt": "2026-11-30T09:49:26.748Z"
         },
-        "evidenceCount": 6,
+        "evidenceCount": 7,
         "signals": [
           [
             "EXECUTIVE DECISION",
@@ -42527,11 +42739,11 @@
           "pending": true,
           "title": "DRAM·범용 가격",
           "summary": "DDR4 16Gb (2Gx8) 3200의 누적 변동률은 관측 구간 또는 이상치 검증이 필요해 의사결정 수치로 사용하지 않음",
-          "publishedAt": "2026-11-30T03:57:55.824Z",
+          "publishedAt": "2026-11-30T09:49:26.748Z",
           "evidenceLevel": "Watch",
           "sourceClass": "unclassified"
         },
-        "evidenceCount": 7,
+        "evidenceCount": 5,
         "signals": [
           [
             "EXECUTIVE DECISION",
@@ -42657,7 +42869,7 @@
           "evidenceLevel": "Reported",
           "sourceClass": "authoritative-media"
         },
-        "evidenceCount": 7,
+        "evidenceCount": 6,
         "signals": [
           [
             "Reported · AUTHORITATIVE-MEDIA",
@@ -42789,9 +43001,9 @@
           "pending": true,
           "title": "검증 결과를 반복 가능한 공동사업 패키지로 전환",
           "summary": "AI 개발사·데이터센터·OEM·컨설팅 파트너를 어떤 RACI로 묶어 Pain 진단부터 Qualification·반복주문까지 연결할 것인가?",
-          "publishedAt": "2026-11-30T03:57:55.824Z"
+          "publishedAt": "2026-11-30T09:49:26.748Z"
         },
-        "evidenceCount": 7,
+        "evidenceCount": 6,
         "signals": [
           [
             "EXECUTIVE DECISION",
