@@ -1,8 +1,8 @@
 {
   "schemaVersion": "1.0",
   "clientArtifact": true,
-  "runId": "46391055930",
-  "generatedAt": "2026-11-30T09:49:26.748Z",
+  "runId": "46449224625",
+  "generatedAt": "2026-11-30T15:36:25.547Z",
   "automation": {
     "registry": "data/accounts.json",
     "companyFacts": "data/company-intelligence.json",
@@ -7749,7 +7749,7 @@
           {
             "id": "capacity",
             "label": "용량",
-            "mentions": 2,
+            "mentions": 1,
             "trend": "up",
             "productIds": [
               "ai-d-b",
@@ -7869,7 +7869,9 @@
           "용량",
           "패키징·파운드리"
         ],
-        "riskSignals": [],
+        "riskSignals": [
+          "가격 정책"
+        ],
         "recommendedProducts": [
           "ai-d-b",
           "ai-n-d",
@@ -8477,14 +8479,7 @@
           }
         ],
         "capexBasis": "기준선",
-        "commentBasis": "기준선",
-        "observed": {
-          "headline": "Phison CEO says AI giants won't slow despite Nvidia turmoil, scraps Taoyuan plans over Micron labor dispute",
-          "url": "https://www.digitimes.com/news/a20261120PD201/phison-ceo-nvidia-micron-investment.html",
-          "date": "2026-11-20",
-          "source": "digitimes",
-          "observedCount": 1
-        }
+        "commentBasis": "기준선"
       },
       "signals": {
         "capex": [],
@@ -9335,18 +9330,18 @@
           "date": "2026-07-25"
         },
         {
+          "title": "이 RTX 5090 및 Ryzen 9 9950X3D의 가격이 다시 인하되어 현재 1,650달러 할인",
+          "source": "tomshardware.com",
+          "sourceClass": "authoritative-media",
+          "url": "https://www.tomshardware.com/desktops/gaming-pcs/the-price-has-dropped-again-on-this-rtx-5090-and-ryzen-9-9950x3d-now-usd1-650-off-ibuypowers-prebuilt-gaming-pc-with-4tb-ssd-and-32gb-ram-gets-a-massive-price-cut",
+          "date": "2026-11-30"
+        },
+        {
           "title": "주간 뉴스 정리: 메모리 거대 기업이 다년간 계약을 체결 · 인텔 18A, 수율 70% 달성",
           "source": "digitimes.com",
           "sourceClass": "authoritative-media",
           "url": "https://www.digitimes.com/news/a20261130vl200/weekly-news-roundup-micron-samsung-sk-hynix-intel-capacity-demand-2026.html",
           "date": "2026-11-30"
-        },
-        {
-          "title": "Phison CEO says AI giants won't slow despite Nvidia turmoil, scraps Taoyuan plans over Micron labor dispute",
-          "source": "digitimes",
-          "sourceClass": "authoritative-media",
-          "url": "https://www.digitimes.com/news/a20261120pd201/phison-ceo-nvidia-micron-investment.html",
-          "date": "2026-11-20"
         },
         {
           "title": "\"DRAM 대부\" Kau, TSMC DRAM 소문을 거부하고 2년 내 CXMT의 10Fab 램프로 인한 과잉 위험 경고",
@@ -15781,6 +15776,17 @@
             "seenCount": 2
           },
           {
+            "key": "tech:TLC eSSD",
+            "label": "TLC eSSD",
+            "headline": "Samsung to reveal 500-plus-layer NAND with 1.5Tb per die in February",
+            "url": "https://www.tomshardware.com/pc-components/ssds/samsung-to-reveal-500-plus-layer-nand-with-1-5tb-per-die-in-february-50-percent-more-capacity-per-chip-and-21-percent-faster-i-o-than-its-400-plus-layer-design",
+            "source": "tomshardware.com",
+            "asOf": "2026-11-30",
+            "firstSeen": "2026-11-30",
+            "lastSeen": "2026-11-30",
+            "seenCount": 1
+          },
+          {
             "key": "tech:SOCAMM",
             "label": "SOCAMM",
             "headline": "SK Hynix ramps up SOCAMM2 as material shortages push up PCB prices",
@@ -16050,6 +16056,24 @@
           "evidence": "SK Hynix reportedly engages suppliers to bring 30% more efficient iHBM cooling to HBM5 production",
           "source": "digitimes.com",
           "url": "https://www.digitimes.com/news/a20261022VL218/sk-hynix-cooling-production-materials-equipment.html"
+        },
+        {
+          "technology": "TLC eSSD",
+          "systemShift": "Retrieval Hot Path의 무작위 읽기가 병목",
+          "memoryNeed": "높은 QPS와 낮은 P99를 지키는 저장 계층",
+          "productAxis": "AI-NAND",
+          "stage": "SCALE",
+          "gate": "QPS · P99 · Endurance",
+          "hold": "관측",
+          "firstSeen": "2026-11-30",
+          "lastSeen": "2026-11-30",
+          "evidenceCount": 1,
+          "evidenceIds": [
+            "1quqmd0"
+          ],
+          "evidence": "Samsung to reveal 500-plus-layer NAND with 1.5Tb per die in February",
+          "source": "tomshardware.com",
+          "url": "https://www.tomshardware.com/pc-components/ssds/samsung-to-reveal-500-plus-layer-nand-with-1-5tb-per-die-in-february-50-percent-more-capacity-per-chip-and-21-percent-faster-i-o-than-its-400-plus-layer-design"
         },
         {
           "technology": "SOCAMM",

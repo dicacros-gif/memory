@@ -1,14 +1,14 @@
 {
   "schemaVersion": "1.1",
-  "runId": "46391055930",
-  "generatedAt": "2026-11-30T09:49:26.748Z",
-  "expiresAt": "2026-12-01T11:49:24.690Z",
+  "runId": "46449224625",
+  "generatedAt": "2026-11-30T15:36:25.547Z",
+  "expiresAt": "2026-12-01T17:36:24.210Z",
   "clientArtifact": true,
   "decisionIntelligence": {
     "schemaVersion": "1.3",
     "status": "pass",
-    "generatedAt": "2026-11-30T09:47:58.597Z",
-    "runId": "46391055930",
+    "generatedAt": "2026-11-30T15:35:03.118Z",
+    "runId": "46449224625",
     "refreshTrigger": "full",
     "metrics": [
       {
@@ -122,46 +122,59 @@
     ],
     "eventTriggers": [
       {
-        "id": "29362550bc4b1c7c1673",
+        "id": "8b2264d0c0d212f09385",
         "ruleId": "capacity-commitment",
         "label": "CapEx·Capacity·장기 물량",
         "priority": "quarterly",
-        "sourceId": "vllm-kv-offloading",
-        "source": "vLLM KV Offloading",
-        "sourceClass": "official",
-        "title": "KV Offloading Usage Guide - vLLM",
-        "url": "https://docs.vllm.ai/en/latest/features/kv_offloading_usage",
-        "publishedAt": "2026-01-08",
+        "sourceId": "trendforce",
+        "source": "TrendForce",
+        "sourceClass": "research",
+        "title": "Tight DRAM Supply Gives Suppliers Greater Pricing Power in HBM, with HBM Contract Prices Expected to Surge Multiples Higher in 2027, Says TrendForce",
+        "url": "https://www.trendforce.com/presscenter/news/20260602-13074.html",
+        "publishedAt": "2026-06-02",
         "changed": true
       },
       {
-        "id": "ed0e52881e781018aecf",
-        "ruleId": "partner-codesign",
-        "label": "Customer·Foundry Co-Design",
-        "priority": "immediate",
-        "sourceId": "vllm-kv-offloading",
-        "source": "vLLM KV Offloading",
-        "sourceClass": "official",
-        "title": "KV Offloading Usage Guide - vLLM",
-        "url": "https://docs.vllm.ai/en/latest/features/kv_offloading_usage",
-        "publishedAt": "2026-01-08",
-        "changed": true
-      },
-      {
-        "id": "7678f95e198f8b468479",
+        "id": "814ec6c76e4655b44702",
         "ruleId": "customer-silicon-roadmap",
         "label": "Customer Silicon · Memory Requirement",
         "priority": "immediate",
-        "sourceId": "vllm-kv-offloading",
-        "source": "vLLM KV Offloading",
-        "sourceClass": "official",
-        "title": "KV Offloading Usage Guide - vLLM",
-        "url": "https://docs.vllm.ai/en/latest/features/kv_offloading_usage",
-        "publishedAt": "2026-01-08",
+        "sourceId": "trendforce",
+        "source": "TrendForce",
+        "sourceClass": "research",
+        "title": "Tight DRAM Supply Gives Suppliers Greater Pricing Power in HBM, with HBM Contract Prices Expected to Surge Multiples Higher in 2027, Says TrendForce",
+        "url": "https://www.trendforce.com/presscenter/news/20260602-13074.html",
+        "publishedAt": "2026-06-02",
         "changed": true
       },
       {
-        "id": "dff57348873b43ac1df8",
+        "id": "e74bd94320ca63cbdc31",
+        "ruleId": "contract-structure",
+        "label": "LTA · Prepayment · Committed Volume",
+        "priority": "immediate",
+        "sourceId": "trendforce",
+        "source": "TrendForce",
+        "sourceClass": "research",
+        "title": "Tight DRAM Supply Gives Suppliers Greater Pricing Power in HBM, with HBM Contract Prices Expected to Surge Multiples Higher in 2027, Says TrendForce",
+        "url": "https://www.trendforce.com/presscenter/news/20260602-13074.html",
+        "publishedAt": "2026-06-02",
+        "changed": true
+      },
+      {
+        "id": "d673bcd039402366f9c9",
+        "ruleId": "customer-silicon-roadmap",
+        "label": "Customer Silicon · Memory Requirement",
+        "priority": "immediate",
+        "sourceId": "microsoft-ai-infra",
+        "source": "Microsoft Official Blog",
+        "sourceClass": "official",
+        "title": "Maia 200: The AI accelerator built for inference - The Official Microsoft Blog",
+        "url": "https://blogs.microsoft.com/blog/2026/01/26/maia-200-the-ai-accelerator-built-for-inference",
+        "publishedAt": "2026-01-26",
+        "changed": true
+      },
+      {
+        "id": "d64fbf603ababbadf9db",
         "ruleId": "partner-codesign",
         "label": "Customer·Foundry Co-Design",
         "priority": "immediate",
@@ -173,7 +186,7 @@
         "changed": true
       },
       {
-        "id": "eb4f168190781a3a450f",
+        "id": "f2244202b7970aae5354",
         "ruleId": "customer-silicon-roadmap",
         "label": "Customer Silicon · Memory Requirement",
         "priority": "immediate",
@@ -261,24 +274,11 @@
         "url": "https://www.marvell.com/blogs/accelerating-ai-infrastructure-marvell-structera-sk-hynix-cxl-memory.html",
         "publishedAt": "2026-08-05",
         "changed": false
-      },
-      {
-        "id": "b09f11bbb8d2e4ae8fac",
-        "ruleId": "hbf-standardization-stage",
-        "label": "HBF Standard → Lighthouse PoC",
-        "priority": "immediate",
-        "sourceId": "skhynix-newsroom",
-        "source": "SK hynix Newsroom",
-        "sourceClass": "official",
-        "title": "SK hynix Unveils First HBF Standard Specifications with Sandisk, Presenting AI Memory Solutions at ‘FMS 2026’",
-        "url": "https://news.skhynix.com/en/hbf-at-fms-2026",
-        "publishedAt": "2026-08-04",
-        "changed": false
       }
     ],
     "claimEvents": {
       "schemaVersion": "1.1",
-      "generatedAt": "2026-11-30T09:47:58.597Z",
+      "generatedAt": "2026-11-30T15:35:03.118Z",
       "stats": {
         "eligibleDocuments": 40,
         "structuredEvents": 38,
@@ -854,8 +854,8 @@
             "refreshMode": "poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-11-30T09:47:54.579Z",
-            "lastUsefulObservationAt": "2026-11-30T09:47:54.579Z",
+            "lastSuccessAt": "2026-11-30T15:34:57.298Z",
+            "lastUsefulObservationAt": "2026-11-30T15:34:57.298Z",
             "usefulObservation": true,
             "eventYield": 3
           },
@@ -866,8 +866,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-11-30T09:47:54.579Z",
-            "lastUsefulObservationAt": "2026-11-30T09:47:54.579Z",
+            "lastSuccessAt": "2026-11-30T15:34:57.298Z",
+            "lastUsefulObservationAt": "2026-11-30T15:34:57.298Z",
             "usefulObservation": true,
             "eventYield": 0
           },
@@ -878,7 +878,7 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-11-30T09:47:54.579Z",
+            "lastSuccessAt": "2026-11-30T15:34:57.298Z",
             "usefulObservation": false,
             "eventYield": 0
           },
@@ -889,8 +889,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-11-30T09:47:54.579Z",
-            "lastUsefulObservationAt": "2026-11-30T09:47:54.579Z",
+            "lastSuccessAt": "2026-11-30T15:34:57.298Z",
+            "lastUsefulObservationAt": "2026-11-30T15:34:57.298Z",
             "usefulObservation": true,
             "eventYield": 1
           },
@@ -901,8 +901,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-11-30T09:47:54.579Z",
-            "lastUsefulObservationAt": "2026-11-30T09:47:54.579Z",
+            "lastSuccessAt": "2026-11-30T15:34:57.298Z",
+            "lastUsefulObservationAt": "2026-11-30T15:34:57.298Z",
             "usefulObservation": true,
             "eventYield": 2
           },
@@ -913,8 +913,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-11-30T09:47:54.579Z",
-            "lastUsefulObservationAt": "2026-11-30T09:47:54.579Z",
+            "lastSuccessAt": "2026-11-30T15:34:57.298Z",
+            "lastUsefulObservationAt": "2026-11-30T15:34:57.298Z",
             "usefulObservation": true,
             "eventYield": 1
           },
@@ -925,7 +925,7 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-11-30T09:47:54.579Z",
+            "lastSuccessAt": "2026-11-30T15:34:57.298Z",
             "usefulObservation": false,
             "eventYield": 0
           },
@@ -936,8 +936,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-11-30T09:47:54.579Z",
-            "lastUsefulObservationAt": "2026-11-30T09:47:54.579Z",
+            "lastSuccessAt": "2026-11-30T15:34:57.298Z",
+            "lastUsefulObservationAt": "2026-11-30T15:34:57.298Z",
             "usefulObservation": true,
             "eventYield": 3
           },
@@ -948,8 +948,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-11-30T09:47:54.579Z",
-            "lastUsefulObservationAt": "2026-11-30T09:47:54.579Z",
+            "lastSuccessAt": "2026-11-30T15:34:57.298Z",
+            "lastUsefulObservationAt": "2026-11-30T15:34:57.298Z",
             "usefulObservation": true,
             "eventYield": 1
           },
@@ -960,8 +960,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-11-30T09:47:54.579Z",
-            "lastUsefulObservationAt": "2026-11-30T09:47:54.579Z",
+            "lastSuccessAt": "2026-11-30T15:34:57.298Z",
+            "lastUsefulObservationAt": "2026-11-30T15:34:57.298Z",
             "usefulObservation": true,
             "eventYield": 1
           },
@@ -972,8 +972,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-11-30T09:47:54.579Z",
-            "lastUsefulObservationAt": "2026-11-30T09:47:54.579Z",
+            "lastSuccessAt": "2026-11-30T15:34:57.298Z",
+            "lastUsefulObservationAt": "2026-11-30T15:34:57.298Z",
             "usefulObservation": true,
             "eventYield": 2
           },
@@ -984,8 +984,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-11-30T09:47:54.579Z",
-            "lastUsefulObservationAt": "2026-11-30T09:47:54.579Z",
+            "lastSuccessAt": "2026-11-30T15:34:57.298Z",
+            "lastUsefulObservationAt": "2026-11-30T15:34:57.298Z",
             "usefulObservation": true,
             "eventYield": 2
           },
@@ -996,8 +996,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-11-30T09:47:54.579Z",
-            "lastUsefulObservationAt": "2026-11-30T09:47:54.579Z",
+            "lastSuccessAt": "2026-11-30T15:34:57.298Z",
+            "lastUsefulObservationAt": "2026-11-30T15:34:57.298Z",
             "usefulObservation": true,
             "eventYield": 3
           },
@@ -1008,8 +1008,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-11-30T09:47:54.579Z",
-            "lastUsefulObservationAt": "2026-11-30T09:47:54.579Z",
+            "lastSuccessAt": "2026-11-30T15:34:57.298Z",
+            "lastUsefulObservationAt": "2026-11-30T15:34:57.298Z",
             "usefulObservation": true,
             "eventYield": 1
           },
@@ -1020,8 +1020,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-11-30T09:47:54.579Z",
-            "lastUsefulObservationAt": "2026-11-30T09:47:54.579Z",
+            "lastSuccessAt": "2026-11-30T15:34:57.298Z",
+            "lastUsefulObservationAt": "2026-11-30T15:34:57.298Z",
             "usefulObservation": true,
             "eventYield": 1
           },
@@ -1032,7 +1032,7 @@
             "refreshMode": "poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-11-30T09:47:54.579Z",
+            "lastSuccessAt": "2026-11-30T15:34:57.298Z",
             "usefulObservation": false,
             "eventYield": 0
           },
@@ -1043,8 +1043,8 @@
             "refreshMode": "poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-11-30T09:47:54.579Z",
-            "lastUsefulObservationAt": "2026-11-30T09:47:54.579Z",
+            "lastSuccessAt": "2026-11-30T15:34:57.298Z",
+            "lastUsefulObservationAt": "2026-11-30T15:34:57.298Z",
             "usefulObservation": true,
             "eventYield": 2
           },
@@ -1055,8 +1055,8 @@
             "refreshMode": "poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-11-30T09:47:54.579Z",
-            "lastUsefulObservationAt": "2026-11-30T09:47:54.579Z",
+            "lastSuccessAt": "2026-11-30T15:34:57.298Z",
+            "lastUsefulObservationAt": "2026-11-30T15:34:57.298Z",
             "usefulObservation": true,
             "eventYield": 1
           },
@@ -1067,8 +1067,8 @@
             "refreshMode": "poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-11-30T09:47:54.579Z",
-            "lastUsefulObservationAt": "2026-11-30T09:47:54.579Z",
+            "lastSuccessAt": "2026-11-30T15:34:57.298Z",
+            "lastUsefulObservationAt": "2026-11-30T15:34:57.298Z",
             "usefulObservation": true,
             "eventYield": 0
           },
@@ -1079,7 +1079,7 @@
             "refreshMode": "poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-11-30T09:47:54.579Z",
+            "lastSuccessAt": "2026-11-30T15:34:57.298Z",
             "usefulObservation": false,
             "eventYield": 0
           },
@@ -1090,8 +1090,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-11-30T09:47:54.579Z",
-            "lastUsefulObservationAt": "2026-11-30T09:47:54.579Z",
+            "lastSuccessAt": "2026-11-30T15:34:57.298Z",
+            "lastUsefulObservationAt": "2026-11-30T15:34:57.298Z",
             "usefulObservation": true,
             "eventYield": 1
           },
@@ -1102,8 +1102,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-11-30T09:47:54.579Z",
-            "lastUsefulObservationAt": "2026-11-30T09:47:54.579Z",
+            "lastSuccessAt": "2026-11-30T15:34:57.298Z",
+            "lastUsefulObservationAt": "2026-11-30T15:34:57.298Z",
             "usefulObservation": true,
             "eventYield": 1
           },
@@ -1114,7 +1114,7 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-11-30T09:47:54.579Z",
+            "lastSuccessAt": "2026-11-30T15:34:57.298Z",
             "usefulObservation": false,
             "eventYield": 0
           },
@@ -1125,8 +1125,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-11-30T09:47:54.579Z",
-            "lastUsefulObservationAt": "2026-11-30T09:47:54.579Z",
+            "lastSuccessAt": "2026-11-30T15:34:57.298Z",
+            "lastUsefulObservationAt": "2026-11-30T15:34:57.298Z",
             "usefulObservation": true,
             "eventYield": 1
           },
@@ -1137,8 +1137,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-11-30T09:47:54.579Z",
-            "lastUsefulObservationAt": "2026-11-30T09:47:54.579Z",
+            "lastSuccessAt": "2026-11-30T15:34:57.298Z",
+            "lastUsefulObservationAt": "2026-11-30T15:34:57.298Z",
             "usefulObservation": true,
             "eventYield": 1
           },
@@ -1159,8 +1159,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-11-30T09:47:54.579Z",
-            "lastUsefulObservationAt": "2026-11-30T09:47:54.579Z",
+            "lastSuccessAt": "2026-11-30T15:34:57.298Z",
+            "lastUsefulObservationAt": "2026-11-30T15:34:57.298Z",
             "usefulObservation": true,
             "eventYield": 1
           },
@@ -1171,7 +1171,7 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched-metadata",
             "attempts": 1,
-            "lastSuccessAt": "2026-11-30T09:47:54.579Z",
+            "lastSuccessAt": "2026-11-30T15:34:57.298Z",
             "usefulObservation": false,
             "eventYield": 0
           },
@@ -1182,8 +1182,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-11-30T09:47:54.579Z",
-            "lastUsefulObservationAt": "2026-11-30T09:47:54.579Z",
+            "lastSuccessAt": "2026-11-30T15:34:57.298Z",
+            "lastUsefulObservationAt": "2026-11-30T15:34:57.298Z",
             "usefulObservation": true,
             "eventYield": 1
           },
@@ -1194,7 +1194,7 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-11-30T09:47:54.579Z",
+            "lastSuccessAt": "2026-11-30T15:34:57.298Z",
             "usefulObservation": false,
             "eventYield": 0
           },
@@ -1205,8 +1205,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-11-30T09:47:54.579Z",
-            "lastUsefulObservationAt": "2026-11-30T09:47:54.579Z",
+            "lastSuccessAt": "2026-11-30T15:34:57.298Z",
+            "lastUsefulObservationAt": "2026-11-30T15:34:57.298Z",
             "usefulObservation": true,
             "eventYield": 1
           },
@@ -1217,8 +1217,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-11-30T09:47:54.579Z",
-            "lastUsefulObservationAt": "2026-11-30T09:47:54.579Z",
+            "lastSuccessAt": "2026-11-30T15:34:57.298Z",
+            "lastUsefulObservationAt": "2026-11-30T15:34:57.298Z",
             "usefulObservation": true,
             "eventYield": 1
           },
@@ -1229,8 +1229,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-11-30T09:47:54.579Z",
-            "lastUsefulObservationAt": "2026-11-30T09:47:54.579Z",
+            "lastSuccessAt": "2026-11-30T15:34:57.298Z",
+            "lastUsefulObservationAt": "2026-11-30T15:34:57.298Z",
             "usefulObservation": true,
             "eventYield": 0
           },
@@ -1241,8 +1241,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-11-30T09:47:54.579Z",
-            "lastUsefulObservationAt": "2026-11-30T09:47:54.579Z",
+            "lastSuccessAt": "2026-11-30T15:34:57.298Z",
+            "lastUsefulObservationAt": "2026-11-30T15:34:57.298Z",
             "usefulObservation": true,
             "eventYield": 1
           },
@@ -1253,8 +1253,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-11-30T09:47:54.579Z",
-            "lastUsefulObservationAt": "2026-11-30T09:47:54.579Z",
+            "lastSuccessAt": "2026-11-30T15:34:57.298Z",
+            "lastUsefulObservationAt": "2026-11-30T15:34:57.298Z",
             "usefulObservation": true,
             "eventYield": 0
           },
@@ -1265,8 +1265,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-11-30T09:47:54.579Z",
-            "lastUsefulObservationAt": "2026-11-30T09:47:54.579Z",
+            "lastSuccessAt": "2026-11-30T15:34:57.298Z",
+            "lastUsefulObservationAt": "2026-11-30T15:34:57.298Z",
             "usefulObservation": true,
             "eventYield": 1
           },
@@ -1277,8 +1277,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-11-30T09:47:54.579Z",
-            "lastUsefulObservationAt": "2026-11-30T09:47:54.579Z",
+            "lastSuccessAt": "2026-11-30T15:34:57.298Z",
+            "lastUsefulObservationAt": "2026-11-30T15:34:57.298Z",
             "usefulObservation": true,
             "eventYield": 2
           },
@@ -1289,7 +1289,7 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-11-30T09:47:54.579Z",
+            "lastSuccessAt": "2026-11-30T15:34:57.298Z",
             "usefulObservation": false,
             "eventYield": 0
           },
@@ -1324,7 +1324,7 @@
           "decisionStage": "CUSTOMER_QUALIFICATION",
           "deliverable": "Customer Fact Base · Pain Map · Requirement Matrix · Memory Proposal",
           "status": "DECISION_READY",
-          "updatedAt": "2026-11-30T09:47:58.597Z",
+          "updatedAt": "2026-11-30T15:35:03.118Z",
           "whatChanged": "HBM4 상업화 신호를 고객별 Custom Qualification·계약 Gate로 전환할 것인가",
           "latestSignal": "NVIDIA’s Supply Commitments Soar to $279B as Memory Costs Surge; New NVHBM Boosts Bandwidth 30%",
           "sourceStage": "COMMERCIAL_SHIPMENT",
@@ -1454,7 +1454,7 @@
           "decisionStage": "ARCHITECTURE_BENCHMARK",
           "deliverable": "Workload Trace · Bottleneck Tree · Architecture Benchmark · TCO",
           "status": "DECISION_READY",
-          "updatedAt": "2026-11-30T09:47:58.597Z",
+          "updatedAt": "2026-11-30T15:35:03.118Z",
           "whatChanged": "KV Cache 지배 병목을 HBM·Host DRAM/CXL·eSSD 계층화로 낮출 것인가",
           "latestSignal": "뉴스 아카이브 | 솔리다임 뉴스룸",
           "sourceStage": "COMMERCIAL_SHIPMENT",
@@ -1584,7 +1584,7 @@
           "decisionStage": "BUSINESS_CASE",
           "deliverable": "Tech/Market Insight · Opportunity Thesis · Partner Screen · Business Case",
           "status": "DECISION_READY",
-          "updatedAt": "2026-11-30T09:47:58.597Z",
+          "updatedAt": "2026-11-30T15:35:03.118Z",
           "whatChanged": "RAG·Agentic AI의 Memory Tier를 CXL Pool·AI-N/HBF 서비스로 확장할 것인가",
           "latestSignal": "뉴스 아카이브 | 솔리다임 뉴스룸",
           "sourceStage": "DISCLOSED",
@@ -1711,7 +1711,7 @@
           "decisionStage": "SCALE_GATE",
           "deliverable": "Partner Model · Execution Roadmap · RACI · KPI/Trigger/Kill Dashboard",
           "status": "DECISION_READY",
-          "updatedAt": "2026-11-30T09:47:58.597Z",
+          "updatedAt": "2026-11-30T15:35:03.118Z",
           "whatChanged": "전력·냉각·Fabric·Storage Gate를 통과한 Rack Cell만 파트너와 확장할 것인가",
           "latestSignal": "OpenAI and Broadcom unveil LLM-optimized inference chip | OpenAI",
           "sourceStage": "ANNOUNCED",
@@ -1838,7 +1838,7 @@
       "catalogCoverage": {
         "configured": 147,
         "observed": 8,
-        "fresh": 5,
+        "fresh": 6,
         "observationRatePct": 5.4,
         "officialConfigured": 123,
         "officialObserved": 0,
@@ -2100,10 +2100,10 @@
         "documents": 157,
         "chunks": 602,
         "added": 0,
-        "changed": 2,
-        "unchanged": 38,
+        "changed": 3,
+        "unchanged": 37,
         "retained": 117,
-        "reindexed": 2
+        "reindexed": 3
       },
       "packs": [
         {
@@ -2263,8 +2263,8 @@
               "sourceClass": "official",
               "url": "https://blogs.microsoft.com/blog/2026/01/26/maia-200-the-ai-accelerator-built-for-inference",
               "publishedAt": "2026-01-26",
-              "indexedAt": "2026-10-15T21:40:15.125Z",
-              "sourceChangeDetectedAt": "2026-10-15T21:40:08.791Z",
+              "indexedAt": "2026-11-30T15:35:03.118Z",
+              "sourceChangeDetectedAt": "2026-11-30T15:34:57.298Z",
               "stale": false
             },
             {
@@ -2299,8 +2299,8 @@
               "source": "LLM Serving Systems Research",
               "sourceClass": "research",
               "url": "https://arxiv.org/abs/2309.06180",
-              "indexedAt": "2026-11-30T09:47:58.597Z",
-              "sourceChangeDetectedAt": "2026-11-30T09:47:54.579Z",
+              "indexedAt": "2026-11-30T15:35:03.118Z",
+              "sourceChangeDetectedAt": "2026-11-30T15:34:57.298Z",
               "stale": false
             }
           ]
@@ -2396,8 +2396,8 @@
               "sourceClass": "official",
               "url": "https://blogs.microsoft.com/blog/2026/01/26/maia-200-the-ai-accelerator-built-for-inference",
               "publishedAt": "2026-01-26",
-              "indexedAt": "2026-10-15T21:40:15.125Z",
-              "sourceChangeDetectedAt": "2026-10-15T21:40:08.791Z",
+              "indexedAt": "2026-11-30T15:35:03.118Z",
+              "sourceChangeDetectedAt": "2026-11-30T15:34:57.298Z",
               "stale": false
             }
           ]
@@ -2497,10 +2497,10 @@
         "previousPct": 95.9
       },
       "timestamps": {
-        "sourceChangeDetectedAt": "2026-11-30T09:47:54.579Z",
-        "indexedAt": "2026-11-30T09:47:58.597Z"
+        "sourceChangeDetectedAt": "2026-11-30T15:34:57.298Z",
+        "indexedAt": "2026-11-30T15:35:03.118Z"
       },
-      "generatedAt": "2026-11-30T09:47:58.597Z"
+      "generatedAt": "2026-11-30T15:35:03.118Z"
     },
     "evaluation": {
       "framework": "grounded-retrieval-quality-loop",
@@ -2519,7 +2519,7 @@
   },
   "strategyBoard": {
     "schemaVersion": "1.0",
-    "generatedAt": "2026-11-30T09:49:26.748Z",
+    "generatedAt": "2026-11-30T15:36:25.547Z",
     "status": "evidence-connected",
     "tech": {
       "eyebrow": "TECH & MARKET INSIGHTS",
@@ -5533,7 +5533,7 @@
             "servesAccounts": [],
             "buyingCriteria": [],
             "mentions": 3,
-            "sourceCount": 2,
+            "sourceCount": 3,
             "officialEvidenceCount": 0,
             "weekly": [
               {
@@ -5558,7 +5558,7 @@
               },
               {
                 "week": "2026-11-16",
-                "count": 1
+                "count": 0
               },
               {
                 "week": "2026-11-23",
@@ -5566,7 +5566,7 @@
               },
               {
                 "week": "2026-11-30",
-                "count": 1
+                "count": 2
               }
             ],
             "painAxes": [
@@ -5579,7 +5579,7 @@
                   "ai-d-b",
                   "ai-n-d"
                 ],
-                "mentions": 2,
+                "mentions": 1,
                 "sourceCount": 1,
                 "weekly": [
                   {
@@ -5604,7 +5604,7 @@
                   },
                   {
                     "week": "2026-11-16",
-                    "count": 1
+                    "count": 0
                   },
                   {
                     "week": "2026-11-23",
@@ -5841,8 +5841,8 @@
                 "index": "1",
                 "label": "가격 정책",
                 "productIds": [],
-                "mentions": 0,
-                "sourceCount": 0,
+                "mentions": 1,
+                "sourceCount": 1,
                 "weekly": [
                   {
                     "week": "2026-10-12",
@@ -5874,12 +5874,23 @@
                   },
                   {
                     "week": "2026-11-30",
-                    "count": 0
+                    "count": 1
                   }
                 ],
-                "trend": "flat",
-                "delta": 0,
-                "risingTwoWeeks": false
+                "trend": "up",
+                "delta": 1,
+                "risingTwoWeeks": false,
+                "latest": {
+                  "id": "7471e29f90bc5d00c85f",
+                  "title": "이 RTX 5090 및 Ryzen 9 9950X3D의 가격이 다시 인하되어 현재 1,650달러 할인",
+                  "summary": "Nvidia의 플래그십 RTX 5090, AMD의 Ryzen 9 9950X3D, 32GB DDR5 메모리, 대용량 4TB SSD를 갖춘 이 수냉식 게임용 데스크탑은 방금 Cyber Monday 할인을 받았음",
+                  "text": "tomshardware.com dram the price has dropped again on this rtx 5090 and ryzen 9 9950x3d, now $1,650 off featuring nvidia's flagship rtx 5090, amd's ryzen 9 9950x3d, 32gb of ddr5 memory, and a massive 4tb ssd, this liquid-cooled gaming desktop just received a substantial cyber monday discount. 이 rtx 5090 및 ryzen 9 9950x3d의 가격이 다시 인하되어 현재 1,650달러 할인 · nvidia의 플래그십 rtx 5090, amd의 ryzen 9 9950x3d, 32gb ddr5 메모리, 대용량 4tb ssd를 갖춘 이 수냉식 게임용 데스크탑은 방금 cyber monday 할인을 받았음",
+                  "source": "tomshardware.com",
+                  "sourceClass": "authoritative-media",
+                  "origin": "live-crawl",
+                  "url": "https://www.tomshardware.com/desktops/gaming-pcs/the-price-has-dropped-again-on-this-rtx-5090-and-ryzen-9-9950x3d-now-usd1-650-off-ibuypowers-prebuilt-gaming-pc-with-4tb-ssd-and-32gb-ram-gets-a-massive-price-cut",
+                  "date": "2026-11-30"
+                }
               },
               {
                 "id": "one-stop",
@@ -6023,18 +6034,18 @@
             },
             "evidenceStream": [
               {
+                "title": "이 RTX 5090 및 Ryzen 9 9950X3D의 가격이 다시 인하되어 현재 1,650달러 할인",
+                "source": "tomshardware.com",
+                "sourceClass": "authoritative-media",
+                "url": "https://www.tomshardware.com/desktops/gaming-pcs/the-price-has-dropped-again-on-this-rtx-5090-and-ryzen-9-9950x3d-now-usd1-650-off-ibuypowers-prebuilt-gaming-pc-with-4tb-ssd-and-32gb-ram-gets-a-massive-price-cut",
+                "date": "2026-11-30"
+              },
+              {
                 "title": "주간 뉴스 정리: 메모리 거대 기업이 다년간 계약을 체결 · 인텔 18A, 수율 70% 달성",
                 "source": "digitimes.com",
                 "sourceClass": "authoritative-media",
                 "url": "https://www.digitimes.com/news/a20261130vl200/weekly-news-roundup-micron-samsung-sk-hynix-intel-capacity-demand-2026.html",
                 "date": "2026-11-30"
-              },
-              {
-                "title": "Phison CEO says AI giants won't slow despite Nvidia turmoil, scraps Taoyuan plans over Micron labor dispute",
-                "source": "digitimes",
-                "sourceClass": "authoritative-media",
-                "url": "https://www.digitimes.com/news/a20261120pd201/phison-ceo-nvidia-micron-investment.html",
-                "date": "2026-11-20"
               },
               {
                 "title": "\"DRAM 대부\" Kau, TSMC DRAM 소문을 거부하고 2년 내 CXMT의 10Fab 램프로 인한 과잉 위험 경고",
@@ -11162,7 +11173,7 @@
           "servesAccounts": [],
           "buyingCriteria": [],
           "mentions": 3,
-          "sourceCount": 2,
+          "sourceCount": 3,
           "officialEvidenceCount": 0,
           "weekly": [
             {
@@ -11187,7 +11198,7 @@
             },
             {
               "week": "2026-11-16",
-              "count": 1
+              "count": 0
             },
             {
               "week": "2026-11-23",
@@ -11195,7 +11206,7 @@
             },
             {
               "week": "2026-11-30",
-              "count": 1
+              "count": 2
             }
           ],
           "painAxes": [
@@ -11208,7 +11219,7 @@
                 "ai-d-b",
                 "ai-n-d"
               ],
-              "mentions": 2,
+              "mentions": 1,
               "sourceCount": 1,
               "weekly": [
                 {
@@ -11233,7 +11244,7 @@
                 },
                 {
                   "week": "2026-11-16",
-                  "count": 1
+                  "count": 0
                 },
                 {
                   "week": "2026-11-23",
@@ -11470,8 +11481,8 @@
               "index": "1",
               "label": "가격 정책",
               "productIds": [],
-              "mentions": 0,
-              "sourceCount": 0,
+              "mentions": 1,
+              "sourceCount": 1,
               "weekly": [
                 {
                   "week": "2026-10-12",
@@ -11503,12 +11514,23 @@
                 },
                 {
                   "week": "2026-11-30",
-                  "count": 0
+                  "count": 1
                 }
               ],
-              "trend": "flat",
-              "delta": 0,
-              "risingTwoWeeks": false
+              "trend": "up",
+              "delta": 1,
+              "risingTwoWeeks": false,
+              "latest": {
+                "id": "7471e29f90bc5d00c85f",
+                "title": "이 RTX 5090 및 Ryzen 9 9950X3D의 가격이 다시 인하되어 현재 1,650달러 할인",
+                "summary": "Nvidia의 플래그십 RTX 5090, AMD의 Ryzen 9 9950X3D, 32GB DDR5 메모리, 대용량 4TB SSD를 갖춘 이 수냉식 게임용 데스크탑은 방금 Cyber Monday 할인을 받았음",
+                "text": "tomshardware.com dram the price has dropped again on this rtx 5090 and ryzen 9 9950x3d, now $1,650 off featuring nvidia's flagship rtx 5090, amd's ryzen 9 9950x3d, 32gb of ddr5 memory, and a massive 4tb ssd, this liquid-cooled gaming desktop just received a substantial cyber monday discount. 이 rtx 5090 및 ryzen 9 9950x3d의 가격이 다시 인하되어 현재 1,650달러 할인 · nvidia의 플래그십 rtx 5090, amd의 ryzen 9 9950x3d, 32gb ddr5 메모리, 대용량 4tb ssd를 갖춘 이 수냉식 게임용 데스크탑은 방금 cyber monday 할인을 받았음",
+                "source": "tomshardware.com",
+                "sourceClass": "authoritative-media",
+                "origin": "live-crawl",
+                "url": "https://www.tomshardware.com/desktops/gaming-pcs/the-price-has-dropped-again-on-this-rtx-5090-and-ryzen-9-9950x3d-now-usd1-650-off-ibuypowers-prebuilt-gaming-pc-with-4tb-ssd-and-32gb-ram-gets-a-massive-price-cut",
+                "date": "2026-11-30"
+              }
             },
             {
               "id": "one-stop",
@@ -11652,18 +11674,18 @@
           },
           "evidenceStream": [
             {
+              "title": "이 RTX 5090 및 Ryzen 9 9950X3D의 가격이 다시 인하되어 현재 1,650달러 할인",
+              "source": "tomshardware.com",
+              "sourceClass": "authoritative-media",
+              "url": "https://www.tomshardware.com/desktops/gaming-pcs/the-price-has-dropped-again-on-this-rtx-5090-and-ryzen-9-9950x3d-now-usd1-650-off-ibuypowers-prebuilt-gaming-pc-with-4tb-ssd-and-32gb-ram-gets-a-massive-price-cut",
+              "date": "2026-11-30"
+            },
+            {
               "title": "주간 뉴스 정리: 메모리 거대 기업이 다년간 계약을 체결 · 인텔 18A, 수율 70% 달성",
               "source": "digitimes.com",
               "sourceClass": "authoritative-media",
               "url": "https://www.digitimes.com/news/a20261130vl200/weekly-news-roundup-micron-samsung-sk-hynix-intel-capacity-demand-2026.html",
               "date": "2026-11-30"
-            },
-            {
-              "title": "Phison CEO says AI giants won't slow despite Nvidia turmoil, scraps Taoyuan plans over Micron labor dispute",
-              "source": "digitimes",
-              "sourceClass": "authoritative-media",
-              "url": "https://www.digitimes.com/news/a20261120pd201/phison-ceo-nvidia-micron-investment.html",
-              "date": "2026-11-20"
             },
             {
               "title": "\"DRAM 대부\" Kau, TSMC DRAM 소문을 거부하고 2년 내 CXMT의 10Fab 램프로 인한 과잉 위험 경고",
@@ -22735,7 +22757,7 @@
       "competitiveDynamics": {
         "eyebrow": "COMPETITIVE DYNAMICS · VALUE CHAIN",
         "description": "AI 수요 → 가속기 → ASIC → 파운드리·패키징 → 네트워크 → 메모리 → OEM/ODM · 공식 원문 관계만",
-        "updatedAt": "2026-11-30T09:49:26.748Z",
+        "updatedAt": "2026-11-30T15:36:25.547Z",
         "defaultView": "skhynixVerified",
         "views": {
           "skhynixVerified": {
@@ -23892,10 +23914,10 @@
                 "demandClass": "gpu",
                 "servesAccounts": [],
                 "latestSignal": {
-                  "title": "주간 뉴스 정리: 메모리 거대 기업이 다년간 계약을 체결 · 인텔 18A, 수율 70% 달성",
-                  "source": "digitimes.com",
+                  "title": "이 RTX 5090 및 Ryzen 9 9950X3D의 가격이 다시 인하되어 현재 1,650달러 할인",
+                  "source": "tomshardware.com",
                   "sourceClass": "authoritative-media",
-                  "url": "https://www.digitimes.com/news/a20261130vl200/weekly-news-roundup-micron-samsung-sk-hynix-intel-capacity-demand-2026.html",
+                  "url": "https://www.tomshardware.com/desktops/gaming-pcs/the-price-has-dropped-again-on-this-rtx-5090-and-ryzen-9-9950x3d-now-usd1-650-off-ibuypowers-prebuilt-gaming-pc-with-4tb-ssd-and-32gb-ram-gets-a-massive-price-cut",
                   "date": "2026-11-30"
                 },
                 "evidenceCount": 3,
@@ -24788,10 +24810,10 @@
             "demandClass": "gpu",
             "servesAccounts": [],
             "latestSignal": {
-              "title": "주간 뉴스 정리: 메모리 거대 기업이 다년간 계약을 체결 · 인텔 18A, 수율 70% 달성",
-              "source": "digitimes.com",
+              "title": "이 RTX 5090 및 Ryzen 9 9950X3D의 가격이 다시 인하되어 현재 1,650달러 할인",
+              "source": "tomshardware.com",
               "sourceClass": "authoritative-media",
-              "url": "https://www.digitimes.com/news/a20261130vl200/weekly-news-roundup-micron-samsung-sk-hynix-intel-capacity-demand-2026.html",
+              "url": "https://www.tomshardware.com/desktops/gaming-pcs/the-price-has-dropped-again-on-this-rtx-5090-and-ryzen-9-9950x3d-now-usd1-650-off-ibuypowers-prebuilt-gaming-pc-with-4tb-ssd-and-32gb-ram-gets-a-massive-price-cut",
               "date": "2026-11-30"
             },
             "evidenceCount": 3,
@@ -26811,7 +26833,7 @@
             "sourceClass": "official",
             "evidenceGrade": "OFFICIAL",
             "effectiveAt": "2026-06-01",
-            "ageMonths": 5,
+            "ageMonths": 6,
             "freshnessBand": "current",
             "status": "Giga Computing 공식 Platform 채택 공개",
             "source": {
@@ -27776,7 +27798,7 @@
             "sourceClass": "official",
             "evidenceGrade": "OFFICIAL",
             "effectiveAt": "2025-07-01",
-            "ageMonths": 16,
+            "ageMonths": 17,
             "freshnessBand": "recent",
             "status": "공식 Supplier List",
             "source": {
@@ -28069,7 +28091,7 @@
                 "ai-d-b",
                 "ai-n-d"
               ],
-              "mentions": 2,
+              "mentions": 1,
               "sourceCount": 1,
               "weekly": [
                 {
@@ -28094,7 +28116,7 @@
                 },
                 {
                   "week": "2026-11-16",
-                  "count": 1
+                  "count": 0
                 },
                 {
                   "week": "2026-11-23",
@@ -28180,7 +28202,64 @@
               }
             }
           ],
-          "whyLost": [],
+          "whyLost": [
+            {
+              "id": "pricing",
+              "index": "1",
+              "label": "가격 정책",
+              "productIds": [],
+              "mentions": 1,
+              "sourceCount": 1,
+              "weekly": [
+                {
+                  "week": "2026-10-12",
+                  "count": 0
+                },
+                {
+                  "week": "2026-10-19",
+                  "count": 0
+                },
+                {
+                  "week": "2026-10-26",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-02",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-09",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-16",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-23",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-30",
+                  "count": 1
+                }
+              ],
+              "trend": "up",
+              "delta": 1,
+              "risingTwoWeeks": false,
+              "latest": {
+                "id": "7471e29f90bc5d00c85f",
+                "title": "이 RTX 5090 및 Ryzen 9 9950X3D의 가격이 다시 인하되어 현재 1,650달러 할인",
+                "summary": "Nvidia의 플래그십 RTX 5090, AMD의 Ryzen 9 9950X3D, 32GB DDR5 메모리, 대용량 4TB SSD를 갖춘 이 수냉식 게임용 데스크탑은 방금 Cyber Monday 할인을 받았음",
+                "text": "tomshardware.com dram the price has dropped again on this rtx 5090 and ryzen 9 9950x3d, now $1,650 off featuring nvidia's flagship rtx 5090, amd's ryzen 9 9950x3d, 32gb of ddr5 memory, and a massive 4tb ssd, this liquid-cooled gaming desktop just received a substantial cyber monday discount. 이 rtx 5090 및 ryzen 9 9950x3d의 가격이 다시 인하되어 현재 1,650달러 할인 · nvidia의 플래그십 rtx 5090, amd의 ryzen 9 9950x3d, 32gb ddr5 메모리, 대용량 4tb ssd를 갖춘 이 수냉식 게임용 데스크탑은 방금 cyber monday 할인을 받았음",
+                "source": "tomshardware.com",
+                "sourceClass": "authoritative-media",
+                "origin": "live-crawl",
+                "url": "https://www.tomshardware.com/desktops/gaming-pcs/the-price-has-dropped-again-on-this-rtx-5090-and-ryzen-9-9950x3d-now-usd1-650-off-ibuypowers-prebuilt-gaming-pc-with-4tb-ssd-and-32gb-ram-gets-a-massive-price-cut",
+                "date": "2026-11-30"
+              }
+            }
+          ],
           "generationProgression": {
             "status": "insufficient",
             "generations": []
@@ -28222,18 +28301,18 @@
           ],
           "evidence": [
             {
+              "title": "이 RTX 5090 및 Ryzen 9 9950X3D의 가격이 다시 인하되어 현재 1,650달러 할인",
+              "source": "tomshardware.com",
+              "sourceClass": "authoritative-media",
+              "url": "https://www.tomshardware.com/desktops/gaming-pcs/the-price-has-dropped-again-on-this-rtx-5090-and-ryzen-9-9950x3d-now-usd1-650-off-ibuypowers-prebuilt-gaming-pc-with-4tb-ssd-and-32gb-ram-gets-a-massive-price-cut",
+              "date": "2026-11-30"
+            },
+            {
               "title": "주간 뉴스 정리: 메모리 거대 기업이 다년간 계약을 체결 · 인텔 18A, 수율 70% 달성",
               "source": "digitimes.com",
               "sourceClass": "authoritative-media",
               "url": "https://www.digitimes.com/news/a20261130vl200/weekly-news-roundup-micron-samsung-sk-hynix-intel-capacity-demand-2026.html",
               "date": "2026-11-30"
-            },
-            {
-              "title": "Phison CEO says AI giants won't slow despite Nvidia turmoil, scraps Taoyuan plans over Micron labor dispute",
-              "source": "digitimes",
-              "sourceClass": "authoritative-media",
-              "url": "https://www.digitimes.com/news/a20261120pd201/phison-ceo-nvidia-micron-investment.html",
-              "date": "2026-11-20"
             },
             {
               "title": "\"DRAM 대부\" Kau, TSMC DRAM 소문을 거부하고 2년 내 CXMT의 10Fab 램프로 인한 과잉 위험 경고",
@@ -28968,7 +29047,7 @@
           "servesAccounts": [],
           "buyingCriteria": [],
           "mentions": 3,
-          "sourceCount": 2,
+          "sourceCount": 3,
           "officialEvidenceCount": 0,
           "weekly": [
             {
@@ -28993,7 +29072,7 @@
             },
             {
               "week": "2026-11-16",
-              "count": 1
+              "count": 0
             },
             {
               "week": "2026-11-23",
@@ -29001,7 +29080,7 @@
             },
             {
               "week": "2026-11-30",
-              "count": 1
+              "count": 2
             }
           ],
           "painAxes": [
@@ -29014,7 +29093,7 @@
                 "ai-d-b",
                 "ai-n-d"
               ],
-              "mentions": 2,
+              "mentions": 1,
               "sourceCount": 1,
               "weekly": [
                 {
@@ -29039,7 +29118,7 @@
                 },
                 {
                   "week": "2026-11-16",
-                  "count": 1
+                  "count": 0
                 },
                 {
                   "week": "2026-11-23",
@@ -29276,8 +29355,8 @@
               "index": "1",
               "label": "가격 정책",
               "productIds": [],
-              "mentions": 0,
-              "sourceCount": 0,
+              "mentions": 1,
+              "sourceCount": 1,
               "weekly": [
                 {
                   "week": "2026-10-12",
@@ -29309,12 +29388,23 @@
                 },
                 {
                   "week": "2026-11-30",
-                  "count": 0
+                  "count": 1
                 }
               ],
-              "trend": "flat",
-              "delta": 0,
-              "risingTwoWeeks": false
+              "trend": "up",
+              "delta": 1,
+              "risingTwoWeeks": false,
+              "latest": {
+                "id": "7471e29f90bc5d00c85f",
+                "title": "이 RTX 5090 및 Ryzen 9 9950X3D의 가격이 다시 인하되어 현재 1,650달러 할인",
+                "summary": "Nvidia의 플래그십 RTX 5090, AMD의 Ryzen 9 9950X3D, 32GB DDR5 메모리, 대용량 4TB SSD를 갖춘 이 수냉식 게임용 데스크탑은 방금 Cyber Monday 할인을 받았음",
+                "text": "tomshardware.com dram the price has dropped again on this rtx 5090 and ryzen 9 9950x3d, now $1,650 off featuring nvidia's flagship rtx 5090, amd's ryzen 9 9950x3d, 32gb of ddr5 memory, and a massive 4tb ssd, this liquid-cooled gaming desktop just received a substantial cyber monday discount. 이 rtx 5090 및 ryzen 9 9950x3d의 가격이 다시 인하되어 현재 1,650달러 할인 · nvidia의 플래그십 rtx 5090, amd의 ryzen 9 9950x3d, 32gb ddr5 메모리, 대용량 4tb ssd를 갖춘 이 수냉식 게임용 데스크탑은 방금 cyber monday 할인을 받았음",
+                "source": "tomshardware.com",
+                "sourceClass": "authoritative-media",
+                "origin": "live-crawl",
+                "url": "https://www.tomshardware.com/desktops/gaming-pcs/the-price-has-dropped-again-on-this-rtx-5090-and-ryzen-9-9950x3d-now-usd1-650-off-ibuypowers-prebuilt-gaming-pc-with-4tb-ssd-and-32gb-ram-gets-a-massive-price-cut",
+                "date": "2026-11-30"
+              }
             },
             {
               "id": "one-stop",
@@ -29458,18 +29548,18 @@
           },
           "evidenceStream": [
             {
+              "title": "이 RTX 5090 및 Ryzen 9 9950X3D의 가격이 다시 인하되어 현재 1,650달러 할인",
+              "source": "tomshardware.com",
+              "sourceClass": "authoritative-media",
+              "url": "https://www.tomshardware.com/desktops/gaming-pcs/the-price-has-dropped-again-on-this-rtx-5090-and-ryzen-9-9950x3d-now-usd1-650-off-ibuypowers-prebuilt-gaming-pc-with-4tb-ssd-and-32gb-ram-gets-a-massive-price-cut",
+              "date": "2026-11-30"
+            },
+            {
               "title": "주간 뉴스 정리: 메모리 거대 기업이 다년간 계약을 체결 · 인텔 18A, 수율 70% 달성",
               "source": "digitimes.com",
               "sourceClass": "authoritative-media",
               "url": "https://www.digitimes.com/news/a20261130vl200/weekly-news-roundup-micron-samsung-sk-hynix-intel-capacity-demand-2026.html",
               "date": "2026-11-30"
-            },
-            {
-              "title": "Phison CEO says AI giants won't slow despite Nvidia turmoil, scraps Taoyuan plans over Micron labor dispute",
-              "source": "digitimes",
-              "sourceClass": "authoritative-media",
-              "url": "https://www.digitimes.com/news/a20261120pd201/phison-ceo-nvidia-micron-investment.html",
-              "date": "2026-11-20"
             },
             {
               "title": "\"DRAM 대부\" Kau, TSMC DRAM 소문을 거부하고 2년 내 CXMT의 10Fab 램프로 인한 과잉 위험 경고",
@@ -40313,7 +40403,7 @@
       ],
       "whatChanged": {
         "windowDays": 7,
-        "generatedAt": "2026-11-30T09:47:59.031Z",
+        "generatedAt": "2026-11-30T15:35:03.377Z",
         "items": [
           {
             "accountId": "nvidia",
@@ -40468,7 +40558,7 @@
           }
         ],
         "freshness": "fresh",
-        "ageDays": 0
+        "ageDays": 1
       },
       {
         "title": "RTX 5090, Ryzen 9 9800X3D, 64GB RAM, 대용량 4TB SSD를 탑재한 Corsair 데스크탑 PC를 2,100달러 할인된 가격에 구입하세요",
@@ -40489,12 +40579,62 @@
           }
         ],
         "freshness": "fresh",
-        "ageDays": 0
+        "ageDays": 1
       },
       {
-        "title": "Google은 맞춤형 HBM5 디자인을 위해 MediaTek을 활용가능",
-        "summary": "Google could tap MediaTek to design the logic base die for custom fifth-generation high-bandwidth memory (HBM5) in its tenth-generation tensor processing unit (TPU), a task tradit…",
-        "url": "https://www.digitimes.com/news/a20261130VL209/google-design-mediatek-hbm-accelerator.html",
+        "title": "이 RTX 5090 및 Ryzen 9 9950X3D의 가격이 다시 인하되어 현재 1,650달러 할인",
+        "summary": "Nvidia의 플래그십 RTX 5090, AMD의 Ryzen 9 9950X3D, 32GB DDR5 메모리, 대용량 4TB SSD를 갖춘 이 수냉식 게임용 데스크탑은 방금 Cyber Monday 할인을 받았음",
+        "url": "https://www.tomshardware.com/desktops/gaming-pcs/the-price-has-dropped-again-on-this-rtx-5090-and-ryzen-9-9950x3d-now-usd1-650-off-ibuypowers-prebuilt-gaming-pc-with-4tb-ssd-and-32gb-ram-gets-a-massive-price-cut",
+        "source": "tomshardware.com",
+        "publishedAt": "2026-11-30",
+        "sourceClass": "authoritative-media",
+        "evidenceLevel": "Watch",
+        "topics": [
+          {
+            "id": "accelerator",
+            "label": "ACCELERATOR / MEMORY"
+          }
+        ],
+        "freshness": "fresh",
+        "ageDays": 1
+      },
+      {
+        "title": "Samsung to reveal 500-plus-layer NAND with 1.5Tb per die in February",
+        "summary": "동일한 ISSCC 세션에서는 SKHY의 375단, 4.8Gb/s의 1Tb TLC 칩과 맞붙었음",
+        "url": "https://www.tomshardware.com/pc-components/ssds/samsung-to-reveal-500-plus-layer-nand-with-1-5tb-per-die-in-february-50-percent-more-capacity-per-chip-and-21-percent-faster-i-o-than-its-400-plus-layer-design",
+        "source": "tomshardware.com",
+        "publishedAt": "2026-11-30",
+        "sourceClass": "authoritative-media",
+        "evidenceLevel": "Watch",
+        "topics": [
+          {
+            "id": "accelerator",
+            "label": "ACCELERATOR / MEMORY"
+          }
+        ],
+        "freshness": "fresh",
+        "ageDays": 1
+      },
+      {
+        "title": "Rapid 4TB Gen5 SSD는 새로운 주말 세일에서 27% 하락해 현재 GB당 16센트",
+        "summary": "귀하가 당사 사이트의 링크를 통해 구매하면 당사는 제휴 수수료를 받을 수 있음 · 작동 방식은 다음과 같음",
+        "url": "https://www.tomshardware.com/pc-components/ssds/rapid-4tb-gen5-ssd-plunges-27-percent-in-new-weekend-sale-now-16-cents-per-gb-sandisk-optimus-gx-pro-8100-just-usd689",
+        "source": "tomshardware.com",
+        "publishedAt": "2026-11-30",
+        "sourceClass": "authoritative-media",
+        "evidenceLevel": "Watch",
+        "topics": [
+          {
+            "id": "accelerator",
+            "label": "ACCELERATOR / MEMORY"
+          }
+        ],
+        "freshness": "fresh",
+        "ageDays": 1
+      },
+      {
+        "title": "SK Hynix eyes year-end start for Ohio DRAM fab",
+        "url": "https://www.digitimes.com/news/a20261130VL221/sk-hynix-dram-fab-usa-manufacturing.html",
         "source": "digitimes.com",
         "publishedAt": "2026-11-30",
         "sourceClass": "authoritative-media",
@@ -40506,58 +40646,7 @@
           }
         ],
         "freshness": "fresh",
-        "ageDays": 0
-      },
-      {
-        "title": "마이크론, 2027년과 2028년 DRAM 공급 부족 경고",
-        "summary": "마이크론 테크놀로지(Micron Technology)는 2027년과 2028년에 DRAM 공급이 2026년보다 더욱 타이트해질 것으로 예상하고 있으며 구매자들은 올해 요청한 물량의 약 절반만을 확보했다고 일본 사업부 대표가 말했음",
-        "url": "https://www.digitimes.com/news/a20261130VL208/micron-dram-capacity-2027.html",
-        "source": "digitimes.com",
-        "publishedAt": "2026-11-30",
-        "sourceClass": "authoritative-media",
-        "evidenceLevel": "Watch",
-        "topics": [
-          {
-            "id": "accelerator",
-            "label": "ACCELERATOR / MEMORY"
-          }
-        ],
-        "freshness": "fresh",
-        "ageDays": 0
-      },
-      {
-        "title": "삼성전자, AI SSD 수요 예상 초과",
-        "summary": "삼성전자는 인공지능(AI) 데이터센터에 사용되는 기업용 솔리드스테이트드라이브(SSD) 수요가 예상을 크게 뛰어넘어 더 빠른 스토리지 채택이 가속화되고 고용량 드라이브에 대한 수요가 늘어나고 있다고 밝혔다",
-        "url": "https://www.digitimes.com/news/a20261130VL205/samsung-ssd-pcie-demand-data.html",
-        "source": "digitimes.com",
-        "publishedAt": "2026-11-30",
-        "sourceClass": "authoritative-media",
-        "evidenceLevel": "Watch",
-        "topics": [
-          {
-            "id": "accelerator",
-            "label": "ACCELERATOR / MEMORY"
-          }
-        ],
-        "freshness": "fresh",
-        "ageDays": 0
-      },
-      {
-        "title": "한국 수출 1조 달러 돌파, 세계 평균 성장률의 거의 두 배",
-        "summary": "2026년 우리나라 누적 수출이 처음으로 1조 달러를 돌파하며 역사적인 이정표를 세웠음 · 분석가들은 지난 60여년 동안 수출이 세계 평균의 두 배 가까이 성장해 경제성장의 핵심 동력이 되었다고 말했지만, 한국이 수출 모멘텀을 유지하려면 반도체를 넘어선 차세대 수출 제품을 개발하고 국제 무역 위험을 극복해야 한다고 경고",
-        "url": "https://www.digitimes.com/news/a20261130PD219/south-korea-exports-economic-growth-2026.html",
-        "source": "digitimes.com",
-        "publishedAt": "2026-11-30",
-        "sourceClass": "authoritative-media",
-        "evidenceLevel": "Watch",
-        "topics": [
-          {
-            "id": "rag",
-            "label": "RAG / VECTOR"
-          }
-        ],
-        "freshness": "fresh",
-        "ageDays": 0
+        "ageDays": 1
       }
     ],
     "reportPolicy": {
@@ -40801,7 +40890,7 @@
           "decision": "GSM·HBM Business·MSR과 외부 파트너의 결정을 LTA·Qualification·Capacity·90일 실행으로 연결",
           "source": "Broadcom × Meta MTIA",
           "url": "https://investors.broadcom.com/node/64236/pdf",
-          "publishedAt": "2026-11-30T09:49:26.748Z",
+          "publishedAt": "2026-11-30T15:36:25.547Z",
           "evidenceLevel": "Official baseline"
         }
       }
@@ -40844,8 +40933,8 @@
       },
       "enabled": true
     },
-    "runId": "46391055930",
-    "generatedAt": "2026-11-30T09:49:26.748Z",
+    "runId": "46449224625",
+    "generatedAt": "2026-11-30T15:36:25.547Z",
     "liveEvidenceCount": 3,
     "automation": {
       "taxonomy": "three-pillar-mece",
@@ -41183,8 +41272,8 @@
         "gate": "Thermal · Reliability · Density · Supply · Commercial Ramp"
       }
     ],
-    "runId": "46391055930",
-    "generatedAt": "2026-11-30T09:49:26.748Z",
+    "runId": "46449224625",
+    "generatedAt": "2026-11-30T15:36:25.547Z",
     "sources": [
       {
         "id": "skhynix-dtf-2026",
@@ -41956,8 +42045,8 @@
       "scheduleHours": 6,
       "failClosed": true
     },
-    "generatedAt": "2026-11-30T09:49:26.748Z",
-    "runId": "46391055930"
+    "generatedAt": "2026-11-30T15:36:25.547Z",
+    "runId": "46449224625"
   },
   "workloadOptimization": {
     "title": "Data Center Workload Optimization · Bottleneck-to-PoC",
@@ -42203,7 +42292,7 @@
         "retrievalStatus": "pass",
         "citationCoveragePct": 100,
         "trackCoveragePct": 100,
-        "indexedAt": "2026-11-30T09:47:58.597Z"
+        "indexedAt": "2026-11-30T15:35:03.118Z"
       }
     },
     "sources": [
@@ -42340,8 +42429,8 @@
       }
     ],
     "currentSignals": [],
-    "generatedAt": "2026-11-30T09:49:26.748Z",
-    "runId": "46391055930"
+    "generatedAt": "2026-11-30T15:36:25.547Z",
+    "runId": "46449224625"
   },
   "agentCouncil": {
     "title": "AI Infra Planning Agent Council",
@@ -42369,7 +42458,7 @@
           "pending": true,
           "title": "HBM·AI 서버",
           "summary": "고객별 Workload 요구를 HBM·Base-Die·Package·Capacity 공동설계와 수익성으로 어떻게 연결할 것인가?",
-          "publishedAt": "2026-11-30T09:49:26.748Z",
+          "publishedAt": "2026-11-30T15:36:25.547Z",
           "evidenceLevel": "Watch",
           "sourceClass": "unclassified"
         },
@@ -42494,7 +42583,7 @@
           "pending": true,
           "title": "Agentic Inference를 Serving SW × Data Placement로 판단",
           "summary": "Compute·Memory·Network·Serving SW 가운데 무엇이 SLO-constrained Goodput을 제한하며, 어떤 조합이 고객 경제성을 개선하는가?",
-          "publishedAt": "2026-11-30T09:49:26.748Z"
+          "publishedAt": "2026-11-30T15:36:25.547Z"
         },
         "evidenceCount": 6,
         "signals": [
@@ -42616,9 +42705,9 @@
           "pending": true,
           "title": "eSSD를 AI 추론의 독립 성장축으로 운영",
           "summary": "RAG의 Index·Cache·Document 경로에서 DRAM/CXL과 TLC/QLC eSSD를 어떻게 배치해야 P99 · 신뢰성·Cost/Query가 개선되는가?",
-          "publishedAt": "2026-11-30T09:49:26.748Z"
+          "publishedAt": "2026-11-30T15:36:25.547Z"
         },
-        "evidenceCount": 7,
+        "evidenceCount": 10,
         "signals": [
           [
             "EXECUTIVE DECISION",
@@ -42739,11 +42828,11 @@
           "pending": true,
           "title": "DRAM·범용 가격",
           "summary": "DDR4 16Gb (2Gx8) 3200의 누적 변동률은 관측 구간 또는 이상치 검증이 필요해 의사결정 수치로 사용하지 않음",
-          "publishedAt": "2026-11-30T09:49:26.748Z",
+          "publishedAt": "2026-11-30T15:36:25.547Z",
           "evidenceLevel": "Watch",
           "sourceClass": "unclassified"
         },
-        "evidenceCount": 5,
+        "evidenceCount": 7,
         "signals": [
           [
             "EXECUTIVE DECISION",
@@ -43001,7 +43090,7 @@
           "pending": true,
           "title": "검증 결과를 반복 가능한 공동사업 패키지로 전환",
           "summary": "AI 개발사·데이터센터·OEM·컨설팅 파트너를 어떤 RACI로 묶어 Pain 진단부터 Qualification·반복주문까지 연결할 것인가?",
-          "publishedAt": "2026-11-30T09:49:26.748Z"
+          "publishedAt": "2026-11-30T15:36:25.547Z"
         },
         "evidenceCount": 6,
         "signals": [
