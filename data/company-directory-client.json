@@ -1,8 +1,8 @@
 {
   "schemaVersion": "1.0",
   "clientArtifact": true,
-  "runId": "46449224625",
-  "generatedAt": "2026-11-30T15:36:25.547Z",
+  "runId": "46513522409",
+  "generatedAt": "2026-11-30T21:26:07.410Z",
   "automation": {
     "registry": "data/accounts.json",
     "companyFacts": "data/company-intelligence.json",
@@ -7749,11 +7749,21 @@
           {
             "id": "capacity",
             "label": "용량",
-            "mentions": 1,
+            "mentions": 3,
             "trend": "up",
             "productIds": [
               "ai-d-b",
               "ai-n-d"
+            ]
+          },
+          {
+            "id": "bandwidth",
+            "label": "대역폭",
+            "mentions": 1,
+            "trend": "up",
+            "productIds": [
+              "custom-hbm",
+              "ai-n-b"
             ]
           },
           {
@@ -7867,6 +7877,7 @@
         "question": "Qualification · Ramp · Package Capacity",
         "painSignals": [
           "용량",
+          "대역폭",
           "패키징·파운드리"
         ],
         "riskSignals": [
@@ -7875,7 +7886,8 @@
         "recommendedProducts": [
           "ai-d-b",
           "ai-n-d",
-          "custom-hbm"
+          "custom-hbm",
+          "ai-n-b"
         ],
         "actions": [
           {
@@ -8479,7 +8491,14 @@
           }
         ],
         "capexBasis": "기준선",
-        "commentBasis": "기준선"
+        "commentBasis": "기준선",
+        "observed": {
+          "headline": "Phison CEO says AI giants won't slow despite Nvidia turmoil, scraps Taoyuan plans over Micron labor dispute",
+          "url": "https://www.digitimes.com/news/a20261120PD201/phison-ceo-nvidia-micron-investment.html",
+          "date": "2026-11-20",
+          "source": "digitimes",
+          "observedCount": 1
+        }
       },
       "signals": {
         "capex": [],
@@ -8541,6 +8560,17 @@
             "seenCount": 5
           },
           {
+            "key": "tech:NVL72",
+            "label": "NVL72",
+            "headline": "Kioxia와 Nvidia의 고대역 메모리 용량 병목 현상 방지",
+            "url": "https://www.blocksandfiles.com/flash/2026/11/30/high-band-memory-capacity-bottleneck-avoidance-by-kioxia-and-nvidia/5313350",
+            "source": "blocksandfiles.com",
+            "asOf": "2026-11-30",
+            "firstSeen": "2026-08-25",
+            "lastSeen": "2026-11-30",
+            "seenCount": 3
+          },
+          {
             "key": "tech:CoWoS",
             "label": "CoWoS",
             "headline": "Nvidia, SPIL sign multibillion-dollar deal to triple advanced packaging capacity by 2029",
@@ -8552,22 +8582,22 @@
             "seenCount": 2
           },
           {
-            "key": "tech:NVL72",
-            "label": "NVL72",
-            "headline": "NVIDIA는 Groq 3 LPX가 본격 생산에 들어갔다고 발표했으며, Nebius가 이를 최초로 채택했습니다_뉴스 - CFM 플래시 메모리 시장",
-            "url": "https://www.chinaflashmarket.com/newsflash/38662",
-            "source": "CFM闪存市场",
-            "asOf": "2026-08-25",
-            "firstSeen": "2026-08-25",
-            "lastSeen": "2026-08-25",
-            "seenCount": 2
-          },
-          {
             "key": "tech:Silicon Photonics",
             "label": "Silicon Photonics",
             "headline": "주간 뉴스 정리: 메모리 거대 기업이 다년간 계약을 체결했습니다. 인텔 18A, 수율 70% 달성",
             "url": "https://www.digitimes.com/news/a20261130VL200/weekly-news-roundup-micron-samsung-sk-hynix-intel-capacity-demand-2026.html",
             "source": "digitimes.com",
+            "asOf": "2026-11-30",
+            "firstSeen": "2026-11-30",
+            "lastSeen": "2026-11-30",
+            "seenCount": 1
+          },
+          {
+            "key": "tech:GB200",
+            "label": "GB200",
+            "headline": "Kioxia와 Nvidia의 고대역 메모리 용량 병목 현상 방지",
+            "url": "https://www.blocksandfiles.com/flash/2026/11/30/high-band-memory-capacity-bottleneck-avoidance-by-kioxia-and-nvidia/5313350",
+            "source": "blocksandfiles.com",
             "asOf": "2026-11-30",
             "firstSeen": "2026-11-30",
             "lastSeen": "2026-11-30",
@@ -8604,17 +8634,6 @@
             "asOf": "2026-11-02",
             "firstSeen": "2026-11-02",
             "lastSeen": "2026-11-02",
-            "seenCount": 1
-          },
-          {
-            "key": "tech:LPDDR",
-            "label": "LPDDR",
-            "headline": "Jen-Hsun Huang: 2029년까지 메모리 과잉은 없을 것이며 중국 기업과의 협력에 열려 있습니다.",
-            "url": "https://technews.tw/2026/10/23/memory-oversupply-is-unlikely-before-2029/",
-            "source": "technews.tw",
-            "asOf": "2026-10-23",
-            "firstSeen": "2026-10-23",
-            "lastSeen": "2026-10-23",
             "seenCount": 1
           }
         ],
@@ -8810,6 +8829,26 @@
           "url": "https://www.digitimes.com/news/a20261023PD235/tsmc-3nm-demand-samsung-hbm.html"
         },
         {
+          "technology": "NVL72",
+          "systemShift": "랙이 단일 설계 단위가 되며 구성이 표준화",
+          "memoryNeed": "랙 레퍼런스 단위의 인증과 공급",
+          "productAxis": "HBM · AI-DRAM · AI-NAND",
+          "stage": "SCALE",
+          "gate": "레퍼런스 인증 재사용률",
+          "hold": "반복",
+          "firstSeen": "2026-08-25",
+          "lastSeen": "2026-11-30",
+          "evidenceCount": 3,
+          "evidenceIds": [
+            "0xdn73e",
+            "0n8cn38",
+            "0pllu8m"
+          ],
+          "evidence": "Kioxia와 Nvidia의 고대역 메모리 용량 병목 현상 방지",
+          "source": "blocksandfiles.com",
+          "url": "https://www.blocksandfiles.com/flash/2026/11/30/high-band-memory-capacity-bottleneck-avoidance-by-kioxia-and-nvidia/5313350"
+        },
+        {
           "technology": "CoWoS",
           "systemShift": "패키징 용량이 가속기 출하 상한을 결정",
           "memoryNeed": "HBM 매칭 스택을 패키지 일정과 하나로 묶어 확보",
@@ -8829,25 +8868,6 @@
           "url": "https://www.digitimes.com/news/a20261118PD239/nvidia-spil-packaging-capacity.html"
         },
         {
-          "technology": "NVL72",
-          "systemShift": "랙이 단일 설계 단위가 되며 구성이 표준화",
-          "memoryNeed": "랙 레퍼런스 단위의 인증과 공급",
-          "productAxis": "HBM · AI-DRAM · AI-NAND",
-          "stage": "SCALE",
-          "gate": "레퍼런스 인증 재사용률",
-          "hold": "반복",
-          "firstSeen": "2026-08-25",
-          "lastSeen": "2026-08-25",
-          "evidenceCount": 2,
-          "evidenceIds": [
-            "0xdn73e",
-            "0n8cn38"
-          ],
-          "evidence": "NVIDIA는 Groq 3 LPX가 본격 생산에 들어갔다고 발표했으며, Nebius가 이를 최초로 채택했습니다_뉴스 - CFM 플래시 메모리 시장",
-          "source": "CFM闪存市场",
-          "url": "https://www.chinaflashmarket.com/newsflash/38662"
-        },
-        {
           "technology": "Silicon Photonics",
           "systemShift": "데이터 이동 방식이 전기에서 광으로 이동",
           "memoryNeed": "이동 비용이 낮아진 만큼 용량 계층의 위치가 재조정",
@@ -8864,6 +8884,24 @@
           "evidence": "주간 뉴스 정리: 메모리 거대 기업이 다년간 계약을 체결했습니다. 인텔 18A, 수율 70% 달성",
           "source": "digitimes.com",
           "url": "https://www.digitimes.com/news/a20261130VL200/weekly-news-roundup-micron-samsung-sk-hynix-intel-capacity-demand-2026.html"
+        },
+        {
+          "technology": "GB200",
+          "systemShift": "현행 플랫폼 물량이 패키징 병목에 종속",
+          "memoryNeed": "매칭 스택 확보가 곧 출하량",
+          "productAxis": "HBM",
+          "stage": "SCALE",
+          "gate": "Package Capacity",
+          "hold": "관측",
+          "firstSeen": "2026-11-30",
+          "lastSeen": "2026-11-30",
+          "evidenceCount": 1,
+          "evidenceIds": [
+            "0pllu8m"
+          ],
+          "evidence": "Kioxia와 Nvidia의 고대역 메모리 용량 병목 현상 방지",
+          "source": "blocksandfiles.com",
+          "url": "https://www.blocksandfiles.com/flash/2026/11/30/high-band-memory-capacity-bottleneck-avoidance-by-kioxia-and-nvidia/5313350"
         },
         {
           "technology": "eSSD",
@@ -8918,24 +8956,6 @@
           "evidence": "SK Hynix ramps up SOCAMM2 as material shortages push up PCB prices",
           "source": "digitimes.com",
           "url": "https://www.digitimes.com/news/a20261102VL215/sk-hynix-pcb-production-materials-nvidia.html"
-        },
-        {
-          "technology": "LPDDR",
-          "systemShift": "엣지와 온디바이스 추론이 별도 수요축으로 분리",
-          "memoryNeed": "저전력 우선의 메모리 구성",
-          "productAxis": "AI-NAND · LPDDR",
-          "stage": "SCALE",
-          "gate": "Performance/W · 규격 채택",
-          "hold": "관측",
-          "firstSeen": "2026-10-23",
-          "lastSeen": "2026-10-23",
-          "evidenceCount": 1,
-          "evidenceIds": [
-            "1r3f8v8"
-          ],
-          "evidence": "Jen-Hsun Huang: 2029년까지 메모리 과잉은 없을 것이며 중국 기업과의 협력에 열려 있습니다.",
-          "source": "technews.tw",
-          "url": "https://technews.tw/2026/10/23/memory-oversupply-is-unlikely-before-2029/"
         }
       ],
       "silicon": {
@@ -9018,22 +9038,39 @@
           "newBiz": "프로그램별 맞춤 메모리 컨설팅 · 복수 사양 동시 수주",
           "metric": "프로그램별 ASP · Capacity/$",
           "basis": "프로그램 · Vera Rubin · Blackwell / 학습 실리콘 관측 / 추론 실리콘 관측"
-        },
-        {
-          "id": "retrieval-storage",
-          "pain": "NVIDIA · RAG·Vector DB의 무작위 읽기가 저장 계층에서 병목",
-          "cause": "임베딩 검색이 순차 대역폭이 아니라 IOPS와 지연에 걸림",
-          "answer": "고속 서버 DRAM과 초고용량 eSSD로 검색 계층을 분리",
-          "products": [
-            "고용량 eSSD",
-            "AI-DRAM"
-          ],
-          "newBiz": "Vector DB·검색 계층 전용 스토리지 사업",
-          "metric": "IOPS/$ · Capacity/$",
-          "basis": "프로그램 · Vera Rubin · Blackwell / 파생 제품축 · AI-NAND · LPDDR"
         }
       ],
       "strategyOpportunities": [
+        {
+          "id": "nvidia:nvl72:dual-axis",
+          "accountId": "nvidia",
+          "account": "NVIDIA",
+          "layer": "end-customer",
+          "status": "validated",
+          "statusLabel": "반복 근거",
+          "signal": "NVL72 · 반복",
+          "systemShift": "랙이 단일 설계 단위가 되며 구성이 표준화",
+          "painPoint": "NVIDIA · 학습칩과 추론칩의 메모리 구성이 달라 단일 사양으로 대응 불가",
+          "memoryRequirement": "랙 레퍼런스 단위의 인증과 공급",
+          "productAxis": "HBM · AI-DRAM · AI-NAND",
+          "solution": "프로그램 단위로 사양을 분리해 학습에는 대역폭, 추론에는 용량·Cost/Token으로 각각 제안",
+          "products": [
+            "Custom HBM",
+            "AI-DRAM",
+            "AI-NAND"
+          ],
+          "newBiz": "프로그램별 맞춤 메모리 컨설팅 · 복수 사양 동시 수주",
+          "economics": "프로그램별 ASP · Capacity/$",
+          "executionGate": "레퍼런스 인증 재사용률",
+          "stage": "SCALE",
+          "evidence": {
+            "title": "Kioxia와 Nvidia의 고대역 메모리 용량 병목 현상 방지",
+            "source": "blocksandfiles.com",
+            "url": "https://www.blocksandfiles.com/flash/2026/11/30/high-band-memory-capacity-bottleneck-avoidance-by-kioxia-and-nvidia/5313350",
+            "asOf": "2026-11-30",
+            "count": 3
+          }
+        },
         {
           "id": "nvidia:hbm4e:training-bandwidth",
           "accountId": "nvidia",
@@ -9124,36 +9161,6 @@
             "url": "https://www.digitimes.com/news/a20261118PD239/nvidia-spil-packaging-capacity.html",
             "asOf": "2026-11-18",
             "count": 2
-          }
-        },
-        {
-          "id": "nvidia:custom-hbm:inference-kv-cache",
-          "accountId": "nvidia",
-          "account": "NVIDIA",
-          "layer": "end-customer",
-          "status": "validated",
-          "statusLabel": "반복 근거",
-          "signal": "Custom HBM · 지속",
-          "systemShift": "XPU별 PPA 목표가 표준 스택으로 충족되지 않음",
-          "painPoint": "NVIDIA · 추론 축에서 KV 캐시와 롱컨텍스트가 HBM 용량을 먼저 소진",
-          "memoryRequirement": "Base Die 단계부터 고객 사양에 맞춘 공동 설계",
-          "productAxis": "Custom HBM",
-          "solution": "HBM 증설 대신 DRAM·CXL·eSSD 계층으로 KV 캐시를 분산",
-          "products": [
-            "Custom HBM",
-            "CXL 메모리 풀링",
-            "고용량 eSSD"
-          ],
-          "newBiz": "Memory-centric AI architecture · 계층 설계 컨설팅",
-          "economics": "$/query · Capacity/$",
-          "executionGate": "NRE 회수 · 확정 물량 · Margin",
-          "stage": "QUALIFY",
-          "evidence": {
-            "title": "삼성, 메타용 맞춤형 HBM 개발, 2nm 공정 채택",
-            "source": "digitimes.com",
-            "url": "https://www.digitimes.com/news/a20261117PD225/samsung-hbm-meta-2nm-nvidia.html",
-            "asOf": "2026-11-17",
-            "count": 5
           }
         }
       ],
@@ -9330,6 +9337,13 @@
           "date": "2026-07-25"
         },
         {
+          "title": "Kioxia와 Nvidia의 고대역 메모리 용량 병목 현상 방지",
+          "source": "blocksandfiles.com",
+          "sourceClass": "authoritative-media",
+          "url": "https://www.blocksandfiles.com/flash/2026/11/30/high-band-memory-capacity-bottleneck-avoidance-by-kioxia-and-nvidia/5313350",
+          "date": "2026-11-30"
+        },
+        {
           "title": "이 RTX 5090 및 Ryzen 9 9950X3D의 가격이 다시 인하되어 현재 1,650달러 할인",
           "source": "tomshardware.com",
           "sourceClass": "authoritative-media",
@@ -9344,11 +9358,11 @@
           "date": "2026-11-30"
         },
         {
-          "title": "\"DRAM 대부\" Kau, TSMC DRAM 소문을 거부하고 2년 내 CXMT의 10Fab 램프로 인한 과잉 위험 경고",
-          "source": "TrendForce",
-          "sourceClass": "news",
-          "url": "https://www.trendforce.com/news/2026/11/11/news-dram-godfather-kau-rejects-tsmc-dram-rumors-warns-of-supply-glut-as-cxmts-10-fabs-ramp-up-within-2-years",
-          "date": "2026-11-11"
+          "title": "Phison CEO says AI giants won't slow despite Nvidia turmoil, scraps Taoyuan plans over Micron labor dispute",
+          "source": "digitimes",
+          "sourceClass": "authoritative-media",
+          "url": "https://www.digitimes.com/news/a20261120pd201/phison-ceo-nvidia-micron-investment.html",
+          "date": "2026-11-20"
         }
       ],
       "sources": [
