@@ -1,9 +1,9 @@
 {
   "schemaVersion": "1.1",
   "type": "executive-decision-snapshot",
-  "runId": "46513522409",
-  "generatedAt": "2026-11-30T21:26:07.410Z",
-  "expiresAt": "2026-12-01T23:26:05.721Z",
+  "runId": "46564924402",
+  "generatedAt": "2026-12-01T03:12:57.134Z",
+  "expiresAt": "2026-12-02T05:12:55.896Z",
   "state": "DECISION_READY",
   "freshness": {
     "score": 92.6,
@@ -63,18 +63,18 @@
       "killCriteria": "Trace 접근권·Qualification 경로·확정 물량·NRE 회수 중 2개 이상이 확인되지 않으면 Full-Custom 투자를 중단",
       "evidence": [
         {
-          "id": "7b62e0e94f32b1c3473b",
+          "id": "6a8edda1fc2e102a49b3",
           "ruleId": "competitor-ramp",
           "title": "Samsung · HBM4 · QUALIFICATION",
           "source": "newsletter.semianalysis.com",
           "sourceId": "semi-analysis",
           "sourceClass": "research",
           "url": "https://newsletter.semianalysis.com/p/scaling-the-memory-wall-the-rise-and-roadmap-of-hbm",
-          "publishedAt": "2026-11-25",
+          "publishedAt": "2026-11-30",
           "stage": "QUALIFICATION",
           "confidence": "research-observed",
           "claimType": "market-estimate",
-          "asOf": "2026-11-25",
+          "asOf": "2026-11-30",
           "excerpt": "HBM4, Custom Base Die, Shoreline Expansion, Process Flow, China Domestic Production, Samsung Qualification"
         },
         {
@@ -151,10 +151,10 @@
       "deliverable": "Workload Trace · Bottleneck Tree · Architecture Benchmark · TCO",
       "status": "DECISION_READY",
       "whatChanged": "KV Cache 지배 병목을 HBM·Host DRAM/CXL·eSSD 계층화로 낮출 것인가",
-      "latestSignal": "뉴스 아카이브 | 솔리다임 뉴스룸",
-      "sourceStage": "COMMERCIAL_SHIPMENT",
+      "latestSignal": "Samsung · HBM4 · QUALIFICATION",
+      "sourceStage": "QUALIFICATION",
       "stage": "ARCHITECTURE_BENCHMARK",
-      "confidence": "verified-primary",
+      "confidence": "research-observed",
       "customerPain": "긴 Context·동시 실행·KV 이동으로 TTFT/TPOT와 Cost per Successful Task가 악화",
       "factBoundary": "공식 원문·제품 Stage·날짜가 확인된 내용만 사실로 승격 · 전망 수치는 시장 추정치로 분리",
       "hypothesisStatus": "strategy-hypothesis",
@@ -188,6 +188,21 @@
       "killCriteria": "동일 품질·SLO 조건에서 $/query와 Goodput/W 두 지표 모두 SW-only가 우위이면 HW 제안을 중단(2개 지표 기준)",
       "evidence": [
         {
+          "id": "dd56d76fae4744534c82",
+          "ruleId": "hbm4-production-stage",
+          "title": "Samsung · HBM4 · QUALIFICATION",
+          "source": "newsletter.semianalysis.com",
+          "sourceId": "semi-analysis",
+          "sourceClass": "research",
+          "url": "https://newsletter.semianalysis.com/p/scaling-the-memory-wall-the-rise-and-roadmap-of-hbm",
+          "publishedAt": "2026-11-30",
+          "stage": "QUALIFICATION",
+          "confidence": "research-observed",
+          "claimType": "market-estimate",
+          "asOf": "2026-11-30",
+          "excerpt": "HBM4, Custom Base Die, Shoreline Expansion, Process Flow, China Domestic Production, Samsung Qualification"
+        },
+        {
           "score": 1.75,
           "chunkId": "a0e6463c36f708d6eb6e",
           "title": "뉴스 아카이브 | 솔리다임 뉴스룸",
@@ -201,21 +216,6 @@
           "sourceChangeDetectedAt": "2026-11-16T14:50:11.426Z",
           "freshnessDays": 180,
           "documentStatus": "retained-last-verified"
-        },
-        {
-          "id": "32f8c98b9d410fbff0f5",
-          "ruleId": "hbm4-production-stage",
-          "title": "Samsung · HBM4 · QUALIFICATION",
-          "source": "newsletter.semianalysis.com",
-          "sourceId": "semi-analysis",
-          "sourceClass": "research",
-          "url": "https://newsletter.semianalysis.com/p/scaling-the-memory-wall-the-rise-and-roadmap-of-hbm",
-          "publishedAt": "2026-11-25",
-          "stage": "QUALIFICATION",
-          "confidence": "research-observed",
-          "claimType": "market-estimate",
-          "asOf": "2026-11-25",
-          "excerpt": "HBM4, Custom Base Die, Shoreline Expansion, Process Flow, China Domestic Production, Samsung Qualification"
         },
         {
           "score": 2.75,
@@ -601,12 +601,12 @@
           "microsoft-ai-infra"
         ],
         "currentSignal": {
-          "title": "AI 수요로 인해 가격이 인상됨에 따라 8인치 파운드리의 최대 생산 능력에 접근",
-          "decision": "출하량과 대당 탑재량을 분리하고 고객 CapEx·전력·패키징 제약을 반영해 제품군 시나리오를 갱신",
+          "title": "맞춤형 HBM 베이스 다이 — MediaTek, Marvell 및 Broadcom이 삼성, SKHY로부터 메모리 설계를 가져오려는 노력",
+          "decision": "고객 인증·공급 일정·베이스 다이·패키징 병목을 함께 확인한 뒤 프리미엄 캐파를 배분",
           "source": "digitimes.com",
-          "url": "https://www.digitimes.com/news/a20261130PD206/samsung-8-inch-wafer-capacity-demand-price-2026.html",
-          "publishedAt": "2026-11-30",
-          "evidenceLevel": "Reported"
+          "url": "https://www.digitimes.com/news/a20261201PD203/mediatek-marvell-broadcom-asic-design.html",
+          "publishedAt": "2026-12-01",
+          "evidenceLevel": "Watch"
         }
       },
       {
@@ -648,12 +648,12 @@
           "marvell-custom-hbm"
         ],
         "currentSignal": {
-          "title": "삼성전자, AI SSD 수요 예상 초과",
+          "title": "Crucial의 2TB PCIe 4.0 SSD는 현재 사용 가능한 가장 저렴한 2TB Gen4 SSD입니다",
           "decision": "NAND 계약가·웨이퍼 가격·eSSD 고객 신호를 분리해 Dalian/Solidigm의 제품 믹스와 가격 방어를 결정",
-          "source": "digitimes.com",
-          "url": "https://www.digitimes.com/news/a20261130VL205/samsung-ssd-pcie-demand-data.html",
+          "source": "tomshardware.com",
+          "url": "https://www.tomshardware.com/pc-components/crucials-2tb-pcie-4-0-ssd-is-the-least-expensive-2tb-gen4-ssd-available-right-now-expand-update-your-pc-storage-with-the-e100-for-only-usd249-during-cyber-monday-deals",
           "publishedAt": "2026-11-30",
-          "evidenceLevel": "Reported"
+          "evidenceLevel": "Watch"
         }
       },
       {
@@ -696,11 +696,11 @@
           "microsoft-ai-infra"
         ],
         "currentSignal": {
-          "title": "Scaling the Memory Wall: The Rise and Roadmap of HBM",
-          "decision": "고객 인증·공급 일정·베이스 다이·패키징 병목을 함께 확인한 뒤 프리미엄 캐파를 배분",
-          "source": "newsletter.semianalysis.com",
-          "url": "https://newsletter.semianalysis.com/p/scaling-the-memory-wall-the-rise-and-roadmap-of-hbm",
-          "publishedAt": "2026-11-25",
+          "title": "수익성 높은 AI 수요로 인해 2027년 자동차, 산업용 아날로그 칩 부족에 대한 우려가 촉발됨",
+          "decision": "출하량과 대당 탑재량을 분리하고 고객 CapEx·전력·패키징 제약을 반영해 제품군 시나리오를 갱신",
+          "source": "digitimes.com",
+          "url": "https://www.digitimes.com/news/a20261130PD227/industrial-automotive-demand-2027-data.html",
+          "publishedAt": "2026-11-30",
           "evidenceLevel": "Reported"
         }
       }
@@ -743,8 +743,8 @@
       },
       "enabled": true
     },
-    "runId": "46513522409",
-    "generatedAt": "2026-11-30T21:26:07.410Z",
+    "runId": "46564924402",
+    "generatedAt": "2026-12-01T03:12:57.134Z",
     "liveEvidenceCount": 3,
     "automation": {
       "taxonomy": "three-pillar-mece",
@@ -885,7 +885,7 @@
       "isCurrentStage": true
     },
     {
-      "id": "7b62e0e94f32b1c3473b",
+      "id": "6a8edda1fc2e102a49b3",
       "ruleId": "competitor-ramp",
       "eventType": "competitive-stage",
       "label": "경쟁사 Ramp·고객 공급",
@@ -907,10 +907,10 @@
       "sourceId": "semi-analysis",
       "sourceClass": "research",
       "sourceUrl": "https://newsletter.semianalysis.com/p/scaling-the-memory-wall-the-rise-and-roadmap-of-hbm",
-      "publishedAt": "2026-11-25",
+      "publishedAt": "2026-11-30",
       "confidence": "research-observed",
       "claimType": "market-estimate",
-      "asOf": "2026-11-25",
+      "asOf": "2026-11-30",
       "promotionStatus": "review",
       "contradictionStatus": "clear",
       "isCurrentStage": true

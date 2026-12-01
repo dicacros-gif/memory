@@ -1,8 +1,8 @@
 {
   "schemaVersion": "1.0",
   "clientArtifact": true,
-  "runId": "46513522409",
-  "generatedAt": "2026-11-30T21:26:07.410Z",
+  "runId": "46564924402",
+  "generatedAt": "2026-12-01T03:12:57.134Z",
   "automation": {
     "registry": "data/accounts.json",
     "companyFacts": "data/company-intelligence.json",
@@ -532,7 +532,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-07-31",
-        "ageDays": 122
+        "ageDays": 123
       }
     },
     {
@@ -850,7 +850,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-08-29",
-        "ageDays": 93
+        "ageDays": 94
       }
     },
     {
@@ -968,7 +968,17 @@
             "sourceId": "broadcom-ai"
           }
         ],
-        "painAxes": [],
+        "painAxes": [
+          {
+            "id": "logic-boundary",
+            "label": "로직 경계",
+            "mentions": 1,
+            "trend": "up",
+            "productIds": [
+              "custom-hbm"
+            ]
+          }
+        ],
         "supplierRelations": [
           {
             "supplierId": "samsung",
@@ -1046,7 +1056,9 @@
       },
       "executiveLens": {
         "question": "3자 Co-Design · Package Yield · NRE",
-        "painSignals": [],
+        "painSignals": [
+          "로직 경계"
+        ],
         "riskSignals": [],
         "recommendedProducts": [],
         "actions": [
@@ -1341,6 +1353,17 @@
         "quotes": [],
         "tech": [
           {
+            "key": "tech:Custom HBM",
+            "label": "Custom HBM",
+            "headline": "맞춤형 HBM 베이스 다이 — MediaTek, Marvell 및 Broadcom이 삼성, SKHY로부터 메모리 설계를 가져오려는 노력",
+            "url": "https://www.digitimes.com/news/a20261201PD203/mediatek-marvell-broadcom-asic-design.html",
+            "source": "digitimes.com",
+            "asOf": "2026-12-01",
+            "firstSeen": "2026-12-01",
+            "lastSeen": "2026-12-01",
+            "seenCount": 1
+          },
+          {
             "key": "tech:2nm",
             "label": "2nm",
             "headline": "삼성과 브로드컴, 메모리/파운드리로 협업 확대",
@@ -1369,6 +1392,24 @@
       },
       "derivedDemand": [
         {
+          "technology": "Custom HBM",
+          "systemShift": "XPU별 PPA 목표가 표준 스택으로 충족되지 않음",
+          "memoryNeed": "Base Die 단계부터 고객 사양에 맞춘 공동 설계",
+          "productAxis": "Custom HBM",
+          "stage": "QUALIFY",
+          "gate": "NRE 회수 · 확정 물량 · Margin",
+          "hold": "관측",
+          "firstSeen": "2026-12-01",
+          "lastSeen": "2026-12-01",
+          "evidenceCount": 1,
+          "evidenceIds": [
+            "1yep1ne"
+          ],
+          "evidence": "맞춤형 HBM 베이스 다이 — MediaTek, Marvell 및 Broadcom이 삼성, SKHY로부터 메모리 설계를 가져오려는 노력",
+          "source": "digitimes.com",
+          "url": "https://www.digitimes.com/news/a20261201PD203/mediatek-marvell-broadcom-asic-design.html"
+        },
+        {
           "technology": "2nm",
           "systemShift": "선단 공정 전환으로 로직 측 전력·면적 예산이 변화",
           "memoryNeed": "Base Die 공정 선택과 메모리 인터페이스 전력의 재조정",
@@ -1395,6 +1436,34 @@
         }
       ],
       "strategyOpportunities": [
+        {
+          "id": "broadcom:custom-hbm:asic-partner",
+          "accountId": "broadcom",
+          "account": "Broadcom",
+          "layer": "asic-partner",
+          "status": "watch",
+          "statusLabel": "추가 검증",
+          "signal": "Custom HBM · 관측",
+          "systemShift": "XPU별 PPA 목표가 표준 스택으로 충족되지 않음",
+          "painPoint": "XPU별 PPA 목표가 표준 스택으로 충족되지 않음에 맞춰 XPU·Base Die·PHY와 메모리 사양을 동시에 확정해야 함",
+          "memoryRequirement": "Base Die 단계부터 고객 사양에 맞춘 공동 설계",
+          "productAxis": "Custom HBM",
+          "solution": "Custom HBM 공동설계 · 인터페이스·전력·열 Requirement Lock",
+          "products": [
+            "Custom HBM"
+          ],
+          "newBiz": "Custom Silicon·Memory 공동설계 Design Win",
+          "economics": "NRE 회수 · Qualification Lead Time · Design Win",
+          "executionGate": "NRE 회수 · 확정 물량 · Margin",
+          "stage": "QUALIFY",
+          "evidence": {
+            "title": "맞춤형 HBM 베이스 다이 — MediaTek, Marvell 및 Broadcom이 삼성, SKHY로부터 메모리 설계를 가져오려는 노력",
+            "source": "digitimes.com",
+            "url": "https://www.digitimes.com/news/a20261201PD203/mediatek-marvell-broadcom-asic-design.html",
+            "asOf": "2026-12-01",
+            "count": 1
+          }
+        },
         {
           "id": "broadcom:2nm:asic-partner",
           "accountId": "broadcom",
@@ -1471,7 +1540,15 @@
           }
         ]
       },
-      "evidence": [],
+      "evidence": [
+        {
+          "title": "맞춤형 HBM 베이스 다이 — MediaTek, Marvell 및 Broadcom이 삼성, SKHY로부터 메모리 설계를 가져오려는 노력",
+          "source": "digitimes.com",
+          "sourceClass": "authoritative-media",
+          "url": "https://www.digitimes.com/news/a20261201pd203/mediatek-marvell-broadcom-asic-design.html",
+          "date": "2026-12-01"
+        }
+      ],
       "sources": [
         {
           "id": "broadcom-ai",
@@ -1548,7 +1625,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-09-02",
-        "ageDays": 89
+        "ageDays": 90
       }
     },
     {
@@ -1832,7 +1909,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-08-29",
-        "ageDays": 93
+        "ageDays": 94
       }
     },
     {
@@ -1951,7 +2028,17 @@
             "sourceId": "marvell-skhynix-cmmax-2026"
           }
         ],
-        "painAxes": [],
+        "painAxes": [
+          {
+            "id": "logic-boundary",
+            "label": "로직 경계",
+            "mentions": 1,
+            "trend": "up",
+            "productIds": [
+              "custom-hbm"
+            ]
+          }
+        ],
         "supplierRelations": [],
         "decisionFocus": []
       },
@@ -2015,9 +2102,13 @@
       },
       "executiveLens": {
         "question": "NRE · Interface Power · Package Yield · CMM-Ax Throughput/Latency · Time-to-Market",
-        "painSignals": [],
+        "painSignals": [
+          "로직 경계"
+        ],
         "riskSignals": [],
-        "recommendedProducts": [],
+        "recommendedProducts": [
+          "custom-hbm"
+        ],
         "actions": [
           {
             "phase": "DIAGNOSE",
@@ -2308,6 +2399,17 @@
             "firstSeen": "2026-08-24",
             "lastSeen": "2026-10-13",
             "seenCount": 3
+          },
+          {
+            "key": "tech:Custom HBM",
+            "label": "Custom HBM",
+            "headline": "맞춤형 HBM 베이스 다이 — MediaTek, Marvell 및 Broadcom이 삼성, SKHY로부터 메모리 설계를 가져오려는 노력",
+            "url": "https://www.digitimes.com/news/a20261201PD203/mediatek-marvell-broadcom-asic-design.html",
+            "source": "digitimes.com",
+            "asOf": "2026-12-01",
+            "firstSeen": "2026-12-01",
+            "lastSeen": "2026-12-01",
+            "seenCount": 1
           }
         ],
         "stances": [
@@ -2365,6 +2467,24 @@
           "evidence": "Marvell boosts CXL-connected memory capacity and speed with AI in mind",
           "source": "blocksandfiles.com",
           "url": "https://www.blocksandfiles.com/ai-ml/2026/10/13/marvell-boosts-cxl-connected-memory-capacity-and-speed-with-ai-in-mind/5302832"
+        },
+        {
+          "technology": "Custom HBM",
+          "systemShift": "XPU별 PPA 목표가 표준 스택으로 충족되지 않음",
+          "memoryNeed": "Base Die 단계부터 고객 사양에 맞춘 공동 설계",
+          "productAxis": "Custom HBM",
+          "stage": "QUALIFY",
+          "gate": "NRE 회수 · 확정 물량 · Margin",
+          "hold": "관측",
+          "firstSeen": "2026-12-01",
+          "lastSeen": "2026-12-01",
+          "evidenceCount": 1,
+          "evidenceIds": [
+            "1yep1ne"
+          ],
+          "evidence": "맞춤형 HBM 베이스 다이 — MediaTek, Marvell 및 Broadcom이 삼성, SKHY로부터 메모리 설계를 가져오려는 노력",
+          "source": "digitimes.com",
+          "url": "https://www.digitimes.com/news/a20261201PD203/mediatek-marvell-broadcom-asic-design.html"
         }
       ],
       "silicon": {
@@ -2398,6 +2518,34 @@
         }
       ],
       "strategyOpportunities": [
+        {
+          "id": "marvell:custom-hbm:asic-partner",
+          "accountId": "marvell",
+          "account": "Marvell",
+          "layer": "asic-partner",
+          "status": "watch",
+          "statusLabel": "추가 검증",
+          "signal": "Custom HBM · 관측",
+          "systemShift": "XPU별 PPA 목표가 표준 스택으로 충족되지 않음",
+          "painPoint": "XPU별 PPA 목표가 표준 스택으로 충족되지 않음에 맞춰 XPU·Base Die·PHY와 메모리 사양을 동시에 확정해야 함",
+          "memoryRequirement": "Base Die 단계부터 고객 사양에 맞춘 공동 설계",
+          "productAxis": "Custom HBM",
+          "solution": "Custom HBM 공동설계 · 인터페이스·전력·열 Requirement Lock",
+          "products": [
+            "Custom HBM"
+          ],
+          "newBiz": "Custom Silicon·Memory 공동설계 Design Win",
+          "economics": "NRE 회수 · Qualification Lead Time · Design Win",
+          "executionGate": "NRE 회수 · 확정 물량 · Margin",
+          "stage": "QUALIFY",
+          "evidence": {
+            "title": "맞춤형 HBM 베이스 다이 — MediaTek, Marvell 및 Broadcom이 삼성, SKHY로부터 메모리 설계를 가져오려는 노력",
+            "source": "digitimes.com",
+            "url": "https://www.digitimes.com/news/a20261201PD203/mediatek-marvell-broadcom-asic-design.html",
+            "asOf": "2026-12-01",
+            "count": 1
+          }
+        },
         {
           "id": "marvell:custom-asic:asic-partner",
           "accountId": "marvell",
@@ -2522,7 +2670,15 @@
           }
         ]
       },
-      "evidence": [],
+      "evidence": [
+        {
+          "title": "맞춤형 HBM 베이스 다이 — MediaTek, Marvell 및 Broadcom이 삼성, SKHY로부터 메모리 설계를 가져오려는 노력",
+          "source": "digitimes.com",
+          "sourceClass": "authoritative-media",
+          "url": "https://www.digitimes.com/news/a20261201pd203/mediatek-marvell-broadcom-asic-design.html",
+          "date": "2026-12-01"
+        }
+      ],
       "sources": [
         {
           "id": "marvell-custom-asic",
@@ -2588,7 +2744,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-08-27",
-        "ageDays": 95
+        "ageDays": 96
       }
     },
     {
@@ -2698,16 +2854,6 @@
         ],
         "painAxes": [
           {
-            "id": "bandwidth",
-            "label": "대역폭",
-            "mentions": 1,
-            "trend": "up",
-            "productIds": [
-              "custom-hbm",
-              "ai-n-b"
-            ]
-          },
-          {
             "id": "logic-boundary",
             "label": "로직 경계",
             "mentions": 1,
@@ -2747,7 +2893,6 @@
       "executiveLens": {
         "question": "HBM 구매 주체·I/O 인터페이스·최종 패키징 책임 확인 · 매출 총액보다 부가가치·수율 부담·운전자본 검토",
         "painSignals": [
-          "대역폭",
           "로직 경계"
         ],
         "riskSignals": [],
@@ -2867,13 +3012,13 @@
           {
             "key": "tech:Custom HBM",
             "label": "Custom HBM",
-            "headline": "Google은 맞춤형 HBM5 디자인을 위해 MediaTek을 활용할 수 있습니다.",
-            "url": "https://www.digitimes.com/news/a20261130VL209/google-design-mediatek-hbm-accelerator.html",
+            "headline": "맞춤형 HBM 베이스 다이 — MediaTek, Marvell 및 Broadcom이 삼성, SKHY로부터 메모리 설계를 가져오려는 노력",
+            "url": "https://www.digitimes.com/news/a20261201PD203/mediatek-marvell-broadcom-asic-design.html",
             "source": "digitimes.com",
-            "asOf": "2026-11-30",
+            "asOf": "2026-12-01",
             "firstSeen": "2026-11-30",
-            "lastSeen": "2026-11-30",
-            "seenCount": 1
+            "lastSeen": "2026-12-01",
+            "seenCount": 2
           },
           {
             "key": "tech:CoWoS",
@@ -2937,6 +3082,25 @@
           "url": "https://www.digitimes.com/news/a20261130VL209/google-design-mediatek-hbm-accelerator.html"
         },
         {
+          "technology": "Custom HBM",
+          "systemShift": "XPU별 PPA 목표가 표준 스택으로 충족되지 않음",
+          "memoryNeed": "Base Die 단계부터 고객 사양에 맞춘 공동 설계",
+          "productAxis": "Custom HBM",
+          "stage": "QUALIFY",
+          "gate": "NRE 회수 · 확정 물량 · Margin",
+          "hold": "반복",
+          "firstSeen": "2026-11-30",
+          "lastSeen": "2026-12-01",
+          "evidenceCount": 2,
+          "evidenceIds": [
+            "01me2ud",
+            "1yep1ne"
+          ],
+          "evidence": "맞춤형 HBM 베이스 다이 — MediaTek, Marvell 및 Broadcom이 삼성, SKHY로부터 메모리 설계를 가져오려는 노력",
+          "source": "digitimes.com",
+          "url": "https://www.digitimes.com/news/a20261201PD203/mediatek-marvell-broadcom-asic-design.html"
+        },
+        {
           "technology": "HBM5",
           "systemShift": "차차세대 논의가 시작되며 구조 선택지가 다시 열림",
           "memoryNeed": "적층 구조와 인터페이스를 고객 로드맵과 함께 선정",
@@ -2950,24 +3114,6 @@
           "evidenceIds": [
             "14d5tdv",
             "0wqlyun",
-            "01me2ud"
-          ],
-          "evidence": "Google은 맞춤형 HBM5 디자인을 위해 MediaTek을 활용할 수 있습니다.",
-          "source": "digitimes.com",
-          "url": "https://www.digitimes.com/news/a20261130VL209/google-design-mediatek-hbm-accelerator.html"
-        },
-        {
-          "technology": "Custom HBM",
-          "systemShift": "XPU별 PPA 목표가 표준 스택으로 충족되지 않음",
-          "memoryNeed": "Base Die 단계부터 고객 사양에 맞춘 공동 설계",
-          "productAxis": "Custom HBM",
-          "stage": "QUALIFY",
-          "gate": "NRE 회수 · 확정 물량 · Margin",
-          "hold": "관측",
-          "firstSeen": "2026-11-30",
-          "lastSeen": "2026-11-30",
-          "evidenceCount": 1,
-          "evidenceIds": [
             "01me2ud"
           ],
           "evidence": "Google은 맞춤형 HBM5 디자인을 위해 MediaTek을 활용할 수 있습니다.",
@@ -3019,6 +3165,34 @@
         }
       ],
       "strategyOpportunities": [
+        {
+          "id": "mediatek:custom-hbm:asic-partner",
+          "accountId": "mediatek",
+          "account": "MediaTek",
+          "layer": "asic-partner",
+          "status": "watch",
+          "statusLabel": "추가 검증",
+          "signal": "Custom HBM · 반복",
+          "systemShift": "XPU별 PPA 목표가 표준 스택으로 충족되지 않음",
+          "painPoint": "XPU별 PPA 목표가 표준 스택으로 충족되지 않음에 맞춰 XPU·Base Die·PHY와 메모리 사양을 동시에 확정해야 함",
+          "memoryRequirement": "Base Die 단계부터 고객 사양에 맞춘 공동 설계",
+          "productAxis": "Custom HBM",
+          "solution": "Custom HBM 공동설계 · 인터페이스·전력·열 Requirement Lock",
+          "products": [
+            "Custom HBM"
+          ],
+          "newBiz": "Custom Silicon·Memory 공동설계 Design Win",
+          "economics": "NRE 회수 · Qualification Lead Time · Design Win",
+          "executionGate": "NRE 회수 · 확정 물량 · Margin",
+          "stage": "QUALIFY",
+          "evidence": {
+            "title": "맞춤형 HBM 베이스 다이 — MediaTek, Marvell 및 Broadcom이 삼성, SKHY로부터 메모리 설계를 가져오려는 노력",
+            "source": "digitimes.com",
+            "url": "https://www.digitimes.com/news/a20261201PD203/mediatek-marvell-broadcom-asic-design.html",
+            "asOf": "2026-12-01",
+            "count": 2
+          }
+        },
         {
           "id": "mediatek:tpu:asic-partner",
           "accountId": "mediatek",
@@ -3073,34 +3247,6 @@
             "url": "https://www.digitimes.com/news/a20261130VL209/google-design-mediatek-hbm-accelerator.html",
             "asOf": "2026-11-30",
             "count": 3
-          }
-        },
-        {
-          "id": "mediatek:custom-hbm:asic-partner",
-          "accountId": "mediatek",
-          "account": "MediaTek",
-          "layer": "asic-partner",
-          "status": "watch",
-          "statusLabel": "추가 검증",
-          "signal": "Custom HBM · 관측",
-          "systemShift": "XPU별 PPA 목표가 표준 스택으로 충족되지 않음",
-          "painPoint": "XPU별 PPA 목표가 표준 스택으로 충족되지 않음에 맞춰 XPU·Base Die·PHY와 메모리 사양을 동시에 확정해야 함",
-          "memoryRequirement": "Base Die 단계부터 고객 사양에 맞춘 공동 설계",
-          "productAxis": "Custom HBM",
-          "solution": "Custom HBM 공동설계 · 인터페이스·전력·열 Requirement Lock",
-          "products": [
-            "Custom HBM"
-          ],
-          "newBiz": "Custom Silicon·Memory 공동설계 Design Win",
-          "economics": "NRE 회수 · Qualification Lead Time · Design Win",
-          "executionGate": "NRE 회수 · 확정 물량 · Margin",
-          "stage": "QUALIFY",
-          "evidence": {
-            "title": "Google은 맞춤형 HBM5 디자인을 위해 MediaTek을 활용할 수 있습니다.",
-            "source": "digitimes.com",
-            "url": "https://www.digitimes.com/news/a20261130VL209/google-design-mediatek-hbm-accelerator.html",
-            "asOf": "2026-11-30",
-            "count": 1
           }
         },
         {
@@ -3184,11 +3330,11 @@
       },
       "evidence": [
         {
-          "title": "Google은 맞춤형 HBM5 디자인을 위해 MediaTek을 활용가능",
+          "title": "맞춤형 HBM 베이스 다이 — MediaTek, Marvell 및 Broadcom이 삼성, SKHY로부터 메모리 설계를 가져오려는 노력",
           "source": "digitimes.com",
           "sourceClass": "authoritative-media",
-          "url": "https://www.digitimes.com/news/a20261130vl209/google-design-mediatek-hbm-accelerator.html",
-          "date": "2026-11-30"
+          "url": "https://www.digitimes.com/news/a20261201pd203/mediatek-marvell-broadcom-asic-design.html",
+          "date": "2026-12-01"
         }
       ],
       "sources": [
@@ -3211,7 +3357,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-08-29",
-        "ageDays": 93
+        "ageDays": 94
       }
     },
     {
@@ -4096,7 +4242,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-08-27",
-        "ageDays": 95
+        "ageDays": 96
       }
     },
     {
@@ -4658,7 +4804,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-08-27",
-        "ageDays": 95
+        "ageDays": 96
       }
     },
     {
@@ -4787,27 +4933,7 @@
             "sourceId": "apple-pcc-expanding-2026"
           }
         ],
-        "painAxes": [
-          {
-            "id": "capacity",
-            "label": "용량",
-            "mentions": 1,
-            "trend": "up",
-            "productIds": [
-              "ai-d-b",
-              "ai-n-d"
-            ]
-          },
-          {
-            "id": "package-foundry",
-            "label": "패키징·파운드리",
-            "mentions": 1,
-            "trend": "up",
-            "productIds": [
-              "custom-hbm"
-            ]
-          }
-        ],
+        "painAxes": [],
         "supplierRelations": [],
         "decisionFocus": []
       },
@@ -4866,16 +4992,9 @@
       },
       "executiveLens": {
         "question": "Workload Placement · Energy/Task · Privacy · On-device 용량",
-        "painSignals": [
-          "용량",
-          "패키징·파운드리"
-        ],
+        "painSignals": [],
         "riskSignals": [],
-        "recommendedProducts": [
-          "ai-d-b",
-          "ai-n-d",
-          "custom-hbm"
-        ],
+        "recommendedProducts": [],
         "actions": [
           {
             "phase": "DIAGNOSE",
@@ -5066,15 +5185,7 @@
           "basis": "memory-lens"
         }
       ],
-      "evidence": [
-        {
-          "title": "주간 뉴스 정리: 메모리 거대 기업이 다년간 계약을 체결 · 인텔 18A, 수율 70% 달성",
-          "source": "digitimes.com",
-          "sourceClass": "authoritative-media",
-          "url": "https://www.digitimes.com/news/a20261130vl200/weekly-news-roundup-micron-samsung-sk-hynix-intel-capacity-demand-2026.html",
-          "date": "2026-11-30"
-        }
-      ],
+      "evidence": [],
       "sources": [
         {
           "id": "apple-ai-infra",
@@ -5119,7 +5230,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-07-08",
-        "ageDays": 145
+        "ageDays": 146
       }
     },
     {
@@ -5355,7 +5466,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-08-29",
-        "ageDays": 93
+        "ageDays": 94
       }
     },
     {
@@ -5473,27 +5584,7 @@
             "sourceId": "google-cloud-next26-tpu8"
           }
         ],
-        "painAxes": [
-          {
-            "id": "bandwidth",
-            "label": "대역폭",
-            "mentions": 1,
-            "trend": "up",
-            "productIds": [
-              "custom-hbm",
-              "ai-n-b"
-            ]
-          },
-          {
-            "id": "logic-boundary",
-            "label": "로직 경계",
-            "mentions": 1,
-            "trend": "up",
-            "productIds": [
-              "custom-hbm"
-            ]
-          }
-        ],
+        "painAxes": [],
         "supplierRelations": [
           {
             "supplierId": "samsung",
@@ -5643,15 +5734,9 @@
       },
       "executiveLens": {
         "question": "칩당 HBM × 인증 물량 × 공급 배분으로 기회 산정 · v10 Compute KGD·I/O·HBM·패키징의 책임과 수율 확정",
-        "painSignals": [
-          "대역폭",
-          "로직 경계"
-        ],
+        "painSignals": [],
         "riskSignals": [],
-        "recommendedProducts": [
-          "custom-hbm",
-          "ai-n-b"
-        ],
+        "recommendedProducts": [],
         "actions": [
           {
             "phase": "DIAGNOSE",
@@ -6385,15 +6470,7 @@
           }
         ]
       },
-      "evidence": [
-        {
-          "title": "Google은 맞춤형 HBM5 디자인을 위해 MediaTek을 활용가능",
-          "source": "digitimes.com",
-          "sourceClass": "authoritative-media",
-          "url": "https://www.digitimes.com/news/a20261130vl209/google-design-mediatek-hbm-accelerator.html",
-          "date": "2026-11-30"
-        }
-      ],
+      "evidence": [],
       "sources": [
         {
           "id": "google-cloud-tpu",
@@ -6472,7 +6549,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-08-27",
-        "ageDays": 95
+        "ageDays": 96
       }
     },
     {
@@ -6993,7 +7070,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-08-27",
-        "ageDays": 95
+        "ageDays": 96
       }
     },
     {
@@ -7103,27 +7180,7 @@
             "sourceId": "microsoft-ai-infra"
           }
         ],
-        "painAxes": [
-          {
-            "id": "capacity",
-            "label": "용량",
-            "mentions": 1,
-            "trend": "up",
-            "productIds": [
-              "ai-d-b",
-              "ai-n-d"
-            ]
-          },
-          {
-            "id": "package-foundry",
-            "label": "패키징·파운드리",
-            "mentions": 1,
-            "trend": "up",
-            "productIds": [
-              "custom-hbm"
-            ]
-          }
-        ],
+        "painAxes": [],
         "supplierRelations": [
           {
             "supplierId": "skhynix",
@@ -7175,16 +7232,9 @@
       },
       "executiveLens": {
         "question": "Model Portability · Region Ramp · TCO",
-        "painSignals": [
-          "용량",
-          "패키징·파운드리"
-        ],
+        "painSignals": [],
         "riskSignals": [],
-        "recommendedProducts": [
-          "ai-d-b",
-          "ai-n-d",
-          "custom-hbm"
-        ],
+        "recommendedProducts": [],
         "actions": [
           {
             "phase": "DIAGNOSE",
@@ -7581,15 +7631,7 @@
           }
         ]
       },
-      "evidence": [
-        {
-          "title": "주간 뉴스 정리: 메모리 거대 기업이 다년간 계약을 체결 · 인텔 18A, 수율 70% 달성",
-          "source": "digitimes.com",
-          "sourceClass": "authoritative-media",
-          "url": "https://www.digitimes.com/news/a20261130vl200/weekly-news-roundup-micron-samsung-sk-hynix-intel-capacity-demand-2026.html",
-          "date": "2026-11-30"
-        }
-      ],
+      "evidence": [],
       "sources": [
         {
           "id": "microsoft-ai-infra",
@@ -7626,7 +7668,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-08-27",
-        "ageDays": 95
+        "ageDays": 96
       }
     },
     {
@@ -7749,7 +7791,7 @@
           {
             "id": "capacity",
             "label": "용량",
-            "mentions": 3,
+            "mentions": 2,
             "trend": "up",
             "productIds": [
               "ai-d-b",
@@ -7764,15 +7806,6 @@
             "productIds": [
               "custom-hbm",
               "ai-n-b"
-            ]
-          },
-          {
-            "id": "package-foundry",
-            "label": "패키징·파운드리",
-            "mentions": 1,
-            "trend": "up",
-            "productIds": [
-              "custom-hbm"
             ]
           }
         ],
@@ -7877,8 +7910,7 @@
         "question": "Qualification · Ramp · Package Capacity",
         "painSignals": [
           "용량",
-          "대역폭",
-          "패키징·파운드리"
+          "대역폭"
         ],
         "riskSignals": [
           "가격 정책"
@@ -8982,11 +9014,11 @@
             "family": "NVIDIA Platform",
             "memoryProfile": "패키징 용량이 출하 상한 · HBM 매칭 스택 확보가 곧 물량",
             "relation": "자체 설계",
-            "seenCount": 4,
+            "seenCount": 5,
             "firstSeen": "2026-08-25",
-            "lastSeen": "2026-10-27",
-            "headline": "TSMC는 Nvidia Blackwell과 Rubin 칩이 패키징 용량에 압력을 가함에 따라 CoWoS 가격을 20% 인상할 것으로 알려졌습니다.",
-            "url": "https://www.tomshardware.com/tech-industry/semiconductors/tsmc-reportedly-weighs-20-percent-cowos-price-increase-as-nvidia-blackwell-and-rubin-chips-put-pressure-on-packaging-capacity-equipment-lead-times-stretch-to-eight-months"
+            "lastSeen": "2026-11-30",
+            "headline": "엔비디아의 중국 블랙웰 발견으로 대만의 AI 서버 공급망이 조사 대상이 됐다.",
+            "url": "https://www.digitimes.com/news/a20261130VL202/nvidia-taiwan-ai-server-blackwell-ceo.html"
           }
         ],
         "coversTraining": true,
@@ -9186,6 +9218,22 @@
             "attributionVersion": 1
           },
           {
+            "name": "Jensen Huang's",
+            "role": "CEO",
+            "seenCount": 3,
+            "firstSeen": "2026-11-23",
+            "lastSeen": "2026-11-30",
+            "url": "https://www.digitimes.com/news/a20261130VL202/nvidia-taiwan-ai-server-blackwell-ceo.html",
+            "headline": "엔비디아의 중국 블랙웰 발견으로 대만의 AI 서버 공급망이 조사 대상이 됐다.",
+            "source": "digitimes.com",
+            "evidenceIds": [
+              "v2|jensen huang's|ceo|https://www.digitimes.com/news/a20261123vl200/weekly-news-roundup-tsmc-sk-hynix-chips-equipment-investment.html||2026-11-23|digitimes.com",
+              "v2|jensen huang's|ceo|https://www.digitimes.com/news/a20261126pd208/analog-ic-capacity-financing-2027.html||2026-11-27|digitimes.com",
+              "v2|jensen huang's|ceo|https://www.digitimes.com/news/a20261130vl202/nvidia-taiwan-ai-server-blackwell-ceo.html||2026-11-30|digitimes.com"
+            ],
+            "attributionVersion": 1
+          },
+          {
             "name": "Jensen Huang.",
             "role": "CEO",
             "seenCount": 3,
@@ -9198,21 +9246,6 @@
               "v2|jensen huang.|ceo|https://www.digitimes.com/news/a20261110vl203/nvidia-samsung-investigation-sk-hynix-ceo.html||2026-11-10|digitimes.com",
               "v2|jensen huang.|ceo|https://www.digitimes.com/news/a20261116vl202/weekly-news-roundup-dram-investment-micron-samsung-sk-hynix-2026.html||2026-11-16|digitimes.com",
               "v2|jensen huang.|ceo|https://www.digitimes.com/news/a20261124pd226.html||2026-11-24|digitimes.com"
-            ],
-            "attributionVersion": 1
-          },
-          {
-            "name": "Jensen Huang's",
-            "role": "CEO",
-            "seenCount": 2,
-            "firstSeen": "2026-11-23",
-            "lastSeen": "2026-11-27",
-            "url": "https://www.digitimes.com/news/a20261126PD208/analog-ic-capacity-financing-2027.html",
-            "headline": "2027년 공급이 주요 관심사가 되면서 AI 불확실성에도 불구하고 아날로그 IC 부족은 지속",
-            "source": "digitimes.com",
-            "evidenceIds": [
-              "v2|jensen huang's|ceo|https://www.digitimes.com/news/a20261123vl200/weekly-news-roundup-tsmc-sk-hynix-chips-equipment-investment.html||2026-11-23|digitimes.com",
-              "v2|jensen huang's|ceo|https://www.digitimes.com/news/a20261126pd208/analog-ic-capacity-financing-2027.html||2026-11-27|digitimes.com"
             ],
             "attributionVersion": 1
           }
@@ -9337,6 +9370,20 @@
           "date": "2026-07-25"
         },
         {
+          "title": "엔비디아의 중국 블랙웰 발견으로 대만의 AI 서버 공급망이 조사 대상이 됐다",
+          "source": "digitimes.com",
+          "sourceClass": "authoritative-media",
+          "url": "https://www.digitimes.com/news/a20261130vl202/nvidia-taiwan-ai-server-blackwell-ceo.html",
+          "date": "2026-11-30"
+        },
+        {
+          "title": "Nvidia의 Alibaba에 대한 610,000칩 입찰이 중단되고 T-Head의 8년 AI 칩 베팅이 시작",
+          "source": "digitimes.com",
+          "sourceClass": "authoritative-media",
+          "url": "https://www.digitimes.com/news/a20261130pd210/alibaba-t-head-chips-ai-chip-nvidia.html",
+          "date": "2026-11-30"
+        },
+        {
           "title": "Kioxia와 Nvidia의 고대역 메모리 용량 병목 현상 방지",
           "source": "blocksandfiles.com",
           "sourceClass": "authoritative-media",
@@ -9349,20 +9396,6 @@
           "sourceClass": "authoritative-media",
           "url": "https://www.tomshardware.com/desktops/gaming-pcs/the-price-has-dropped-again-on-this-rtx-5090-and-ryzen-9-9950x3d-now-usd1-650-off-ibuypowers-prebuilt-gaming-pc-with-4tb-ssd-and-32gb-ram-gets-a-massive-price-cut",
           "date": "2026-11-30"
-        },
-        {
-          "title": "주간 뉴스 정리: 메모리 거대 기업이 다년간 계약을 체결 · 인텔 18A, 수율 70% 달성",
-          "source": "digitimes.com",
-          "sourceClass": "authoritative-media",
-          "url": "https://www.digitimes.com/news/a20261130vl200/weekly-news-roundup-micron-samsung-sk-hynix-intel-capacity-demand-2026.html",
-          "date": "2026-11-30"
-        },
-        {
-          "title": "Phison CEO says AI giants won't slow despite Nvidia turmoil, scraps Taoyuan plans over Micron labor dispute",
-          "source": "digitimes",
-          "sourceClass": "authoritative-media",
-          "url": "https://www.digitimes.com/news/a20261120pd201/phison-ceo-nvidia-micron-investment.html",
-          "date": "2026-11-20"
         }
       ],
       "sources": [
@@ -9517,7 +9550,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-10-13",
-        "ageDays": 48
+        "ageDays": 49
       }
     },
     {
@@ -10208,7 +10241,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-08-27",
-        "ageDays": 95
+        "ageDays": 96
       }
     },
     {
@@ -10486,7 +10519,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-09-10",
-        "ageDays": 81
+        "ageDays": 82
       }
     },
     {
@@ -10847,7 +10880,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-08-27",
-        "ageDays": 95
+        "ageDays": 96
       }
     },
     {
@@ -11147,7 +11180,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-08-27",
-        "ageDays": 95
+        "ageDays": 96
       }
     },
     {
@@ -11260,27 +11293,7 @@
             "sourceId": "nvidia-coherent-2026"
           }
         ],
-        "painAxes": [
-          {
-            "id": "capacity",
-            "label": "용량",
-            "mentions": 1,
-            "trend": "up",
-            "productIds": [
-              "ai-d-b",
-              "ai-n-d"
-            ]
-          },
-          {
-            "id": "package-foundry",
-            "label": "패키징·파운드리",
-            "mentions": 1,
-            "trend": "up",
-            "productIds": [
-              "custom-hbm"
-            ]
-          }
-        ],
+        "painAxes": [],
         "supplierRelations": [],
         "decisionFocus": []
       },
@@ -11304,10 +11317,7 @@
       },
       "executiveLens": {
         "question": "Bandwidth/W · Yield · US Capacity · Qualification",
-        "painSignals": [
-          "용량",
-          "패키징·파운드리"
-        ],
+        "painSignals": [],
         "riskSignals": [],
         "recommendedProducts": [],
         "actions": [
@@ -11594,13 +11604,6 @@
           "sourceClass": "public",
           "url": "https://nvidianews.nvidia.com/news/nvidia-and-coherent-announce-strategic-partnership-to-develop-optics-technology-to-scale-next-generation-data-center-architecture",
           "date": "2026-03-02"
-        },
-        {
-          "title": "주간 뉴스 정리: 메모리 거대 기업이 다년간 계약을 체결 · 인텔 18A, 수율 70% 달성",
-          "source": "digitimes.com",
-          "sourceClass": "authoritative-media",
-          "url": "https://www.digitimes.com/news/a20261130vl200/weekly-news-roundup-micron-samsung-sk-hynix-intel-capacity-demand-2026.html",
-          "date": "2026-11-30"
         }
       ],
       "sources": [
@@ -11616,7 +11619,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-08-29",
-        "ageDays": 93
+        "ageDays": 94
       }
     },
     {
@@ -11737,46 +11740,7 @@
             "sourceId": "tsmc-3dfabric"
           }
         ],
-        "painAxes": [
-          {
-            "id": "package-foundry",
-            "label": "패키징·파운드리",
-            "mentions": 3,
-            "trend": "up",
-            "productIds": [
-              "custom-hbm"
-            ]
-          },
-          {
-            "id": "bandwidth",
-            "label": "대역폭",
-            "mentions": 2,
-            "trend": "up",
-            "productIds": [
-              "custom-hbm",
-              "ai-n-b"
-            ]
-          },
-          {
-            "id": "capacity",
-            "label": "용량",
-            "mentions": 1,
-            "trend": "up",
-            "productIds": [
-              "ai-d-b",
-              "ai-n-d"
-            ]
-          },
-          {
-            "id": "logic-boundary",
-            "label": "로직 경계",
-            "mentions": 1,
-            "trend": "up",
-            "productIds": [
-              "custom-hbm"
-            ]
-          }
-        ],
+        "painAxes": [],
         "supplierRelations": [],
         "decisionFocus": [
           "선단 노드 양산 램프와 고객 제품 전환",
@@ -11815,11 +11779,7 @@
       },
       "executiveLens": {
         "question": "Node Slot · Yield · Package Allocation",
-        "painSignals": [
-          "패키징·파운드리",
-          "대역폭",
-          "용량"
-        ],
+        "painSignals": [],
         "riskSignals": [],
         "recommendedProducts": [],
         "actions": [
@@ -12558,32 +12518,11 @@
       },
       "evidence": [
         {
-          "title": "미국 수출 통제로 현지화 가속화! 중국 패키징 제조사, 2.5D 기술과 TSMC 간 격차 좁혀졌다",
-          "source": "technews.tw",
-          "sourceClass": "authoritative-media",
-          "url": "https://technews.tw/2026/11/30/xinde-semiconductor-osat-advanced-packaging",
-          "date": "2026-11-30"
-        },
-        {
-          "title": "Google은 맞춤형 HBM5 디자인을 위해 MediaTek을 활용가능",
-          "source": "digitimes.com",
-          "sourceClass": "authoritative-media",
-          "url": "https://www.digitimes.com/news/a20261130vl209/google-design-mediatek-hbm-accelerator.html",
-          "date": "2026-11-30"
-        },
-        {
-          "title": "주간 뉴스 정리: 메모리 거대 기업이 다년간 계약을 체결 · 인텔 18A, 수율 70% 달성",
-          "source": "digitimes.com",
-          "sourceClass": "authoritative-media",
-          "url": "https://www.digitimes.com/news/a20261130vl200/weekly-news-roundup-micron-samsung-sk-hynix-intel-capacity-demand-2026.html",
-          "date": "2026-11-30"
-        },
-        {
-          "title": "SKHY, 맞춤형 HBM 확장 위해 TSMC 3nm 인재 노린다",
-          "source": "digitimes.com",
-          "sourceClass": "authoritative-media",
-          "url": "https://www.digitimes.com/news/a20261130pd208/sk-hynix-hbm-3nm-tsmc-talent.html",
-          "date": "2026-11-30"
+          "title": "\"DRAM 대부\" Kau, TSMC DRAM 소문을 거부하고 2년 내 CXMT의 10Fab 램프로 인한 과잉 위험 경고",
+          "source": "TrendForce",
+          "sourceClass": "news",
+          "url": "https://www.trendforce.com/news/2026/11/11/news-dram-godfather-kau-rejects-tsmc-dram-rumors-warns-of-supply-glut-as-cxmts-10-fabs-ramp-up-within-2-years",
+          "date": "2026-11-11"
         }
       ],
       "sources": [
@@ -12622,7 +12561,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-10-13",
-        "ageDays": 48
+        "ageDays": 49
       }
     },
     {
@@ -13162,7 +13101,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-08-29",
-        "ageDays": 93
+        "ageDays": 94
       }
     },
     {
@@ -14021,7 +13960,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-10-13",
-        "ageDays": 48
+        "ageDays": 49
       }
     },
     {
@@ -14451,24 +14390,24 @@
           {
             "key": "tech:HBM4",
             "label": "HBM4",
-            "headline": "Scaling the Memory Wall: The Rise and Roadmap of HBM",
+            "headline": "메모리 벽 확장: HBM의 부상과 로드맵",
             "url": "https://newsletter.semianalysis.com/p/scaling-the-memory-wall-the-rise-and-roadmap-of-hbm",
             "source": "newsletter.semianalysis.com",
-            "asOf": "2026-11-25",
+            "asOf": "2026-11-30",
             "firstSeen": "2026-08-26",
-            "lastSeen": "2026-11-25",
-            "seenCount": 14
+            "lastSeen": "2026-11-30",
+            "seenCount": 15
           },
           {
             "key": "tech:Custom HBM",
             "label": "Custom HBM",
-            "headline": "삼성, 맞춤형 HBM 푸시로 메모리 R&D 개편",
-            "url": "https://www.digitimes.com/news/a20261127VL206/samsung-development-hbm-lsi-design.html",
+            "headline": "맞춤형 HBM 베이스 다이 — MediaTek, Marvell 및 Broadcom이 삼성, SKHY로부터 메모리 설계를 가져오려는 노력",
+            "url": "https://www.digitimes.com/news/a20261201PD203/mediatek-marvell-broadcom-asic-design.html",
             "source": "digitimes.com",
-            "asOf": "2026-11-27",
+            "asOf": "2026-12-01",
             "firstSeen": "2026-08-24",
-            "lastSeen": "2026-11-27",
-            "seenCount": 6
+            "lastSeen": "2026-12-01",
+            "seenCount": 7
           },
           {
             "key": "tech:2nm",
@@ -14631,19 +14570,20 @@
           "gate": "NRE 회수 · 확정 물량 · Margin",
           "hold": "지속",
           "firstSeen": "2026-08-24",
-          "lastSeen": "2026-11-27",
-          "evidenceCount": 6,
+          "lastSeen": "2026-12-01",
+          "evidenceCount": 7,
           "evidenceIds": [
             "0m4djqm",
             "0d63qpl",
             "106hb70",
             "01jl2rz",
             "0bpoiza",
-            "0mqgpst"
+            "0mqgpst",
+            "1yep1ne"
           ],
-          "evidence": "삼성, 맞춤형 HBM 푸시로 메모리 R&D 개편",
+          "evidence": "맞춤형 HBM 베이스 다이 — MediaTek, Marvell 및 Broadcom이 삼성, SKHY로부터 메모리 설계를 가져오려는 노력",
           "source": "digitimes.com",
-          "url": "https://www.digitimes.com/news/a20261127VL206/samsung-development-hbm-lsi-design.html"
+          "url": "https://www.digitimes.com/news/a20261201PD203/mediatek-marvell-broadcom-asic-design.html"
         },
         {
           "technology": "HBM4",
@@ -14654,8 +14594,8 @@
           "gate": "Time-to-qualification · Design Win",
           "hold": "지속",
           "firstSeen": "2026-08-26",
-          "lastSeen": "2026-11-25",
-          "evidenceCount": 14,
+          "lastSeen": "2026-11-30",
+          "evidenceCount": 15,
           "evidenceIds": [
             "0fyqwvp",
             "1nzsr90",
@@ -14670,9 +14610,10 @@
             "0kk6n1r",
             "1ovbmhj",
             "11ui1nt",
-            "11kifyu"
+            "11kifyu",
+            "11aforw"
           ],
-          "evidence": "Scaling the Memory Wall: The Rise and Roadmap of HBM",
+          "evidence": "메모리 벽 확장: HBM의 부상과 로드맵",
           "source": "newsletter.semianalysis.com",
           "url": "https://newsletter.semianalysis.com/p/scaling-the-memory-wall-the-rise-and-roadmap-of-hbm"
         },
@@ -15020,7 +14961,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-10-08",
-        "ageDays": 53
+        "ageDays": 54
       }
     },
     {
@@ -15757,6 +15698,17 @@
             "seenCount": 3
           },
           {
+            "key": "tech:Custom HBM",
+            "label": "Custom HBM",
+            "headline": "맞춤형 HBM 베이스 다이 — MediaTek, Marvell 및 Broadcom이 삼성, SKHY로부터 메모리 설계를 가져오려는 노력",
+            "url": "https://www.digitimes.com/news/a20261201PD203/mediatek-marvell-broadcom-asic-design.html",
+            "source": "digitimes.com",
+            "asOf": "2026-12-01",
+            "firstSeen": "2026-08-24",
+            "lastSeen": "2026-12-01",
+            "seenCount": 2
+          },
+          {
             "key": "tech:Hybrid Bonding",
             "label": "Hybrid Bonding",
             "headline": "SK Hynix reportedly plans to buy HBM bonding tools from Besi",
@@ -15817,17 +15769,6 @@
             "headline": "분석: SKHY, HBF와 CPO로 HBM을 뛰어넘다",
             "url": "https://www.digitimes.com/news/a20260824PD216/sk-hynix-hbm-cpo-capacity-competition.html",
             "source": "digitimes",
-            "asOf": "2026-08-24",
-            "firstSeen": "2026-08-24",
-            "lastSeen": "2026-08-24",
-            "seenCount": 1
-          },
-          {
-            "key": "tech:Custom HBM",
-            "label": "Custom HBM",
-            "headline": "Hot Chips 2026: 삼성의 zHBM은 70%의 전력 효율성 향상을 주장합니다. SKHY, 인텔 EMIB 평가",
-            "url": "https://www.trendforce.com/news/2026/08/24/news-hot-chips-2026-samsungs-zhbm-claims-70-power-efficiency-gain-sk-hynix-evaluates-intel-emib/",
-            "source": "TrendForce",
             "asOf": "2026-08-24",
             "firstSeen": "2026-08-24",
             "lastSeen": "2026-08-24",
@@ -15972,6 +15913,25 @@
           "evidence": "중국의 eSSD 주문으로 삼성, SKHY에 미국 시장 기회 열림",
           "source": "digitimes.com",
           "url": "https://www.digitimes.com/news/a20261113VL225/samsung-sk-hynix-ssd-data-center-infrastructure-demand.html"
+        },
+        {
+          "technology": "Custom HBM",
+          "systemShift": "XPU별 PPA 목표가 표준 스택으로 충족되지 않음",
+          "memoryNeed": "Base Die 단계부터 고객 사양에 맞춘 공동 설계",
+          "productAxis": "Custom HBM",
+          "stage": "QUALIFY",
+          "gate": "NRE 회수 · 확정 물량 · Margin",
+          "hold": "반복",
+          "firstSeen": "2026-08-24",
+          "lastSeen": "2026-12-01",
+          "evidenceCount": 2,
+          "evidenceIds": [
+            "0m4djqm",
+            "1yep1ne"
+          ],
+          "evidence": "맞춤형 HBM 베이스 다이 — MediaTek, Marvell 및 Broadcom이 삼성, SKHY로부터 메모리 설계를 가져오려는 노력",
+          "source": "digitimes.com",
+          "url": "https://www.digitimes.com/news/a20261201PD203/mediatek-marvell-broadcom-asic-design.html"
         },
         {
           "technology": "3nm",
@@ -16124,24 +16084,6 @@
           "evidence": "분석: SKHY, HBF와 CPO로 HBM을 뛰어넘다",
           "source": "digitimes",
           "url": "https://www.digitimes.com/news/a20260824PD216/sk-hynix-hbm-cpo-capacity-competition.html"
-        },
-        {
-          "technology": "Custom HBM",
-          "systemShift": "XPU별 PPA 목표가 표준 스택으로 충족되지 않음",
-          "memoryNeed": "Base Die 단계부터 고객 사양에 맞춘 공동 설계",
-          "productAxis": "Custom HBM",
-          "stage": "QUALIFY",
-          "gate": "NRE 회수 · 확정 물량 · Margin",
-          "hold": "관측",
-          "firstSeen": "2026-08-24",
-          "lastSeen": "2026-08-24",
-          "evidenceCount": 1,
-          "evidenceIds": [
-            "0m4djqm"
-          ],
-          "evidence": "Hot Chips 2026: 삼성의 zHBM은 70%의 전력 효율성 향상을 주장합니다. SKHY, 인텔 EMIB 평가",
-          "source": "TrendForce",
-          "url": "https://www.trendforce.com/news/2026/08/24/news-hot-chips-2026-samsungs-zhbm-claims-70-power-efficiency-gain-sk-hynix-evaluates-intel-emib/"
         }
       ],
       "painPoints": [
@@ -16360,7 +16302,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-10-13",
-        "ageDays": 48
+        "ageDays": 49
       }
     },
     {
@@ -16830,7 +16772,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-09-09",
-        "ageDays": 82
+        "ageDays": 83
       }
     },
     {
@@ -17094,7 +17036,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-09-02",
-        "ageDays": 89
+        "ageDays": 90
       }
     },
     {
@@ -17338,7 +17280,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-08-29",
-        "ageDays": 93
+        "ageDays": 94
       }
     },
     {
@@ -17657,7 +17599,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-08-11",
-        "ageDays": 111
+        "ageDays": 112
       }
     },
     {
@@ -17914,7 +17856,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-08-29",
-        "ageDays": 93
+        "ageDays": 94
       }
     },
     {
@@ -18142,7 +18084,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-05-26",
-        "ageDays": 188
+        "ageDays": 189
       }
     },
     {
@@ -18352,7 +18294,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-03-16",
-        "ageDays": 259
+        "ageDays": 260
       }
     },
     {
@@ -18605,7 +18547,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-08-24",
-        "ageDays": 98
+        "ageDays": 99
       }
     },
     {
@@ -18884,7 +18826,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-06-01",
-        "ageDays": 182
+        "ageDays": 183
       }
     },
     {
@@ -19107,7 +19049,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-07-31",
-        "ageDays": 122
+        "ageDays": 123
       }
     },
     {
@@ -19409,7 +19351,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-10-13",
-        "ageDays": 48
+        "ageDays": 49
       }
     },
     {
@@ -19633,7 +19575,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-07-31",
-        "ageDays": 122
+        "ageDays": 123
       }
     },
     {
@@ -19842,7 +19784,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-07-31",
-        "ageDays": 122
+        "ageDays": 123
       }
     },
     {
@@ -20093,7 +20035,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-07-31",
-        "ageDays": 122
+        "ageDays": 123
       }
     }
   ],
