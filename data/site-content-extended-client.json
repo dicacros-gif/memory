@@ -1,14 +1,14 @@
 {
   "schemaVersion": "1.1",
-  "runId": "46674448498",
-  "generatedAt": "2026-12-01T15:20:47.050Z",
-  "expiresAt": "2026-12-02T17:20:44.889Z",
+  "runId": "46742495086",
+  "generatedAt": "2026-12-01T21:10:08.744Z",
+  "expiresAt": "2026-12-02T23:10:06.459Z",
   "clientArtifact": true,
   "decisionIntelligence": {
     "schemaVersion": "1.3",
     "status": "pass",
-    "generatedAt": "2026-12-01T15:19:18.901Z",
-    "runId": "46674448498",
+    "generatedAt": "2026-12-01T21:08:40.226Z",
+    "runId": "46742495086",
     "refreshTrigger": "full",
     "metrics": [
       {
@@ -122,66 +122,54 @@
     ],
     "eventTriggers": [
       {
-        "id": "5b4110ef63d17ec02c84",
+        "id": "cd14cf7b25bc0f4d29f9",
         "ruleId": "capacity-commitment",
         "label": "CapEx·Capacity·장기 물량",
         "priority": "quarterly",
-        "sourceId": "trendforce",
-        "source": "TrendForce",
-        "sourceClass": "research",
-        "title": "Tight DRAM Supply Gives Suppliers Greater Pricing Power in HBM, with HBM Contract Prices Expected to Surge Multiples Higher in 2027, Says TrendForce",
-        "url": "https://www.trendforce.com/presscenter/news/20260602-13074.html",
-        "publishedAt": "2026-06-02",
+        "sourceId": "vllm-kv-offloading",
+        "source": "vLLM KV Offloading",
+        "sourceClass": "official",
+        "title": "KV Offloading Usage Guide - vLLM",
+        "url": "https://docs.vllm.ai/en/latest/features/kv_offloading_usage",
+        "publishedAt": "2026-01-08",
         "changed": true
       },
       {
-        "id": "8e553fbe44ef2360fb57",
-        "ruleId": "customer-silicon-roadmap",
-        "label": "Customer Silicon · Memory Requirement",
-        "priority": "immediate",
-        "sourceId": "trendforce",
-        "source": "TrendForce",
-        "sourceClass": "research",
-        "title": "Tight DRAM Supply Gives Suppliers Greater Pricing Power in HBM, with HBM Contract Prices Expected to Surge Multiples Higher in 2027, Says TrendForce",
-        "url": "https://www.trendforce.com/presscenter/news/20260602-13074.html",
-        "publishedAt": "2026-06-02",
-        "changed": true
-      },
-      {
-        "id": "1ebc1a2045f212301800",
-        "ruleId": "contract-structure",
-        "label": "LTA · Prepayment · Committed Volume",
-        "priority": "immediate",
-        "sourceId": "trendforce",
-        "source": "TrendForce",
-        "sourceClass": "research",
-        "title": "Tight DRAM Supply Gives Suppliers Greater Pricing Power in HBM, with HBM Contract Prices Expected to Surge Multiples Higher in 2027, Says TrendForce",
-        "url": "https://www.trendforce.com/presscenter/news/20260602-13074.html",
-        "publishedAt": "2026-06-02",
-        "changed": true
-      },
-      {
-        "id": "d64fbf603ababbadf9db",
+        "id": "373c814a98253afc256b",
         "ruleId": "partner-codesign",
         "label": "Customer·Foundry Co-Design",
         "priority": "immediate",
-        "sourceId": "llm-serving-systems-research",
-        "source": "LLM Serving Systems Research",
-        "sourceClass": "research",
-        "title": "[2309.06180] Efficient Memory Management for Large Language Model Serving with PagedAttention",
-        "url": "https://arxiv.org/abs/2309.06180",
+        "sourceId": "vllm-kv-offloading",
+        "source": "vLLM KV Offloading",
+        "sourceClass": "official",
+        "title": "KV Offloading Usage Guide - vLLM",
+        "url": "https://docs.vllm.ai/en/latest/features/kv_offloading_usage",
+        "publishedAt": "2026-01-08",
         "changed": true
       },
       {
-        "id": "f2244202b7970aae5354",
+        "id": "6e7f0d4b22a9845aeb63",
         "ruleId": "customer-silicon-roadmap",
         "label": "Customer Silicon · Memory Requirement",
         "priority": "immediate",
-        "sourceId": "llm-serving-systems-research",
-        "source": "LLM Serving Systems Research",
-        "sourceClass": "research",
-        "title": "[2309.06180] Efficient Memory Management for Large Language Model Serving with PagedAttention",
-        "url": "https://arxiv.org/abs/2309.06180",
+        "sourceId": "vllm-kv-offloading",
+        "source": "vLLM KV Offloading",
+        "sourceClass": "official",
+        "title": "KV Offloading Usage Guide - vLLM",
+        "url": "https://docs.vllm.ai/en/latest/features/kv_offloading_usage",
+        "publishedAt": "2026-01-08",
+        "changed": true
+      },
+      {
+        "id": "5808b8986c787f67f449",
+        "ruleId": "customer-silicon-roadmap",
+        "label": "Customer Silicon · Memory Requirement",
+        "priority": "immediate",
+        "sourceId": "aws-trainium",
+        "source": "AWS Trainium",
+        "sourceClass": "official",
+        "title": "AI Accelerator - AWS Trainium - AWS",
+        "url": "https://aws.amazon.com/ai/machine-learning/trainium",
         "changed": true
       },
       {
@@ -274,11 +262,24 @@
         "url": "https://news.skhynix.com/en/hbf-at-fms-2026",
         "publishedAt": "2026-08-04",
         "changed": false
+      },
+      {
+        "id": "03d1894ebe386b1c4d1d",
+        "ruleId": "partner-codesign",
+        "label": "Customer·Foundry Co-Design",
+        "priority": "immediate",
+        "sourceId": "skhynix-newsroom",
+        "source": "SK hynix Newsroom",
+        "sourceClass": "official",
+        "title": "SK hynix Unveils First HBF Standard Specifications with Sandisk, Presenting AI Memory Solutions at ‘FMS 2026’",
+        "url": "https://news.skhynix.com/en/hbf-at-fms-2026",
+        "publishedAt": "2026-08-04",
+        "changed": false
       }
     ],
     "claimEvents": {
       "schemaVersion": "1.1",
-      "generatedAt": "2026-12-01T15:19:18.901Z",
+      "generatedAt": "2026-12-01T21:08:40.226Z",
       "stats": {
         "eligibleDocuments": 41,
         "structuredEvents": 38,
@@ -854,8 +855,8 @@
             "refreshMode": "poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-01T15:19:10.477Z",
-            "lastUsefulObservationAt": "2026-12-01T15:19:10.477Z",
+            "lastSuccessAt": "2026-12-01T21:08:34.361Z",
+            "lastUsefulObservationAt": "2026-12-01T21:08:34.361Z",
             "usefulObservation": true,
             "eventYield": 3
           },
@@ -866,8 +867,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-01T15:19:10.477Z",
-            "lastUsefulObservationAt": "2026-12-01T15:19:10.477Z",
+            "lastSuccessAt": "2026-12-01T21:08:34.361Z",
+            "lastUsefulObservationAt": "2026-12-01T21:08:34.361Z",
             "usefulObservation": true,
             "eventYield": 0
           },
@@ -878,7 +879,7 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-01T15:19:10.477Z",
+            "lastSuccessAt": "2026-12-01T21:08:34.361Z",
             "usefulObservation": false,
             "eventYield": 0
           },
@@ -889,8 +890,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-01T15:19:10.477Z",
-            "lastUsefulObservationAt": "2026-12-01T15:19:10.477Z",
+            "lastSuccessAt": "2026-12-01T21:08:34.361Z",
+            "lastUsefulObservationAt": "2026-12-01T21:08:34.361Z",
             "usefulObservation": true,
             "eventYield": 1
           },
@@ -901,8 +902,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-01T15:19:10.477Z",
-            "lastUsefulObservationAt": "2026-12-01T15:19:10.477Z",
+            "lastSuccessAt": "2026-12-01T21:08:34.361Z",
+            "lastUsefulObservationAt": "2026-12-01T21:08:34.361Z",
             "usefulObservation": true,
             "eventYield": 2
           },
@@ -913,8 +914,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-01T15:19:10.477Z",
-            "lastUsefulObservationAt": "2026-12-01T15:19:10.477Z",
+            "lastSuccessAt": "2026-12-01T21:08:34.361Z",
+            "lastUsefulObservationAt": "2026-12-01T21:08:34.361Z",
             "usefulObservation": true,
             "eventYield": 1
           },
@@ -925,7 +926,7 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-01T15:19:10.477Z",
+            "lastSuccessAt": "2026-12-01T21:08:34.361Z",
             "usefulObservation": false,
             "eventYield": 0
           },
@@ -936,8 +937,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-01T15:19:10.477Z",
-            "lastUsefulObservationAt": "2026-12-01T15:19:10.477Z",
+            "lastSuccessAt": "2026-12-01T21:08:34.361Z",
+            "lastUsefulObservationAt": "2026-12-01T21:08:34.361Z",
             "usefulObservation": true,
             "eventYield": 3
           },
@@ -948,8 +949,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-01T15:19:10.477Z",
-            "lastUsefulObservationAt": "2026-12-01T15:19:10.477Z",
+            "lastSuccessAt": "2026-12-01T21:08:34.361Z",
+            "lastUsefulObservationAt": "2026-12-01T21:08:34.361Z",
             "usefulObservation": true,
             "eventYield": 1
           },
@@ -960,8 +961,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-01T15:19:10.477Z",
-            "lastUsefulObservationAt": "2026-12-01T15:19:10.477Z",
+            "lastSuccessAt": "2026-12-01T21:08:34.361Z",
+            "lastUsefulObservationAt": "2026-12-01T21:08:34.361Z",
             "usefulObservation": true,
             "eventYield": 1
           },
@@ -972,8 +973,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-01T15:19:10.477Z",
-            "lastUsefulObservationAt": "2026-12-01T15:19:10.477Z",
+            "lastSuccessAt": "2026-12-01T21:08:34.361Z",
+            "lastUsefulObservationAt": "2026-12-01T21:08:34.361Z",
             "usefulObservation": true,
             "eventYield": 2
           },
@@ -984,8 +985,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-01T15:19:10.477Z",
-            "lastUsefulObservationAt": "2026-12-01T15:19:10.477Z",
+            "lastSuccessAt": "2026-12-01T21:08:34.361Z",
+            "lastUsefulObservationAt": "2026-12-01T21:08:34.361Z",
             "usefulObservation": true,
             "eventYield": 2
           },
@@ -996,8 +997,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-01T15:19:10.477Z",
-            "lastUsefulObservationAt": "2026-12-01T15:19:10.477Z",
+            "lastSuccessAt": "2026-12-01T21:08:34.361Z",
+            "lastUsefulObservationAt": "2026-12-01T21:08:34.361Z",
             "usefulObservation": true,
             "eventYield": 3
           },
@@ -1008,8 +1009,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-01T15:19:10.477Z",
-            "lastUsefulObservationAt": "2026-12-01T15:19:10.477Z",
+            "lastSuccessAt": "2026-12-01T21:08:34.361Z",
+            "lastUsefulObservationAt": "2026-12-01T21:08:34.361Z",
             "usefulObservation": true,
             "eventYield": 1
           },
@@ -1020,8 +1021,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-01T15:19:10.477Z",
-            "lastUsefulObservationAt": "2026-12-01T15:19:10.477Z",
+            "lastSuccessAt": "2026-12-01T21:08:34.361Z",
+            "lastUsefulObservationAt": "2026-12-01T21:08:34.361Z",
             "usefulObservation": true,
             "eventYield": 1
           },
@@ -1032,7 +1033,7 @@
             "refreshMode": "poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-01T15:19:10.477Z",
+            "lastSuccessAt": "2026-12-01T21:08:34.361Z",
             "usefulObservation": false,
             "eventYield": 0
           },
@@ -1043,8 +1044,8 @@
             "refreshMode": "poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-01T15:19:10.477Z",
-            "lastUsefulObservationAt": "2026-12-01T15:19:10.477Z",
+            "lastSuccessAt": "2026-12-01T21:08:34.361Z",
+            "lastUsefulObservationAt": "2026-12-01T21:08:34.361Z",
             "usefulObservation": true,
             "eventYield": 2
           },
@@ -1054,9 +1055,9 @@
             "latencyClass": "knowledge",
             "refreshMode": "poll",
             "transportStatus": "fetched",
-            "attempts": 1,
-            "lastSuccessAt": "2026-12-01T15:19:10.477Z",
-            "lastUsefulObservationAt": "2026-12-01T15:19:10.477Z",
+            "attempts": 2,
+            "lastSuccessAt": "2026-12-01T21:08:34.361Z",
+            "lastUsefulObservationAt": "2026-12-01T21:08:34.361Z",
             "usefulObservation": true,
             "eventYield": 1
           },
@@ -1067,8 +1068,8 @@
             "refreshMode": "poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-01T15:19:10.477Z",
-            "lastUsefulObservationAt": "2026-12-01T15:19:10.477Z",
+            "lastSuccessAt": "2026-12-01T21:08:34.361Z",
+            "lastUsefulObservationAt": "2026-12-01T21:08:34.361Z",
             "usefulObservation": true,
             "eventYield": 0
           },
@@ -1079,8 +1080,8 @@
             "refreshMode": "poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-01T15:19:10.477Z",
-            "lastUsefulObservationAt": "2026-12-01T15:19:10.477Z",
+            "lastSuccessAt": "2026-12-01T21:08:34.361Z",
+            "lastUsefulObservationAt": "2026-12-01T21:08:34.361Z",
             "usefulObservation": true,
             "eventYield": 0
           },
@@ -1091,8 +1092,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-01T15:19:10.477Z",
-            "lastUsefulObservationAt": "2026-12-01T15:19:10.477Z",
+            "lastSuccessAt": "2026-12-01T21:08:34.361Z",
+            "lastUsefulObservationAt": "2026-12-01T21:08:34.361Z",
             "usefulObservation": true,
             "eventYield": 1
           },
@@ -1103,8 +1104,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-01T15:19:10.477Z",
-            "lastUsefulObservationAt": "2026-12-01T15:19:10.477Z",
+            "lastSuccessAt": "2026-12-01T21:08:34.361Z",
+            "lastUsefulObservationAt": "2026-12-01T21:08:34.361Z",
             "usefulObservation": true,
             "eventYield": 1
           },
@@ -1115,7 +1116,7 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-01T15:19:10.477Z",
+            "lastSuccessAt": "2026-12-01T21:08:34.361Z",
             "usefulObservation": false,
             "eventYield": 0
           },
@@ -1126,8 +1127,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-01T15:19:10.477Z",
-            "lastUsefulObservationAt": "2026-12-01T15:19:10.477Z",
+            "lastSuccessAt": "2026-12-01T21:08:34.361Z",
+            "lastUsefulObservationAt": "2026-12-01T21:08:34.361Z",
             "usefulObservation": true,
             "eventYield": 1
           },
@@ -1138,8 +1139,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-01T15:19:10.477Z",
-            "lastUsefulObservationAt": "2026-12-01T15:19:10.477Z",
+            "lastSuccessAt": "2026-12-01T21:08:34.361Z",
+            "lastUsefulObservationAt": "2026-12-01T21:08:34.361Z",
             "usefulObservation": true,
             "eventYield": 1
           },
@@ -1160,8 +1161,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-01T15:19:10.477Z",
-            "lastUsefulObservationAt": "2026-12-01T15:19:10.477Z",
+            "lastSuccessAt": "2026-12-01T21:08:34.361Z",
+            "lastUsefulObservationAt": "2026-12-01T21:08:34.361Z",
             "usefulObservation": true,
             "eventYield": 1
           },
@@ -1172,7 +1173,7 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched-metadata",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-01T15:19:10.477Z",
+            "lastSuccessAt": "2026-12-01T21:08:34.361Z",
             "usefulObservation": false,
             "eventYield": 0
           },
@@ -1183,8 +1184,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-01T15:19:10.477Z",
-            "lastUsefulObservationAt": "2026-12-01T15:19:10.477Z",
+            "lastSuccessAt": "2026-12-01T21:08:34.361Z",
+            "lastUsefulObservationAt": "2026-12-01T21:08:34.361Z",
             "usefulObservation": true,
             "eventYield": 1
           },
@@ -1195,7 +1196,7 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-01T15:19:10.477Z",
+            "lastSuccessAt": "2026-12-01T21:08:34.361Z",
             "usefulObservation": false,
             "eventYield": 0
           },
@@ -1206,8 +1207,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-01T15:19:10.477Z",
-            "lastUsefulObservationAt": "2026-12-01T15:19:10.477Z",
+            "lastSuccessAt": "2026-12-01T21:08:34.361Z",
+            "lastUsefulObservationAt": "2026-12-01T21:08:34.361Z",
             "usefulObservation": true,
             "eventYield": 1
           },
@@ -1218,8 +1219,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-01T15:19:10.477Z",
-            "lastUsefulObservationAt": "2026-12-01T15:19:10.477Z",
+            "lastSuccessAt": "2026-12-01T21:08:34.361Z",
+            "lastUsefulObservationAt": "2026-12-01T21:08:34.361Z",
             "usefulObservation": true,
             "eventYield": 1
           },
@@ -1230,8 +1231,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-01T15:19:10.477Z",
-            "lastUsefulObservationAt": "2026-12-01T15:19:10.477Z",
+            "lastSuccessAt": "2026-12-01T21:08:34.361Z",
+            "lastUsefulObservationAt": "2026-12-01T21:08:34.361Z",
             "usefulObservation": true,
             "eventYield": 0
           },
@@ -1242,8 +1243,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-01T15:19:10.477Z",
-            "lastUsefulObservationAt": "2026-12-01T15:19:10.477Z",
+            "lastSuccessAt": "2026-12-01T21:08:34.361Z",
+            "lastUsefulObservationAt": "2026-12-01T21:08:34.361Z",
             "usefulObservation": true,
             "eventYield": 1
           },
@@ -1254,8 +1255,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-01T15:19:10.477Z",
-            "lastUsefulObservationAt": "2026-12-01T15:19:10.477Z",
+            "lastSuccessAt": "2026-12-01T21:08:34.361Z",
+            "lastUsefulObservationAt": "2026-12-01T21:08:34.361Z",
             "usefulObservation": true,
             "eventYield": 0
           },
@@ -1266,8 +1267,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-01T15:19:10.477Z",
-            "lastUsefulObservationAt": "2026-12-01T15:19:10.477Z",
+            "lastSuccessAt": "2026-12-01T21:08:34.361Z",
+            "lastUsefulObservationAt": "2026-12-01T21:08:34.361Z",
             "usefulObservation": true,
             "eventYield": 1
           },
@@ -1278,8 +1279,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-01T15:19:10.477Z",
-            "lastUsefulObservationAt": "2026-12-01T15:19:10.477Z",
+            "lastSuccessAt": "2026-12-01T21:08:34.361Z",
+            "lastUsefulObservationAt": "2026-12-01T21:08:34.361Z",
             "usefulObservation": true,
             "eventYield": 2
           },
@@ -1290,7 +1291,7 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-01T15:19:10.477Z",
+            "lastSuccessAt": "2026-12-01T21:08:34.361Z",
             "usefulObservation": false,
             "eventYield": 0
           },
@@ -1325,7 +1326,7 @@
           "decisionStage": "CUSTOMER_QUALIFICATION",
           "deliverable": "Customer Fact Base · Pain Map · Requirement Matrix · Memory Proposal",
           "status": "DECISION_READY",
-          "updatedAt": "2026-12-01T15:19:18.901Z",
+          "updatedAt": "2026-12-01T21:08:40.226Z",
           "whatChanged": "HBM4 상업화 신호를 고객별 Custom Qualification·계약 Gate로 전환할 것인가",
           "latestSignal": "NVIDIA’s Supply Commitments Soar to $279B as Memory Costs Surge; New NVHBM Boosts Bandwidth 30%",
           "sourceStage": "COMMERCIAL_SHIPMENT",
@@ -1455,7 +1456,7 @@
           "decisionStage": "ARCHITECTURE_BENCHMARK",
           "deliverable": "Workload Trace · Bottleneck Tree · Architecture Benchmark · TCO",
           "status": "DECISION_READY",
-          "updatedAt": "2026-12-01T15:19:18.901Z",
+          "updatedAt": "2026-12-01T21:08:40.226Z",
           "whatChanged": "KV Cache 지배 병목을 HBM·Host DRAM/CXL·eSSD 계층화로 낮출 것인가",
           "latestSignal": "News archive | Solidigm Newsroom",
           "sourceStage": "COMMERCIAL_SHIPMENT",
@@ -1510,7 +1511,7 @@
               "indexedAt": "2026-11-16T14:52:11.037Z",
               "sourceChangeDetectedAt": "2026-11-16T14:50:11.426Z",
               "freshnessDays": 180,
-              "documentStatus": "current"
+              "documentStatus": "retained-last-verified"
             },
             {
               "score": 2.75,
@@ -1585,9 +1586,9 @@
           "decisionStage": "BUSINESS_CASE",
           "deliverable": "Tech/Market Insight · Opportunity Thesis · Partner Screen · Business Case",
           "status": "DECISION_READY",
-          "updatedAt": "2026-12-01T15:19:18.901Z",
+          "updatedAt": "2026-12-01T21:08:40.226Z",
           "whatChanged": "RAG·Agentic AI의 Memory Tier를 CXL Pool·AI-N/HBF 서비스로 확장할 것인가",
-          "latestSignal": "News archive | Solidigm Newsroom",
+          "latestSignal": "OpenAI and Broadcom unveil LLM-optimized inference chip | OpenAI",
           "sourceStage": "DISCLOSED",
           "stage": "BUSINESS_CASE",
           "confidence": "verified-primary",
@@ -1619,30 +1620,15 @@
           "trigger": "품질 Gate 통과 후 Memory Capacity 또는 Storage I/O가 지배 병목으로 확인",
           "killCriteria": "Recall·권한·P99 · 상호운용성·계측 정확도 중 하나라도 Baseline 미달이면 서비스 승격을 중단",
           "evidenceCount": 8,
-          "officialFactCount": 7,
-          "marketEstimateCount": 1,
+          "officialFactCount": 6,
+          "marketEstimateCount": 2,
           "independentSources": 5,
-          "primaryEvidence": 7,
+          "primaryEvidence": 6,
           "verifiedClaims": 9,
           "evidence": [
             {
               "score": 1.75,
-              "chunkId": "a0e6463c36f708d6eb6e",
-              "title": "News archive | Solidigm Newsroom",
-              "excerpt": "News archive | Solidigm Newsroom Co-CEO Xin Guo talks NAND supply dynamics, the rise of the KV cache, and why storage has become a day-zero design decision for AI infrastructure",
-              "sourceId": "solidigm-newsroom",
-              "source": "news.solidigm.com",
-              "sourceClass": "official",
-              "url": "https://news.solidigm.com/en-WW/releases",
-              "publishedAt": "2026-11-30",
-              "indexedAt": "2026-11-16T14:52:11.037Z",
-              "sourceChangeDetectedAt": "2026-11-16T14:50:11.426Z",
-              "freshnessDays": 180,
-              "documentStatus": "current"
-            },
-            {
-              "score": 1.75,
-              "chunkId": "f14f79e36566b90c4c31",
+              "chunkId": "f850c84fc0ae1149bc6a",
               "title": "OpenAI and Broadcom unveil LLM-optimized inference chip | OpenAI",
               "excerpt": "more steps with less waiting, an API product that is cheaper to build, or more dependable access when demand is high. Democratizing AI means making advanced models available, dependable, and affordable enough for more people to use every day. Jalapeño helps OpenAI turn more of its infrastructure into useful intelligen…",
               "sourceId": "openai-infrastructure",
@@ -1650,9 +1636,9 @@
               "source": "OpenAI Infrastructure",
               "sourceClass": "official",
               "url": "https://openai.com/index/openai-broadcom-jalapeno-inference-chip",
-              "publishedAt": "2026-11-30",
-              "indexedAt": "2026-11-30T21:24:42.412Z",
-              "sourceChangeDetectedAt": "2026-11-30T21:24:37.775Z",
+              "publishedAt": "2026-12-01",
+              "indexedAt": "2026-12-01T21:08:40.226Z",
+              "sourceChangeDetectedAt": "2026-12-01T21:08:34.361Z",
               "freshnessDays": 365,
               "documentStatus": "current"
             },
@@ -1702,6 +1688,22 @@
               "claimType": "verified-fact",
               "asOf": "2026-08-07",
               "excerpt": "SK hynix plans to proactively secure production infrastructure based on mid-to-long-term demand discussed with customers, while expanding actual production capacity in alignment with the timing of customer needs"
+            },
+            {
+              "score": 2.75,
+              "chunkId": "293a6e2ec15c2de20e9f",
+              "title": "Accelerating AI Infrastructure with Marvell Structera A and SK hynix CXL Memory: Enabling Efficient Near-Memory Processing",
+              "excerpt": "ale, excessive data movement creates performance bottlenecks, increases latency, and drives higher power consumption. To address these challenges, the industry is moving toward memory-centric computing architectures enabled by Compute Express Link® (CXL®). CXL enables flexible memory expansion, memory pooling, and new…",
+              "sourceId": "marvell-custom-hbm",
+              "feedId": "marvell-cmm-ax-pnm-2026",
+              "source": "Marvell Custom HBM Compute",
+              "sourceClass": "official",
+              "url": "https://www.marvell.com/blogs/accelerating-ai-infrastructure-marvell-structera-sk-hynix-cxl-memory.html",
+              "publishedAt": "2026-08-05",
+              "indexedAt": "2026-11-20T17:29:09.682Z",
+              "sourceChangeDetectedAt": "2026-11-20T17:29:02.562Z",
+              "freshnessDays": 365,
+              "documentStatus": "current"
             }
           ]
         },
@@ -1713,7 +1715,7 @@
           "decisionStage": "SCALE_GATE",
           "deliverable": "Partner Model · Execution Roadmap · RACI · KPI/Trigger/Kill Dashboard",
           "status": "DECISION_READY",
-          "updatedAt": "2026-12-01T15:19:18.901Z",
+          "updatedAt": "2026-12-01T21:08:40.226Z",
           "whatChanged": "전력·냉각·Fabric·Storage Gate를 통과한 Rack Cell만 파트너와 확장할 것인가",
           "latestSignal": "OpenAI and Broadcom unveil LLM-optimized inference chip | OpenAI",
           "sourceStage": "ANNOUNCED",
@@ -1764,9 +1766,9 @@
               "source": "OpenAI Infrastructure",
               "sourceClass": "official",
               "url": "https://openai.com/index/openai-broadcom-jalapeno-inference-chip",
-              "publishedAt": "2026-11-30",
-              "indexedAt": "2026-11-30T21:24:42.412Z",
-              "sourceChangeDetectedAt": "2026-11-30T21:24:37.775Z",
+              "publishedAt": "2026-12-01",
+              "indexedAt": "2026-12-01T21:08:40.226Z",
+              "sourceChangeDetectedAt": "2026-12-01T21:08:34.361Z",
               "freshnessDays": 365,
               "documentStatus": "current"
             },
@@ -1840,7 +1842,7 @@
       "catalogCoverage": {
         "configured": 147,
         "observed": 9,
-        "fresh": 5,
+        "fresh": 6,
         "observationRatePct": 6.1,
         "officialConfigured": 123,
         "officialObserved": 1,
@@ -2102,10 +2104,10 @@
         "documents": 157,
         "chunks": 602,
         "added": 0,
-        "changed": 2,
-        "unchanged": 39,
+        "changed": 3,
+        "unchanged": 38,
         "retained": 116,
-        "reindexed": 2
+        "reindexed": 3
       },
       "packs": [
         {
@@ -2274,9 +2276,9 @@
               "source": "OpenAI Infrastructure",
               "sourceClass": "official",
               "url": "https://openai.com/index/openai-broadcom-jalapeno-inference-chip",
-              "publishedAt": "2026-11-30",
-              "indexedAt": "2026-11-30T21:24:42.412Z",
-              "sourceChangeDetectedAt": "2026-11-30T21:24:37.775Z",
+              "publishedAt": "2026-12-01",
+              "indexedAt": "2026-12-01T21:08:40.226Z",
+              "sourceChangeDetectedAt": "2026-12-01T21:08:34.361Z",
               "stale": false
             }
           ]
@@ -2320,8 +2322,8 @@
               "sourceClass": "official",
               "url": "https://docs.vllm.ai/en/latest/features/kv_offloading_usage",
               "publishedAt": "2026-01-08",
-              "indexedAt": "2026-11-30T09:47:58.597Z",
-              "sourceChangeDetectedAt": "2026-11-30T09:47:54.579Z",
+              "indexedAt": "2026-12-01T21:08:40.226Z",
+              "sourceChangeDetectedAt": "2026-12-01T21:08:34.361Z",
               "stale": false
             },
             {
@@ -2334,13 +2336,13 @@
               "stale": false
             },
             {
-              "title": "News archive | Solidigm Newsroom",
-              "source": "news.solidigm.com",
+              "title": "OpenAI and Broadcom unveil LLM-optimized inference chip | OpenAI",
+              "source": "OpenAI Infrastructure",
               "sourceClass": "official",
-              "url": "https://news.solidigm.com/en-WW/releases",
-              "publishedAt": "2026-11-30",
-              "indexedAt": "2026-11-16T14:52:11.037Z",
-              "sourceChangeDetectedAt": "2026-11-16T14:50:11.426Z",
+              "url": "https://openai.com/index/openai-broadcom-jalapeno-inference-chip",
+              "publishedAt": "2026-12-01",
+              "indexedAt": "2026-12-01T21:08:40.226Z",
+              "sourceChangeDetectedAt": "2026-12-01T21:08:34.361Z",
               "stale": false
             }
           ]
@@ -2455,8 +2457,8 @@
               "sourceClass": "official",
               "url": "https://docs.vllm.ai/en/latest/features/kv_offloading_usage",
               "publishedAt": "2026-01-08",
-              "indexedAt": "2026-11-30T09:47:58.597Z",
-              "sourceChangeDetectedAt": "2026-11-30T09:47:54.579Z",
+              "indexedAt": "2026-12-01T21:08:40.226Z",
+              "sourceChangeDetectedAt": "2026-12-01T21:08:34.361Z",
               "stale": false
             }
           ]
@@ -2465,7 +2467,7 @@
     },
     "freshness": {
       "framework": "evidence-freshness-v1",
-      "score": 93,
+      "score": 92.6,
       "status": "current",
       "label": "최신",
       "revalidationRequired": false,
@@ -2482,11 +2484,11 @@
       "components": {
         "contentAge": 96.6,
         "embeddingLag": 100,
-        "staleRetrievalRate": 76.9,
+        "staleRetrievalRate": 75,
         "coverageDrift": 100
       },
       "diagnostics": {
-        "staleRetrievalRatePct": 23.1,
+        "staleRetrievalRatePct": 25,
         "feedCoveragePct": 87.8,
         "trackCoveragePct": 100,
         "metricCoveragePct": 100,
@@ -2498,10 +2500,10 @@
         "previousPct": 95.9
       },
       "timestamps": {
-        "sourceChangeDetectedAt": "2026-12-01T15:19:10.477Z",
-        "indexedAt": "2026-12-01T15:19:18.901Z"
+        "sourceChangeDetectedAt": "2026-12-01T21:08:34.361Z",
+        "indexedAt": "2026-12-01T21:08:40.226Z"
       },
-      "generatedAt": "2026-12-01T15:19:18.901Z"
+      "generatedAt": "2026-12-01T21:08:40.226Z"
     },
     "evaluation": {
       "framework": "grounded-retrieval-quality-loop",
@@ -2520,7 +2522,7 @@
   },
   "strategyBoard": {
     "schemaVersion": "1.0",
-    "generatedAt": "2026-12-01T15:20:47.050Z",
+    "generatedAt": "2026-12-01T21:10:08.744Z",
     "status": "evidence-connected",
     "tech": {
       "eyebrow": "TECH & MARKET INSIGHTS",
@@ -5443,8 +5445,8 @@
             },
             "servesAccounts": [],
             "buyingCriteria": [],
-            "mentions": 6,
-            "sourceCount": 4,
+            "mentions": 5,
+            "sourceCount": 5,
             "officialEvidenceCount": 0,
             "weekly": [
               {
@@ -5477,7 +5479,7 @@
               },
               {
                 "week": "2026-11-30",
-                "count": 5
+                "count": 4
               }
             ],
             "painAxes": [
@@ -5531,8 +5533,9 @@
                 "risingTwoWeeks": false,
                 "latest": {
                   "id": "911f777d1c8c5f4d11f6",
-                  "title": "High-band memory capacity bottleneck avoidance by Kioxia and Nvidia",
-                  "text": "blocksandfiles.com aidemand high-band memory capacity bottleneck avoidance by kioxia and nvidia kioxia and nvidia have demonstrated the potential for a gb200 nvl72 rack-scale gpu server system to process 2 trillion vectors by bulking out high-bandwidth memory with 1.1 pb of nvme capacity. high-band memory capacity bottleneck avoidance by kioxia and nvidia",
+                  "title": "Kioxia와 Nvidia의 고대역 메모리 용량 병목 현상 방지",
+                  "summary": "Kioxia와 Nvidia는 1.1PB의 NVMe 용량으로 고대역폭 메모리를 확장하여 GB200 NVL72 랙 규모 GPU 서버 시스템이 2조 벡터를 처리할 수 있는 가능성을 보여주었음",
+                  "text": "blocksandfiles.com aidemand high-band memory capacity bottleneck avoidance by kioxia and nvidia kioxia and nvidia have demonstrated the potential for a gb200 nvl72 rack-scale gpu server system to process 2 trillion vectors by bulking out high-bandwidth memory with 1.1 pb of nvme capacity. kioxia와 nvidia의 고대역 메모리 용량 병목 현상 방지 kioxia와 nvidia는 1.1pb의 nvme 용량으로 고대역폭 메모리를 확장하여 gb200 nvl72 랙 규모 gpu 서버 시스템이 2조 벡터를 처리할 수 있는 가능성을 보여주었음",
                   "source": "blocksandfiles.com",
                   "sourceClass": "authoritative-media",
                   "origin": "live-crawl",
@@ -5590,8 +5593,9 @@
                 "risingTwoWeeks": false,
                 "latest": {
                   "id": "911f777d1c8c5f4d11f6",
-                  "title": "High-band memory capacity bottleneck avoidance by Kioxia and Nvidia",
-                  "text": "blocksandfiles.com aidemand high-band memory capacity bottleneck avoidance by kioxia and nvidia kioxia and nvidia have demonstrated the potential for a gb200 nvl72 rack-scale gpu server system to process 2 trillion vectors by bulking out high-bandwidth memory with 1.1 pb of nvme capacity. high-band memory capacity bottleneck avoidance by kioxia and nvidia",
+                  "title": "Kioxia와 Nvidia의 고대역 메모리 용량 병목 현상 방지",
+                  "summary": "Kioxia와 Nvidia는 1.1PB의 NVMe 용량으로 고대역폭 메모리를 확장하여 GB200 NVL72 랙 규모 GPU 서버 시스템이 2조 벡터를 처리할 수 있는 가능성을 보여주었음",
+                  "text": "blocksandfiles.com aidemand high-band memory capacity bottleneck avoidance by kioxia and nvidia kioxia and nvidia have demonstrated the potential for a gb200 nvl72 rack-scale gpu server system to process 2 trillion vectors by bulking out high-bandwidth memory with 1.1 pb of nvme capacity. kioxia와 nvidia의 고대역 메모리 용량 병목 현상 방지 kioxia와 nvidia는 1.1pb의 nvme 용량으로 고대역폭 메모리를 확장하여 gb200 nvl72 랙 규모 gpu 서버 시스템이 2조 벡터를 처리할 수 있는 가능성을 보여주었음",
                   "source": "blocksandfiles.com",
                   "sourceClass": "authoritative-media",
                   "origin": "live-crawl",
@@ -5802,8 +5806,9 @@
                 "risingTwoWeeks": false,
                 "latest": {
                   "id": "7471e29f90bc5d00c85f",
-                  "title": "The price has dropped again on this RTX 5090 and Ryzen 9 9950X3D, now $1,650 off",
-                  "text": "tomshardware.com dram the price has dropped again on this rtx 5090 and ryzen 9 9950x3d, now $1,650 off featuring nvidia's flagship rtx 5090, amd's ryzen 9 9950x3d, 32gb of ddr5 memory, and a massive 4tb ssd, this liquid-cooled gaming desktop just received a substantial cyber monday discount. the price has dropped again on this rtx 5090 and ryzen 9 9950x3d, now $1,650 off",
+                  "title": "이 RTX 5090 및 Ryzen 9 9950X3D의 가격이 다시 인하되어 현재 1,650달러 할인",
+                  "summary": "Nvidia의 플래그십 RTX 5090, AMD의 Ryzen 9 9950X3D, 32GB DDR5 메모리, 대용량 4TB SSD를 갖춘 이 수냉식 게임용 데스크탑은 방금 Cyber Monday 할인을 받았음",
+                  "text": "tomshardware.com dram the price has dropped again on this rtx 5090 and ryzen 9 9950x3d, now $1,650 off featuring nvidia's flagship rtx 5090, amd's ryzen 9 9950x3d, 32gb of ddr5 memory, and a massive 4tb ssd, this liquid-cooled gaming desktop just received a substantial cyber monday discount. 이 rtx 5090 및 ryzen 9 9950x3d의 가격이 다시 인하되어 현재 1,650달러 할인 · nvidia의 플래그십 rtx 5090, amd의 ryzen 9 9950x3d, 32gb ddr5 메모리, 대용량 4tb ssd를 갖춘 이 수냉식 게임용 데스크탑은 방금 cyber monday 할인을 받았음",
                   "source": "tomshardware.com",
                   "sourceClass": "authoritative-media",
                   "origin": "live-crawl",
@@ -5960,24 +5965,24 @@
                 "date": "2026-12-01"
               },
               {
-                "title": "엔비디아의 중국 블랙웰 발견으로 대만의 AI 서버 공급망이 조사 대상이 됐다",
-                "source": "digitimes.com",
+                "title": "의회 청문회에 앞서 Huang Jensen은 새로운 미국 수출 통제 규정에 대응하여 칩 추적과 높은 수준의 보안 통제 시스템 구축을 추진",
+                "source": "finance.technews.tw",
                 "sourceClass": "authoritative-media",
-                "url": "https://www.digitimes.com/news/a20261130vl202/nvidia-taiwan-ai-server-blackwell-ceo.html",
+                "url": "https://finance.technews.tw/2026/12/01/nvidia-promotes-chip-traceability-and-establishes-senior-level-security-control-system",
                 "date": "2026-11-30"
               },
               {
-                "title": "Nvidia's 610,000-chip bid for Alibaba stalled, T-Head's 8-year AI chip bet steps in",
-                "source": "digitimes.com",
-                "sourceClass": "authoritative-media",
-                "url": "https://www.digitimes.com/news/a20261130pd210/alibaba-t-head-chips-ai-chip-nvidia.html",
-                "date": "2026-11-30"
-              },
-              {
-                "title": "High-band memory capacity bottleneck avoidance by Kioxia and Nvidia",
+                "title": "Kioxia와 Nvidia의 고대역 메모리 용량 병목 현상 방지",
                 "source": "blocksandfiles.com",
                 "sourceClass": "authoritative-media",
                 "url": "https://www.blocksandfiles.com/flash/2026/11/30/high-band-memory-capacity-bottleneck-avoidance-by-kioxia-and-nvidia/5313350",
+                "date": "2026-11-30"
+              },
+              {
+                "title": "이 RTX 5090 및 Ryzen 9 9950X3D의 가격이 다시 인하되어 현재 1,650달러 할인",
+                "source": "tomshardware.com",
+                "sourceClass": "authoritative-media",
+                "url": "https://www.tomshardware.com/desktops/gaming-pcs/the-price-has-dropped-again-on-this-rtx-5090-and-ryzen-9-9950x3d-now-usd1-650-off-ibuypowers-prebuilt-gaming-pc-with-4tb-ssd-and-32gb-ram-gets-a-massive-price-cut",
                 "date": "2026-11-30"
               }
             ],
@@ -9359,8 +9364,8 @@
             "source": "Broadcom AI Infrastructure",
             "url": "https://www.broadcom.com/info/ai/3point5d"
           },
-          "mentions": 1,
-          "sourceCount": 1,
+          "mentions": 0,
+          "sourceCount": 0,
           "officialEvidenceCount": 0,
           "weekly": [
             {
@@ -9393,69 +9398,10 @@
             },
             {
               "week": "2026-11-30",
-              "count": 1
+              "count": 0
             }
           ],
           "painAxes": [
-            {
-              "id": "logic-boundary",
-              "index": "5",
-              "label": "로직 경계",
-              "accent": "#C26262",
-              "productIds": [
-                "custom-hbm"
-              ],
-              "mentions": 1,
-              "sourceCount": 1,
-              "weekly": [
-                {
-                  "week": "2026-10-12",
-                  "count": 0
-                },
-                {
-                  "week": "2026-10-19",
-                  "count": 0
-                },
-                {
-                  "week": "2026-10-26",
-                  "count": 0
-                },
-                {
-                  "week": "2026-11-02",
-                  "count": 0
-                },
-                {
-                  "week": "2026-11-09",
-                  "count": 0
-                },
-                {
-                  "week": "2026-11-16",
-                  "count": 0
-                },
-                {
-                  "week": "2026-11-23",
-                  "count": 0
-                },
-                {
-                  "week": "2026-11-30",
-                  "count": 1
-                }
-              ],
-              "trend": "up",
-              "delta": 1,
-              "risingTwoWeeks": false,
-              "latest": {
-                "id": "77bcd2d4de902b424fe0",
-                "title": "맞춤형 HBM 베이스 다이 — MediaTek, Marvell 및 Broadcom이 삼성, SKHY로부터 메모리 설계를 가져오려는 노력",
-                "summary": "MediaTek, Marvell, Broadcom은 ASIC(주문형 집적 회로) 사업을 놓고 경쟁하면서 메모리 기술을 조용히 구축하고 있음 · IC 설계 업계 소식통에 따르면 고객들은 이제 \"ASIC 메모리 아키텍처\"를 요구하고 있음",
-                "text": "digitimes.com hbm custom hbm base dies — mediatek, marvell, and broadcom's push to take memory design from samsung, sk hynix mediatek, marvell, and broadcom are quietly building up memory technology as they compete for application-specific integrated circuit (asic) business. ic design industry sources say customers are now asking for an \"asic memory architecture.\" 맞춤형 hbm 베이스 다이 — mediatek, marvell 및 broadcom이 삼성, skhy로부터 메모리 설계를 가져오려는 노력 mediatek, marvell, broadcom은 asic(주문형 집적 회로) 사업을 놓고 경쟁하면서 메모리 기술을 조용히 구축하고 있음 · ic 설계 업계 소식통에 따르면 고객들은 이제 \"asic 메모리 아키텍처\"를 요구하고 있음",
-                "source": "digitimes.com",
-                "sourceClass": "authoritative-media",
-                "origin": "live-crawl",
-                "url": "https://www.digitimes.com/news/a20261201pd203/mediatek-marvell-broadcom-asic-design.html",
-                "date": "2026-12-01"
-              }
-            },
             {
               "id": "bandwidth",
               "index": "1",
@@ -9607,6 +9553,54 @@
               "index": "4",
               "label": "패키징·파운드리",
               "accent": "#B48E46",
+              "productIds": [
+                "custom-hbm"
+              ],
+              "mentions": 0,
+              "sourceCount": 0,
+              "weekly": [
+                {
+                  "week": "2026-10-12",
+                  "count": 0
+                },
+                {
+                  "week": "2026-10-19",
+                  "count": 0
+                },
+                {
+                  "week": "2026-10-26",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-02",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-09",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-16",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-23",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-30",
+                  "count": 0
+                }
+              ],
+              "trend": "flat",
+              "delta": 0,
+              "risingTwoWeeks": false
+            },
+            {
+              "id": "logic-boundary",
+              "index": "5",
+              "label": "로직 경계",
+              "accent": "#C26262",
               "productIds": [
                 "custom-hbm"
               ],
@@ -9837,15 +9831,7 @@
             "status": "insufficient",
             "generations": []
           },
-          "evidenceStream": [
-            {
-              "title": "맞춤형 HBM 베이스 다이 — MediaTek, Marvell 및 Broadcom이 삼성, SKHY로부터 메모리 설계를 가져오려는 노력",
-              "source": "digitimes.com",
-              "sourceClass": "authoritative-media",
-              "url": "https://www.digitimes.com/news/a20261201pd203/mediatek-marvell-broadcom-asic-design.html",
-              "date": "2026-12-01"
-            }
-          ],
+          "evidenceStream": [],
           "chipStage": "공식 플랫폼",
           "chipPortfolio": [],
           "stageLedger": {
@@ -11087,8 +11073,8 @@
           },
           "servesAccounts": [],
           "buyingCriteria": [],
-          "mentions": 6,
-          "sourceCount": 4,
+          "mentions": 5,
+          "sourceCount": 5,
           "officialEvidenceCount": 0,
           "weekly": [
             {
@@ -11121,7 +11107,7 @@
             },
             {
               "week": "2026-11-30",
-              "count": 5
+              "count": 4
             }
           ],
           "painAxes": [
@@ -11175,8 +11161,9 @@
               "risingTwoWeeks": false,
               "latest": {
                 "id": "911f777d1c8c5f4d11f6",
-                "title": "High-band memory capacity bottleneck avoidance by Kioxia and Nvidia",
-                "text": "blocksandfiles.com aidemand high-band memory capacity bottleneck avoidance by kioxia and nvidia kioxia and nvidia have demonstrated the potential for a gb200 nvl72 rack-scale gpu server system to process 2 trillion vectors by bulking out high-bandwidth memory with 1.1 pb of nvme capacity. high-band memory capacity bottleneck avoidance by kioxia and nvidia",
+                "title": "Kioxia와 Nvidia의 고대역 메모리 용량 병목 현상 방지",
+                "summary": "Kioxia와 Nvidia는 1.1PB의 NVMe 용량으로 고대역폭 메모리를 확장하여 GB200 NVL72 랙 규모 GPU 서버 시스템이 2조 벡터를 처리할 수 있는 가능성을 보여주었음",
+                "text": "blocksandfiles.com aidemand high-band memory capacity bottleneck avoidance by kioxia and nvidia kioxia and nvidia have demonstrated the potential for a gb200 nvl72 rack-scale gpu server system to process 2 trillion vectors by bulking out high-bandwidth memory with 1.1 pb of nvme capacity. kioxia와 nvidia의 고대역 메모리 용량 병목 현상 방지 kioxia와 nvidia는 1.1pb의 nvme 용량으로 고대역폭 메모리를 확장하여 gb200 nvl72 랙 규모 gpu 서버 시스템이 2조 벡터를 처리할 수 있는 가능성을 보여주었음",
                 "source": "blocksandfiles.com",
                 "sourceClass": "authoritative-media",
                 "origin": "live-crawl",
@@ -11234,8 +11221,9 @@
               "risingTwoWeeks": false,
               "latest": {
                 "id": "911f777d1c8c5f4d11f6",
-                "title": "High-band memory capacity bottleneck avoidance by Kioxia and Nvidia",
-                "text": "blocksandfiles.com aidemand high-band memory capacity bottleneck avoidance by kioxia and nvidia kioxia and nvidia have demonstrated the potential for a gb200 nvl72 rack-scale gpu server system to process 2 trillion vectors by bulking out high-bandwidth memory with 1.1 pb of nvme capacity. high-band memory capacity bottleneck avoidance by kioxia and nvidia",
+                "title": "Kioxia와 Nvidia의 고대역 메모리 용량 병목 현상 방지",
+                "summary": "Kioxia와 Nvidia는 1.1PB의 NVMe 용량으로 고대역폭 메모리를 확장하여 GB200 NVL72 랙 규모 GPU 서버 시스템이 2조 벡터를 처리할 수 있는 가능성을 보여주었음",
+                "text": "blocksandfiles.com aidemand high-band memory capacity bottleneck avoidance by kioxia and nvidia kioxia and nvidia have demonstrated the potential for a gb200 nvl72 rack-scale gpu server system to process 2 trillion vectors by bulking out high-bandwidth memory with 1.1 pb of nvme capacity. kioxia와 nvidia의 고대역 메모리 용량 병목 현상 방지 kioxia와 nvidia는 1.1pb의 nvme 용량으로 고대역폭 메모리를 확장하여 gb200 nvl72 랙 규모 gpu 서버 시스템이 2조 벡터를 처리할 수 있는 가능성을 보여주었음",
                 "source": "blocksandfiles.com",
                 "sourceClass": "authoritative-media",
                 "origin": "live-crawl",
@@ -11446,8 +11434,9 @@
               "risingTwoWeeks": false,
               "latest": {
                 "id": "7471e29f90bc5d00c85f",
-                "title": "The price has dropped again on this RTX 5090 and Ryzen 9 9950X3D, now $1,650 off",
-                "text": "tomshardware.com dram the price has dropped again on this rtx 5090 and ryzen 9 9950x3d, now $1,650 off featuring nvidia's flagship rtx 5090, amd's ryzen 9 9950x3d, 32gb of ddr5 memory, and a massive 4tb ssd, this liquid-cooled gaming desktop just received a substantial cyber monday discount. the price has dropped again on this rtx 5090 and ryzen 9 9950x3d, now $1,650 off",
+                "title": "이 RTX 5090 및 Ryzen 9 9950X3D의 가격이 다시 인하되어 현재 1,650달러 할인",
+                "summary": "Nvidia의 플래그십 RTX 5090, AMD의 Ryzen 9 9950X3D, 32GB DDR5 메모리, 대용량 4TB SSD를 갖춘 이 수냉식 게임용 데스크탑은 방금 Cyber Monday 할인을 받았음",
+                "text": "tomshardware.com dram the price has dropped again on this rtx 5090 and ryzen 9 9950x3d, now $1,650 off featuring nvidia's flagship rtx 5090, amd's ryzen 9 9950x3d, 32gb of ddr5 memory, and a massive 4tb ssd, this liquid-cooled gaming desktop just received a substantial cyber monday discount. 이 rtx 5090 및 ryzen 9 9950x3d의 가격이 다시 인하되어 현재 1,650달러 할인 · nvidia의 플래그십 rtx 5090, amd의 ryzen 9 9950x3d, 32gb ddr5 메모리, 대용량 4tb ssd를 갖춘 이 수냉식 게임용 데스크탑은 방금 cyber monday 할인을 받았음",
                 "source": "tomshardware.com",
                 "sourceClass": "authoritative-media",
                 "origin": "live-crawl",
@@ -11604,24 +11593,24 @@
               "date": "2026-12-01"
             },
             {
-              "title": "엔비디아의 중국 블랙웰 발견으로 대만의 AI 서버 공급망이 조사 대상이 됐다",
-              "source": "digitimes.com",
+              "title": "의회 청문회에 앞서 Huang Jensen은 새로운 미국 수출 통제 규정에 대응하여 칩 추적과 높은 수준의 보안 통제 시스템 구축을 추진",
+              "source": "finance.technews.tw",
               "sourceClass": "authoritative-media",
-              "url": "https://www.digitimes.com/news/a20261130vl202/nvidia-taiwan-ai-server-blackwell-ceo.html",
+              "url": "https://finance.technews.tw/2026/12/01/nvidia-promotes-chip-traceability-and-establishes-senior-level-security-control-system",
               "date": "2026-11-30"
             },
             {
-              "title": "Nvidia's 610,000-chip bid for Alibaba stalled, T-Head's 8-year AI chip bet steps in",
-              "source": "digitimes.com",
-              "sourceClass": "authoritative-media",
-              "url": "https://www.digitimes.com/news/a20261130pd210/alibaba-t-head-chips-ai-chip-nvidia.html",
-              "date": "2026-11-30"
-            },
-            {
-              "title": "High-band memory capacity bottleneck avoidance by Kioxia and Nvidia",
+              "title": "Kioxia와 Nvidia의 고대역 메모리 용량 병목 현상 방지",
               "source": "blocksandfiles.com",
               "sourceClass": "authoritative-media",
               "url": "https://www.blocksandfiles.com/flash/2026/11/30/high-band-memory-capacity-bottleneck-avoidance-by-kioxia-and-nvidia/5313350",
+              "date": "2026-11-30"
+            },
+            {
+              "title": "이 RTX 5090 및 Ryzen 9 9950X3D의 가격이 다시 인하되어 현재 1,650달러 할인",
+              "source": "tomshardware.com",
+              "sourceClass": "authoritative-media",
+              "url": "https://www.tomshardware.com/desktops/gaming-pcs/the-price-has-dropped-again-on-this-rtx-5090-and-ryzen-9-9950x3d-now-usd1-650-off-ibuypowers-prebuilt-gaming-pc-with-4tb-ssd-and-32gb-ram-gets-a-massive-price-cut",
               "date": "2026-11-30"
             }
           ],
@@ -17070,8 +17059,8 @@
             "source": "Broadcom AI Infrastructure",
             "url": "https://www.broadcom.com/info/ai/3point5d"
           },
-          "mentions": 1,
-          "sourceCount": 1,
+          "mentions": 0,
+          "sourceCount": 0,
           "officialEvidenceCount": 0,
           "weekly": [
             {
@@ -17104,69 +17093,10 @@
             },
             {
               "week": "2026-11-30",
-              "count": 1
+              "count": 0
             }
           ],
           "painAxes": [
-            {
-              "id": "logic-boundary",
-              "index": "5",
-              "label": "로직 경계",
-              "accent": "#C26262",
-              "productIds": [
-                "custom-hbm"
-              ],
-              "mentions": 1,
-              "sourceCount": 1,
-              "weekly": [
-                {
-                  "week": "2026-10-12",
-                  "count": 0
-                },
-                {
-                  "week": "2026-10-19",
-                  "count": 0
-                },
-                {
-                  "week": "2026-10-26",
-                  "count": 0
-                },
-                {
-                  "week": "2026-11-02",
-                  "count": 0
-                },
-                {
-                  "week": "2026-11-09",
-                  "count": 0
-                },
-                {
-                  "week": "2026-11-16",
-                  "count": 0
-                },
-                {
-                  "week": "2026-11-23",
-                  "count": 0
-                },
-                {
-                  "week": "2026-11-30",
-                  "count": 1
-                }
-              ],
-              "trend": "up",
-              "delta": 1,
-              "risingTwoWeeks": false,
-              "latest": {
-                "id": "77bcd2d4de902b424fe0",
-                "title": "맞춤형 HBM 베이스 다이 — MediaTek, Marvell 및 Broadcom이 삼성, SKHY로부터 메모리 설계를 가져오려는 노력",
-                "summary": "MediaTek, Marvell, Broadcom은 ASIC(주문형 집적 회로) 사업을 놓고 경쟁하면서 메모리 기술을 조용히 구축하고 있음 · IC 설계 업계 소식통에 따르면 고객들은 이제 \"ASIC 메모리 아키텍처\"를 요구하고 있음",
-                "text": "digitimes.com hbm custom hbm base dies — mediatek, marvell, and broadcom's push to take memory design from samsung, sk hynix mediatek, marvell, and broadcom are quietly building up memory technology as they compete for application-specific integrated circuit (asic) business. ic design industry sources say customers are now asking for an \"asic memory architecture.\" 맞춤형 hbm 베이스 다이 — mediatek, marvell 및 broadcom이 삼성, skhy로부터 메모리 설계를 가져오려는 노력 mediatek, marvell, broadcom은 asic(주문형 집적 회로) 사업을 놓고 경쟁하면서 메모리 기술을 조용히 구축하고 있음 · ic 설계 업계 소식통에 따르면 고객들은 이제 \"asic 메모리 아키텍처\"를 요구하고 있음",
-                "source": "digitimes.com",
-                "sourceClass": "authoritative-media",
-                "origin": "live-crawl",
-                "url": "https://www.digitimes.com/news/a20261201pd203/mediatek-marvell-broadcom-asic-design.html",
-                "date": "2026-12-01"
-              }
-            },
             {
               "id": "bandwidth",
               "index": "1",
@@ -17318,6 +17248,54 @@
               "index": "4",
               "label": "패키징·파운드리",
               "accent": "#B48E46",
+              "productIds": [
+                "custom-hbm"
+              ],
+              "mentions": 0,
+              "sourceCount": 0,
+              "weekly": [
+                {
+                  "week": "2026-10-12",
+                  "count": 0
+                },
+                {
+                  "week": "2026-10-19",
+                  "count": 0
+                },
+                {
+                  "week": "2026-10-26",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-02",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-09",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-16",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-23",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-30",
+                  "count": 0
+                }
+              ],
+              "trend": "flat",
+              "delta": 0,
+              "risingTwoWeeks": false
+            },
+            {
+              "id": "logic-boundary",
+              "index": "5",
+              "label": "로직 경계",
+              "accent": "#C26262",
               "productIds": [
                 "custom-hbm"
               ],
@@ -17548,15 +17526,7 @@
             "status": "insufficient",
             "generations": []
           },
-          "evidenceStream": [
-            {
-              "title": "맞춤형 HBM 베이스 다이 — MediaTek, Marvell 및 Broadcom이 삼성, SKHY로부터 메모리 설계를 가져오려는 노력",
-              "source": "digitimes.com",
-              "sourceClass": "authoritative-media",
-              "url": "https://www.digitimes.com/news/a20261201pd203/mediatek-marvell-broadcom-asic-design.html",
-              "date": "2026-12-01"
-            }
-          ],
+          "evidenceStream": [],
           "chipStage": "공식 플랫폼",
           "chipPortfolio": [],
           "stageLedger": {
@@ -17657,8 +17627,8 @@
             "source": "Marvell Custom ASIC",
             "url": "https://www.marvell.com/products/custom-asic.html"
           },
-          "mentions": 1,
-          "sourceCount": 1,
+          "mentions": 0,
+          "sourceCount": 0,
           "officialEvidenceCount": 0,
           "weekly": [
             {
@@ -17691,69 +17661,10 @@
             },
             {
               "week": "2026-11-30",
-              "count": 1
+              "count": 0
             }
           ],
           "painAxes": [
-            {
-              "id": "logic-boundary",
-              "index": "5",
-              "label": "로직 경계",
-              "accent": "#C26262",
-              "productIds": [
-                "custom-hbm"
-              ],
-              "mentions": 1,
-              "sourceCount": 1,
-              "weekly": [
-                {
-                  "week": "2026-10-12",
-                  "count": 0
-                },
-                {
-                  "week": "2026-10-19",
-                  "count": 0
-                },
-                {
-                  "week": "2026-10-26",
-                  "count": 0
-                },
-                {
-                  "week": "2026-11-02",
-                  "count": 0
-                },
-                {
-                  "week": "2026-11-09",
-                  "count": 0
-                },
-                {
-                  "week": "2026-11-16",
-                  "count": 0
-                },
-                {
-                  "week": "2026-11-23",
-                  "count": 0
-                },
-                {
-                  "week": "2026-11-30",
-                  "count": 1
-                }
-              ],
-              "trend": "up",
-              "delta": 1,
-              "risingTwoWeeks": false,
-              "latest": {
-                "id": "77bcd2d4de902b424fe0",
-                "title": "맞춤형 HBM 베이스 다이 — MediaTek, Marvell 및 Broadcom이 삼성, SKHY로부터 메모리 설계를 가져오려는 노력",
-                "summary": "MediaTek, Marvell, Broadcom은 ASIC(주문형 집적 회로) 사업을 놓고 경쟁하면서 메모리 기술을 조용히 구축하고 있음 · IC 설계 업계 소식통에 따르면 고객들은 이제 \"ASIC 메모리 아키텍처\"를 요구하고 있음",
-                "text": "digitimes.com hbm custom hbm base dies — mediatek, marvell, and broadcom's push to take memory design from samsung, sk hynix mediatek, marvell, and broadcom are quietly building up memory technology as they compete for application-specific integrated circuit (asic) business. ic design industry sources say customers are now asking for an \"asic memory architecture.\" 맞춤형 hbm 베이스 다이 — mediatek, marvell 및 broadcom이 삼성, skhy로부터 메모리 설계를 가져오려는 노력 mediatek, marvell, broadcom은 asic(주문형 집적 회로) 사업을 놓고 경쟁하면서 메모리 기술을 조용히 구축하고 있음 · ic 설계 업계 소식통에 따르면 고객들은 이제 \"asic 메모리 아키텍처\"를 요구하고 있음",
-                "source": "digitimes.com",
-                "sourceClass": "authoritative-media",
-                "origin": "live-crawl",
-                "url": "https://www.digitimes.com/news/a20261201pd203/mediatek-marvell-broadcom-asic-design.html",
-                "date": "2026-12-01"
-              }
-            },
             {
               "id": "bandwidth",
               "index": "1",
@@ -17905,6 +17816,54 @@
               "index": "4",
               "label": "패키징·파운드리",
               "accent": "#B48E46",
+              "productIds": [
+                "custom-hbm"
+              ],
+              "mentions": 0,
+              "sourceCount": 0,
+              "weekly": [
+                {
+                  "week": "2026-10-12",
+                  "count": 0
+                },
+                {
+                  "week": "2026-10-19",
+                  "count": 0
+                },
+                {
+                  "week": "2026-10-26",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-02",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-09",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-16",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-23",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-30",
+                  "count": 0
+                }
+              ],
+              "trend": "flat",
+              "delta": 0,
+              "risingTwoWeeks": false
+            },
+            {
+              "id": "logic-boundary",
+              "index": "5",
+              "label": "로직 경계",
+              "accent": "#C26262",
               "productIds": [
                 "custom-hbm"
               ],
@@ -18135,15 +18094,7 @@
             "status": "insufficient",
             "generations": []
           },
-          "evidenceStream": [
-            {
-              "title": "맞춤형 HBM 베이스 다이 — MediaTek, Marvell 및 Broadcom이 삼성, SKHY로부터 메모리 설계를 가져오려는 노력",
-              "source": "digitimes.com",
-              "sourceClass": "authoritative-media",
-              "url": "https://www.digitimes.com/news/a20261201pd203/mediatek-marvell-broadcom-asic-design.html",
-              "date": "2026-12-01"
-            }
-          ],
+          "evidenceStream": [],
           "chipStage": "공식 Custom ASIC 플랫폼",
           "stageLedger": {
             "stage": "UNVERIFIED",
@@ -20454,8 +20405,8 @@
             "source": "TSMC 3DFabric",
             "url": "https://3dfabric.tsmc.com/english/dedicatedFoundry/technology/3DFabric.htm"
           },
-          "mentions": 1,
-          "sourceCount": 1,
+          "mentions": 2,
+          "sourceCount": 2,
           "officialEvidenceCount": 0,
           "weekly": [
             {
@@ -20488,537 +20439,15 @@
             },
             {
               "week": "2026-11-30",
-              "count": 0
+              "count": 1
             }
           ],
           "painAxes": [
-            {
-              "id": "bandwidth",
-              "index": "1",
-              "label": "대역폭",
-              "accent": "#447BA6",
-              "productIds": [
-                "custom-hbm",
-                "ai-n-b"
-              ],
-              "mentions": 0,
-              "sourceCount": 0,
-              "weekly": [
-                {
-                  "week": "2026-10-12",
-                  "count": 0
-                },
-                {
-                  "week": "2026-10-19",
-                  "count": 0
-                },
-                {
-                  "week": "2026-10-26",
-                  "count": 0
-                },
-                {
-                  "week": "2026-11-02",
-                  "count": 0
-                },
-                {
-                  "week": "2026-11-09",
-                  "count": 0
-                },
-                {
-                  "week": "2026-11-16",
-                  "count": 0
-                },
-                {
-                  "week": "2026-11-23",
-                  "count": 0
-                },
-                {
-                  "week": "2026-11-30",
-                  "count": 0
-                }
-              ],
-              "trend": "flat",
-              "delta": 0,
-              "risingTwoWeeks": false
-            },
-            {
-              "id": "capacity",
-              "index": "2",
-              "label": "용량",
-              "accent": "#3E7198",
-              "productIds": [
-                "ai-d-b",
-                "ai-n-d"
-              ],
-              "mentions": 0,
-              "sourceCount": 0,
-              "weekly": [
-                {
-                  "week": "2026-10-12",
-                  "count": 0
-                },
-                {
-                  "week": "2026-10-19",
-                  "count": 0
-                },
-                {
-                  "week": "2026-10-26",
-                  "count": 0
-                },
-                {
-                  "week": "2026-11-02",
-                  "count": 0
-                },
-                {
-                  "week": "2026-11-09",
-                  "count": 0
-                },
-                {
-                  "week": "2026-11-16",
-                  "count": 0
-                },
-                {
-                  "week": "2026-11-23",
-                  "count": 0
-                },
-                {
-                  "week": "2026-11-30",
-                  "count": 0
-                }
-              ],
-              "trend": "flat",
-              "delta": 0,
-              "risingTwoWeeks": false
-            },
-            {
-              "id": "power-thermal",
-              "index": "3",
-              "label": "전력·열",
-              "accent": "#30A59D",
-              "productIds": [
-                "ai-d-o"
-              ],
-              "mentions": 0,
-              "sourceCount": 0,
-              "weekly": [
-                {
-                  "week": "2026-10-12",
-                  "count": 0
-                },
-                {
-                  "week": "2026-10-19",
-                  "count": 0
-                },
-                {
-                  "week": "2026-10-26",
-                  "count": 0
-                },
-                {
-                  "week": "2026-11-02",
-                  "count": 0
-                },
-                {
-                  "week": "2026-11-09",
-                  "count": 0
-                },
-                {
-                  "week": "2026-11-16",
-                  "count": 0
-                },
-                {
-                  "week": "2026-11-23",
-                  "count": 0
-                },
-                {
-                  "week": "2026-11-30",
-                  "count": 0
-                }
-              ],
-              "trend": "flat",
-              "delta": 0,
-              "risingTwoWeeks": false
-            },
             {
               "id": "package-foundry",
               "index": "4",
               "label": "패키징·파운드리",
               "accent": "#B48E46",
-              "productIds": [
-                "custom-hbm"
-              ],
-              "mentions": 0,
-              "sourceCount": 0,
-              "weekly": [
-                {
-                  "week": "2026-10-12",
-                  "count": 0
-                },
-                {
-                  "week": "2026-10-19",
-                  "count": 0
-                },
-                {
-                  "week": "2026-10-26",
-                  "count": 0
-                },
-                {
-                  "week": "2026-11-02",
-                  "count": 0
-                },
-                {
-                  "week": "2026-11-09",
-                  "count": 0
-                },
-                {
-                  "week": "2026-11-16",
-                  "count": 0
-                },
-                {
-                  "week": "2026-11-23",
-                  "count": 0
-                },
-                {
-                  "week": "2026-11-30",
-                  "count": 0
-                }
-              ],
-              "trend": "flat",
-              "delta": 0,
-              "risingTwoWeeks": false
-            },
-            {
-              "id": "logic-boundary",
-              "index": "5",
-              "label": "로직 경계",
-              "accent": "#C26262",
-              "productIds": [
-                "custom-hbm"
-              ],
-              "mentions": 0,
-              "sourceCount": 0,
-              "weekly": [
-                {
-                  "week": "2026-10-12",
-                  "count": 0
-                },
-                {
-                  "week": "2026-10-19",
-                  "count": 0
-                },
-                {
-                  "week": "2026-10-26",
-                  "count": 0
-                },
-                {
-                  "week": "2026-11-02",
-                  "count": 0
-                },
-                {
-                  "week": "2026-11-09",
-                  "count": 0
-                },
-                {
-                  "week": "2026-11-16",
-                  "count": 0
-                },
-                {
-                  "week": "2026-11-23",
-                  "count": 0
-                },
-                {
-                  "week": "2026-11-30",
-                  "count": 0
-                }
-              ],
-              "trend": "flat",
-              "delta": 0,
-              "risingTwoWeeks": false
-            }
-          ],
-          "whyLost": [
-            {
-              "id": "pricing",
-              "index": "1",
-              "label": "가격 정책",
-              "productIds": [],
-              "mentions": 0,
-              "sourceCount": 0,
-              "weekly": [
-                {
-                  "week": "2026-10-12",
-                  "count": 0
-                },
-                {
-                  "week": "2026-10-19",
-                  "count": 0
-                },
-                {
-                  "week": "2026-10-26",
-                  "count": 0
-                },
-                {
-                  "week": "2026-11-02",
-                  "count": 0
-                },
-                {
-                  "week": "2026-11-09",
-                  "count": 0
-                },
-                {
-                  "week": "2026-11-16",
-                  "count": 0
-                },
-                {
-                  "week": "2026-11-23",
-                  "count": 0
-                },
-                {
-                  "week": "2026-11-30",
-                  "count": 0
-                }
-              ],
-              "trend": "flat",
-              "delta": 0,
-              "risingTwoWeeks": false
-            },
-            {
-              "id": "one-stop",
-              "index": "2",
-              "label": "원스톱 통합",
-              "productIds": [],
-              "mentions": 0,
-              "sourceCount": 0,
-              "weekly": [
-                {
-                  "week": "2026-10-12",
-                  "count": 0
-                },
-                {
-                  "week": "2026-10-19",
-                  "count": 0
-                },
-                {
-                  "week": "2026-10-26",
-                  "count": 0
-                },
-                {
-                  "week": "2026-11-02",
-                  "count": 0
-                },
-                {
-                  "week": "2026-11-09",
-                  "count": 0
-                },
-                {
-                  "week": "2026-11-16",
-                  "count": 0
-                },
-                {
-                  "week": "2026-11-23",
-                  "count": 0
-                },
-                {
-                  "week": "2026-11-30",
-                  "count": 0
-                }
-              ],
-              "trend": "flat",
-              "delta": 0,
-              "risingTwoWeeks": false
-            },
-            {
-              "id": "spec-gate",
-              "index": "3",
-              "label": "스펙 게이트",
-              "productIds": [],
-              "mentions": 0,
-              "sourceCount": 0,
-              "weekly": [
-                {
-                  "week": "2026-10-12",
-                  "count": 0
-                },
-                {
-                  "week": "2026-10-19",
-                  "count": 0
-                },
-                {
-                  "week": "2026-10-26",
-                  "count": 0
-                },
-                {
-                  "week": "2026-11-02",
-                  "count": 0
-                },
-                {
-                  "week": "2026-11-09",
-                  "count": 0
-                },
-                {
-                  "week": "2026-11-16",
-                  "count": 0
-                },
-                {
-                  "week": "2026-11-23",
-                  "count": 0
-                },
-                {
-                  "week": "2026-11-30",
-                  "count": 0
-                }
-              ],
-              "trend": "flat",
-              "delta": 0,
-              "risingTwoWeeks": false
-            },
-            {
-              "id": "diversification",
-              "index": "4",
-              "label": "의도적 다변화",
-              "productIds": [],
-              "mentions": 0,
-              "sourceCount": 0,
-              "weekly": [
-                {
-                  "week": "2026-10-12",
-                  "count": 0
-                },
-                {
-                  "week": "2026-10-19",
-                  "count": 0
-                },
-                {
-                  "week": "2026-10-26",
-                  "count": 0
-                },
-                {
-                  "week": "2026-11-02",
-                  "count": 0
-                },
-                {
-                  "week": "2026-11-09",
-                  "count": 0
-                },
-                {
-                  "week": "2026-11-16",
-                  "count": 0
-                },
-                {
-                  "week": "2026-11-23",
-                  "count": 0
-                },
-                {
-                  "week": "2026-11-30",
-                  "count": 0
-                }
-              ],
-              "trend": "flat",
-              "delta": 0,
-              "risingTwoWeeks": false
-            }
-          ],
-          "generationProgression": {
-            "status": "insufficient",
-            "generations": []
-          },
-          "evidenceStream": [
-            {
-              "title": "\"DRAM 대부\" Kau, TSMC DRAM 소문을 거부하고 2년 내 CXMT의 10Fab 램프로 인한 과잉 위험 경고",
-              "source": "TrendForce",
-              "sourceClass": "news",
-              "url": "https://www.trendforce.com/news/2026/11/11/news-dram-godfather-kau-rejects-tsmc-dram-rumors-warns-of-supply-glut-as-cxmts-10-fabs-ramp-up-within-2-years",
-              "date": "2026-11-11"
-            }
-          ],
-          "chipStage": "공식 플랫폼",
-          "chipPortfolio": [],
-          "stageLedger": {
-            "stage": "UNVERIFIED",
-            "label": "고객 제안 단계 검토"
-          }
-        },
-        {
-          "id": "mediatek",
-          "layer": "asic-partner",
-          "servesAccounts": [
-            "google"
-          ],
-          "focus": false,
-          "demandClass": "ecosystem",
-          "group": "design-ecosystem",
-          "company": "MediaTek",
-          "chip": "TPU 8t·v9 통합 · v10 I/O·패키징 (브로커 추정)",
-          "aliases": [
-            "mediatek",
-            "미디어텍",
-            "聯發科"
-          ],
-          "baseline": [
-            {
-              "label": "ROLE",
-              "value": "TPU 매출 2027E 130–150억 달러 → 2028E 430–450억 달러 전망 · MediaTek 인식 매출 기준, 확정 수주 아님 (MS 2026-08-24 pp.3–4)",
-              "sourceId": "ms-google-asic-2026-08",
-              "source": {
-                "id": "ms-google-asic-2026-08",
-                "name": "Morgan Stanley · AI Supply Chain: Google ASIC (2026-08-24)",
-                "url": "https://www.morganstanley.com/research"
-              }
-            }
-          ],
-          "stage": "고객 제안 단계 검토",
-          "pain": "Google 보유 Compute KGD와 I/O·Memory I/O·3D IC 통합 · 매출 성장보다 블록별 설계 책임·패키징 수율이 실행 변수",
-          "memory": "v10 인식 ASP 약 1.8만 달러 가정은 Google 소유 Compute KGD 제외 · 설계 수수료·HBM 가격으로 해석 금지 (MS 2026-08-24 pp.1–4 추정)",
-          "gate": "HBM 구매 주체·I/O 인터페이스·최종 패키징 책임 확인 · 매출 총액보다 부가가치·수율 부담·운전자본 검토",
-          "evidence": {
-            "status": "research-monitoring",
-            "label": "RESEARCH",
-            "source": "Morgan Stanley · AI Supply Chain: Google ASIC (2026-08-24)",
-            "url": "https://www.morganstanley.com/research"
-          },
-          "buyingCriteria": [],
-          "mentions": 1,
-          "sourceCount": 1,
-          "officialEvidenceCount": 0,
-          "weekly": [
-            {
-              "week": "2026-10-12",
-              "count": 0
-            },
-            {
-              "week": "2026-10-19",
-              "count": 0
-            },
-            {
-              "week": "2026-10-26",
-              "count": 0
-            },
-            {
-              "week": "2026-11-02",
-              "count": 0
-            },
-            {
-              "week": "2026-11-09",
-              "count": 0
-            },
-            {
-              "week": "2026-11-16",
-              "count": 0
-            },
-            {
-              "week": "2026-11-23",
-              "count": 0
-            },
-            {
-              "week": "2026-11-30",
-              "count": 1
-            }
-          ],
-          "painAxes": [
-            {
-              "id": "logic-boundary",
-              "index": "5",
-              "label": "로직 경계",
-              "accent": "#C26262",
               "productIds": [
                 "custom-hbm"
               ],
@@ -21062,14 +20491,14 @@
               "delta": 1,
               "risingTwoWeeks": false,
               "latest": {
-                "id": "77bcd2d4de902b424fe0",
-                "title": "맞춤형 HBM 베이스 다이 — MediaTek, Marvell 및 Broadcom이 삼성, SKHY로부터 메모리 설계를 가져오려는 노력",
-                "summary": "MediaTek, Marvell, Broadcom은 ASIC(주문형 집적 회로) 사업을 놓고 경쟁하면서 메모리 기술을 조용히 구축하고 있음 · IC 설계 업계 소식통에 따르면 고객들은 이제 \"ASIC 메모리 아키텍처\"를 요구하고 있음",
-                "text": "digitimes.com hbm custom hbm base dies — mediatek, marvell, and broadcom's push to take memory design from samsung, sk hynix mediatek, marvell, and broadcom are quietly building up memory technology as they compete for application-specific integrated circuit (asic) business. ic design industry sources say customers are now asking for an \"asic memory architecture.\" 맞춤형 hbm 베이스 다이 — mediatek, marvell 및 broadcom이 삼성, skhy로부터 메모리 설계를 가져오려는 노력 mediatek, marvell, broadcom은 asic(주문형 집적 회로) 사업을 놓고 경쟁하면서 메모리 기술을 조용히 구축하고 있음 · ic 설계 업계 소식통에 따르면 고객들은 이제 \"asic 메모리 아키텍처\"를 요구하고 있음",
+                "id": "f93d4016757188966e51",
+                "title": "AI 칩 제조업체들이 패키징 대안을 모색함에 따라 TSMC의 파운드리 점유율은 2027년에 70%를 넘을 수 있음",
+                "summary": "DIGITIMES 예측에 따르면, TSMC(Taiwan Semiconductor Manufacturing Co.)는 2027년 전 세계 칩 파운드리 매출의 71.3%를 차지할 수 있을 것으로 예상 · 그러나 TSMC가 칩 제조 부문에서 선두를 확장함에도 불구하고 CoWoS(Chip-on-Wafer-on-Substrate) 첨단 패키징의 공급이 부족하여 Intel, ASE 및 기타 공급업체에 기회가 주어졌음",
+                "text": "digitimes.com packaging tsmc's foundry share could top 70% in 2027 as ai chipmakers seek packaging alternatives taiwan semiconductor manufacturing co. (tsmc) could capture 71.3% of global chip foundry revenue in 2027, according to a digitimes forecast. yet even as tsmc extends its lead in chip manufacturing, tight supplies of its chip-on-wafer-on-substrate (cowos) advanced packaging are giving intel, ase, and other suppliers an opening. ai 칩 제조업체들이 패키징 대안을 모색함에 따라 tsmc의 파운드리 점유율은 2027년에 70%를 넘을 수 있음 · digitimes 예측에 따르면, tsmc(taiwan semiconductor manufacturing co.)는 2027년 전 세계 칩 파운드리 매출의 71.3%를 차지할 수 있을 것으로 예상 · 그러나 tsmc가 칩 제조 부문에서 선두를 확장함에도 불구하고 cowos(chip-on-wafer-on-substrate) 첨단 패키징의 공급이 부족하여 intel, ase 및 기타 공급업체에 기회가 주어졌음",
                 "source": "digitimes.com",
                 "sourceClass": "authoritative-media",
                 "origin": "live-crawl",
-                "url": "https://www.digitimes.com/news/a20261201pd203/mediatek-marvell-broadcom-asic-design.html",
+                "url": "https://www.digitimes.com/news/a20261201vl217/tsmc-taiwan-2027-packaging-chipmakers.html",
                 "date": "2026-12-01"
               }
             },
@@ -21220,10 +20649,10 @@
               "risingTwoWeeks": false
             },
             {
-              "id": "package-foundry",
-              "index": "4",
-              "label": "패키징·파운드리",
-              "accent": "#B48E46",
+              "id": "logic-boundary",
+              "index": "5",
+              "label": "로직 경계",
+              "accent": "#C26262",
               "productIds": [
                 "custom-hbm"
               ],
@@ -21456,13 +20885,534 @@
           },
           "evidenceStream": [
             {
-              "title": "맞춤형 HBM 베이스 다이 — MediaTek, Marvell 및 Broadcom이 삼성, SKHY로부터 메모리 설계를 가져오려는 노력",
+              "title": "AI 칩 제조업체들이 패키징 대안을 모색함에 따라 TSMC의 파운드리 점유율은 2027년에 70%를 넘을 수 있음",
               "source": "digitimes.com",
               "sourceClass": "authoritative-media",
-              "url": "https://www.digitimes.com/news/a20261201pd203/mediatek-marvell-broadcom-asic-design.html",
+              "url": "https://www.digitimes.com/news/a20261201vl217/tsmc-taiwan-2027-packaging-chipmakers.html",
               "date": "2026-12-01"
+            },
+            {
+              "title": "\"DRAM 대부\" Kau, TSMC DRAM 소문을 거부하고 2년 내 CXMT의 10Fab 램프로 인한 과잉 위험 경고",
+              "source": "TrendForce",
+              "sourceClass": "news",
+              "url": "https://www.trendforce.com/news/2026/11/11/news-dram-godfather-kau-rejects-tsmc-dram-rumors-warns-of-supply-glut-as-cxmts-10-fabs-ramp-up-within-2-years",
+              "date": "2026-11-11"
             }
           ],
+          "chipStage": "공식 플랫폼",
+          "chipPortfolio": [],
+          "stageLedger": {
+            "stage": "UNVERIFIED",
+            "label": "고객 제안 단계 검토"
+          }
+        },
+        {
+          "id": "mediatek",
+          "layer": "asic-partner",
+          "servesAccounts": [
+            "google"
+          ],
+          "focus": false,
+          "demandClass": "ecosystem",
+          "group": "design-ecosystem",
+          "company": "MediaTek",
+          "chip": "TPU 8t·v9 통합 · v10 I/O·패키징 (브로커 추정)",
+          "aliases": [
+            "mediatek",
+            "미디어텍",
+            "聯發科"
+          ],
+          "baseline": [
+            {
+              "label": "ROLE",
+              "value": "TPU 매출 2027E 130–150억 달러 → 2028E 430–450억 달러 전망 · MediaTek 인식 매출 기준, 확정 수주 아님 (MS 2026-08-24 pp.3–4)",
+              "sourceId": "ms-google-asic-2026-08",
+              "source": {
+                "id": "ms-google-asic-2026-08",
+                "name": "Morgan Stanley · AI Supply Chain: Google ASIC (2026-08-24)",
+                "url": "https://www.morganstanley.com/research"
+              }
+            }
+          ],
+          "stage": "고객 제안 단계 검토",
+          "pain": "Google 보유 Compute KGD와 I/O·Memory I/O·3D IC 통합 · 매출 성장보다 블록별 설계 책임·패키징 수율이 실행 변수",
+          "memory": "v10 인식 ASP 약 1.8만 달러 가정은 Google 소유 Compute KGD 제외 · 설계 수수료·HBM 가격으로 해석 금지 (MS 2026-08-24 pp.1–4 추정)",
+          "gate": "HBM 구매 주체·I/O 인터페이스·최종 패키징 책임 확인 · 매출 총액보다 부가가치·수율 부담·운전자본 검토",
+          "evidence": {
+            "status": "research-monitoring",
+            "label": "RESEARCH",
+            "source": "Morgan Stanley · AI Supply Chain: Google ASIC (2026-08-24)",
+            "url": "https://www.morganstanley.com/research"
+          },
+          "buyingCriteria": [],
+          "mentions": 0,
+          "sourceCount": 0,
+          "officialEvidenceCount": 0,
+          "weekly": [
+            {
+              "week": "2026-10-12",
+              "count": 0
+            },
+            {
+              "week": "2026-10-19",
+              "count": 0
+            },
+            {
+              "week": "2026-10-26",
+              "count": 0
+            },
+            {
+              "week": "2026-11-02",
+              "count": 0
+            },
+            {
+              "week": "2026-11-09",
+              "count": 0
+            },
+            {
+              "week": "2026-11-16",
+              "count": 0
+            },
+            {
+              "week": "2026-11-23",
+              "count": 0
+            },
+            {
+              "week": "2026-11-30",
+              "count": 0
+            }
+          ],
+          "painAxes": [
+            {
+              "id": "bandwidth",
+              "index": "1",
+              "label": "대역폭",
+              "accent": "#447BA6",
+              "productIds": [
+                "custom-hbm",
+                "ai-n-b"
+              ],
+              "mentions": 0,
+              "sourceCount": 0,
+              "weekly": [
+                {
+                  "week": "2026-10-12",
+                  "count": 0
+                },
+                {
+                  "week": "2026-10-19",
+                  "count": 0
+                },
+                {
+                  "week": "2026-10-26",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-02",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-09",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-16",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-23",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-30",
+                  "count": 0
+                }
+              ],
+              "trend": "flat",
+              "delta": 0,
+              "risingTwoWeeks": false
+            },
+            {
+              "id": "capacity",
+              "index": "2",
+              "label": "용량",
+              "accent": "#3E7198",
+              "productIds": [
+                "ai-d-b",
+                "ai-n-d"
+              ],
+              "mentions": 0,
+              "sourceCount": 0,
+              "weekly": [
+                {
+                  "week": "2026-10-12",
+                  "count": 0
+                },
+                {
+                  "week": "2026-10-19",
+                  "count": 0
+                },
+                {
+                  "week": "2026-10-26",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-02",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-09",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-16",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-23",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-30",
+                  "count": 0
+                }
+              ],
+              "trend": "flat",
+              "delta": 0,
+              "risingTwoWeeks": false
+            },
+            {
+              "id": "power-thermal",
+              "index": "3",
+              "label": "전력·열",
+              "accent": "#30A59D",
+              "productIds": [
+                "ai-d-o"
+              ],
+              "mentions": 0,
+              "sourceCount": 0,
+              "weekly": [
+                {
+                  "week": "2026-10-12",
+                  "count": 0
+                },
+                {
+                  "week": "2026-10-19",
+                  "count": 0
+                },
+                {
+                  "week": "2026-10-26",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-02",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-09",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-16",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-23",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-30",
+                  "count": 0
+                }
+              ],
+              "trend": "flat",
+              "delta": 0,
+              "risingTwoWeeks": false
+            },
+            {
+              "id": "package-foundry",
+              "index": "4",
+              "label": "패키징·파운드리",
+              "accent": "#B48E46",
+              "productIds": [
+                "custom-hbm"
+              ],
+              "mentions": 0,
+              "sourceCount": 0,
+              "weekly": [
+                {
+                  "week": "2026-10-12",
+                  "count": 0
+                },
+                {
+                  "week": "2026-10-19",
+                  "count": 0
+                },
+                {
+                  "week": "2026-10-26",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-02",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-09",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-16",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-23",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-30",
+                  "count": 0
+                }
+              ],
+              "trend": "flat",
+              "delta": 0,
+              "risingTwoWeeks": false
+            },
+            {
+              "id": "logic-boundary",
+              "index": "5",
+              "label": "로직 경계",
+              "accent": "#C26262",
+              "productIds": [
+                "custom-hbm"
+              ],
+              "mentions": 0,
+              "sourceCount": 0,
+              "weekly": [
+                {
+                  "week": "2026-10-12",
+                  "count": 0
+                },
+                {
+                  "week": "2026-10-19",
+                  "count": 0
+                },
+                {
+                  "week": "2026-10-26",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-02",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-09",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-16",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-23",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-30",
+                  "count": 0
+                }
+              ],
+              "trend": "flat",
+              "delta": 0,
+              "risingTwoWeeks": false
+            }
+          ],
+          "whyLost": [
+            {
+              "id": "pricing",
+              "index": "1",
+              "label": "가격 정책",
+              "productIds": [],
+              "mentions": 0,
+              "sourceCount": 0,
+              "weekly": [
+                {
+                  "week": "2026-10-12",
+                  "count": 0
+                },
+                {
+                  "week": "2026-10-19",
+                  "count": 0
+                },
+                {
+                  "week": "2026-10-26",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-02",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-09",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-16",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-23",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-30",
+                  "count": 0
+                }
+              ],
+              "trend": "flat",
+              "delta": 0,
+              "risingTwoWeeks": false
+            },
+            {
+              "id": "one-stop",
+              "index": "2",
+              "label": "원스톱 통합",
+              "productIds": [],
+              "mentions": 0,
+              "sourceCount": 0,
+              "weekly": [
+                {
+                  "week": "2026-10-12",
+                  "count": 0
+                },
+                {
+                  "week": "2026-10-19",
+                  "count": 0
+                },
+                {
+                  "week": "2026-10-26",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-02",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-09",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-16",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-23",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-30",
+                  "count": 0
+                }
+              ],
+              "trend": "flat",
+              "delta": 0,
+              "risingTwoWeeks": false
+            },
+            {
+              "id": "spec-gate",
+              "index": "3",
+              "label": "스펙 게이트",
+              "productIds": [],
+              "mentions": 0,
+              "sourceCount": 0,
+              "weekly": [
+                {
+                  "week": "2026-10-12",
+                  "count": 0
+                },
+                {
+                  "week": "2026-10-19",
+                  "count": 0
+                },
+                {
+                  "week": "2026-10-26",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-02",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-09",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-16",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-23",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-30",
+                  "count": 0
+                }
+              ],
+              "trend": "flat",
+              "delta": 0,
+              "risingTwoWeeks": false
+            },
+            {
+              "id": "diversification",
+              "index": "4",
+              "label": "의도적 다변화",
+              "productIds": [],
+              "mentions": 0,
+              "sourceCount": 0,
+              "weekly": [
+                {
+                  "week": "2026-10-12",
+                  "count": 0
+                },
+                {
+                  "week": "2026-10-19",
+                  "count": 0
+                },
+                {
+                  "week": "2026-10-26",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-02",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-09",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-16",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-23",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-30",
+                  "count": 0
+                }
+              ],
+              "trend": "flat",
+              "delta": 0,
+              "risingTwoWeeks": false
+            }
+          ],
+          "generationProgression": {
+            "status": "insufficient",
+            "generations": []
+          },
+          "evidenceStream": [],
           "chipStage": "브로커 추정",
           "chipPortfolio": [],
           "stageLedger": {
@@ -22530,7 +22480,7 @@
       "competitiveDynamics": {
         "eyebrow": "COMPETITIVE DYNAMICS · VALUE CHAIN",
         "description": "AI 수요 → 가속기 → ASIC → 파운드리·패키징 → 네트워크 → 메모리 → OEM/ODM · 공식 원문 관계만",
-        "updatedAt": "2026-12-01T15:20:47.050Z",
+        "updatedAt": "2026-12-01T21:10:08.744Z",
         "defaultView": "skhynixVerified",
         "views": {
           "skhynixVerified": {
@@ -23767,14 +23717,7 @@
                   "OpenAI",
                   "Anthropic"
                 ],
-                "latestSignal": {
-                  "title": "맞춤형 HBM 베이스 다이 — MediaTek, Marvell 및 Broadcom이 삼성, SKHY로부터 메모리 설계를 가져오려는 노력",
-                  "source": "digitimes.com",
-                  "sourceClass": "authoritative-media",
-                  "url": "https://www.digitimes.com/news/a20261201pd203/mediatek-marvell-broadcom-asic-design.html",
-                  "date": "2026-12-01"
-                },
-                "evidenceCount": 1,
+                "evidenceCount": 0,
                 "accent": "#C26262",
                 "logo": "https://www.google.com/s2/favicons?domain_url=https%3A%2F%2Fbroadcom.com&sz=128",
                 "source": {
@@ -23828,14 +23771,7 @@
                   "Microsoft",
                   "Amazon AWS"
                 ],
-                "latestSignal": {
-                  "title": "맞춤형 HBM 베이스 다이 — MediaTek, Marvell 및 Broadcom이 삼성, SKHY로부터 메모리 설계를 가져오려는 노력",
-                  "source": "digitimes.com",
-                  "sourceClass": "authoritative-media",
-                  "url": "https://www.digitimes.com/news/a20261201pd203/mediatek-marvell-broadcom-asic-design.html",
-                  "date": "2026-12-01"
-                },
-                "evidenceCount": 1,
+                "evidenceCount": 0,
                 "accent": "#876527",
                 "logo": "https://www.google.com/s2/favicons?domain_url=https%3A%2F%2Fmarvell.com&sz=128",
                 "source": {
@@ -23959,13 +23895,13 @@
                   "Marvell"
                 ],
                 "latestSignal": {
-                  "title": "\"DRAM 대부\" Kau, TSMC DRAM 소문을 거부하고 2년 내 CXMT의 10Fab 램프로 인한 과잉 위험 경고",
-                  "source": "TrendForce",
-                  "sourceClass": "news",
-                  "url": "https://www.trendforce.com/news/2026/11/11/news-dram-godfather-kau-rejects-tsmc-dram-rumors-warns-of-supply-glut-as-cxmts-10-fabs-ramp-up-within-2-years",
-                  "date": "2026-11-11"
+                  "title": "AI 칩 제조업체들이 패키징 대안을 모색함에 따라 TSMC의 파운드리 점유율은 2027년에 70%를 넘을 수 있음",
+                  "source": "digitimes.com",
+                  "sourceClass": "authoritative-media",
+                  "url": "https://www.digitimes.com/news/a20261201vl217/tsmc-taiwan-2027-packaging-chipmakers.html",
+                  "date": "2026-12-01"
                 },
-                "evidenceCount": 1,
+                "evidenceCount": 2,
                 "accent": "#647785",
                 "logo": "https://www.google.com/s2/favicons?domain_url=https%3A%2F%2Ftsmc.com&sz=128",
                 "source": {
@@ -25023,14 +24959,7 @@
               "OpenAI",
               "Anthropic"
             ],
-            "latestSignal": {
-              "title": "맞춤형 HBM 베이스 다이 — MediaTek, Marvell 및 Broadcom이 삼성, SKHY로부터 메모리 설계를 가져오려는 노력",
-              "source": "digitimes.com",
-              "sourceClass": "authoritative-media",
-              "url": "https://www.digitimes.com/news/a20261201pd203/mediatek-marvell-broadcom-asic-design.html",
-              "date": "2026-12-01"
-            },
-            "evidenceCount": 1,
+            "evidenceCount": 0,
             "accent": "#C26262",
             "logo": "https://www.google.com/s2/favicons?domain_url=https%3A%2F%2Fbroadcom.com&sz=128",
             "source": {
@@ -25084,14 +25013,7 @@
               "Microsoft",
               "Amazon AWS"
             ],
-            "latestSignal": {
-              "title": "맞춤형 HBM 베이스 다이 — MediaTek, Marvell 및 Broadcom이 삼성, SKHY로부터 메모리 설계를 가져오려는 노력",
-              "source": "digitimes.com",
-              "sourceClass": "authoritative-media",
-              "url": "https://www.digitimes.com/news/a20261201pd203/mediatek-marvell-broadcom-asic-design.html",
-              "date": "2026-12-01"
-            },
-            "evidenceCount": 1,
+            "evidenceCount": 0,
             "accent": "#876527",
             "logo": "https://www.google.com/s2/favicons?domain_url=https%3A%2F%2Fmarvell.com&sz=128",
             "source": {
@@ -25295,13 +25217,13 @@
               "Marvell"
             ],
             "latestSignal": {
-              "title": "\"DRAM 대부\" Kau, TSMC DRAM 소문을 거부하고 2년 내 CXMT의 10Fab 램프로 인한 과잉 위험 경고",
-              "source": "TrendForce",
-              "sourceClass": "news",
-              "url": "https://www.trendforce.com/news/2026/11/11/news-dram-godfather-kau-rejects-tsmc-dram-rumors-warns-of-supply-glut-as-cxmts-10-fabs-ramp-up-within-2-years",
-              "date": "2026-11-11"
+              "title": "AI 칩 제조업체들이 패키징 대안을 모색함에 따라 TSMC의 파운드리 점유율은 2027년에 70%를 넘을 수 있음",
+              "source": "digitimes.com",
+              "sourceClass": "authoritative-media",
+              "url": "https://www.digitimes.com/news/a20261201vl217/tsmc-taiwan-2027-packaging-chipmakers.html",
+              "date": "2026-12-01"
             },
-            "evidenceCount": 1,
+            "evidenceCount": 2,
             "accent": "#647785",
             "logo": "https://www.google.com/s2/favicons?domain_url=https%3A%2F%2Ftsmc.com&sz=128",
             "source": {
@@ -26470,7 +26392,7 @@
             "sourceClass": "official",
             "evidenceGrade": "OFFICIAL",
             "effectiveAt": "2026-06-02",
-            "ageMonths": 5,
+            "ageMonths": 6,
             "freshnessBand": "current",
             "status": "공식 Cloud Infrastructure 사용 확대",
             "source": {
@@ -27877,8 +27799,9 @@
               "risingTwoWeeks": false,
               "latest": {
                 "id": "911f777d1c8c5f4d11f6",
-                "title": "High-band memory capacity bottleneck avoidance by Kioxia and Nvidia",
-                "text": "blocksandfiles.com aidemand high-band memory capacity bottleneck avoidance by kioxia and nvidia kioxia and nvidia have demonstrated the potential for a gb200 nvl72 rack-scale gpu server system to process 2 trillion vectors by bulking out high-bandwidth memory with 1.1 pb of nvme capacity. high-band memory capacity bottleneck avoidance by kioxia and nvidia",
+                "title": "Kioxia와 Nvidia의 고대역 메모리 용량 병목 현상 방지",
+                "summary": "Kioxia와 Nvidia는 1.1PB의 NVMe 용량으로 고대역폭 메모리를 확장하여 GB200 NVL72 랙 규모 GPU 서버 시스템이 2조 벡터를 처리할 수 있는 가능성을 보여주었음",
+                "text": "blocksandfiles.com aidemand high-band memory capacity bottleneck avoidance by kioxia and nvidia kioxia and nvidia have demonstrated the potential for a gb200 nvl72 rack-scale gpu server system to process 2 trillion vectors by bulking out high-bandwidth memory with 1.1 pb of nvme capacity. kioxia와 nvidia의 고대역 메모리 용량 병목 현상 방지 kioxia와 nvidia는 1.1pb의 nvme 용량으로 고대역폭 메모리를 확장하여 gb200 nvl72 랙 규모 gpu 서버 시스템이 2조 벡터를 처리할 수 있는 가능성을 보여주었음",
                 "source": "blocksandfiles.com",
                 "sourceClass": "authoritative-media",
                 "origin": "live-crawl",
@@ -27936,8 +27859,9 @@
               "risingTwoWeeks": false,
               "latest": {
                 "id": "911f777d1c8c5f4d11f6",
-                "title": "High-band memory capacity bottleneck avoidance by Kioxia and Nvidia",
-                "text": "blocksandfiles.com aidemand high-band memory capacity bottleneck avoidance by kioxia and nvidia kioxia and nvidia have demonstrated the potential for a gb200 nvl72 rack-scale gpu server system to process 2 trillion vectors by bulking out high-bandwidth memory with 1.1 pb of nvme capacity. high-band memory capacity bottleneck avoidance by kioxia and nvidia",
+                "title": "Kioxia와 Nvidia의 고대역 메모리 용량 병목 현상 방지",
+                "summary": "Kioxia와 Nvidia는 1.1PB의 NVMe 용량으로 고대역폭 메모리를 확장하여 GB200 NVL72 랙 규모 GPU 서버 시스템이 2조 벡터를 처리할 수 있는 가능성을 보여주었음",
+                "text": "blocksandfiles.com aidemand high-band memory capacity bottleneck avoidance by kioxia and nvidia kioxia and nvidia have demonstrated the potential for a gb200 nvl72 rack-scale gpu server system to process 2 trillion vectors by bulking out high-bandwidth memory with 1.1 pb of nvme capacity. kioxia와 nvidia의 고대역 메모리 용량 병목 현상 방지 kioxia와 nvidia는 1.1pb의 nvme 용량으로 고대역폭 메모리를 확장하여 gb200 nvl72 랙 규모 gpu 서버 시스템이 2조 벡터를 처리할 수 있는 가능성을 보여주었음",
                 "source": "blocksandfiles.com",
                 "sourceClass": "authoritative-media",
                 "origin": "live-crawl",
@@ -28052,8 +27976,9 @@
               "risingTwoWeeks": false,
               "latest": {
                 "id": "7471e29f90bc5d00c85f",
-                "title": "The price has dropped again on this RTX 5090 and Ryzen 9 9950X3D, now $1,650 off",
-                "text": "tomshardware.com dram the price has dropped again on this rtx 5090 and ryzen 9 9950x3d, now $1,650 off featuring nvidia's flagship rtx 5090, amd's ryzen 9 9950x3d, 32gb of ddr5 memory, and a massive 4tb ssd, this liquid-cooled gaming desktop just received a substantial cyber monday discount. the price has dropped again on this rtx 5090 and ryzen 9 9950x3d, now $1,650 off",
+                "title": "이 RTX 5090 및 Ryzen 9 9950X3D의 가격이 다시 인하되어 현재 1,650달러 할인",
+                "summary": "Nvidia의 플래그십 RTX 5090, AMD의 Ryzen 9 9950X3D, 32GB DDR5 메모리, 대용량 4TB SSD를 갖춘 이 수냉식 게임용 데스크탑은 방금 Cyber Monday 할인을 받았음",
+                "text": "tomshardware.com dram the price has dropped again on this rtx 5090 and ryzen 9 9950x3d, now $1,650 off featuring nvidia's flagship rtx 5090, amd's ryzen 9 9950x3d, 32gb of ddr5 memory, and a massive 4tb ssd, this liquid-cooled gaming desktop just received a substantial cyber monday discount. 이 rtx 5090 및 ryzen 9 9950x3d의 가격이 다시 인하되어 현재 1,650달러 할인 · nvidia의 플래그십 rtx 5090, amd의 ryzen 9 9950x3d, 32gb ddr5 메모리, 대용량 4tb ssd를 갖춘 이 수냉식 게임용 데스크탑은 방금 cyber monday 할인을 받았음",
                 "source": "tomshardware.com",
                 "sourceClass": "authoritative-media",
                 "origin": "live-crawl",
@@ -28084,24 +28009,24 @@
               "date": "2026-12-01"
             },
             {
-              "title": "엔비디아의 중국 블랙웰 발견으로 대만의 AI 서버 공급망이 조사 대상이 됐다",
-              "source": "digitimes.com",
+              "title": "의회 청문회에 앞서 Huang Jensen은 새로운 미국 수출 통제 규정에 대응하여 칩 추적과 높은 수준의 보안 통제 시스템 구축을 추진",
+              "source": "finance.technews.tw",
               "sourceClass": "authoritative-media",
-              "url": "https://www.digitimes.com/news/a20261130vl202/nvidia-taiwan-ai-server-blackwell-ceo.html",
+              "url": "https://finance.technews.tw/2026/12/01/nvidia-promotes-chip-traceability-and-establishes-senior-level-security-control-system",
               "date": "2026-11-30"
             },
             {
-              "title": "Nvidia's 610,000-chip bid for Alibaba stalled, T-Head's 8-year AI chip bet steps in",
-              "source": "digitimes.com",
-              "sourceClass": "authoritative-media",
-              "url": "https://www.digitimes.com/news/a20261130pd210/alibaba-t-head-chips-ai-chip-nvidia.html",
-              "date": "2026-11-30"
-            },
-            {
-              "title": "High-band memory capacity bottleneck avoidance by Kioxia and Nvidia",
+              "title": "Kioxia와 Nvidia의 고대역 메모리 용량 병목 현상 방지",
               "source": "blocksandfiles.com",
               "sourceClass": "authoritative-media",
               "url": "https://www.blocksandfiles.com/flash/2026/11/30/high-band-memory-capacity-bottleneck-avoidance-by-kioxia-and-nvidia/5313350",
+              "date": "2026-11-30"
+            },
+            {
+              "title": "이 RTX 5090 및 Ryzen 9 9950X3D의 가격이 다시 인하되어 현재 1,650달러 할인",
+              "source": "tomshardware.com",
+              "sourceClass": "authoritative-media",
+              "url": "https://www.tomshardware.com/desktops/gaming-pcs/the-price-has-dropped-again-on-this-rtx-5090-and-ryzen-9-9950x3d-now-usd1-650-off-ibuypowers-prebuilt-gaming-pc-with-4tb-ssd-and-32gb-ram-gets-a-massive-price-cut",
               "date": "2026-11-30"
             }
           ]
@@ -28291,87 +28216,17 @@
           "headline": "Marvell · Custom HBM XPU · CXL-PNM",
           "layer": "asic-partner",
           "decisionQuestion": "NRE · Interface Power · Package Yield · CMM-Ax Throughput/Latency · Time-to-Market",
-          "topPainAxes": [
-            {
-              "id": "logic-boundary",
-              "index": "5",
-              "label": "로직 경계",
-              "accent": "#C26262",
-              "productIds": [
-                "custom-hbm"
-              ],
-              "mentions": 1,
-              "sourceCount": 1,
-              "weekly": [
-                {
-                  "week": "2026-10-12",
-                  "count": 0
-                },
-                {
-                  "week": "2026-10-19",
-                  "count": 0
-                },
-                {
-                  "week": "2026-10-26",
-                  "count": 0
-                },
-                {
-                  "week": "2026-11-02",
-                  "count": 0
-                },
-                {
-                  "week": "2026-11-09",
-                  "count": 0
-                },
-                {
-                  "week": "2026-11-16",
-                  "count": 0
-                },
-                {
-                  "week": "2026-11-23",
-                  "count": 0
-                },
-                {
-                  "week": "2026-11-30",
-                  "count": 1
-                }
-              ],
-              "trend": "up",
-              "delta": 1,
-              "risingTwoWeeks": false,
-              "latest": {
-                "id": "77bcd2d4de902b424fe0",
-                "title": "맞춤형 HBM 베이스 다이 — MediaTek, Marvell 및 Broadcom이 삼성, SKHY로부터 메모리 설계를 가져오려는 노력",
-                "summary": "MediaTek, Marvell, Broadcom은 ASIC(주문형 집적 회로) 사업을 놓고 경쟁하면서 메모리 기술을 조용히 구축하고 있음 · IC 설계 업계 소식통에 따르면 고객들은 이제 \"ASIC 메모리 아키텍처\"를 요구하고 있음",
-                "text": "digitimes.com hbm custom hbm base dies — mediatek, marvell, and broadcom's push to take memory design from samsung, sk hynix mediatek, marvell, and broadcom are quietly building up memory technology as they compete for application-specific integrated circuit (asic) business. ic design industry sources say customers are now asking for an \"asic memory architecture.\" 맞춤형 hbm 베이스 다이 — mediatek, marvell 및 broadcom이 삼성, skhy로부터 메모리 설계를 가져오려는 노력 mediatek, marvell, broadcom은 asic(주문형 집적 회로) 사업을 놓고 경쟁하면서 메모리 기술을 조용히 구축하고 있음 · ic 설계 업계 소식통에 따르면 고객들은 이제 \"asic 메모리 아키텍처\"를 요구하고 있음",
-                "source": "digitimes.com",
-                "sourceClass": "authoritative-media",
-                "origin": "live-crawl",
-                "url": "https://www.digitimes.com/news/a20261201pd203/mediatek-marvell-broadcom-asic-design.html",
-                "date": "2026-12-01"
-              }
-            }
-          ],
+          "topPainAxes": [],
           "whyLost": [],
           "generationProgression": {
             "status": "insufficient",
             "generations": []
           },
-          "recommendedProductIds": [
-            "custom-hbm"
-          ],
+          "recommendedProductIds": [],
           "dealEvents": [],
           "supplierAlerts": [],
           "whatChanged": [],
-          "evidence": [
-            {
-              "title": "맞춤형 HBM 베이스 다이 — MediaTek, Marvell 및 Broadcom이 삼성, SKHY로부터 메모리 설계를 가져오려는 노력",
-              "source": "digitimes.com",
-              "sourceClass": "authoritative-media",
-              "url": "https://www.digitimes.com/news/a20261201pd203/mediatek-marvell-broadcom-asic-design.html",
-              "date": "2026-12-01"
-            }
-          ]
+          "evidence": []
         },
         {
           "accountId": "openai",
@@ -28504,8 +28359,8 @@
           },
           "servesAccounts": [],
           "buyingCriteria": [],
-          "mentions": 6,
-          "sourceCount": 4,
+          "mentions": 5,
+          "sourceCount": 5,
           "officialEvidenceCount": 0,
           "weekly": [
             {
@@ -28538,7 +28393,7 @@
             },
             {
               "week": "2026-11-30",
-              "count": 5
+              "count": 4
             }
           ],
           "painAxes": [
@@ -28592,8 +28447,9 @@
               "risingTwoWeeks": false,
               "latest": {
                 "id": "911f777d1c8c5f4d11f6",
-                "title": "High-band memory capacity bottleneck avoidance by Kioxia and Nvidia",
-                "text": "blocksandfiles.com aidemand high-band memory capacity bottleneck avoidance by kioxia and nvidia kioxia and nvidia have demonstrated the potential for a gb200 nvl72 rack-scale gpu server system to process 2 trillion vectors by bulking out high-bandwidth memory with 1.1 pb of nvme capacity. high-band memory capacity bottleneck avoidance by kioxia and nvidia",
+                "title": "Kioxia와 Nvidia의 고대역 메모리 용량 병목 현상 방지",
+                "summary": "Kioxia와 Nvidia는 1.1PB의 NVMe 용량으로 고대역폭 메모리를 확장하여 GB200 NVL72 랙 규모 GPU 서버 시스템이 2조 벡터를 처리할 수 있는 가능성을 보여주었음",
+                "text": "blocksandfiles.com aidemand high-band memory capacity bottleneck avoidance by kioxia and nvidia kioxia and nvidia have demonstrated the potential for a gb200 nvl72 rack-scale gpu server system to process 2 trillion vectors by bulking out high-bandwidth memory with 1.1 pb of nvme capacity. kioxia와 nvidia의 고대역 메모리 용량 병목 현상 방지 kioxia와 nvidia는 1.1pb의 nvme 용량으로 고대역폭 메모리를 확장하여 gb200 nvl72 랙 규모 gpu 서버 시스템이 2조 벡터를 처리할 수 있는 가능성을 보여주었음",
                 "source": "blocksandfiles.com",
                 "sourceClass": "authoritative-media",
                 "origin": "live-crawl",
@@ -28651,8 +28507,9 @@
               "risingTwoWeeks": false,
               "latest": {
                 "id": "911f777d1c8c5f4d11f6",
-                "title": "High-band memory capacity bottleneck avoidance by Kioxia and Nvidia",
-                "text": "blocksandfiles.com aidemand high-band memory capacity bottleneck avoidance by kioxia and nvidia kioxia and nvidia have demonstrated the potential for a gb200 nvl72 rack-scale gpu server system to process 2 trillion vectors by bulking out high-bandwidth memory with 1.1 pb of nvme capacity. high-band memory capacity bottleneck avoidance by kioxia and nvidia",
+                "title": "Kioxia와 Nvidia의 고대역 메모리 용량 병목 현상 방지",
+                "summary": "Kioxia와 Nvidia는 1.1PB의 NVMe 용량으로 고대역폭 메모리를 확장하여 GB200 NVL72 랙 규모 GPU 서버 시스템이 2조 벡터를 처리할 수 있는 가능성을 보여주었음",
+                "text": "blocksandfiles.com aidemand high-band memory capacity bottleneck avoidance by kioxia and nvidia kioxia and nvidia have demonstrated the potential for a gb200 nvl72 rack-scale gpu server system to process 2 trillion vectors by bulking out high-bandwidth memory with 1.1 pb of nvme capacity. kioxia와 nvidia의 고대역 메모리 용량 병목 현상 방지 kioxia와 nvidia는 1.1pb의 nvme 용량으로 고대역폭 메모리를 확장하여 gb200 nvl72 랙 규모 gpu 서버 시스템이 2조 벡터를 처리할 수 있는 가능성을 보여주었음",
                 "source": "blocksandfiles.com",
                 "sourceClass": "authoritative-media",
                 "origin": "live-crawl",
@@ -28863,8 +28720,9 @@
               "risingTwoWeeks": false,
               "latest": {
                 "id": "7471e29f90bc5d00c85f",
-                "title": "The price has dropped again on this RTX 5090 and Ryzen 9 9950X3D, now $1,650 off",
-                "text": "tomshardware.com dram the price has dropped again on this rtx 5090 and ryzen 9 9950x3d, now $1,650 off featuring nvidia's flagship rtx 5090, amd's ryzen 9 9950x3d, 32gb of ddr5 memory, and a massive 4tb ssd, this liquid-cooled gaming desktop just received a substantial cyber monday discount. the price has dropped again on this rtx 5090 and ryzen 9 9950x3d, now $1,650 off",
+                "title": "이 RTX 5090 및 Ryzen 9 9950X3D의 가격이 다시 인하되어 현재 1,650달러 할인",
+                "summary": "Nvidia의 플래그십 RTX 5090, AMD의 Ryzen 9 9950X3D, 32GB DDR5 메모리, 대용량 4TB SSD를 갖춘 이 수냉식 게임용 데스크탑은 방금 Cyber Monday 할인을 받았음",
+                "text": "tomshardware.com dram the price has dropped again on this rtx 5090 and ryzen 9 9950x3d, now $1,650 off featuring nvidia's flagship rtx 5090, amd's ryzen 9 9950x3d, 32gb of ddr5 memory, and a massive 4tb ssd, this liquid-cooled gaming desktop just received a substantial cyber monday discount. 이 rtx 5090 및 ryzen 9 9950x3d의 가격이 다시 인하되어 현재 1,650달러 할인 · nvidia의 플래그십 rtx 5090, amd의 ryzen 9 9950x3d, 32gb ddr5 메모리, 대용량 4tb ssd를 갖춘 이 수냉식 게임용 데스크탑은 방금 cyber monday 할인을 받았음",
                 "source": "tomshardware.com",
                 "sourceClass": "authoritative-media",
                 "origin": "live-crawl",
@@ -29021,24 +28879,24 @@
               "date": "2026-12-01"
             },
             {
-              "title": "엔비디아의 중국 블랙웰 발견으로 대만의 AI 서버 공급망이 조사 대상이 됐다",
-              "source": "digitimes.com",
+              "title": "의회 청문회에 앞서 Huang Jensen은 새로운 미국 수출 통제 규정에 대응하여 칩 추적과 높은 수준의 보안 통제 시스템 구축을 추진",
+              "source": "finance.technews.tw",
               "sourceClass": "authoritative-media",
-              "url": "https://www.digitimes.com/news/a20261130vl202/nvidia-taiwan-ai-server-blackwell-ceo.html",
+              "url": "https://finance.technews.tw/2026/12/01/nvidia-promotes-chip-traceability-and-establishes-senior-level-security-control-system",
               "date": "2026-11-30"
             },
             {
-              "title": "Nvidia's 610,000-chip bid for Alibaba stalled, T-Head's 8-year AI chip bet steps in",
-              "source": "digitimes.com",
-              "sourceClass": "authoritative-media",
-              "url": "https://www.digitimes.com/news/a20261130pd210/alibaba-t-head-chips-ai-chip-nvidia.html",
-              "date": "2026-11-30"
-            },
-            {
-              "title": "High-band memory capacity bottleneck avoidance by Kioxia and Nvidia",
+              "title": "Kioxia와 Nvidia의 고대역 메모리 용량 병목 현상 방지",
               "source": "blocksandfiles.com",
               "sourceClass": "authoritative-media",
               "url": "https://www.blocksandfiles.com/flash/2026/11/30/high-band-memory-capacity-bottleneck-avoidance-by-kioxia-and-nvidia/5313350",
+              "date": "2026-11-30"
+            },
+            {
+              "title": "이 RTX 5090 및 Ryzen 9 9950X3D의 가격이 다시 인하되어 현재 1,650달러 할인",
+              "source": "tomshardware.com",
+              "sourceClass": "authoritative-media",
+              "url": "https://www.tomshardware.com/desktops/gaming-pcs/the-price-has-dropped-again-on-this-rtx-5090-and-ryzen-9-9950x3d-now-usd1-650-off-ibuypowers-prebuilt-gaming-pc-with-4tb-ssd-and-32gb-ram-gets-a-massive-price-cut",
               "date": "2026-11-30"
             }
           ],
@@ -34526,8 +34384,8 @@
             "source": "Marvell Custom ASIC",
             "url": "https://www.marvell.com/products/custom-asic.html"
           },
-          "mentions": 1,
-          "sourceCount": 1,
+          "mentions": 0,
+          "sourceCount": 0,
           "officialEvidenceCount": 0,
           "weekly": [
             {
@@ -34560,69 +34418,10 @@
             },
             {
               "week": "2026-11-30",
-              "count": 1
+              "count": 0
             }
           ],
           "painAxes": [
-            {
-              "id": "logic-boundary",
-              "index": "5",
-              "label": "로직 경계",
-              "accent": "#C26262",
-              "productIds": [
-                "custom-hbm"
-              ],
-              "mentions": 1,
-              "sourceCount": 1,
-              "weekly": [
-                {
-                  "week": "2026-10-12",
-                  "count": 0
-                },
-                {
-                  "week": "2026-10-19",
-                  "count": 0
-                },
-                {
-                  "week": "2026-10-26",
-                  "count": 0
-                },
-                {
-                  "week": "2026-11-02",
-                  "count": 0
-                },
-                {
-                  "week": "2026-11-09",
-                  "count": 0
-                },
-                {
-                  "week": "2026-11-16",
-                  "count": 0
-                },
-                {
-                  "week": "2026-11-23",
-                  "count": 0
-                },
-                {
-                  "week": "2026-11-30",
-                  "count": 1
-                }
-              ],
-              "trend": "up",
-              "delta": 1,
-              "risingTwoWeeks": false,
-              "latest": {
-                "id": "77bcd2d4de902b424fe0",
-                "title": "맞춤형 HBM 베이스 다이 — MediaTek, Marvell 및 Broadcom이 삼성, SKHY로부터 메모리 설계를 가져오려는 노력",
-                "summary": "MediaTek, Marvell, Broadcom은 ASIC(주문형 집적 회로) 사업을 놓고 경쟁하면서 메모리 기술을 조용히 구축하고 있음 · IC 설계 업계 소식통에 따르면 고객들은 이제 \"ASIC 메모리 아키텍처\"를 요구하고 있음",
-                "text": "digitimes.com hbm custom hbm base dies — mediatek, marvell, and broadcom's push to take memory design from samsung, sk hynix mediatek, marvell, and broadcom are quietly building up memory technology as they compete for application-specific integrated circuit (asic) business. ic design industry sources say customers are now asking for an \"asic memory architecture.\" 맞춤형 hbm 베이스 다이 — mediatek, marvell 및 broadcom이 삼성, skhy로부터 메모리 설계를 가져오려는 노력 mediatek, marvell, broadcom은 asic(주문형 집적 회로) 사업을 놓고 경쟁하면서 메모리 기술을 조용히 구축하고 있음 · ic 설계 업계 소식통에 따르면 고객들은 이제 \"asic 메모리 아키텍처\"를 요구하고 있음",
-                "source": "digitimes.com",
-                "sourceClass": "authoritative-media",
-                "origin": "live-crawl",
-                "url": "https://www.digitimes.com/news/a20261201pd203/mediatek-marvell-broadcom-asic-design.html",
-                "date": "2026-12-01"
-              }
-            },
             {
               "id": "bandwidth",
               "index": "1",
@@ -34774,6 +34573,54 @@
               "index": "4",
               "label": "패키징·파운드리",
               "accent": "#B48E46",
+              "productIds": [
+                "custom-hbm"
+              ],
+              "mentions": 0,
+              "sourceCount": 0,
+              "weekly": [
+                {
+                  "week": "2026-10-12",
+                  "count": 0
+                },
+                {
+                  "week": "2026-10-19",
+                  "count": 0
+                },
+                {
+                  "week": "2026-10-26",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-02",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-09",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-16",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-23",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-30",
+                  "count": 0
+                }
+              ],
+              "trend": "flat",
+              "delta": 0,
+              "risingTwoWeeks": false
+            },
+            {
+              "id": "logic-boundary",
+              "index": "5",
+              "label": "로직 경계",
+              "accent": "#C26262",
               "productIds": [
                 "custom-hbm"
               ],
@@ -35004,15 +34851,7 @@
             "status": "insufficient",
             "generations": []
           },
-          "evidenceStream": [
-            {
-              "title": "맞춤형 HBM 베이스 다이 — MediaTek, Marvell 및 Broadcom이 삼성, SKHY로부터 메모리 설계를 가져오려는 노력",
-              "source": "digitimes.com",
-              "sourceClass": "authoritative-media",
-              "url": "https://www.digitimes.com/news/a20261201pd203/mediatek-marvell-broadcom-asic-design.html",
-              "date": "2026-12-01"
-            }
-          ],
+          "evidenceStream": [],
           "chipStage": "공식 Custom ASIC 플랫폼",
           "stageLedger": {
             "stage": "UNVERIFIED",
@@ -38782,8 +38621,8 @@
             "minMentions": 2,
             "minSources": 2
           },
-          "mentions": 0,
-          "sourceCount": 0,
+          "mentions": 1,
+          "sourceCount": 1,
           "weekly": [
             {
               "week": "2026-10-12",
@@ -38818,6 +38657,16 @@
               "count": 0
             }
           ],
+          "latest": {
+            "id": "2026-10-11:67",
+            "title": "CXMT, 4F² DRAM 푸시 가속화, 연말 서버 DDR5 RDIMM ...",
+            "text": "trendforce.com cxmt accelerates 4f2 dram push, eyes year-end server ddr5 rdimm ... following its september announcements of mass production for its fifth-generation dram platform (g5) and lpddr6, chinese memory maker cxmt has unveiled another technology advance. according to yicai global , cxmt president cao kanyu introduced the company’s 4f2 dram architecture at the october 10 integrated circuits and chiplet conference, with plans to launch next-generation ddr5 rdimms based on the technology by year-end. cxmt, 4f2 dram 푸시 가속화, 연말 서버 ddr5 rdimm ...",
+            "source": "trendforce.com",
+            "sourceClass": "news",
+            "origin": "live-crawl",
+            "url": "https://www.trendforce.com/news/2026/10/12/news-cxmt-accelerates-4f%c2%b2-dram-push-eyes-year-end-server-ddr5-rdimm-launch",
+            "date": "2026-10-11"
+          },
           "status": "monitoring",
           "evidenceStatus": "insufficient",
           "evidenceLabel": "MONITORING",
@@ -39244,8 +39093,8 @@
             "minMentions": 2,
             "minSources": 2
           },
-          "mentions": 0,
-          "sourceCount": 0,
+          "mentions": 1,
+          "sourceCount": 1,
           "weekly": [
             {
               "week": "2026-10-12",
@@ -39265,7 +39114,7 @@
             },
             {
               "week": "2026-11-09",
-              "count": 0
+              "count": 1
             },
             {
               "week": "2026-11-16",
@@ -39280,6 +39129,16 @@
               "count": 0
             }
           ],
+          "latest": {
+            "id": "4a8103cc81e8a1ade8d5",
+            "title": "Neo4j’s rusty in-memory AI Agent graph database",
+            "text": "blocksandfiles.com aidemand neo4j’s rusty in-memory ai agent graph database graph database supplier neo4j’s relate is an in-memory database built in rust for ai agents and agentic systems. neo4j’s rusty in-memory ai agent graph database",
+            "source": "blocksandfiles.com",
+            "sourceClass": "authoritative-media",
+            "origin": "live-crawl",
+            "url": "https://www.blocksandfiles.com/ai-ml/2026/11/13/neo4js-rusty-in-memory-ai-agent-graph-database/5309746",
+            "date": "2026-11-13"
+          },
           "status": "monitoring",
           "evidenceStatus": "insufficient",
           "evidenceLabel": "MONITORING",
@@ -39399,8 +39258,8 @@
             "minMentions": 2,
             "minSources": 2
           },
-          "mentions": 2,
-          "sourceCount": 2,
+          "mentions": 0,
+          "sourceCount": 0,
           "weekly": [
             {
               "week": "2026-10-12",
@@ -39428,26 +39287,16 @@
             },
             {
               "week": "2026-11-23",
-              "count": 1
+              "count": 0
             },
             {
               "week": "2026-11-30",
-              "count": 1
+              "count": 0
             }
           ],
-          "latest": {
-            "id": "0be479eea81fd3413d97",
-            "title": "News archive | Solidigm Newsroom",
-            "text": "news.solidigm.com nand news archive | solidigm newsroom co-ceo xin guo talks nand supply dynamics, the rise of the kv cache, and why storage has become a day-zero design decision for ai infrastructure. news archive | solidigm newsroom",
-            "source": "news.solidigm.com",
-            "sourceClass": "official",
-            "origin": "live-crawl",
-            "url": "https://news.solidigm.com/en-ww/releases",
-            "date": "2026-11-30"
-          },
-          "status": "opportunity-candidate",
-          "evidenceStatus": "cross-checked",
-          "evidenceLabel": "2-SOURCE SIGNAL",
+          "status": "monitoring",
+          "evidenceStatus": "insufficient",
+          "evidenceLabel": "MONITORING",
           "translation": {
             "ruleId": "Long Context",
             "systemShift": "컨텍스트 길이 증가가 용량 요구를 선형 이상으로 밀어올림",
@@ -39456,12 +39305,6 @@
             "stage": "POC",
             "gate": "Capacity/$ · TTFT",
             "status": "approved-rule"
-          },
-          "source": {
-            "name": "news.solidigm.com",
-            "url": "https://news.solidigm.com/en-ww/releases",
-            "asOf": "2026-11-30",
-            "sourceClass": "official"
           }
         },
         {
@@ -39775,103 +39618,7 @@
       "horizonPortfolio": [
         {
           "horizon": "H1",
-          "items": [
-            {
-              "id": "long-context-kv",
-              "label": "LONG CONTEXT · KV CACHE",
-              "horizon": "H1",
-              "aliases": [
-                "long context",
-                "long-context",
-                "KV cache",
-                "context caching",
-                "prefix cache",
-                "롱 컨텍스트"
-              ],
-              "memoryMapKeys": [
-                "Long Context",
-                "KV Cache",
-                "Context Caching"
-              ],
-              "painAxisIds": [
-                "capacity",
-                "bandwidth"
-              ],
-              "productIds": [
-                "custom-hbm",
-                "ai-d-b",
-                "ai-d-e"
-              ],
-              "promotionRule": {
-                "minMentions": 2,
-                "minSources": 2
-              },
-              "mentions": 2,
-              "sourceCount": 2,
-              "weekly": [
-                {
-                  "week": "2026-10-12",
-                  "count": 0
-                },
-                {
-                  "week": "2026-10-19",
-                  "count": 0
-                },
-                {
-                  "week": "2026-10-26",
-                  "count": 0
-                },
-                {
-                  "week": "2026-11-02",
-                  "count": 0
-                },
-                {
-                  "week": "2026-11-09",
-                  "count": 0
-                },
-                {
-                  "week": "2026-11-16",
-                  "count": 0
-                },
-                {
-                  "week": "2026-11-23",
-                  "count": 1
-                },
-                {
-                  "week": "2026-11-30",
-                  "count": 1
-                }
-              ],
-              "latest": {
-                "id": "0be479eea81fd3413d97",
-                "title": "News archive | Solidigm Newsroom",
-                "text": "news.solidigm.com nand news archive | solidigm newsroom co-ceo xin guo talks nand supply dynamics, the rise of the kv cache, and why storage has become a day-zero design decision for ai infrastructure. news archive | solidigm newsroom",
-                "source": "news.solidigm.com",
-                "sourceClass": "official",
-                "origin": "live-crawl",
-                "url": "https://news.solidigm.com/en-ww/releases",
-                "date": "2026-11-30"
-              },
-              "status": "opportunity-candidate",
-              "evidenceStatus": "cross-checked",
-              "evidenceLabel": "2-SOURCE SIGNAL",
-              "translation": {
-                "ruleId": "Long Context",
-                "systemShift": "컨텍스트 길이 증가가 용량 요구를 선형 이상으로 밀어올림",
-                "memoryNeed": "CPU DRAM 또는 새로운 Memory Tier",
-                "productAxis": "AI-DRAM · CXL · AI-NAND",
-                "stage": "POC",
-                "gate": "Capacity/$ · TTFT",
-                "status": "approved-rule"
-              },
-              "source": {
-                "name": "news.solidigm.com",
-                "url": "https://news.solidigm.com/en-ww/releases",
-                "asOf": "2026-11-30",
-                "sourceClass": "official"
-              }
-            }
-          ]
+          "items": []
         },
         {
           "horizon": "H2",
@@ -39884,26 +39631,12 @@
       ],
       "whatChanged": {
         "windowDays": 7,
-        "generatedAt": "2026-12-01T15:19:19.310Z",
-        "items": [
-          {
-            "id": "opportunity:long-context-kv:2026-11-30:https-news-solidigm-com-en-ww-releases",
-            "kind": "opportunity-candidate",
-            "headline": "LONG CONTEXT · KV CACHE · H1 기회 후보",
-            "asOf": "2026-11-30",
-            "source": "news.solidigm.com",
-            "sourceUrl": "https://news.solidigm.com/en-ww/releases",
-            "isNew": false
-          }
-        ],
+        "generatedAt": "2026-12-01T21:08:40.624Z",
+        "items": [],
         "newItems": [],
         "newCount": 0,
-        "recentIds": [
-          "opportunity:long-context-kv:2026-11-30:https-news-solidigm-com-en-ww-releases"
-        ],
-        "counts": {
-          "opportunity-candidate": 1
-        }
+        "recentIds": [],
+        "counts": {}
       },
       "roadmap90d": [
         {
@@ -40016,6 +39749,23 @@
     "disclosure": "전략 플레이북 · 실제 고객 성과가 아닌 공개 근거 기반 검증 가설",
     "reports": [
       {
+        "title": "Introducing Solidigm - A Market Leader in NAND Flash Technology",
+        "summary": "캘리포니아주 새너제이 – Solidigm은 오늘 한국 반도체 공급업체 SK hynix Inc.의 독립 미국 자회사로 출범",
+        "url": "https://news.solidigm.com/en-WW/212941-introducing-solidigm-a-market-leader-in-nand-flash-technology/",
+        "source": "news.solidigm.com",
+        "publishedAt": "2026-11-23",
+        "sourceClass": "official",
+        "evidenceLevel": "Watch",
+        "topics": [
+          {
+            "id": "accelerator",
+            "label": "ACCELERATOR / MEMORY"
+          }
+        ],
+        "freshness": "fresh",
+        "ageDays": 9
+      },
+      {
         "title": "삼성의 평균 HBM 가격은 2027년에 150% 상승가능",
         "summary": "KB증권은 1일 삼성전자가 2027년형 HBM4 공급 가격 협상을 완료했다고 밝혔다 · KB증권은 2027년 고대역폭메모리(HBM) 평균판매가격(ASP)이 전년 동기 대비 약 150% 오를 것이라는 전망을 재차 밝혔다",
         "url": "https://www.digitimes.com/news/a20261201VL212/samsung-hbm-hbm4-price-2027.html",
@@ -40028,6 +39778,44 @@
             "id": "rag",
             "label": "RAG / VECTOR"
           },
+          {
+            "id": "accelerator",
+            "label": "ACCELERATOR / MEMORY"
+          }
+        ],
+        "freshness": "fresh",
+        "ageDays": 1
+      },
+      {
+        "title": "Kioxia와 Nvidia의 고대역 메모리 용량 병목 현상 방지",
+        "summary": "Kioxia와 Nvidia는 1.1PB의 NVMe 용량으로 고대역폭 메모리를 확장하여 GB200 NVL72 랙 규모 GPU 서버 시스템이 2조 벡터를 처리할 수 있는 가능성을 보여주었음",
+        "url": "https://www.blocksandfiles.com/flash/2026/11/30/high-band-memory-capacity-bottleneck-avoidance-by-kioxia-and-nvidia/5313350",
+        "source": "blocksandfiles.com",
+        "publishedAt": "2026-11-30",
+        "sourceClass": "authoritative-media",
+        "evidenceLevel": "Watch",
+        "topics": [
+          {
+            "id": "rag",
+            "label": "RAG / VECTOR"
+          },
+          {
+            "id": "accelerator",
+            "label": "ACCELERATOR / MEMORY"
+          }
+        ],
+        "freshness": "fresh",
+        "ageDays": 2
+      },
+      {
+        "title": "HBM4 가격은 2027년에 거의 두 배로 늘어날 수 있어 AI 칩 제조사들이 메모리를 재고하게 될 것",
+        "summary": "DIGITIMES 예측에 따르면 AI 가속기용 최신 세대 고대역폭 메모리인 HBM4의 가격은 2026년 약 16달러에서 2027년에는 기가바이트당 31달러로 두 배 가까이 오를 수 있음 · 새로운 모델이 각 응답을 생성하기 위해 더 많은 메모리가 필요한 것처럼, 증가하면 클라우드 제공업체가 AI 하드웨어를 배포하는 데…",
+        "url": "https://www.digitimes.com/news/a20261201VL219/hbm4-2027-price-chipmakers-data.html",
+        "source": "digitimes.com",
+        "publishedAt": "2026-12-01",
+        "sourceClass": "authoritative-media",
+        "evidenceLevel": "Watch",
+        "topics": [
           {
             "id": "accelerator",
             "label": "ACCELERATOR / MEMORY"
@@ -40057,56 +39845,6 @@
         "title": "DRAM 가격 상승 둔화에, 27년 후반에 평평한 트렌드포스",
         "url": "https://eetimes.itmedia.co.jp/ee/articles/2612/01/news042.html",
         "source": "eetimes.itmedia.co.jp",
-        "publishedAt": "2026-12-01",
-        "sourceClass": "authoritative-media",
-        "evidenceLevel": "Watch",
-        "topics": [
-          {
-            "id": "accelerator",
-            "label": "ACCELERATOR / MEMORY"
-          }
-        ],
-        "freshness": "fresh",
-        "ageDays": 1
-      },
-      {
-        "title": "LG전자, 로봇 칩 수요 증가",
-        "summary": "LG전자는 로봇 플랫폼, AI 모델, 공장 현장 애플리케이션을 통해 물리적 AI 노력을 확대하면서 컴퓨팅, 센싱, 모터 제어 및 연결에 사용되는 칩에 대한 수요가 증가할 것으로 예상하고 있음 · 국내 AI 개발사 마음AI는 로봇 칩 경쟁은 컴퓨팅 성능뿐만 아니라 메모리 대역폭, 전력 소비, 열 방출, 하드웨어-소프트웨어…",
-        "url": "https://www.digitimes.com/news/a20261201PD210/chips-demand-lg-electronics-bandwidth-data.html",
-        "source": "digitimes.com",
-        "publishedAt": "2026-12-01",
-        "sourceClass": "authoritative-media",
-        "evidenceLevel": "Watch",
-        "topics": [
-          {
-            "id": "accelerator",
-            "label": "ACCELERATOR / MEMORY"
-          }
-        ],
-        "freshness": "fresh",
-        "ageDays": 1
-      },
-      {
-        "title": "북미 CSP의 추가 주문에 힘입어 3Q26 DRAM 업계 매출은 분기별로 24.5% 증가",
-        "url": "https://finance.technews.tw/2026/12/01/north-american-csp-additional-orders-drive-3q26-dram-industry-revenue-increase-24-5-qoq/",
-        "source": "finance.technews.tw",
-        "publishedAt": "2026-12-01",
-        "sourceClass": "authoritative-media",
-        "evidenceLevel": "Watch",
-        "topics": [
-          {
-            "id": "accelerator",
-            "label": "ACCELERATOR / MEMORY"
-          }
-        ],
-        "freshness": "fresh",
-        "ageDays": 1
-      },
-      {
-        "title": "Silicon Motion은 부팅 SSD 솔루션으로 Nvidia MGX AI 공장 생태계에 합류",
-        "summary": "NAND 플래시 컨트롤러 제조업체인 Silicon Motion Technology Corporation은 Nvidia MGX AI 공장 에코시스템에 합류했으며 Nvidia 및 에코시스템 파트너와 협력하여 엔터프라이즈 PCIe NVMe 부팅 SSD 솔루션을 통해 차세대 AI 인프라에서의 입지를 확장할 예정",
-        "url": "https://www.digitimes.com/news/a20261201PD226/silicon-motion-ssd-nand-flash-controller-infrastructure-data.html",
-        "source": "digitimes.com",
         "publishedAt": "2026-12-01",
         "sourceClass": "authoritative-media",
         "evidenceLevel": "Watch",
@@ -40262,10 +40000,10 @@
           "microsoft-ai-infra"
         ],
         "currentSignal": {
-          "title": "맞춤형 HBM 베이스 다이 — MediaTek, Marvell 및 Broadcom이 삼성, SKHY로부터 메모리 설계를 가져오려는 노력",
+          "title": "HBM4 가격은 2027년에 거의 두 배로 늘어날 수 있어 AI 칩 제조사들이 메모리를 재고하게 될 것",
           "decision": "고객 인증·공급 일정·베이스 다이·패키징 병목을 함께 확인한 뒤 프리미엄 캐파를 배분",
           "source": "digitimes.com",
-          "url": "https://www.digitimes.com/news/a20261201PD203/mediatek-marvell-broadcom-asic-design.html",
+          "url": "https://www.digitimes.com/news/a20261201VL219/hbm4-2027-price-chipmakers-data.html",
           "publishedAt": "2026-12-01",
           "evidenceLevel": "Watch"
         }
@@ -40309,12 +40047,12 @@
           "marvell-custom-hbm"
         ],
         "currentSignal": {
-          "title": "Silicon Motion은 부팅 SSD 솔루션으로 Nvidia MGX AI 공장 생태계에 합류",
+          "title": "Introducing Solidigm - A Market Leader in NAND Flash Technology",
           "decision": "NAND 계약가·웨이퍼 가격·eSSD 고객 신호를 분리해 Dalian/Solidigm의 제품 믹스와 가격 방어를 결정",
-          "source": "digitimes.com",
-          "url": "https://www.digitimes.com/news/a20261201PD226/silicon-motion-ssd-nand-flash-controller-infrastructure-data.html",
-          "publishedAt": "2026-12-01",
-          "evidenceLevel": "Reported"
+          "source": "news.solidigm.com",
+          "url": "https://news.solidigm.com/en-WW/212941-introducing-solidigm-a-market-leader-in-nand-flash-technology/",
+          "publishedAt": "2026-11-23",
+          "evidenceLevel": "Watch"
         }
       },
       {
@@ -40357,12 +40095,12 @@
           "microsoft-ai-infra"
         ],
         "currentSignal": {
-          "title": "Lucrative AI demand sparks fears of automotive, industrial analog chip shortages in 2027",
+          "title": "Memory supercycle boom could become supercycle bust",
           "decision": "출하량과 대당 탑재량을 분리하고 고객 CapEx·전력·패키징 제약을 반영해 제품군 시나리오를 갱신",
-          "source": "digitimes.com",
-          "url": "https://www.digitimes.com/news/a20261130PD227/industrial-automotive-demand-2027-data.html",
-          "publishedAt": "2026-11-30",
-          "evidenceLevel": "Reported"
+          "source": "blocksandfiles.com",
+          "url": "https://www.blocksandfiles.com/ai-ml/2026/11/23/memory-supercycle-boom-could-become-supercycle-bust/5311568",
+          "publishedAt": "2026-11-23",
+          "evidenceLevel": "Watch"
         }
       }
     ],
@@ -40404,8 +40142,8 @@
       },
       "enabled": true
     },
-    "runId": "46674448498",
-    "generatedAt": "2026-12-01T15:20:47.050Z",
+    "runId": "46742495086",
+    "generatedAt": "2026-12-01T21:10:08.744Z",
     "liveEvidenceCount": 3,
     "automation": {
       "taxonomy": "three-pillar-mece",
@@ -40743,8 +40481,8 @@
         "gate": "Thermal · Reliability · Density · Supply · Commercial Ramp"
       }
     ],
-    "runId": "46674448498",
-    "generatedAt": "2026-12-01T15:20:47.050Z",
+    "runId": "46742495086",
+    "generatedAt": "2026-12-01T21:10:08.744Z",
     "sources": [
       {
         "id": "skhynix-dtf-2026",
@@ -41516,8 +41254,8 @@
       "scheduleHours": 6,
       "failClosed": true
     },
-    "generatedAt": "2026-12-01T15:20:47.050Z",
-    "runId": "46674448498"
+    "generatedAt": "2026-12-01T21:10:08.744Z",
+    "runId": "46742495086"
   },
   "workloadOptimization": {
     "title": "Data Center Workload Optimization · Bottleneck-to-PoC",
@@ -41758,12 +41496,12 @@
         "근거 없는 답변율"
       ],
       "liveControl": {
-        "freshnessScore": 93,
+        "freshnessScore": 92.6,
         "freshnessStatus": "current",
         "retrievalStatus": "pass",
         "citationCoveragePct": 100,
         "trackCoveragePct": 100,
-        "indexedAt": "2026-12-01T15:19:18.901Z"
+        "indexedAt": "2026-12-01T21:08:40.226Z"
       }
     },
     "sources": [
@@ -41900,8 +41638,8 @@
       }
     ],
     "currentSignals": [],
-    "generatedAt": "2026-12-01T15:20:47.050Z",
-    "runId": "46674448498"
+    "generatedAt": "2026-12-01T21:10:08.744Z",
+    "runId": "46742495086"
   },
   "agentCouncil": {
     "title": "AI Infra Planning Agent Council",
@@ -41928,10 +41666,10 @@
         "stop": "고객별 HBM4 인증 일정, 패키징 할당 또는 양산 수율의 공식 변경",
         "latest": {
           "pending": false,
-          "title": "맞춤형 HBM 베이스 다이 — MediaTek, Marvell 및 Broadcom이 삼성, SKHY로부터 메모리 설계를 가져오려는 노력",
-          "summary": "MediaTek, Marvell, Broadcom은 ASIC(주문형 집적 회로) 사업을 놓고 경쟁하면서 메모리 기술을 조용히 구축하고 있음 · IC 설계 업계 소식통에 따르면 고객들은 이제 \"ASIC 메모리 아키텍처\"를 요구하고 있음",
+          "title": "HBM4 가격은 2027년에 거의 두 배로 늘어날 수 있어 AI 칩 제조사들이 메모리를 재고하게 될 것",
+          "summary": "DIGITIMES 예측에 따르면 AI 가속기용 최신 세대 고대역폭 메모리인 HBM4의 가격은 2026년 약 16달러에서 2027년에는 기가바이트당 31달러로 두 배 가까이 오를 수 있음 · 새로운 모델이 각 응답을 생성하기 위해 더 많은 메모리가 필요한 것처럼, 증가하면 클라우드 제공업체가 AI 하드웨어를 배포하는 데 더 많은 비용이 들게 됩니다",
           "source": "digitimes.com",
-          "url": "https://www.digitimes.com/news/a20261201PD203/mediatek-marvell-broadcom-asic-design.html",
+          "url": "https://www.digitimes.com/news/a20261201VL219/hbm4-2027-price-chipmakers-data.html",
           "publishedAt": "2026-12-01",
           "evidenceLevel": "Watch",
           "sourceClass": "authoritative-media"
@@ -41940,8 +41678,8 @@
         "signals": [
           [
             "Watch · AUTHORITATIVE-MEDIA",
-            "맞춤형 HBM 베이스 다이 — MediaTek, Marvell 및 Broadcom이 삼성, SKHY로부터 메모리 설계를 가져오려는 노력",
-            "MediaTek, Marvell, Broadcom은 ASIC(주문형 집적 회로) 사업을 놓고 경쟁하면서 메모리 기술을 조용히 구축하고 있음 · IC 설계 업계 소식통에 따르면 고객들은 이제 \"ASIC 메모리 아키텍처\"를 요구하고 있음"
+            "HBM4 가격은 2027년에 거의 두 배로 늘어날 수 있어 AI 칩 제조사들이 메모리를 재고하게 될 것",
+            "DIGITIMES 예측에 따르면 AI 가속기용 최신 세대 고대역폭 메모리인 HBM4의 가격은 2026년 약 16달러에서 2027년에는 기가바이트당 31달러로 두 배 가까이 오를 수 있음 · 새로운 모델이 각 응답을 생성하기 위해 더 많은 메모리가 필요한 것처럼, 증가하면 클라우드 제공업체가 AI 하드웨어를 배포하는 데 더 많은 비용이 들게 됩니다"
           ],
           [
             "EXECUTIVE DECISION",
@@ -42030,7 +41768,7 @@
           [
             "Watch",
             "digitimes.com · 2026-12-01",
-            "https://www.digitimes.com/news/a20261201PD203/mediatek-marvell-broadcom-asic-design.html"
+            "https://www.digitimes.com/news/a20261201VL219/hbm4-2027-price-chipmakers-data.html"
           ],
           [
             "CONTROL",
@@ -42067,7 +41805,7 @@
           "pending": true,
           "title": "Agentic Inference를 Serving SW × Data Placement로 판단",
           "summary": "Compute·Memory·Network·Serving SW 가운데 무엇이 SLO-constrained Goodput을 제한하며, 어떤 조합이 고객 경제성을 개선하는가?",
-          "publishedAt": "2026-12-01T15:20:47.050Z"
+          "publishedAt": "2026-12-01T21:10:08.744Z"
         },
         "evidenceCount": 4,
         "signals": [
@@ -42189,9 +41927,9 @@
           "pending": true,
           "title": "eSSD를 AI 추론의 독립 성장축으로 운영",
           "summary": "RAG의 Index·Cache·Document 경로에서 DRAM/CXL과 TLC/QLC eSSD를 어떻게 배치해야 P99 · 신뢰성·Cost/Query가 개선되는가?",
-          "publishedAt": "2026-12-01T15:20:47.050Z"
+          "publishedAt": "2026-12-01T21:10:08.744Z"
         },
-        "evidenceCount": 10,
+        "evidenceCount": 11,
         "signals": [
           [
             "EXECUTIVE DECISION",
@@ -42312,11 +42050,11 @@
           "pending": true,
           "title": "DRAM·범용 가격",
           "summary": "DDR4 16Gb (2Gx8) 3200의 누적 변동률은 관측 구간 또는 이상치 검증이 필요해 의사결정 수치로 사용하지 않음",
-          "publishedAt": "2026-12-01T15:20:47.050Z",
+          "publishedAt": "2026-12-01T21:10:08.744Z",
           "evidenceLevel": "Watch",
           "sourceClass": "unclassified"
         },
-        "evidenceCount": 8,
+        "evidenceCount": 5,
         "signals": [
           [
             "EXECUTIVE DECISION",
@@ -42421,7 +42159,7 @@
         "phase": "SCALE",
         "tabLabel": "AI Factory System",
         "title": "AI Factory · System Co-Optimization",
-        "subtitle": "digitimes.com · 2026-11-30",
+        "subtitle": "blocksandfiles.com · 2026-11-23",
         "answerTitle": "Useful AI Work/MW/원을 단일 North Star로 운영",
         "recommendation": "MODULAR CELL → SCALE",
         "question": "전력·냉각·Fabric·Storage·Scheduler·Serving·Memory 가운데 어느 병목을 먼저 제거해야 고객 SLO와 단위경제성이 동시에 개선되는가?",
@@ -42434,20 +42172,20 @@
         "stop": "공식 출하 전망 또는 고객 CapEx가 기준 시나리오 대비 10% 이상 변경",
         "latest": {
           "pending": false,
-          "title": "Lucrative AI demand sparks fears of automotive, industrial analog chip shortages in 2027",
-          "summary": "AI 데이터 센터의 자본 지출 붐은 최첨단 반도체 노드에서 성숙한 프로세스 및 아웃소싱 반도체 조립 및 테스트(OSAT) 용량으로 확산 · STMicroelectronics의 CEO인 Jean-Marc Chery는 electronica 2026을 앞두고 열린 CEO 간담회에서 파운드리와 OSAT 공급업체가 꾸준히 자원을 자동차 및 산업 라인에서 다른 곳으로 돌리고 있어 공급망 전체에 병목 현상이 발생하고 있다고 경고",
-          "source": "digitimes.com",
-          "url": "https://www.digitimes.com/news/a20261130PD227/industrial-automotive-demand-2027-data.html",
-          "publishedAt": "2026-11-30",
-          "evidenceLevel": "Reported",
+          "title": "Memory supercycle boom could become supercycle bust",
+          "summary": "반도체 분석가 짐 핸디(Jim Handy)는 하이퍼스케일 업체들이 서버 지출을 줄이면 메모리 가격이 하락해 삼성과 SKHY가 누리던 수익 호황이 종식될 수 있다고 말했음",
+          "source": "blocksandfiles.com",
+          "url": "https://www.blocksandfiles.com/ai-ml/2026/11/23/memory-supercycle-boom-could-become-supercycle-bust/5311568",
+          "publishedAt": "2026-11-23",
+          "evidenceLevel": "Watch",
           "sourceClass": "authoritative-media"
         },
         "evidenceCount": 4,
         "signals": [
           [
-            "Reported · AUTHORITATIVE-MEDIA",
-            "Lucrative AI demand sparks fears of automotive, industrial analog chip shortages in 2027",
-            "AI 데이터 센터의 자본 지출 붐은 최첨단 반도체 노드에서 성숙한 프로세스 및 아웃소싱 반도체 조립 및 테스트(OSAT) 용량으로 확산 · STMicroelectronics의 CEO인 Jean-Marc Chery는 electronica 2026을 앞두고 열린 CEO 간담회에서 파운드리와 OSAT 공급업체가 꾸준히 자원을 자동차 및 산업 라인에서 다른 곳으로 돌리고 있어 공급망 전체에 병목 현상이 발생하고 있다고 경고"
+            "Watch · AUTHORITATIVE-MEDIA",
+            "Memory supercycle boom could become supercycle bust",
+            "반도체 분석가 짐 핸디(Jim Handy)는 하이퍼스케일 업체들이 서버 지출을 줄이면 메모리 가격이 하락해 삼성과 SKHY가 누리던 수익 호황이 종식될 수 있다고 말했음"
           ],
           [
             "EXECUTIVE DECISION",
@@ -42535,9 +42273,9 @@
         "useCase": "MODELED STRATEGY CASE · AI Factory · Physical Readiness → Workload Benchmark → Production Cell → Modular Scale-out",
         "sources": [
           [
-            "Reported",
-            "digitimes.com · 2026-11-30",
-            "https://www.digitimes.com/news/a20261130PD227/industrial-automotive-demand-2027-data.html"
+            "Watch",
+            "blocksandfiles.com · 2026-11-23",
+            "https://www.blocksandfiles.com/ai-ml/2026/11/23/memory-supercycle-boom-could-become-supercycle-bust/5311568"
           ],
           [
             "CONTROL",
@@ -42574,7 +42312,7 @@
           "pending": true,
           "title": "검증 결과를 반복 가능한 공동사업 패키지로 전환",
           "summary": "AI 개발사·데이터센터·OEM·컨설팅 파트너를 어떤 RACI로 묶어 Pain 진단부터 Qualification·반복주문까지 연결할 것인가?",
-          "publishedAt": "2026-12-01T15:20:47.050Z"
+          "publishedAt": "2026-12-01T21:10:08.744Z"
         },
         "evidenceCount": 4,
         "signals": [
