@@ -1,8 +1,8 @@
 {
   "schemaVersion": "1.0",
   "clientArtifact": true,
-  "runId": "46900509672",
-  "generatedAt": "2026-12-02T14:30:08.919Z",
+  "runId": "46958616555",
+  "generatedAt": "2026-12-02T20:15:13.297Z",
   "automation": {
     "registry": "data/accounts.json",
     "companyFacts": "data/company-intelligence.json",
@@ -2096,9 +2096,7 @@
       "executiveLens": {
         "question": "NRE · Interface Power · Package Yield · CMM-Ax Throughput/Latency · Time-to-Market",
         "painSignals": [],
-        "riskSignals": [
-          "가격 정책"
-        ],
+        "riskSignals": [],
         "recommendedProducts": [],
         "actions": [
           {
@@ -2682,15 +2680,7 @@
           }
         ]
       },
-      "evidence": [
-        {
-          "title": "Marvell은 데이터 센터 비즈니스가 전망을 주도함에 따라 AI 수요가 가속화될 것으로 보고 있음",
-          "source": "digitimes.com",
-          "sourceClass": "authoritative-media",
-          "url": "https://www.digitimes.com/news/a20261202vl204/marvell-demand-outlook-data-center-revenue.html",
-          "date": "2026-12-02"
-        }
-      ],
+      "evidence": [],
       "sources": [
         {
           "id": "marvell-custom-asic",
@@ -4985,9 +4975,7 @@
       "executiveLens": {
         "question": "Workload Placement · Energy/Task · Privacy · On-device 용량",
         "painSignals": [],
-        "riskSignals": [
-          "가격 정책"
-        ],
+        "riskSignals": [],
         "recommendedProducts": [],
         "actions": [
           {
@@ -5179,15 +5167,7 @@
           "basis": "memory-lens"
         }
       ],
-      "evidence": [
-        {
-          "title": "기술 포럼 2027: 스마트폰 출하량을 9억 2,600만 대로 줄이는 메모리 비용, 그러나 Apple의 폴더블 가격은 하락",
-          "source": "digitimes.com",
-          "sourceClass": "authoritative-media",
-          "url": "https://www.digitimes.com/news/a20261202pd210/apple-foldable-smartphone-shipments-2027.html",
-          "date": "2026-12-02"
-        }
-      ],
+      "evidence": [],
       "sources": [
         {
           "id": "apple-ai-infra",
@@ -7633,15 +7613,7 @@
           }
         ]
       },
-      "evidence": [
-        {
-          "title": "공개 근거",
-          "source": "Microsoft Official Blog",
-          "sourceClass": "public",
-          "url": "https://blogs.microsoft.com/blog/2026/01/26/maia-200-the-ai-accelerator-built-for-inference",
-          "date": "2026-01-26"
-        }
-      ],
+      "evidence": [],
       "sources": [
         {
           "id": "microsoft-ai-infra",
@@ -7799,16 +7771,6 @@
         ],
         "painAxes": [
           {
-            "id": "capacity",
-            "label": "용량",
-            "mentions": 2,
-            "trend": "up",
-            "productIds": [
-              "ai-d-b",
-              "ai-n-d"
-            ]
-          },
-          {
             "id": "bandwidth",
             "label": "대역폭",
             "mentions": 1,
@@ -7816,6 +7778,16 @@
             "productIds": [
               "custom-hbm",
               "ai-n-b"
+            ]
+          },
+          {
+            "id": "capacity",
+            "label": "용량",
+            "mentions": 1,
+            "trend": "up",
+            "productIds": [
+              "ai-d-b",
+              "ai-n-d"
             ]
           }
         ],
@@ -7919,17 +7891,17 @@
       "executiveLens": {
         "question": "Qualification · Ramp · Package Capacity",
         "painSignals": [
-          "용량",
-          "대역폭"
+          "대역폭",
+          "용량"
         ],
         "riskSignals": [
           "가격 정책"
         ],
         "recommendedProducts": [
-          "ai-d-b",
-          "ai-n-d",
           "custom-hbm",
-          "ai-n-b"
+          "ai-n-b",
+          "ai-d-b",
+          "ai-n-d"
         ],
         "actions": [
           {
@@ -8514,7 +8486,7 @@
         }
       ],
       "capitalPlan": {
-        "capex": "$500 billion",
+        "capex": "CoWoS 패키징 캐파 선확보 중심",
         "plan": "패키징·HBM 스택 동시 확보로 출하량 방어",
         "comment": "FQ2 FY27 매출 962억$(+106% YoY)·데이터센터 890억$ · FQ3 매출 가이던스 1,080억$±2%(중국 데이터센터 컴퓨트 제외) · Vera Rubin 풀 생산(8/26 공식) · 백오더가 패키징 병목에 종속",
         "memoryRead": "HBM 매칭 스택 확보가 출하량을 직접 제한",
@@ -8532,20 +8504,8 @@
             "observedAt": "2026-08-26"
           }
         ],
-        "capexBasis": "관측",
-        "capexHeadline": "Nvidia, 파트너와 미국 AI 인프라 생산에서 5000억 달러 목표",
-        "capexUrl": "https://www.digitimes.com/news/a20261202VL211/nvidia-infrastructure-manufacturing-production-capacity.html",
-        "capexAsOf": "2026-12-02",
-        "capexBaseline": "CoWoS 패키징 캐파 선확보 중심",
-        "commentBasis": "기준선",
-        "observed": {
-          "headline": "Nvidia, 파트너와 미국 AI 인프라 생산에서 5000억 달러 목표",
-          "url": "https://www.digitimes.com/news/a20261202VL211/nvidia-infrastructure-manufacturing-production-capacity.html",
-          "date": "2026-12-02",
-          "source": "digitimes.com",
-          "amount": "$500 billion",
-          "observedCount": 1
-        }
+        "capexBasis": "기준선",
+        "commentBasis": "기준선"
       },
       "signals": {
         "capex": [
@@ -9413,17 +9373,17 @@
           "date": "2026-12-02"
         },
         {
-          "title": "Nvidia, 파트너와 미국 AI 인프라 생산에서 5000억 달러 목표",
-          "source": "digitimes.com",
-          "sourceClass": "authoritative-media",
-          "url": "https://www.digitimes.com/news/a20261202vl211/nvidia-infrastructure-manufacturing-production-capacity.html",
-          "date": "2026-12-02"
-        },
-        {
-          "title": "High-band memory capacity bottleneck avoidance by Kioxia and Nvidia",
+          "title": "Kioxia와 Nvidia의 고대역 메모리 용량 병목 현상 방지",
           "source": "blocksandfiles.com",
           "sourceClass": "authoritative-media",
           "url": "https://www.blocksandfiles.com/flash/2026/11/30/high-band-memory-capacity-bottleneck-avoidance-by-kioxia-and-nvidia/5313350",
+          "date": "2026-11-30"
+        },
+        {
+          "title": "이 RTX 5090 및 Ryzen 9 9950X3D의 가격이 다시 인하되어 현재 1,650달러 할인",
+          "source": "tomshardware.com",
+          "sourceClass": "authoritative-media",
+          "url": "https://www.tomshardware.com/desktops/gaming-pcs/the-price-has-dropped-again-on-this-rtx-5090-and-ryzen-9-9950x3d-now-usd1-650-off-ibuypowers-prebuilt-gaming-pc-with-4tb-ssd-and-32gb-ram-gets-a-massive-price-cut",
           "date": "2026-11-30"
         }
       ],
@@ -11769,17 +11729,7 @@
             "sourceId": "tsmc-3dfabric"
           }
         ],
-        "painAxes": [
-          {
-            "id": "package-foundry",
-            "label": "패키징·파운드리",
-            "mentions": 1,
-            "trend": "up",
-            "productIds": [
-              "custom-hbm"
-            ]
-          }
-        ],
+        "painAxes": [],
         "supplierRelations": [],
         "decisionFocus": [
           "선단 노드 양산 램프와 고객 제품 전환",
@@ -11818,9 +11768,7 @@
       },
       "executiveLens": {
         "question": "Node Slot · Yield · Package Allocation",
-        "painSignals": [
-          "패키징·파운드리"
-        ],
+        "painSignals": [],
         "riskSignals": [],
         "recommendedProducts": [],
         "actions": [
@@ -12575,20 +12523,6 @@
         "basis": "기준선"
       },
       "evidence": [
-        {
-          "title": "후지필름이 신주 공장을 오픈 · TSMC 부사장은 R&D가 근처에 있으면 대량 생산을 가속화할 수 있다고 믿음",
-          "source": "digitimes.com",
-          "sourceClass": "authoritative-media",
-          "url": "https://www.digitimes.com/news/a20261201pd231/fujifilm-plant-materials-tsmc-taiwan.html",
-          "date": "2026-12-02"
-        },
-        {
-          "title": "기술 포럼 2027: AI 칩 제조사들이 패키징 대안을 모색함에 따라 TSMC의 파운드리 점유율은 2027년에 70%를 넘을 수 있음",
-          "source": "digitimes.com",
-          "sourceClass": "authoritative-media",
-          "url": "https://www.digitimes.com/news/a20261201vl217/tsmc-taiwan-2027-packaging-chipmakers.html",
-          "date": "2026-12-01"
-        },
         {
           "title": "\"DRAM 대부\" Kau, TSMC DRAM 소문을 거부하고 2년 내 CXMT의 10Fab 램프로 인한 과잉 위험 경고",
           "source": "TrendForce",
