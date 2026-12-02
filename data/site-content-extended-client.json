@@ -1,14 +1,14 @@
 {
   "schemaVersion": "1.1",
-  "runId": "46796994105",
-  "generatedAt": "2026-12-02T02:58:24.609Z",
-  "expiresAt": "2026-12-03T04:58:22.926Z",
+  "runId": "46841794146",
+  "generatedAt": "2026-12-02T08:44:15.550Z",
+  "expiresAt": "2026-12-03T10:44:13.839Z",
   "clientArtifact": true,
   "decisionIntelligence": {
     "schemaVersion": "1.3",
     "status": "pass",
-    "generatedAt": "2026-12-02T02:56:59.677Z",
-    "runId": "46796994105",
+    "generatedAt": "2026-12-02T08:42:50.492Z",
+    "runId": "46841794146",
     "refreshTrigger": "full",
     "metrics": [
       {
@@ -121,32 +121,6 @@
       }
     ],
     "eventTriggers": [
-      {
-        "id": "055c2d26516ad65522b5",
-        "ruleId": "hbm4-production-stage",
-        "label": "HBM4 Sample → Qualification → Ramp",
-        "priority": "immediate",
-        "sourceId": "semi-analysis",
-        "source": "newsletter.semianalysis.com",
-        "sourceClass": "research",
-        "title": "Scaling the Memory Wall: The Rise and Roadmap of HBM",
-        "url": "https://newsletter.semianalysis.com/p/scaling-the-memory-wall-the-rise-and-roadmap-of-hbm",
-        "publishedAt": "2026-11-30",
-        "changed": false
-      },
-      {
-        "id": "95a26df198e8fc3eeb6e",
-        "ruleId": "competitor-ramp",
-        "label": "경쟁사 Ramp·고객 공급",
-        "priority": "immediate",
-        "sourceId": "semi-analysis",
-        "source": "newsletter.semianalysis.com",
-        "sourceClass": "research",
-        "title": "Scaling the Memory Wall: The Rise and Roadmap of HBM",
-        "url": "https://newsletter.semianalysis.com/p/scaling-the-memory-wall-the-rise-and-roadmap-of-hbm",
-        "publishedAt": "2026-11-30",
-        "changed": false
-      },
       {
         "id": "48bb67145d1b0dd9f78e",
         "ruleId": "earnings-release",
@@ -276,17 +250,43 @@
         "url": "https://news.skhynix.com/en/q2-2026-business-results",
         "publishedAt": "2026-07-29",
         "changed": false
+      },
+      {
+        "id": "e713dfa1c21c0922c992",
+        "ruleId": "capacity-commitment",
+        "label": "CapEx·Capacity·장기 물량",
+        "priority": "quarterly",
+        "sourceId": "skhynix-newsroom",
+        "source": "SK hynix Newsroom",
+        "sourceClass": "official",
+        "title": "SK hynix Announces 2Q26 Financial Results",
+        "url": "https://news.skhynix.com/en/q2-2026-business-results",
+        "publishedAt": "2026-07-29",
+        "changed": false
+      },
+      {
+        "id": "08a3dd4aa908ce9d524c",
+        "ruleId": "partner-codesign",
+        "label": "Customer·Foundry Co-Design",
+        "priority": "immediate",
+        "sourceId": "skhynix-newsroom",
+        "source": "SK hynix Newsroom",
+        "sourceClass": "official",
+        "title": "SK Group and NVIDIA Expand Strategic Partnership Across AI Factories and Next-Generation Memory",
+        "url": "https://news.skhynix.com/en/skhynix-nvidia-partnership-2026",
+        "publishedAt": "2026-07-25",
+        "changed": false
       }
     ],
     "claimEvents": {
       "schemaVersion": "1.1",
-      "generatedAt": "2026-12-02T02:56:59.677Z",
+      "generatedAt": "2026-12-02T08:42:50.492Z",
       "stats": {
-        "eligibleDocuments": 42,
-        "structuredEvents": 40,
+        "eligibleDocuments": 41,
+        "structuredEvents": 38,
         "verifiedEvents": 33,
-        "currentStages": 33,
-        "newEvents": 2,
+        "currentStages": 32,
+        "newEvents": 0,
         "contradictionReviews": 0
       },
       "events": [
@@ -416,37 +416,6 @@
           "claimType": "verified-fact",
           "asOf": "2026-04-20",
           "promotionStatus": "verified-primary",
-          "contradictionStatus": "clear",
-          "isCurrentStage": true
-        },
-        {
-          "id": "6a8edda1fc2e102a49b3",
-          "ruleId": "competitor-ramp",
-          "eventType": "competitive-stage",
-          "label": "경쟁사 Ramp·고객 공급",
-          "entity": {
-            "id": "samsung",
-            "label": "Samsung"
-          },
-          "product": {
-            "id": "hbm4",
-            "label": "HBM4"
-          },
-          "stage": {
-            "id": "QUALIFICATION",
-            "rank": 50
-          },
-          "metrics": [],
-          "evidenceSpan": "HBM4, Custom Base Die, Shoreline Expansion, Process Flow, China Domestic Production, Samsung Qualification",
-          "source": "newsletter.semianalysis.com",
-          "sourceId": "semi-analysis",
-          "sourceClass": "research",
-          "sourceUrl": "https://newsletter.semianalysis.com/p/scaling-the-memory-wall-the-rise-and-roadmap-of-hbm",
-          "publishedAt": "2026-11-30",
-          "confidence": "research-observed",
-          "claimType": "market-estimate",
-          "asOf": "2026-11-30",
-          "promotionStatus": "review",
           "contradictionStatus": "clear",
           "isCurrentStage": true
         },
@@ -793,6 +762,37 @@
           "promotionStatus": "verified-primary",
           "contradictionStatus": "clear",
           "isCurrentStage": true
+        },
+        {
+          "id": "2bba443d461375820020",
+          "ruleId": "memory-centric-compute",
+          "eventType": "memory-centric-architecture",
+          "label": "PIM · CXL Pooling · 3D Stacked DRAM",
+          "entity": {
+            "id": "sk-hynix",
+            "label": "SK hynix"
+          },
+          "product": {
+            "id": "ai-memory",
+            "label": "AI Memory"
+          },
+          "stage": {
+            "id": "DISCLOSED",
+            "rank": 25
+          },
+          "metrics": [],
+          "evidenceSpan": "Utilizing hybrid bonding technology that connects chips without bumps, SoIC widens data processing bandwidth and reduces chip size, making it an essential technology for next generation AI semiconductor production",
+          "source": "SK hynix Newsroom",
+          "sourceId": "skhynix-newsroom",
+          "sourceClass": "official",
+          "sourceUrl": "https://news.skhynix.com/en/tsmc-technology-symposium-2026",
+          "publishedAt": "2026-04-23",
+          "confidence": "confirmed-primary",
+          "claimType": "verified-fact",
+          "asOf": "2026-04-23",
+          "promotionStatus": "verified-primary",
+          "contradictionStatus": "clear",
+          "isCurrentStage": true
         }
       ]
     },
@@ -827,7 +827,7 @@
       "state": "DECISION_READY",
       "funnel": {
         "sourceDocuments": 157,
-        "structuredEvents": 40,
+        "structuredEvents": 38,
         "verifiedEvents": 33,
         "decisionReadyBriefs": 4,
         "executionTrackingBriefs": 0
@@ -856,8 +856,8 @@
             "refreshMode": "poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-02T02:56:56.719Z",
-            "lastUsefulObservationAt": "2026-12-02T02:56:56.719Z",
+            "lastSuccessAt": "2026-12-02T08:42:46.537Z",
+            "lastUsefulObservationAt": "2026-12-02T08:42:46.537Z",
             "usefulObservation": true,
             "eventYield": 3
           },
@@ -868,8 +868,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-02T02:56:56.719Z",
-            "lastUsefulObservationAt": "2026-12-02T02:56:56.719Z",
+            "lastSuccessAt": "2026-12-02T08:42:46.537Z",
+            "lastUsefulObservationAt": "2026-12-02T08:42:46.537Z",
             "usefulObservation": true,
             "eventYield": 0
           },
@@ -880,7 +880,7 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-02T02:56:56.719Z",
+            "lastSuccessAt": "2026-12-02T08:42:46.537Z",
             "usefulObservation": false,
             "eventYield": 0
           },
@@ -891,8 +891,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-02T02:56:56.719Z",
-            "lastUsefulObservationAt": "2026-12-02T02:56:56.719Z",
+            "lastSuccessAt": "2026-12-02T08:42:46.537Z",
+            "lastUsefulObservationAt": "2026-12-02T08:42:46.537Z",
             "usefulObservation": true,
             "eventYield": 1
           },
@@ -903,8 +903,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-02T02:56:56.719Z",
-            "lastUsefulObservationAt": "2026-12-02T02:56:56.719Z",
+            "lastSuccessAt": "2026-12-02T08:42:46.537Z",
+            "lastUsefulObservationAt": "2026-12-02T08:42:46.537Z",
             "usefulObservation": true,
             "eventYield": 2
           },
@@ -915,8 +915,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-02T02:56:56.719Z",
-            "lastUsefulObservationAt": "2026-12-02T02:56:56.719Z",
+            "lastSuccessAt": "2026-12-02T08:42:46.537Z",
+            "lastUsefulObservationAt": "2026-12-02T08:42:46.537Z",
             "usefulObservation": true,
             "eventYield": 1
           },
@@ -927,7 +927,7 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-02T02:56:56.719Z",
+            "lastSuccessAt": "2026-12-02T08:42:46.537Z",
             "usefulObservation": false,
             "eventYield": 0
           },
@@ -938,8 +938,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-02T02:56:56.719Z",
-            "lastUsefulObservationAt": "2026-12-02T02:56:56.719Z",
+            "lastSuccessAt": "2026-12-02T08:42:46.537Z",
+            "lastUsefulObservationAt": "2026-12-02T08:42:46.537Z",
             "usefulObservation": true,
             "eventYield": 3
           },
@@ -950,8 +950,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-02T02:56:56.719Z",
-            "lastUsefulObservationAt": "2026-12-02T02:56:56.719Z",
+            "lastSuccessAt": "2026-12-02T08:42:46.537Z",
+            "lastUsefulObservationAt": "2026-12-02T08:42:46.537Z",
             "usefulObservation": true,
             "eventYield": 1
           },
@@ -962,8 +962,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-02T02:56:56.719Z",
-            "lastUsefulObservationAt": "2026-12-02T02:56:56.719Z",
+            "lastSuccessAt": "2026-12-02T08:42:46.537Z",
+            "lastUsefulObservationAt": "2026-12-02T08:42:46.537Z",
             "usefulObservation": true,
             "eventYield": 1
           },
@@ -974,8 +974,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-02T02:56:56.719Z",
-            "lastUsefulObservationAt": "2026-12-02T02:56:56.719Z",
+            "lastSuccessAt": "2026-12-02T08:42:46.537Z",
+            "lastUsefulObservationAt": "2026-12-02T08:42:46.537Z",
             "usefulObservation": true,
             "eventYield": 2
           },
@@ -986,8 +986,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-02T02:56:56.719Z",
-            "lastUsefulObservationAt": "2026-12-02T02:56:56.719Z",
+            "lastSuccessAt": "2026-12-02T08:42:46.537Z",
+            "lastUsefulObservationAt": "2026-12-02T08:42:46.537Z",
             "usefulObservation": true,
             "eventYield": 2
           },
@@ -998,8 +998,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-02T02:56:56.719Z",
-            "lastUsefulObservationAt": "2026-12-02T02:56:56.719Z",
+            "lastSuccessAt": "2026-12-02T08:42:46.537Z",
+            "lastUsefulObservationAt": "2026-12-02T08:42:46.537Z",
             "usefulObservation": true,
             "eventYield": 3
           },
@@ -1010,8 +1010,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-02T02:56:56.719Z",
-            "lastUsefulObservationAt": "2026-12-02T02:56:56.719Z",
+            "lastSuccessAt": "2026-12-02T08:42:46.537Z",
+            "lastUsefulObservationAt": "2026-12-02T08:42:46.537Z",
             "usefulObservation": true,
             "eventYield": 1
           },
@@ -1022,8 +1022,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-02T02:56:56.719Z",
-            "lastUsefulObservationAt": "2026-12-02T02:56:56.719Z",
+            "lastSuccessAt": "2026-12-02T08:42:46.537Z",
+            "lastUsefulObservationAt": "2026-12-02T08:42:46.537Z",
             "usefulObservation": true,
             "eventYield": 1
           },
@@ -1034,7 +1034,7 @@
             "refreshMode": "poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-02T02:56:56.719Z",
+            "lastSuccessAt": "2026-12-02T08:42:46.537Z",
             "usefulObservation": false,
             "eventYield": 0
           },
@@ -1045,8 +1045,8 @@
             "refreshMode": "poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-02T02:56:56.719Z",
-            "lastUsefulObservationAt": "2026-12-02T02:56:56.719Z",
+            "lastSuccessAt": "2026-12-02T08:42:46.537Z",
+            "lastUsefulObservationAt": "2026-12-02T08:42:46.537Z",
             "usefulObservation": true,
             "eventYield": 2
           },
@@ -1057,8 +1057,8 @@
             "refreshMode": "poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-02T02:56:56.719Z",
-            "lastUsefulObservationAt": "2026-12-02T02:56:56.719Z",
+            "lastSuccessAt": "2026-12-02T08:42:46.537Z",
+            "lastUsefulObservationAt": "2026-12-02T08:42:46.537Z",
             "usefulObservation": true,
             "eventYield": 1
           },
@@ -1069,8 +1069,8 @@
             "refreshMode": "poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-02T02:56:56.719Z",
-            "lastUsefulObservationAt": "2026-12-02T02:56:56.719Z",
+            "lastSuccessAt": "2026-12-02T08:42:46.537Z",
+            "lastUsefulObservationAt": "2026-12-02T08:42:46.537Z",
             "usefulObservation": true,
             "eventYield": 0
           },
@@ -1081,8 +1081,8 @@
             "refreshMode": "poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-02T02:56:56.719Z",
-            "lastUsefulObservationAt": "2026-12-02T02:56:56.719Z",
+            "lastSuccessAt": "2026-12-02T08:42:46.537Z",
+            "lastUsefulObservationAt": "2026-12-02T08:42:46.537Z",
             "usefulObservation": true,
             "eventYield": 0
           },
@@ -1093,8 +1093,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-02T02:56:56.719Z",
-            "lastUsefulObservationAt": "2026-12-02T02:56:56.719Z",
+            "lastSuccessAt": "2026-12-02T08:42:46.537Z",
+            "lastUsefulObservationAt": "2026-12-02T08:42:46.537Z",
             "usefulObservation": true,
             "eventYield": 1
           },
@@ -1105,8 +1105,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-02T02:56:56.719Z",
-            "lastUsefulObservationAt": "2026-12-02T02:56:56.719Z",
+            "lastSuccessAt": "2026-12-02T08:42:46.537Z",
+            "lastUsefulObservationAt": "2026-12-02T08:42:46.537Z",
             "usefulObservation": true,
             "eventYield": 1
           },
@@ -1117,7 +1117,7 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-02T02:56:56.719Z",
+            "lastSuccessAt": "2026-12-02T08:42:46.537Z",
             "usefulObservation": false,
             "eventYield": 0
           },
@@ -1128,8 +1128,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-02T02:56:56.719Z",
-            "lastUsefulObservationAt": "2026-12-02T02:56:56.719Z",
+            "lastSuccessAt": "2026-12-02T08:42:46.537Z",
+            "lastUsefulObservationAt": "2026-12-02T08:42:46.537Z",
             "usefulObservation": true,
             "eventYield": 1
           },
@@ -1140,8 +1140,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-02T02:56:56.719Z",
-            "lastUsefulObservationAt": "2026-12-02T02:56:56.719Z",
+            "lastSuccessAt": "2026-12-02T08:42:46.537Z",
+            "lastUsefulObservationAt": "2026-12-02T08:42:46.537Z",
             "usefulObservation": true,
             "eventYield": 1
           },
@@ -1162,8 +1162,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-02T02:56:56.719Z",
-            "lastUsefulObservationAt": "2026-12-02T02:56:56.719Z",
+            "lastSuccessAt": "2026-12-02T08:42:46.537Z",
+            "lastUsefulObservationAt": "2026-12-02T08:42:46.537Z",
             "usefulObservation": true,
             "eventYield": 1
           },
@@ -1174,7 +1174,7 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched-metadata",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-02T02:56:56.719Z",
+            "lastSuccessAt": "2026-12-02T08:42:46.537Z",
             "usefulObservation": false,
             "eventYield": 0
           },
@@ -1185,8 +1185,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-02T02:56:56.719Z",
-            "lastUsefulObservationAt": "2026-12-02T02:56:56.719Z",
+            "lastSuccessAt": "2026-12-02T08:42:46.537Z",
+            "lastUsefulObservationAt": "2026-12-02T08:42:46.537Z",
             "usefulObservation": true,
             "eventYield": 1
           },
@@ -1197,7 +1197,7 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-02T02:56:56.719Z",
+            "lastSuccessAt": "2026-12-02T08:42:46.537Z",
             "usefulObservation": false,
             "eventYield": 0
           },
@@ -1208,8 +1208,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-02T02:56:56.719Z",
-            "lastUsefulObservationAt": "2026-12-02T02:56:56.719Z",
+            "lastSuccessAt": "2026-12-02T08:42:46.537Z",
+            "lastUsefulObservationAt": "2026-12-02T08:42:46.537Z",
             "usefulObservation": true,
             "eventYield": 1
           },
@@ -1220,8 +1220,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-02T02:56:56.719Z",
-            "lastUsefulObservationAt": "2026-12-02T02:56:56.719Z",
+            "lastSuccessAt": "2026-12-02T08:42:46.537Z",
+            "lastUsefulObservationAt": "2026-12-02T08:42:46.537Z",
             "usefulObservation": true,
             "eventYield": 1
           },
@@ -1232,8 +1232,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-02T02:56:56.719Z",
-            "lastUsefulObservationAt": "2026-12-02T02:56:56.719Z",
+            "lastSuccessAt": "2026-12-02T08:42:46.537Z",
+            "lastUsefulObservationAt": "2026-12-02T08:42:46.537Z",
             "usefulObservation": true,
             "eventYield": 0
           },
@@ -1244,8 +1244,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-02T02:56:56.719Z",
-            "lastUsefulObservationAt": "2026-12-02T02:56:56.719Z",
+            "lastSuccessAt": "2026-12-02T08:42:46.537Z",
+            "lastUsefulObservationAt": "2026-12-02T08:42:46.537Z",
             "usefulObservation": true,
             "eventYield": 1
           },
@@ -1256,8 +1256,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-02T02:56:56.719Z",
-            "lastUsefulObservationAt": "2026-12-02T02:56:56.719Z",
+            "lastSuccessAt": "2026-12-02T08:42:46.537Z",
+            "lastUsefulObservationAt": "2026-12-02T08:42:46.537Z",
             "usefulObservation": true,
             "eventYield": 0
           },
@@ -1268,8 +1268,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-02T02:56:56.719Z",
-            "lastUsefulObservationAt": "2026-12-02T02:56:56.719Z",
+            "lastSuccessAt": "2026-12-02T08:42:46.537Z",
+            "lastUsefulObservationAt": "2026-12-02T08:42:46.537Z",
             "usefulObservation": true,
             "eventYield": 1
           },
@@ -1280,8 +1280,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-02T02:56:56.719Z",
-            "lastUsefulObservationAt": "2026-12-02T02:56:56.719Z",
+            "lastSuccessAt": "2026-12-02T08:42:46.537Z",
+            "lastUsefulObservationAt": "2026-12-02T08:42:46.537Z",
             "usefulObservation": true,
             "eventYield": 2
           },
@@ -1292,7 +1292,7 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-02T02:56:56.719Z",
+            "lastSuccessAt": "2026-12-02T08:42:46.537Z",
             "usefulObservation": false,
             "eventYield": 0
           },
@@ -1327,12 +1327,12 @@
           "decisionStage": "CUSTOMER_QUALIFICATION",
           "deliverable": "Customer Fact Base · Pain Map · Requirement Matrix · Memory Proposal",
           "status": "DECISION_READY",
-          "updatedAt": "2026-12-02T02:56:59.677Z",
+          "updatedAt": "2026-12-02T08:42:50.492Z",
           "whatChanged": "HBM4 상업화 신호를 고객별 Custom Qualification·계약 Gate로 전환할 것인가",
-          "latestSignal": "Samsung · HBM4 · QUALIFICATION",
-          "sourceStage": "QUALIFICATION",
+          "latestSignal": "NVIDIA’s Supply Commitments Soar to $279B as Memory Costs Surge; New NVHBM Boosts Bandwidth 30%",
+          "sourceStage": "COMMERCIAL_SHIPMENT",
           "stage": "CUSTOMER_QUALIFICATION",
-          "confidence": "research-observed",
+          "confidence": "verified-primary",
           "customerPain": "HBM4 Ramp·HBM4E 준비·고객 인증·TSMC Base-Die·패키징·확정 물량을 같은 일정으로 잠금",
           "factBoundary": "공식 원문·제품 Stage·날짜가 확인된 내용만 사실로 승격 · 전망 수치는 시장 추정치로 분리",
           "hypothesisStatus": "strategy-hypothesis",
@@ -1362,27 +1362,12 @@
           "trigger": "SAMPLE 이후 고객 Qualification 또는 Commercial Shipment 단계가 공식 원문으로 확인",
           "killCriteria": "Trace 접근권·Qualification 경로·확정 물량·NRE 회수 중 2개 이상이 확인되지 않으면 Full-Custom 투자를 중단",
           "evidenceCount": 8,
-          "officialFactCount": 5,
-          "marketEstimateCount": 3,
-          "independentSources": 4,
-          "primaryEvidence": 5,
+          "officialFactCount": 6,
+          "marketEstimateCount": 2,
+          "independentSources": 3,
+          "primaryEvidence": 6,
           "verifiedClaims": 11,
           "evidence": [
-            {
-              "id": "6a8edda1fc2e102a49b3",
-              "ruleId": "competitor-ramp",
-              "title": "Samsung · HBM4 · QUALIFICATION",
-              "source": "newsletter.semianalysis.com",
-              "sourceId": "semi-analysis",
-              "sourceClass": "research",
-              "url": "https://newsletter.semianalysis.com/p/scaling-the-memory-wall-the-rise-and-roadmap-of-hbm",
-              "publishedAt": "2026-11-30",
-              "stage": "QUALIFICATION",
-              "confidence": "research-observed",
-              "claimType": "market-estimate",
-              "asOf": "2026-11-30",
-              "excerpt": "HBM4, Custom Base Die, Shoreline Expansion, Process Flow, China Domestic Production, Samsung Qualification"
-            },
             {
               "score": 3.5,
               "chunkId": "d7f64e9d77146b39d4c7",
@@ -1445,6 +1430,22 @@
               "claimType": "verified-fact",
               "asOf": "2026-07-29",
               "excerpt": "The company began mass shipments of HBM4 in the second quarter and will ramp up production in the second half of the year"
+            },
+            {
+              "id": "9d6f0424120480932e3c",
+              "ruleId": "partner-codesign",
+              "feedId": "skhynix-nvidia-partnership-2026",
+              "title": "SK hynix · AI Memory · ANNOUNCED",
+              "source": "SK hynix Newsroom",
+              "sourceId": "skhynix-newsroom",
+              "sourceClass": "official",
+              "url": "https://news.skhynix.com/en/skhynix-nvidia-partnership-2026",
+              "publishedAt": "2026-07-25",
+              "stage": "ANNOUNCED",
+              "confidence": "confirmed-primary",
+              "claimType": "verified-fact",
+              "asOf": "2026-07-25",
+              "excerpt": "Certain statements in this press release including, but not limited to, statements as to: together with SK Telecom and SK hynix, NVIDIA helping accelerate Korea’s AI infrastructure — building world-class AI factories that turn compute into intelligence, productivity and growth; expectations with respect to growth, per…"
             }
           ]
         },
@@ -1456,12 +1457,12 @@
           "decisionStage": "ARCHITECTURE_BENCHMARK",
           "deliverable": "Workload Trace · Bottleneck Tree · Architecture Benchmark · TCO",
           "status": "DECISION_READY",
-          "updatedAt": "2026-12-02T02:56:59.677Z",
+          "updatedAt": "2026-12-02T08:42:50.492Z",
           "whatChanged": "KV Cache 지배 병목을 HBM·Host DRAM/CXL·eSSD 계층화로 낮출 것인가",
-          "latestSignal": "Samsung · HBM4 · QUALIFICATION",
-          "sourceStage": "QUALIFICATION",
+          "latestSignal": "News archive | Solidigm Newsroom",
+          "sourceStage": "COMMERCIAL_SHIPMENT",
           "stage": "ARCHITECTURE_BENCHMARK",
-          "confidence": "research-observed",
+          "confidence": "verified-primary",
           "customerPain": "긴 Context·동시 실행·KV 이동으로 TTFT/TPOT와 Cost per Successful Task가 악화",
           "factBoundary": "공식 원문·제품 Stage·날짜가 확인된 내용만 사실로 승격 · 전망 수치는 시장 추정치로 분리",
           "hypothesisStatus": "strategy-hypothesis",
@@ -1492,27 +1493,12 @@
           "trigger": "SW-only 기준선 이후에도 Active KV 또는 KV 이동이 SLO를 제한",
           "killCriteria": "동일 품질·SLO 조건에서 $/query와 Goodput/W 두 지표 모두 SW-only가 우위이면 HW 제안을 중단(2개 지표 기준)",
           "evidenceCount": 8,
-          "officialFactCount": 5,
-          "marketEstimateCount": 3,
-          "independentSources": 6,
-          "primaryEvidence": 5,
+          "officialFactCount": 6,
+          "marketEstimateCount": 2,
+          "independentSources": 5,
+          "primaryEvidence": 6,
           "verifiedClaims": 6,
           "evidence": [
-            {
-              "id": "dd56d76fae4744534c82",
-              "ruleId": "hbm4-production-stage",
-              "title": "Samsung · HBM4 · QUALIFICATION",
-              "source": "newsletter.semianalysis.com",
-              "sourceId": "semi-analysis",
-              "sourceClass": "research",
-              "url": "https://newsletter.semianalysis.com/p/scaling-the-memory-wall-the-rise-and-roadmap-of-hbm",
-              "publishedAt": "2026-11-30",
-              "stage": "QUALIFICATION",
-              "confidence": "research-observed",
-              "claimType": "market-estimate",
-              "asOf": "2026-11-30",
-              "excerpt": "HBM4, Custom Base Die, Shoreline Expansion, Process Flow, China Domestic Production, Samsung Qualification"
-            },
             {
               "score": 1.75,
               "chunkId": "a0e6463c36f708d6eb6e",
@@ -1574,6 +1560,22 @@
               "claimType": "verified-fact",
               "asOf": "2026-08-07",
               "excerpt": "SK hynix plans to proactively secure production infrastructure based on mid-to-long-term demand discussed with customers, while expanding actual production capacity in alignment with the timing of customer needs"
+            },
+            {
+              "id": "7c64b0051b9767050f5a",
+              "ruleId": "hbf-standardization-stage",
+              "feedId": "skhynix-hbf-open-standard",
+              "title": "SK hynix · HBF · STANDARDIZATION",
+              "source": "SK hynix Newsroom",
+              "sourceId": "skhynix-newsroom",
+              "sourceClass": "official",
+              "url": "https://news.skhynix.com/en/hbf-at-fms-2026",
+              "publishedAt": "2026-08-04",
+              "stage": "STANDARDIZATION",
+              "confidence": "confirmed-primary",
+              "claimType": "verified-fact",
+              "asOf": "2026-08-04",
+              "excerpt": "SK hynix and Sandisk released the first open HBF standard via OCP to ease AI memory bottlenecks, with up to 512GB and 3TB/s bandwidth, UCIe support, and a 375‑layer 4D NAND that is 2.5 times more power efficient"
             }
           ]
         },
@@ -1585,7 +1587,7 @@
           "decisionStage": "BUSINESS_CASE",
           "deliverable": "Tech/Market Insight · Opportunity Thesis · Partner Screen · Business Case",
           "status": "DECISION_READY",
-          "updatedAt": "2026-12-02T02:56:59.677Z",
+          "updatedAt": "2026-12-02T08:42:50.492Z",
           "whatChanged": "RAG·Agentic AI의 Memory Tier를 CXL Pool·AI-N/HBF 서비스로 확장할 것인가",
           "latestSignal": "OpenAI and Broadcom unveil LLM-optimized inference chip | OpenAI",
           "sourceStage": "DISCLOSED",
@@ -1714,7 +1716,7 @@
           "decisionStage": "SCALE_GATE",
           "deliverable": "Partner Model · Execution Roadmap · RACI · KPI/Trigger/Kill Dashboard",
           "status": "DECISION_READY",
-          "updatedAt": "2026-12-02T02:56:59.677Z",
+          "updatedAt": "2026-12-02T08:42:50.492Z",
           "whatChanged": "전력·냉각·Fabric·Storage Gate를 통과한 Rack Cell만 파트너와 확장할 것인가",
           "latestSignal": "OpenAI and Broadcom unveil LLM-optimized inference chip | OpenAI",
           "sourceStage": "ANNOUNCED",
@@ -2104,8 +2106,8 @@
         "chunks": 602,
         "added": 0,
         "changed": 0,
-        "unchanged": 42,
-        "retained": 115,
+        "unchanged": 41,
+        "retained": 116,
         "reindexed": 0
       },
       "packs": [
@@ -2502,7 +2504,7 @@
         "sourceChangeDetectedAt": "2026-12-01T21:08:34.361Z",
         "indexedAt": "2026-12-01T21:08:40.226Z"
       },
-      "generatedAt": "2026-12-02T02:56:59.677Z"
+      "generatedAt": "2026-12-02T08:42:50.492Z"
     },
     "evaluation": {
       "framework": "grounded-retrieval-quality-loop",
@@ -2521,7 +2523,7 @@
   },
   "strategyBoard": {
     "schemaVersion": "1.0",
-    "generatedAt": "2026-12-02T02:58:24.609Z",
+    "generatedAt": "2026-12-02T08:44:15.550Z",
     "status": "evidence-connected",
     "tech": {
       "eyebrow": "TECH & MARKET INSIGHTS",
@@ -4894,8 +4896,8 @@
             },
             "servesAccounts": [],
             "buyingCriteria": [],
-            "mentions": 0,
-            "sourceCount": 0,
+            "mentions": 1,
+            "sourceCount": 1,
             "officialEvidenceCount": 0,
             "weekly": [
               {
@@ -4928,7 +4930,7 @@
               },
               {
                 "week": "2026-11-30",
-                "count": 0
+                "count": 1
               }
             ],
             "painAxes": [
@@ -5181,8 +5183,8 @@
                 "index": "1",
                 "label": "가격 정책",
                 "productIds": [],
-                "mentions": 0,
-                "sourceCount": 0,
+                "mentions": 1,
+                "sourceCount": 1,
                 "weekly": [
                   {
                     "week": "2026-10-12",
@@ -5214,12 +5216,23 @@
                   },
                   {
                     "week": "2026-11-30",
-                    "count": 0
+                    "count": 1
                   }
                 ],
-                "trend": "flat",
-                "delta": 0,
-                "risingTwoWeeks": false
+                "trend": "up",
+                "delta": 1,
+                "risingTwoWeeks": false,
+                "latest": {
+                  "id": "44530b6645061ed242c2",
+                  "title": "기술 포럼 2027: 스마트폰 출하량을 9억 2,600만 대로 줄이는 메모리 비용, 그러나 Apple의 폴더블 가격은 하락",
+                  "summary": "The global smartphone market is heading for a second straight year of contraction. Soaring memory prices have forced brands to raise retail prices, and 2026 shipments are expected to fall more than 15% from 2025. Memory price volatility will remain the main swing factor for sales in 2027. Wider 5G rollouts in emerging markets, replacement demand and growing shipments of refurbished phones should support demand, but not enough to stop shipments from falling again",
+                  "text": "digitimes.com aidemand tech forum 2027: memory costs to shrink smartphone shipments to 926 million, but apple's foldable bucks slump the global smartphone market is heading for a second straight year of contraction. soaring memory prices have forced brands to raise retail prices, and 2026 shipments are expected to fall more than 15% from 2025. memory price volatility will remain the main swing factor for sales in 2027. wider 5g rollouts in emerging markets, replacement demand and growing shipments of refurbished phones should support demand, but not enough to stop shipments from falling again. 기술 포럼 2027: 스마트폰 출하량을 9억 2,600만 대로 줄이는 메모리 비용, 그러나 apple의 폴더블 가격은 하락 the global smartphone market is heading for a second straight year of contraction. soaring memory prices have forced brands to raise retail prices, and 2026 shipments are expected to fall more than 15% from 2025. memory price volatility will remain the main swing factor for sales in 2027. wider 5g rollouts in emerging markets, replacement demand and growing shipments of refurbished phones should support demand, but not enough to stop shipments from falling again",
+                  "source": "digitimes.com",
+                  "sourceClass": "authoritative-media",
+                  "origin": "live-crawl",
+                  "url": "https://www.digitimes.com/news/a20261202pd210/apple-foldable-smartphone-shipments-2027.html",
+                  "date": "2026-12-02"
+                }
               },
               {
                 "id": "one-stop",
@@ -5361,7 +5374,15 @@
               "status": "insufficient",
               "generations": []
             },
-            "evidenceStream": [],
+            "evidenceStream": [
+              {
+                "title": "기술 포럼 2027: 스마트폰 출하량을 9억 2,600만 대로 줄이는 메모리 비용, 그러나 Apple의 폴더블 가격은 하락",
+                "source": "digitimes.com",
+                "sourceClass": "authoritative-media",
+                "url": "https://www.digitimes.com/news/a20261202pd210/apple-foldable-smartphone-shipments-2027.html",
+                "date": "2026-12-02"
+              }
+            ],
             "chipStage": "공식 인프라 공개",
             "stageLedger": {
               "stage": "UNVERIFIED",
@@ -5470,7 +5491,7 @@
               },
               {
                 "week": "2026-11-16",
-                "count": 1
+                "count": 0
               },
               {
                 "week": "2026-11-23",
@@ -5478,7 +5499,7 @@
               },
               {
                 "week": "2026-11-30",
-                "count": 4
+                "count": 5
               }
             ],
             "painAxes": [
@@ -5491,7 +5512,7 @@
                   "ai-d-b",
                   "ai-n-d"
                 ],
-                "mentions": 3,
+                "mentions": 2,
                 "sourceCount": 2,
                 "weekly": [
                   {
@@ -5516,7 +5537,7 @@
                   },
                   {
                     "week": "2026-11-16",
-                    "count": 1
+                    "count": 0
                   },
                   {
                     "week": "2026-11-23",
@@ -5752,8 +5773,8 @@
                 "index": "1",
                 "label": "가격 정책",
                 "productIds": [],
-                "mentions": 1,
-                "sourceCount": 1,
+                "mentions": 2,
+                "sourceCount": 2,
                 "weekly": [
                   {
                     "week": "2026-10-12",
@@ -5785,21 +5806,22 @@
                   },
                   {
                     "week": "2026-11-30",
-                    "count": 1
+                    "count": 2
                   }
                 ],
                 "trend": "up",
-                "delta": 1,
+                "delta": 2,
                 "risingTwoWeeks": false,
                 "latest": {
-                  "id": "7471e29f90bc5d00c85f",
-                  "title": "The price has dropped again on this RTX 5090 and Ryzen 9 9950X3D, now $1,650 off",
-                  "text": "tomshardware.com dram the price has dropped again on this rtx 5090 and ryzen 9 9950x3d, now $1,650 off featuring nvidia's flagship rtx 5090, amd's ryzen 9 9950x3d, 32gb of ddr5 memory, and a massive 4tb ssd, this liquid-cooled gaming desktop just received a substantial cyber monday discount. the price has dropped again on this rtx 5090 and ryzen 9 9950x3d, now $1,650 off",
-                  "source": "tomshardware.com",
+                  "id": "e4a6aae0d778f3163d35",
+                  "title": "기술 포럼 2027: Nvidia의 랙 규모 플레이 코너에서 AMD, Arm 및 Qualcomm",
+                  "summary": "The expansion of AI data centers is moving semiconductor competition away from single-chip performance, process technology and pricing. The contest is now about system integration, software platforms and control of the ecosystem. DIGITIMES analyst Chia-yang Yao set out the shift at the Tech Forum on December 1, in a session titled",
+                  "text": "digitimes.com aidemand tech forum 2027: nvidia's rack-scale play corners amd, arm and qualcomm the expansion of ai data centers is moving semiconductor competition away from single-chip performance, process technology and pricing. the contest is now about system integration, software platforms and control of the ecosystem. digitimes analyst chia-yang yao set out the shift at the tech forum on december 1, in a session titled 기술 포럼 2027: nvidia의 랙 규모 플레이 코너에서 amd, arm 및 qualcomm the expansion of ai data centers is moving semiconductor competition away from single-chip performance, process technology and pricing. the contest is now about system integration, software platforms and control of the ecosystem. digitimes analyst chia-yang yao set out the shift at the tech forum on december 1, in a session titled",
+                  "source": "digitimes.com",
                   "sourceClass": "authoritative-media",
                   "origin": "live-crawl",
-                  "url": "https://www.tomshardware.com/desktops/gaming-pcs/the-price-has-dropped-again-on-this-rtx-5090-and-ryzen-9-9950x3d-now-usd1-650-off-ibuypowers-prebuilt-gaming-pc-with-4tb-ssd-and-32gb-ram-gets-a-massive-price-cut",
-                  "date": "2026-11-30"
+                  "url": "https://www.digitimes.com/news/a20261202pd206/memory-expansion-nvidia-amd-arm-2027.html",
+                  "date": "2026-12-02"
                 }
               },
               {
@@ -5944,6 +5966,20 @@
             },
             "evidenceStream": [
               {
+                "title": "Huirong Technology는 NVIDIA MGX AI 공장 생태계에 합류하여 AI 인프라를 위한 높은 신뢰성의 부트 스토리지를 제공",
+                "source": "technews.tw",
+                "sourceClass": "authoritative-media",
+                "url": "https://technews.tw/2026/12/02/silicon-motion-joins-nvidia-mgx-ai-factory-ecosystem",
+                "date": "2026-12-02"
+              },
+              {
+                "title": "기술 포럼 2027: Nvidia의 랙 규모 플레이 코너에서 AMD, Arm 및 Qualcomm",
+                "source": "digitimes.com",
+                "sourceClass": "authoritative-media",
+                "url": "https://www.digitimes.com/news/a20261202pd206/memory-expansion-nvidia-amd-arm-2027.html",
+                "date": "2026-12-02"
+              },
+              {
                 "title": "Nvidia, 파트너와 미국 AI 인프라 생산에서 5000억 달러 목표",
                 "source": "digitimes.com",
                 "sourceClass": "authoritative-media",
@@ -5951,24 +5987,10 @@
                 "date": "2026-12-02"
               },
               {
-                "title": "의회 청문회에 앞서 Huang Jensen은 새로운 미국 수출 통제 규정에 대응하여 칩 추적과 높은 수준의 보안 통제 시스템 구축을 추진",
-                "source": "finance.technews.tw",
-                "sourceClass": "authoritative-media",
-                "url": "https://finance.technews.tw/2026/12/01/nvidia-promotes-chip-traceability-and-establishes-senior-level-security-control-system",
-                "date": "2026-11-30"
-              },
-              {
                 "title": "High-band memory capacity bottleneck avoidance by Kioxia and Nvidia",
                 "source": "blocksandfiles.com",
                 "sourceClass": "authoritative-media",
                 "url": "https://www.blocksandfiles.com/flash/2026/11/30/high-band-memory-capacity-bottleneck-avoidance-by-kioxia-and-nvidia/5313350",
-                "date": "2026-11-30"
-              },
-              {
-                "title": "The price has dropped again on this RTX 5090 and Ryzen 9 9950X3D, now $1,650 off",
-                "source": "tomshardware.com",
-                "sourceClass": "authoritative-media",
-                "url": "https://www.tomshardware.com/desktops/gaming-pcs/the-price-has-dropped-again-on-this-rtx-5090-and-ryzen-9-9950x3d-now-usd1-650-off-ibuypowers-prebuilt-gaming-pc-with-4tb-ssd-and-32gb-ram-gets-a-massive-price-cut",
                 "date": "2026-11-30"
               }
             ],
@@ -11085,7 +11107,7 @@
             },
             {
               "week": "2026-11-16",
-              "count": 1
+              "count": 0
             },
             {
               "week": "2026-11-23",
@@ -11093,7 +11115,7 @@
             },
             {
               "week": "2026-11-30",
-              "count": 4
+              "count": 5
             }
           ],
           "painAxes": [
@@ -11106,7 +11128,7 @@
                 "ai-d-b",
                 "ai-n-d"
               ],
-              "mentions": 3,
+              "mentions": 2,
               "sourceCount": 2,
               "weekly": [
                 {
@@ -11131,7 +11153,7 @@
                 },
                 {
                   "week": "2026-11-16",
-                  "count": 1
+                  "count": 0
                 },
                 {
                   "week": "2026-11-23",
@@ -11367,8 +11389,8 @@
               "index": "1",
               "label": "가격 정책",
               "productIds": [],
-              "mentions": 1,
-              "sourceCount": 1,
+              "mentions": 2,
+              "sourceCount": 2,
               "weekly": [
                 {
                   "week": "2026-10-12",
@@ -11400,21 +11422,22 @@
                 },
                 {
                   "week": "2026-11-30",
-                  "count": 1
+                  "count": 2
                 }
               ],
               "trend": "up",
-              "delta": 1,
+              "delta": 2,
               "risingTwoWeeks": false,
               "latest": {
-                "id": "7471e29f90bc5d00c85f",
-                "title": "The price has dropped again on this RTX 5090 and Ryzen 9 9950X3D, now $1,650 off",
-                "text": "tomshardware.com dram the price has dropped again on this rtx 5090 and ryzen 9 9950x3d, now $1,650 off featuring nvidia's flagship rtx 5090, amd's ryzen 9 9950x3d, 32gb of ddr5 memory, and a massive 4tb ssd, this liquid-cooled gaming desktop just received a substantial cyber monday discount. the price has dropped again on this rtx 5090 and ryzen 9 9950x3d, now $1,650 off",
-                "source": "tomshardware.com",
+                "id": "e4a6aae0d778f3163d35",
+                "title": "기술 포럼 2027: Nvidia의 랙 규모 플레이 코너에서 AMD, Arm 및 Qualcomm",
+                "summary": "The expansion of AI data centers is moving semiconductor competition away from single-chip performance, process technology and pricing. The contest is now about system integration, software platforms and control of the ecosystem. DIGITIMES analyst Chia-yang Yao set out the shift at the Tech Forum on December 1, in a session titled",
+                "text": "digitimes.com aidemand tech forum 2027: nvidia's rack-scale play corners amd, arm and qualcomm the expansion of ai data centers is moving semiconductor competition away from single-chip performance, process technology and pricing. the contest is now about system integration, software platforms and control of the ecosystem. digitimes analyst chia-yang yao set out the shift at the tech forum on december 1, in a session titled 기술 포럼 2027: nvidia의 랙 규모 플레이 코너에서 amd, arm 및 qualcomm the expansion of ai data centers is moving semiconductor competition away from single-chip performance, process technology and pricing. the contest is now about system integration, software platforms and control of the ecosystem. digitimes analyst chia-yang yao set out the shift at the tech forum on december 1, in a session titled",
+                "source": "digitimes.com",
                 "sourceClass": "authoritative-media",
                 "origin": "live-crawl",
-                "url": "https://www.tomshardware.com/desktops/gaming-pcs/the-price-has-dropped-again-on-this-rtx-5090-and-ryzen-9-9950x3d-now-usd1-650-off-ibuypowers-prebuilt-gaming-pc-with-4tb-ssd-and-32gb-ram-gets-a-massive-price-cut",
-                "date": "2026-11-30"
+                "url": "https://www.digitimes.com/news/a20261202pd206/memory-expansion-nvidia-amd-arm-2027.html",
+                "date": "2026-12-02"
               }
             },
             {
@@ -11559,6 +11582,20 @@
           },
           "evidenceStream": [
             {
+              "title": "Huirong Technology는 NVIDIA MGX AI 공장 생태계에 합류하여 AI 인프라를 위한 높은 신뢰성의 부트 스토리지를 제공",
+              "source": "technews.tw",
+              "sourceClass": "authoritative-media",
+              "url": "https://technews.tw/2026/12/02/silicon-motion-joins-nvidia-mgx-ai-factory-ecosystem",
+              "date": "2026-12-02"
+            },
+            {
+              "title": "기술 포럼 2027: Nvidia의 랙 규모 플레이 코너에서 AMD, Arm 및 Qualcomm",
+              "source": "digitimes.com",
+              "sourceClass": "authoritative-media",
+              "url": "https://www.digitimes.com/news/a20261202pd206/memory-expansion-nvidia-amd-arm-2027.html",
+              "date": "2026-12-02"
+            },
+            {
               "title": "Nvidia, 파트너와 미국 AI 인프라 생산에서 5000억 달러 목표",
               "source": "digitimes.com",
               "sourceClass": "authoritative-media",
@@ -11566,24 +11603,10 @@
               "date": "2026-12-02"
             },
             {
-              "title": "의회 청문회에 앞서 Huang Jensen은 새로운 미국 수출 통제 규정에 대응하여 칩 추적과 높은 수준의 보안 통제 시스템 구축을 추진",
-              "source": "finance.technews.tw",
-              "sourceClass": "authoritative-media",
-              "url": "https://finance.technews.tw/2026/12/01/nvidia-promotes-chip-traceability-and-establishes-senior-level-security-control-system",
-              "date": "2026-11-30"
-            },
-            {
               "title": "High-band memory capacity bottleneck avoidance by Kioxia and Nvidia",
               "source": "blocksandfiles.com",
               "sourceClass": "authoritative-media",
               "url": "https://www.blocksandfiles.com/flash/2026/11/30/high-band-memory-capacity-bottleneck-avoidance-by-kioxia-and-nvidia/5313350",
-              "date": "2026-11-30"
-            },
-            {
-              "title": "The price has dropped again on this RTX 5090 and Ryzen 9 9950X3D, now $1,650 off",
-              "source": "tomshardware.com",
-              "sourceClass": "authoritative-media",
-              "url": "https://www.tomshardware.com/desktops/gaming-pcs/the-price-has-dropped-again-on-this-rtx-5090-and-ryzen-9-9950x3d-now-usd1-650-off-ibuypowers-prebuilt-gaming-pc-with-4tb-ssd-and-32gb-ram-gets-a-massive-price-cut",
               "date": "2026-11-30"
             }
           ],
@@ -16504,8 +16527,8 @@
           },
           "servesAccounts": [],
           "buyingCriteria": [],
-          "mentions": 0,
-          "sourceCount": 0,
+          "mentions": 1,
+          "sourceCount": 1,
           "officialEvidenceCount": 0,
           "weekly": [
             {
@@ -16538,7 +16561,7 @@
             },
             {
               "week": "2026-11-30",
-              "count": 0
+              "count": 1
             }
           ],
           "painAxes": [
@@ -16791,8 +16814,8 @@
               "index": "1",
               "label": "가격 정책",
               "productIds": [],
-              "mentions": 0,
-              "sourceCount": 0,
+              "mentions": 1,
+              "sourceCount": 1,
               "weekly": [
                 {
                   "week": "2026-10-12",
@@ -16824,12 +16847,23 @@
                 },
                 {
                   "week": "2026-11-30",
-                  "count": 0
+                  "count": 1
                 }
               ],
-              "trend": "flat",
-              "delta": 0,
-              "risingTwoWeeks": false
+              "trend": "up",
+              "delta": 1,
+              "risingTwoWeeks": false,
+              "latest": {
+                "id": "44530b6645061ed242c2",
+                "title": "기술 포럼 2027: 스마트폰 출하량을 9억 2,600만 대로 줄이는 메모리 비용, 그러나 Apple의 폴더블 가격은 하락",
+                "summary": "The global smartphone market is heading for a second straight year of contraction. Soaring memory prices have forced brands to raise retail prices, and 2026 shipments are expected to fall more than 15% from 2025. Memory price volatility will remain the main swing factor for sales in 2027. Wider 5G rollouts in emerging markets, replacement demand and growing shipments of refurbished phones should support demand, but not enough to stop shipments from falling again",
+                "text": "digitimes.com aidemand tech forum 2027: memory costs to shrink smartphone shipments to 926 million, but apple's foldable bucks slump the global smartphone market is heading for a second straight year of contraction. soaring memory prices have forced brands to raise retail prices, and 2026 shipments are expected to fall more than 15% from 2025. memory price volatility will remain the main swing factor for sales in 2027. wider 5g rollouts in emerging markets, replacement demand and growing shipments of refurbished phones should support demand, but not enough to stop shipments from falling again. 기술 포럼 2027: 스마트폰 출하량을 9억 2,600만 대로 줄이는 메모리 비용, 그러나 apple의 폴더블 가격은 하락 the global smartphone market is heading for a second straight year of contraction. soaring memory prices have forced brands to raise retail prices, and 2026 shipments are expected to fall more than 15% from 2025. memory price volatility will remain the main swing factor for sales in 2027. wider 5g rollouts in emerging markets, replacement demand and growing shipments of refurbished phones should support demand, but not enough to stop shipments from falling again",
+                "source": "digitimes.com",
+                "sourceClass": "authoritative-media",
+                "origin": "live-crawl",
+                "url": "https://www.digitimes.com/news/a20261202pd210/apple-foldable-smartphone-shipments-2027.html",
+                "date": "2026-12-02"
+              }
             },
             {
               "id": "one-stop",
@@ -16971,7 +17005,15 @@
             "status": "insufficient",
             "generations": []
           },
-          "evidenceStream": [],
+          "evidenceStream": [
+            {
+              "title": "기술 포럼 2027: 스마트폰 출하량을 9억 2,600만 대로 줄이는 메모리 비용, 그러나 Apple의 폴더블 가격은 하락",
+              "source": "digitimes.com",
+              "sourceClass": "authoritative-media",
+              "url": "https://www.digitimes.com/news/a20261202pd210/apple-foldable-smartphone-shipments-2027.html",
+              "date": "2026-12-02"
+            }
+          ],
           "chipStage": "공식 인프라 공개",
           "stageLedger": {
             "stage": "UNVERIFIED",
@@ -22479,7 +22521,7 @@
       "competitiveDynamics": {
         "eyebrow": "COMPETITIVE DYNAMICS · VALUE CHAIN",
         "description": "AI 수요 → 가속기 → ASIC → 파운드리·패키징 → 네트워크 → 메모리 → OEM/ODM · 공식 원문 관계만",
-        "updatedAt": "2026-12-02T02:58:24.609Z",
+        "updatedAt": "2026-12-02T08:44:15.550Z",
         "defaultView": "skhynixVerified",
         "views": {
           "skhynixVerified": {
@@ -22709,7 +22751,7 @@
                   "decisionImpact": "Custom XPU 계정에서도 NVIDIA Fabric 로드맵을 메모리 인증 조건으로 함께 확인",
                   "status": "Fabric 통합",
                   "effectiveAt": "2025-12-02",
-                  "ageMonths": 11,
+                  "ageMonths": 12,
                   "freshnessBand": "recent",
                   "evidenceGrade": "OFFICIAL",
                   "sourceClass": "official",
@@ -23441,7 +23483,14 @@
                 "stage": "고객 제안 단계 검토",
                 "demandClass": "asic",
                 "servesAccounts": [],
-                "evidenceCount": 0,
+                "latestSignal": {
+                  "title": "기술 포럼 2027: 스마트폰 출하량을 9억 2,600만 대로 줄이는 메모리 비용, 그러나 Apple의 폴더블 가격은 하락",
+                  "source": "digitimes.com",
+                  "sourceClass": "authoritative-media",
+                  "url": "https://www.digitimes.com/news/a20261202pd210/apple-foldable-smartphone-shipments-2027.html",
+                  "date": "2026-12-02"
+                },
+                "evidenceCount": 1,
                 "accent": "#647785",
                 "logo": "https://www.google.com/s2/favicons?domain_url=https%3A%2F%2Fapple.com&sz=128",
                 "source": {
@@ -23615,10 +23664,10 @@
                 "demandClass": "gpu",
                 "servesAccounts": [],
                 "latestSignal": {
-                  "title": "Nvidia, 파트너와 미국 AI 인프라 생산에서 5000억 달러 목표",
-                  "source": "digitimes.com",
+                  "title": "Huirong Technology는 NVIDIA MGX AI 공장 생태계에 합류하여 AI 인프라를 위한 높은 신뢰성의 부트 스토리지를 제공",
+                  "source": "technews.tw",
                   "sourceClass": "authoritative-media",
-                  "url": "https://www.digitimes.com/news/a20261202vl211/nvidia-infrastructure-manufacturing-production-capacity.html",
+                  "url": "https://technews.tw/2026/12/02/silicon-motion-joins-nvidia-mgx-ai-factory-ecosystem",
                   "date": "2026-12-02"
                 },
                 "evidenceCount": 4,
@@ -24511,10 +24560,10 @@
             "demandClass": "gpu",
             "servesAccounts": [],
             "latestSignal": {
-              "title": "Nvidia, 파트너와 미국 AI 인프라 생산에서 5000억 달러 목표",
-              "source": "digitimes.com",
+              "title": "Huirong Technology는 NVIDIA MGX AI 공장 생태계에 합류하여 AI 인프라를 위한 높은 신뢰성의 부트 스토리지를 제공",
+              "source": "technews.tw",
               "sourceClass": "authoritative-media",
-              "url": "https://www.digitimes.com/news/a20261202vl211/nvidia-infrastructure-manufacturing-production-capacity.html",
+              "url": "https://technews.tw/2026/12/02/silicon-motion-joins-nvidia-mgx-ai-factory-ecosystem",
               "date": "2026-12-02"
             },
             "evidenceCount": 4,
@@ -24920,7 +24969,14 @@
             "stage": "고객 제안 단계 검토",
             "demandClass": "asic",
             "servesAccounts": [],
-            "evidenceCount": 0,
+            "latestSignal": {
+              "title": "기술 포럼 2027: 스마트폰 출하량을 9억 2,600만 대로 줄이는 메모리 비용, 그러나 Apple의 폴더블 가격은 하락",
+              "source": "digitimes.com",
+              "sourceClass": "authoritative-media",
+              "url": "https://www.digitimes.com/news/a20261202pd210/apple-foldable-smartphone-shipments-2027.html",
+              "date": "2026-12-02"
+            },
+            "evidenceCount": 1,
             "accent": "#647785",
             "logo": "https://www.google.com/s2/favicons?domain_url=https%3A%2F%2Fapple.com&sz=128",
             "source": {
@@ -25835,7 +25891,7 @@
                 "decisionImpact": "Custom XPU 계정에서도 NVIDIA Fabric 로드맵을 메모리 인증 조건으로 함께 확인",
                 "status": "Fabric 통합",
                 "effectiveAt": "2025-12-02",
-                "ageMonths": 11,
+                "ageMonths": 12,
                 "freshnessBand": "recent",
                 "evidenceGrade": "OFFICIAL",
                 "sourceClass": "official",
@@ -27771,7 +27827,7 @@
                 "ai-d-b",
                 "ai-n-d"
               ],
-              "mentions": 3,
+              "mentions": 2,
               "sourceCount": 2,
               "weekly": [
                 {
@@ -27796,7 +27852,7 @@
                 },
                 {
                   "week": "2026-11-16",
-                  "count": 1
+                  "count": 0
                 },
                 {
                   "week": "2026-11-23",
@@ -27888,8 +27944,8 @@
               "index": "1",
               "label": "가격 정책",
               "productIds": [],
-              "mentions": 1,
-              "sourceCount": 1,
+              "mentions": 2,
+              "sourceCount": 2,
               "weekly": [
                 {
                   "week": "2026-10-12",
@@ -27921,21 +27977,22 @@
                 },
                 {
                   "week": "2026-11-30",
-                  "count": 1
+                  "count": 2
                 }
               ],
               "trend": "up",
-              "delta": 1,
+              "delta": 2,
               "risingTwoWeeks": false,
               "latest": {
-                "id": "7471e29f90bc5d00c85f",
-                "title": "The price has dropped again on this RTX 5090 and Ryzen 9 9950X3D, now $1,650 off",
-                "text": "tomshardware.com dram the price has dropped again on this rtx 5090 and ryzen 9 9950x3d, now $1,650 off featuring nvidia's flagship rtx 5090, amd's ryzen 9 9950x3d, 32gb of ddr5 memory, and a massive 4tb ssd, this liquid-cooled gaming desktop just received a substantial cyber monday discount. the price has dropped again on this rtx 5090 and ryzen 9 9950x3d, now $1,650 off",
-                "source": "tomshardware.com",
+                "id": "e4a6aae0d778f3163d35",
+                "title": "기술 포럼 2027: Nvidia의 랙 규모 플레이 코너에서 AMD, Arm 및 Qualcomm",
+                "summary": "The expansion of AI data centers is moving semiconductor competition away from single-chip performance, process technology and pricing. The contest is now about system integration, software platforms and control of the ecosystem. DIGITIMES analyst Chia-yang Yao set out the shift at the Tech Forum on December 1, in a session titled",
+                "text": "digitimes.com aidemand tech forum 2027: nvidia's rack-scale play corners amd, arm and qualcomm the expansion of ai data centers is moving semiconductor competition away from single-chip performance, process technology and pricing. the contest is now about system integration, software platforms and control of the ecosystem. digitimes analyst chia-yang yao set out the shift at the tech forum on december 1, in a session titled 기술 포럼 2027: nvidia의 랙 규모 플레이 코너에서 amd, arm 및 qualcomm the expansion of ai data centers is moving semiconductor competition away from single-chip performance, process technology and pricing. the contest is now about system integration, software platforms and control of the ecosystem. digitimes analyst chia-yang yao set out the shift at the tech forum on december 1, in a session titled",
+                "source": "digitimes.com",
                 "sourceClass": "authoritative-media",
                 "origin": "live-crawl",
-                "url": "https://www.tomshardware.com/desktops/gaming-pcs/the-price-has-dropped-again-on-this-rtx-5090-and-ryzen-9-9950x3d-now-usd1-650-off-ibuypowers-prebuilt-gaming-pc-with-4tb-ssd-and-32gb-ram-gets-a-massive-price-cut",
-                "date": "2026-11-30"
+                "url": "https://www.digitimes.com/news/a20261202pd206/memory-expansion-nvidia-amd-arm-2027.html",
+                "date": "2026-12-02"
               }
             }
           ],
@@ -27954,6 +28011,20 @@
           "whatChanged": [],
           "evidence": [
             {
+              "title": "Huirong Technology는 NVIDIA MGX AI 공장 생태계에 합류하여 AI 인프라를 위한 높은 신뢰성의 부트 스토리지를 제공",
+              "source": "technews.tw",
+              "sourceClass": "authoritative-media",
+              "url": "https://technews.tw/2026/12/02/silicon-motion-joins-nvidia-mgx-ai-factory-ecosystem",
+              "date": "2026-12-02"
+            },
+            {
+              "title": "기술 포럼 2027: Nvidia의 랙 규모 플레이 코너에서 AMD, Arm 및 Qualcomm",
+              "source": "digitimes.com",
+              "sourceClass": "authoritative-media",
+              "url": "https://www.digitimes.com/news/a20261202pd206/memory-expansion-nvidia-amd-arm-2027.html",
+              "date": "2026-12-02"
+            },
+            {
               "title": "Nvidia, 파트너와 미국 AI 인프라 생산에서 5000억 달러 목표",
               "source": "digitimes.com",
               "sourceClass": "authoritative-media",
@@ -27961,24 +28032,10 @@
               "date": "2026-12-02"
             },
             {
-              "title": "의회 청문회에 앞서 Huang Jensen은 새로운 미국 수출 통제 규정에 대응하여 칩 추적과 높은 수준의 보안 통제 시스템 구축을 추진",
-              "source": "finance.technews.tw",
-              "sourceClass": "authoritative-media",
-              "url": "https://finance.technews.tw/2026/12/01/nvidia-promotes-chip-traceability-and-establishes-senior-level-security-control-system",
-              "date": "2026-11-30"
-            },
-            {
               "title": "High-band memory capacity bottleneck avoidance by Kioxia and Nvidia",
               "source": "blocksandfiles.com",
               "sourceClass": "authoritative-media",
               "url": "https://www.blocksandfiles.com/flash/2026/11/30/high-band-memory-capacity-bottleneck-avoidance-by-kioxia-and-nvidia/5313350",
-              "date": "2026-11-30"
-            },
-            {
-              "title": "The price has dropped again on this RTX 5090 and Ryzen 9 9950X3D, now $1,650 off",
-              "source": "tomshardware.com",
-              "sourceClass": "authoritative-media",
-              "url": "https://www.tomshardware.com/desktops/gaming-pcs/the-price-has-dropped-again-on-this-rtx-5090-and-ryzen-9-9950x3d-now-usd1-650-off-ibuypowers-prebuilt-gaming-pc-with-4tb-ssd-and-32gb-ram-gets-a-massive-price-cut",
               "date": "2026-11-30"
             }
           ]
@@ -28152,7 +28209,64 @@
           "layer": "end-customer",
           "decisionQuestion": "Workload Placement · Energy/Task · Privacy · On-device 용량",
           "topPainAxes": [],
-          "whyLost": [],
+          "whyLost": [
+            {
+              "id": "pricing",
+              "index": "1",
+              "label": "가격 정책",
+              "productIds": [],
+              "mentions": 1,
+              "sourceCount": 1,
+              "weekly": [
+                {
+                  "week": "2026-10-12",
+                  "count": 0
+                },
+                {
+                  "week": "2026-10-19",
+                  "count": 0
+                },
+                {
+                  "week": "2026-10-26",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-02",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-09",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-16",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-23",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-30",
+                  "count": 1
+                }
+              ],
+              "trend": "up",
+              "delta": 1,
+              "risingTwoWeeks": false,
+              "latest": {
+                "id": "44530b6645061ed242c2",
+                "title": "기술 포럼 2027: 스마트폰 출하량을 9억 2,600만 대로 줄이는 메모리 비용, 그러나 Apple의 폴더블 가격은 하락",
+                "summary": "The global smartphone market is heading for a second straight year of contraction. Soaring memory prices have forced brands to raise retail prices, and 2026 shipments are expected to fall more than 15% from 2025. Memory price volatility will remain the main swing factor for sales in 2027. Wider 5G rollouts in emerging markets, replacement demand and growing shipments of refurbished phones should support demand, but not enough to stop shipments from falling again",
+                "text": "digitimes.com aidemand tech forum 2027: memory costs to shrink smartphone shipments to 926 million, but apple's foldable bucks slump the global smartphone market is heading for a second straight year of contraction. soaring memory prices have forced brands to raise retail prices, and 2026 shipments are expected to fall more than 15% from 2025. memory price volatility will remain the main swing factor for sales in 2027. wider 5g rollouts in emerging markets, replacement demand and growing shipments of refurbished phones should support demand, but not enough to stop shipments from falling again. 기술 포럼 2027: 스마트폰 출하량을 9억 2,600만 대로 줄이는 메모리 비용, 그러나 apple의 폴더블 가격은 하락 the global smartphone market is heading for a second straight year of contraction. soaring memory prices have forced brands to raise retail prices, and 2026 shipments are expected to fall more than 15% from 2025. memory price volatility will remain the main swing factor for sales in 2027. wider 5g rollouts in emerging markets, replacement demand and growing shipments of refurbished phones should support demand, but not enough to stop shipments from falling again",
+                "source": "digitimes.com",
+                "sourceClass": "authoritative-media",
+                "origin": "live-crawl",
+                "url": "https://www.digitimes.com/news/a20261202pd210/apple-foldable-smartphone-shipments-2027.html",
+                "date": "2026-12-02"
+              }
+            }
+          ],
           "generationProgression": {
             "status": "insufficient",
             "generations": []
@@ -28161,7 +28275,15 @@
           "dealEvents": [],
           "supplierAlerts": [],
           "whatChanged": [],
-          "evidence": []
+          "evidence": [
+            {
+              "title": "기술 포럼 2027: 스마트폰 출하량을 9억 2,600만 대로 줄이는 메모리 비용, 그러나 Apple의 폴더블 가격은 하락",
+              "source": "digitimes.com",
+              "sourceClass": "authoritative-media",
+              "url": "https://www.digitimes.com/news/a20261202pd210/apple-foldable-smartphone-shipments-2027.html",
+              "date": "2026-12-02"
+            }
+          ]
         },
         {
           "accountId": "marvell",
@@ -28402,7 +28524,7 @@
             },
             {
               "week": "2026-11-16",
-              "count": 1
+              "count": 0
             },
             {
               "week": "2026-11-23",
@@ -28410,7 +28532,7 @@
             },
             {
               "week": "2026-11-30",
-              "count": 4
+              "count": 5
             }
           ],
           "painAxes": [
@@ -28423,7 +28545,7 @@
                 "ai-d-b",
                 "ai-n-d"
               ],
-              "mentions": 3,
+              "mentions": 2,
               "sourceCount": 2,
               "weekly": [
                 {
@@ -28448,7 +28570,7 @@
                 },
                 {
                   "week": "2026-11-16",
-                  "count": 1
+                  "count": 0
                 },
                 {
                   "week": "2026-11-23",
@@ -28684,8 +28806,8 @@
               "index": "1",
               "label": "가격 정책",
               "productIds": [],
-              "mentions": 1,
-              "sourceCount": 1,
+              "mentions": 2,
+              "sourceCount": 2,
               "weekly": [
                 {
                   "week": "2026-10-12",
@@ -28717,21 +28839,22 @@
                 },
                 {
                   "week": "2026-11-30",
-                  "count": 1
+                  "count": 2
                 }
               ],
               "trend": "up",
-              "delta": 1,
+              "delta": 2,
               "risingTwoWeeks": false,
               "latest": {
-                "id": "7471e29f90bc5d00c85f",
-                "title": "The price has dropped again on this RTX 5090 and Ryzen 9 9950X3D, now $1,650 off",
-                "text": "tomshardware.com dram the price has dropped again on this rtx 5090 and ryzen 9 9950x3d, now $1,650 off featuring nvidia's flagship rtx 5090, amd's ryzen 9 9950x3d, 32gb of ddr5 memory, and a massive 4tb ssd, this liquid-cooled gaming desktop just received a substantial cyber monday discount. the price has dropped again on this rtx 5090 and ryzen 9 9950x3d, now $1,650 off",
-                "source": "tomshardware.com",
+                "id": "e4a6aae0d778f3163d35",
+                "title": "기술 포럼 2027: Nvidia의 랙 규모 플레이 코너에서 AMD, Arm 및 Qualcomm",
+                "summary": "The expansion of AI data centers is moving semiconductor competition away from single-chip performance, process technology and pricing. The contest is now about system integration, software platforms and control of the ecosystem. DIGITIMES analyst Chia-yang Yao set out the shift at the Tech Forum on December 1, in a session titled",
+                "text": "digitimes.com aidemand tech forum 2027: nvidia's rack-scale play corners amd, arm and qualcomm the expansion of ai data centers is moving semiconductor competition away from single-chip performance, process technology and pricing. the contest is now about system integration, software platforms and control of the ecosystem. digitimes analyst chia-yang yao set out the shift at the tech forum on december 1, in a session titled 기술 포럼 2027: nvidia의 랙 규모 플레이 코너에서 amd, arm 및 qualcomm the expansion of ai data centers is moving semiconductor competition away from single-chip performance, process technology and pricing. the contest is now about system integration, software platforms and control of the ecosystem. digitimes analyst chia-yang yao set out the shift at the tech forum on december 1, in a session titled",
+                "source": "digitimes.com",
                 "sourceClass": "authoritative-media",
                 "origin": "live-crawl",
-                "url": "https://www.tomshardware.com/desktops/gaming-pcs/the-price-has-dropped-again-on-this-rtx-5090-and-ryzen-9-9950x3d-now-usd1-650-off-ibuypowers-prebuilt-gaming-pc-with-4tb-ssd-and-32gb-ram-gets-a-massive-price-cut",
-                "date": "2026-11-30"
+                "url": "https://www.digitimes.com/news/a20261202pd206/memory-expansion-nvidia-amd-arm-2027.html",
+                "date": "2026-12-02"
               }
             },
             {
@@ -28876,6 +28999,20 @@
           },
           "evidenceStream": [
             {
+              "title": "Huirong Technology는 NVIDIA MGX AI 공장 생태계에 합류하여 AI 인프라를 위한 높은 신뢰성의 부트 스토리지를 제공",
+              "source": "technews.tw",
+              "sourceClass": "authoritative-media",
+              "url": "https://technews.tw/2026/12/02/silicon-motion-joins-nvidia-mgx-ai-factory-ecosystem",
+              "date": "2026-12-02"
+            },
+            {
+              "title": "기술 포럼 2027: Nvidia의 랙 규모 플레이 코너에서 AMD, Arm 및 Qualcomm",
+              "source": "digitimes.com",
+              "sourceClass": "authoritative-media",
+              "url": "https://www.digitimes.com/news/a20261202pd206/memory-expansion-nvidia-amd-arm-2027.html",
+              "date": "2026-12-02"
+            },
+            {
               "title": "Nvidia, 파트너와 미국 AI 인프라 생산에서 5000억 달러 목표",
               "source": "digitimes.com",
               "sourceClass": "authoritative-media",
@@ -28883,24 +29020,10 @@
               "date": "2026-12-02"
             },
             {
-              "title": "의회 청문회에 앞서 Huang Jensen은 새로운 미국 수출 통제 규정에 대응하여 칩 추적과 높은 수준의 보안 통제 시스템 구축을 추진",
-              "source": "finance.technews.tw",
-              "sourceClass": "authoritative-media",
-              "url": "https://finance.technews.tw/2026/12/01/nvidia-promotes-chip-traceability-and-establishes-senior-level-security-control-system",
-              "date": "2026-11-30"
-            },
-            {
               "title": "High-band memory capacity bottleneck avoidance by Kioxia and Nvidia",
               "source": "blocksandfiles.com",
               "sourceClass": "authoritative-media",
               "url": "https://www.blocksandfiles.com/flash/2026/11/30/high-band-memory-capacity-bottleneck-avoidance-by-kioxia-and-nvidia/5313350",
-              "date": "2026-11-30"
-            },
-            {
-              "title": "The price has dropped again on this RTX 5090 and Ryzen 9 9950X3D, now $1,650 off",
-              "source": "tomshardware.com",
-              "sourceClass": "authoritative-media",
-              "url": "https://www.tomshardware.com/desktops/gaming-pcs/the-price-has-dropped-again-on-this-rtx-5090-and-ryzen-9-9950x3d-now-usd1-650-off-ibuypowers-prebuilt-gaming-pc-with-4tb-ssd-and-32gb-ram-gets-a-massive-price-cut",
               "date": "2026-11-30"
             }
           ],
@@ -33821,8 +33944,8 @@
           },
           "servesAccounts": [],
           "buyingCriteria": [],
-          "mentions": 0,
-          "sourceCount": 0,
+          "mentions": 1,
+          "sourceCount": 1,
           "officialEvidenceCount": 0,
           "weekly": [
             {
@@ -33855,7 +33978,7 @@
             },
             {
               "week": "2026-11-30",
-              "count": 0
+              "count": 1
             }
           ],
           "painAxes": [
@@ -34108,8 +34231,8 @@
               "index": "1",
               "label": "가격 정책",
               "productIds": [],
-              "mentions": 0,
-              "sourceCount": 0,
+              "mentions": 1,
+              "sourceCount": 1,
               "weekly": [
                 {
                   "week": "2026-10-12",
@@ -34141,12 +34264,23 @@
                 },
                 {
                   "week": "2026-11-30",
-                  "count": 0
+                  "count": 1
                 }
               ],
-              "trend": "flat",
-              "delta": 0,
-              "risingTwoWeeks": false
+              "trend": "up",
+              "delta": 1,
+              "risingTwoWeeks": false,
+              "latest": {
+                "id": "44530b6645061ed242c2",
+                "title": "기술 포럼 2027: 스마트폰 출하량을 9억 2,600만 대로 줄이는 메모리 비용, 그러나 Apple의 폴더블 가격은 하락",
+                "summary": "The global smartphone market is heading for a second straight year of contraction. Soaring memory prices have forced brands to raise retail prices, and 2026 shipments are expected to fall more than 15% from 2025. Memory price volatility will remain the main swing factor for sales in 2027. Wider 5G rollouts in emerging markets, replacement demand and growing shipments of refurbished phones should support demand, but not enough to stop shipments from falling again",
+                "text": "digitimes.com aidemand tech forum 2027: memory costs to shrink smartphone shipments to 926 million, but apple's foldable bucks slump the global smartphone market is heading for a second straight year of contraction. soaring memory prices have forced brands to raise retail prices, and 2026 shipments are expected to fall more than 15% from 2025. memory price volatility will remain the main swing factor for sales in 2027. wider 5g rollouts in emerging markets, replacement demand and growing shipments of refurbished phones should support demand, but not enough to stop shipments from falling again. 기술 포럼 2027: 스마트폰 출하량을 9억 2,600만 대로 줄이는 메모리 비용, 그러나 apple의 폴더블 가격은 하락 the global smartphone market is heading for a second straight year of contraction. soaring memory prices have forced brands to raise retail prices, and 2026 shipments are expected to fall more than 15% from 2025. memory price volatility will remain the main swing factor for sales in 2027. wider 5g rollouts in emerging markets, replacement demand and growing shipments of refurbished phones should support demand, but not enough to stop shipments from falling again",
+                "source": "digitimes.com",
+                "sourceClass": "authoritative-media",
+                "origin": "live-crawl",
+                "url": "https://www.digitimes.com/news/a20261202pd210/apple-foldable-smartphone-shipments-2027.html",
+                "date": "2026-12-02"
+              }
             },
             {
               "id": "one-stop",
@@ -34288,7 +34422,15 @@
             "status": "insufficient",
             "generations": []
           },
-          "evidenceStream": [],
+          "evidenceStream": [
+            {
+              "title": "기술 포럼 2027: 스마트폰 출하량을 9억 2,600만 대로 줄이는 메모리 비용, 그러나 Apple의 폴더블 가격은 하락",
+              "source": "digitimes.com",
+              "sourceClass": "authoritative-media",
+              "url": "https://www.digitimes.com/news/a20261202pd210/apple-foldable-smartphone-shipments-2027.html",
+              "date": "2026-12-02"
+            }
+          ],
           "chipStage": "공식 인프라 공개",
           "stageLedger": {
             "stage": "UNVERIFIED",
@@ -39633,7 +39775,7 @@
       ],
       "whatChanged": {
         "windowDays": 7,
-        "generatedAt": "2026-12-02T02:56:59.996Z",
+        "generatedAt": "2026-12-02T08:42:50.817Z",
         "items": [],
         "newItems": [],
         "newCount": 0,
@@ -39768,34 +39910,14 @@
         "ageDays": 9
       },
       {
-        "title": "Scaling the Memory Wall: The Rise and Roadmap of HBM",
-        "url": "https://newsletter.semianalysis.com/p/scaling-the-memory-wall-the-rise-and-roadmap-of-hbm",
-        "source": "newsletter.semianalysis.com",
-        "publishedAt": "2026-11-30",
-        "sourceClass": "research",
-        "evidenceLevel": "Watch",
-        "topics": [
-          {
-            "id": "accelerator",
-            "label": "ACCELERATOR / MEMORY"
-          }
-        ],
-        "freshness": "fresh",
-        "ageDays": 2
-      },
-      {
-        "title": "Qualcomm의 차세대 플래그십 칩 SM8A75는 LPDDR6 지원을 취소하고 메모리 대역폭은 이전 세대보다 25% 낮아질 수 있다고 합니다",
-        "summary": "Notebookcheck는 Snapdragon 8 Elite Extreme Gen 6의 후속 칩 SM8A75가 LPDDR5X만 지원한다고 익명의 제보자의 말을 인용 · 64비트 인터페이스를 유지할 경우 메모리 대역폭은 이전 세대보다 약 25% 낮아진다",
-        "url": "https://technews.tw/2026/12/02/qualcomms-next-flagship-snapdragon-takes-a-disappointing-step-backward/",
+        "title": "Huirong Technology는 NVIDIA MGX AI 공장 생태계에 합류하여 AI 인프라를 위한 높은 신뢰성의 부트 스토리지를 제공",
+        "summary": "NAND 플래시 메모리 제어 칩 제조업체인 SIMO는 NVIDIA MGX AI 공장 생태계에 합류했으며 엔터프라이즈급 PCIe NVMe 부팅 SSD 솔루션을 통해 차세대 AI 인프라 분야에서 입지를 강화했다고 발표",
+        "url": "https://technews.tw/2026/12/02/silicon-motion-joins-nvidia-mgx-ai-factory-ecosystem/",
         "source": "technews.tw",
         "publishedAt": "2026-12-02",
         "sourceClass": "authoritative-media",
         "evidenceLevel": "Watch",
         "topics": [
-          {
-            "id": "rag",
-            "label": "RAG / VECTOR"
-          },
           {
             "id": "accelerator",
             "label": "ACCELERATOR / MEMORY"
@@ -39805,9 +39927,43 @@
         "ageDays": 0
       },
       {
-        "title": "AI는 호황을 누리고 있다: 2027년 전 세계 반도체 매출이 처음으로 2조 달러를 넘어설 것으로 예상",
-        "summary": "AI 수요가 강하고 메모리 판매도 호황을 누리고 있음 · 세계반도체무역통계학회(WSTS)가 올해 세계 반도체 시장 규모(매출액)를 대폭 상향 조정 · 두 배로 늘어나 역대 최대 성장률을 기록할 것으로 예상 · 내년(2027년)에도 계속해서 큰 성장세를 보일 것으로 예상 · 반도체 매출이 사상 처음으로 2조달러를 돌파하고…",
-        "url": "https://technews.tw/2026/12/02/ai-boom-global-semiconductor-sales-exceed-2-trillion-first-time-2027/",
+        "title": "중국, 콘텐츠 우려 속에 AI 단편 드라마 통제 움직임",
+        "summary": "China's National Radio and Television Administration held a special meeting on micro-short drama governance on December 1, attended by platforms including Douyin, Hongguo Short Dr…",
+        "url": "https://www.digitimes.com/news/a20261202PD223/tv-governance-development.html",
+        "source": "digitimes.com",
+        "publishedAt": "2026-12-02",
+        "sourceClass": "authoritative-media",
+        "evidenceLevel": "Watch",
+        "topics": [
+          {
+            "id": "accelerator",
+            "label": "ACCELERATOR / MEMORY"
+          }
+        ],
+        "freshness": "fresh",
+        "ageDays": 0
+      },
+      {
+        "title": "대만의 초과 절감으로 AI 용량 확장",
+        "summary": "첨단 노드 IC 제조, 첨단 패키징, 메모리, 기판, AI 서버를 포함한 대만의 ICT 산업은 공급 부족에 직면해 기업들이 공장, 장비, 자재 및 채용을 위한 추가 자금을 모색하고 있음 · 대만이 자금 부족에 직면해 있다는 관측이 나오는 가운데, 국제신용평가기관은 AI 관련 기업들이 유럽, 미국, 일본의 공장에 막대한…",
+        "url": "https://www.digitimes.com/news/a20261202PD211/taiwan-ict-industry-ic-funding-manufacturing.html",
+        "source": "digitimes.com",
+        "publishedAt": "2026-12-02",
+        "sourceClass": "authoritative-media",
+        "evidenceLevel": "Watch",
+        "topics": [
+          {
+            "id": "accelerator",
+            "label": "ACCELERATOR / MEMORY"
+          }
+        ],
+        "freshness": "fresh",
+        "ageDays": 0
+      },
+      {
+        "title": "Micron의 1γ 프로세스 64GB DDR5 메모리는 샘플 배송을 시작했으며 속도는 9,200MT/s에 달해 차세대 AI PC 플랫폼에 고정",
+        "summary": "Micron은 1γ 프로세스로 생산된 64GB DDR5 클라이언트 메모리 모듈의 샘플 배송을 시작 · 초기 실행 속도는 8,000MT/s이며 후속 계획은 8,800MT/s 및 9,200MT/s로 AI PC를 위한 새로운 플랫폼을 고정",
+        "url": "https://technews.tw/2026/12/02/microns-1%ce%b3-ddr5-modules-now-sampling/",
         "source": "technews.tw",
         "publishedAt": "2026-12-02",
         "sourceClass": "authoritative-media",
@@ -40106,8 +40262,8 @@
       },
       "enabled": true
     },
-    "runId": "46796994105",
-    "generatedAt": "2026-12-02T02:58:24.609Z",
+    "runId": "46841794146",
+    "generatedAt": "2026-12-02T08:44:15.550Z",
     "liveEvidenceCount": 3,
     "automation": {
       "taxonomy": "three-pillar-mece",
@@ -40445,8 +40601,8 @@
         "gate": "Thermal · Reliability · Density · Supply · Commercial Ramp"
       }
     ],
-    "runId": "46796994105",
-    "generatedAt": "2026-12-02T02:58:24.609Z",
+    "runId": "46841794146",
+    "generatedAt": "2026-12-02T08:44:15.550Z",
     "sources": [
       {
         "id": "skhynix-dtf-2026",
@@ -41218,8 +41374,8 @@
       "scheduleHours": 6,
       "failClosed": true
     },
-    "generatedAt": "2026-12-02T02:58:24.609Z",
-    "runId": "46796994105"
+    "generatedAt": "2026-12-02T08:44:15.550Z",
+    "runId": "46841794146"
   },
   "workloadOptimization": {
     "title": "Data Center Workload Optimization · Bottleneck-to-PoC",
@@ -41602,8 +41758,8 @@
       }
     ],
     "currentSignals": [],
-    "generatedAt": "2026-12-02T02:58:24.609Z",
-    "runId": "46796994105"
+    "generatedAt": "2026-12-02T08:44:15.550Z",
+    "runId": "46841794146"
   },
   "agentCouncil": {
     "title": "AI Infra Planning Agent Council",
@@ -41638,7 +41794,7 @@
           "evidenceLevel": "Watch",
           "sourceClass": "authoritative-media"
         },
-        "evidenceCount": 5,
+        "evidenceCount": 3,
         "signals": [
           [
             "Watch · AUTHORITATIVE-MEDIA",
@@ -41769,9 +41925,9 @@
           "pending": true,
           "title": "Agentic Inference를 Serving SW × Data Placement로 판단",
           "summary": "Compute·Memory·Network·Serving SW 가운데 무엇이 SLO-constrained Goodput을 제한하며, 어떤 조합이 고객 경제성을 개선하는가?",
-          "publishedAt": "2026-12-02T02:58:24.609Z"
+          "publishedAt": "2026-12-02T08:44:15.550Z"
         },
-        "evidenceCount": 6,
+        "evidenceCount": 10,
         "signals": [
           [
             "EXECUTIVE DECISION",
@@ -41891,7 +42047,7 @@
           "pending": true,
           "title": "eSSD를 AI 추론의 독립 성장축으로 운영",
           "summary": "RAG의 Index·Cache·Document 경로에서 DRAM/CXL과 TLC/QLC eSSD를 어떻게 배치해야 P99 · 신뢰성·Cost/Query가 개선되는가?",
-          "publishedAt": "2026-12-02T02:58:24.609Z"
+          "publishedAt": "2026-12-02T08:44:15.550Z"
         },
         "evidenceCount": 12,
         "signals": [
@@ -42014,11 +42170,11 @@
           "pending": true,
           "title": "DRAM·범용 가격",
           "summary": "DDR4 16Gb (2Gx8) 3200의 누적 변동률은 관측 구간 또는 이상치 검증이 필요해 의사결정 수치로 사용하지 않음",
-          "publishedAt": "2026-12-02T02:58:24.609Z",
+          "publishedAt": "2026-12-02T08:44:15.550Z",
           "evidenceLevel": "Watch",
           "sourceClass": "unclassified"
         },
-        "evidenceCount": 7,
+        "evidenceCount": 6,
         "signals": [
           [
             "EXECUTIVE DECISION",
@@ -42144,7 +42300,7 @@
           "evidenceLevel": "Watch",
           "sourceClass": "authoritative-media"
         },
-        "evidenceCount": 6,
+        "evidenceCount": 10,
         "signals": [
           [
             "Watch · AUTHORITATIVE-MEDIA",
@@ -42276,9 +42432,9 @@
           "pending": true,
           "title": "검증 결과를 반복 가능한 공동사업 패키지로 전환",
           "summary": "AI 개발사·데이터센터·OEM·컨설팅 파트너를 어떤 RACI로 묶어 Pain 진단부터 Qualification·반복주문까지 연결할 것인가?",
-          "publishedAt": "2026-12-02T02:58:24.609Z"
+          "publishedAt": "2026-12-02T08:44:15.550Z"
         },
-        "evidenceCount": 6,
+        "evidenceCount": 10,
         "signals": [
           [
             "EXECUTIVE DECISION",
