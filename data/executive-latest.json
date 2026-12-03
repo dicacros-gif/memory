@@ -1,12 +1,12 @@
 {
   "schemaVersion": "1.1",
   "type": "executive-decision-snapshot",
-  "runId": "47118294388",
-  "generatedAt": "2026-12-03T13:56:05.142Z",
-  "expiresAt": "2026-12-04T15:56:03.463Z",
+  "runId": "47185235106",
+  "generatedAt": "2026-12-03T19:44:32.638Z",
+  "expiresAt": "2026-12-04T21:44:30.378Z",
   "state": "DECISION_READY",
   "freshness": {
-    "score": 92.6,
+    "score": 93,
     "status": "current",
     "label": "최신"
   },
@@ -197,11 +197,11 @@
           "source": "news.solidigm.com",
           "sourceClass": "official",
           "url": "https://news.solidigm.com/en-WW/releases",
-          "publishedAt": "2026-12-02",
+          "publishedAt": "2026-12-03",
           "indexedAt": "2026-11-16T14:52:11.037Z",
           "sourceChangeDetectedAt": "2026-11-16T14:50:11.426Z",
           "freshnessDays": 180,
-          "documentStatus": "retained-last-verified"
+          "documentStatus": "current"
         },
         {
           "score": 2.75,
@@ -277,15 +277,15 @@
       "deliverable": "Tech/Market Insight · Opportunity Thesis · Partner Screen · Business Case",
       "status": "DECISION_READY",
       "whatChanged": "RAG·Agentic AI의 Memory Tier를 CXL Pool·AI-N/HBF 서비스로 확장할 것인가",
-      "latestSignal": "OpenAI and Broadcom unveil LLM-optimized inference chip | OpenAI",
+      "latestSignal": "뉴스 아카이브 | 솔리다임 뉴스룸",
       "sourceStage": "DISCLOSED",
       "stage": "BUSINESS_CASE",
       "confidence": "verified-primary",
       "customerPain": "검색 품질·P99를 유지하면서 서버별 유휴 Memory와 Peak 증설 비용을 함께 통제",
       "factBoundary": "공식 근거는 CXL 용량 확장·Memory Pooling·MaaS 기술 방향까지 · 구독 과금·SLA는 미검증",
       "hypothesisStatus": "strategy-hypothesis",
-      "officialFactCount": 6,
-      "marketEstimateCount": 2,
+      "officialFactCount": 7,
+      "marketEstimateCount": 1,
       "hypothesis": "품질 Gate 통과 후 AI-D·AI-N/HBF와 CXL Pool을 계층화하고 사용량 계측형 서비스 모델을 검증",
       "options": [
         "AI-D Active Index",
@@ -311,6 +311,21 @@
       "trigger": "품질 Gate 통과 후 Memory Capacity 또는 Storage I/O가 지배 병목으로 확인",
       "killCriteria": "Recall·권한·P99 · 상호운용성·계측 정확도 중 하나라도 Baseline 미달이면 서비스 승격을 중단",
       "evidence": [
+        {
+          "score": 1.75,
+          "chunkId": "a0e6463c36f708d6eb6e",
+          "title": "뉴스 아카이브 | 솔리다임 뉴스룸",
+          "excerpt": "News archive | Solidigm Newsroom Co-CEO Xin Guo talks NAND supply dynamics, the rise of the KV cache, and why storage has become a day-zero design decision for AI infrastructure",
+          "sourceId": "solidigm-newsroom",
+          "source": "news.solidigm.com",
+          "sourceClass": "official",
+          "url": "https://news.solidigm.com/en-WW/releases",
+          "publishedAt": "2026-12-03",
+          "indexedAt": "2026-11-16T14:52:11.037Z",
+          "sourceChangeDetectedAt": "2026-11-16T14:50:11.426Z",
+          "freshnessDays": 180,
+          "documentStatus": "current"
+        },
         {
           "score": 1.75,
           "chunkId": "a9195038cfd33a683701",
@@ -373,22 +388,6 @@
           "claimType": "verified-fact",
           "asOf": "2026-08-07",
           "excerpt": "SK hynix plans to proactively secure production infrastructure based on mid-to-long-term demand discussed with customers, while expanding actual production capacity in alignment with the timing of customer needs"
-        },
-        {
-          "score": 2.75,
-          "chunkId": "293a6e2ec15c2de20e9f",
-          "title": "Accelerating AI Infrastructure with Marvell Structera A and SK hynix CXL Memory: Enabling Efficient Near-Memory Processing",
-          "excerpt": "ale, excessive data movement creates performance bottlenecks, increases latency, and drives higher power consumption. To address these challenges, the industry is moving toward memory-centric computing architectures enabled by Compute Express Link® (CXL®). CXL enables flexible memory expansion, memory pooling, and new…",
-          "sourceId": "marvell-custom-hbm",
-          "feedId": "marvell-cmm-ax-pnm-2026",
-          "source": "Marvell Custom HBM Compute",
-          "sourceClass": "official",
-          "url": "https://www.marvell.com/blogs/accelerating-ai-infrastructure-marvell-structera-sk-hynix-cxl-memory.html",
-          "publishedAt": "2026-08-05",
-          "indexedAt": "2026-11-20T17:29:09.682Z",
-          "sourceChangeDetectedAt": "2026-11-20T17:29:02.562Z",
-          "freshnessDays": 365,
-          "documentStatus": "current"
         }
       ]
     },
@@ -603,12 +602,12 @@
           "microsoft-ai-infra"
         ],
         "currentSignal": {
-          "title": "대만-한국 AI 협력, 칩에서 데이터센터로 확대",
-          "decision": "출하량과 대당 탑재량을 분리하고 고객 CapEx·전력·패키징 제약을 반영해 제품군 시나리오를 갱신",
-          "source": "digitimes.com",
-          "url": "https://www.digitimes.com/news/a20261203PD211/chips-data-business-taiwan-manufacturing.html",
+          "title": "HBM4: PC용 차세대 고대역폭 메모리 | 톰의 하드웨어",
+          "decision": "고객 인증·공급 일정·베이스 다이·패키징 병목을 함께 확인한 뒤 프리미엄 캐파를 배분",
+          "source": "tomshardware.com",
+          "url": "https://www.tomshardware.com/tag/hbm4",
           "publishedAt": "2026-12-03",
-          "evidenceLevel": "Reported"
+          "evidenceLevel": "Watch"
         }
       },
       {
@@ -650,12 +649,12 @@
           "marvell-custom-hbm"
         ],
         "currentSignal": {
-          "title": "SK hynix Newsroom · 공식 Baseline",
-          "decision": "AI Application/HW/SW 변화를 Custom HBM·AI-DRAM·AI-NAND/eSSD 제품 조합과 신규 Memory Business로 번역",
-          "source": "SK hynix Newsroom",
-          "url": "https://news.skhynix.com/",
-          "publishedAt": "2026-12-03T13:56:05.142Z",
-          "evidenceLevel": "Official baseline"
+          "title": "기술 포럼 2027: CXMT, 서버 DRAM 글로벌화",
+          "decision": "Spot 방향이 계약가로 전이되는지와 CXMT 고객·캐파 신호를 함께 확인해 범용 DRAM 가격 방어 강도 결정",
+          "source": "digitimes.com",
+          "url": "https://www.digitimes.com/news/a20261203PD208/cxmt-dram-2027-demand-2026.html",
+          "publishedAt": "2026-12-03",
+          "evidenceLevel": "Reported"
         }
       },
       {
@@ -702,7 +701,7 @@
           "decision": "GSM·HBM Business·MSR과 외부 파트너의 결정을 LTA·Qualification·Capacity·90일 실행으로 연결",
           "source": "Broadcom × Meta MTIA",
           "url": "https://investors.broadcom.com/node/64236/pdf",
-          "publishedAt": "2026-12-03T13:56:05.142Z",
+          "publishedAt": "2026-12-03T19:44:32.638Z",
           "evidenceLevel": "Official baseline"
         }
       }
@@ -745,8 +744,8 @@
       },
       "enabled": true
     },
-    "runId": "47118294388",
-    "generatedAt": "2026-12-03T13:56:05.142Z",
+    "runId": "47185235106",
+    "generatedAt": "2026-12-03T19:44:32.638Z",
     "liveEvidenceCount": 3,
     "automation": {
       "taxonomy": "three-pillar-mece",
