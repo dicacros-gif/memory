@@ -1,12 +1,12 @@
 {
   "schemaVersion": "1.0",
   "clientArtifact": true,
-  "runId": "47059104205",
-  "generatedAt": "2026-12-03T07:49:09.518Z",
+  "runId": "47118294388",
+  "generatedAt": "2026-12-03T13:56:05.142Z",
   "coverage": {
     "companiesObserved": 36,
-    "companiesWithDerivedDemand": 28,
-    "derivedRequirements": 112,
+    "companiesWithDerivedDemand": 29,
+    "derivedRequirements": 113,
     "rules": 40,
     "unmappedTechnologies": []
   },
@@ -2360,6 +2360,28 @@
           "url": "https://www.digitimes.com/news/a20261117VL216/revenue-growth-taiwan-semiconductor-supply-chain-tsmc-2nm.html"
         }
       ]
+    },
+    "hpe": {
+      "requirements": [
+        {
+          "technology": "CXL",
+          "systemShift": "가속기가 데이터 전송 지연으로 대기하는 유휴시간이 발생",
+          "memoryNeed": "풀링 가능한 공유 용량 계층과 낮은 지연",
+          "productAxis": "AI-DRAM · CXL",
+          "stage": "POC",
+          "gate": "Latency · Pool 활용률 · 상호운용성",
+          "hold": "관측",
+          "firstSeen": "2026-12-03",
+          "lastSeen": "2026-12-03",
+          "evidenceCount": 1,
+          "evidenceIds": [
+            "1f82lt1"
+          ],
+          "evidence": "HPE는 CXL 기술을 사용하여 DDR4 메모리를 새 서버로 확장하여 하드웨어 아키텍처에서 IT 장비 재활용을 촉진합니다.",
+          "source": "ithome.com.tw",
+          "url": "https://www.ithome.com.tw/news/181001"
+        }
+      ]
     }
   },
   "rollup": [
@@ -2514,6 +2536,25 @@
       "weight": 20
     },
     {
+      "memoryNeed": "풀링 가능한 공유 용량 계층과 낮은 지연",
+      "productAxis": "AI-DRAM · CXL",
+      "stage": "POC",
+      "gate": "Latency · Pool 활용률 · 상호운용성",
+      "technologies": [
+        "CXL"
+      ],
+      "accountCount": 6,
+      "accounts": [
+        "amd",
+        "hpe",
+        "marvell",
+        "micron",
+        "samsung",
+        "supermicro"
+      ],
+      "weight": 9
+    },
+    {
       "memoryNeed": "세대 일정에 동기화된 Capacity와 Package",
       "productAxis": "HBM",
       "stage": "SCALE",
@@ -2548,24 +2589,6 @@
         "tsmc"
       ],
       "weight": 10
-    },
-    {
-      "memoryNeed": "풀링 가능한 공유 용량 계층과 낮은 지연",
-      "productAxis": "AI-DRAM · CXL",
-      "stage": "POC",
-      "gate": "Latency · Pool 활용률 · 상호운용성",
-      "technologies": [
-        "CXL"
-      ],
-      "accountCount": 5,
-      "accounts": [
-        "amd",
-        "marvell",
-        "micron",
-        "samsung",
-        "supermicro"
-      ],
-      "weight": 8
     },
     {
       "memoryNeed": "저전력 우선의 메모리 구성",

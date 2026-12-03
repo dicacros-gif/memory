@@ -1,8 +1,8 @@
 {
   "schemaVersion": "1.0",
   "clientArtifact": true,
-  "runId": "47059104205",
-  "generatedAt": "2026-12-03T07:49:09.518Z",
+  "runId": "47118294388",
+  "generatedAt": "2026-12-03T13:56:05.142Z",
   "automation": {
     "registry": "data/accounts.json",
     "companyFacts": "data/company-intelligence.json",
@@ -2877,7 +2877,17 @@
             "sourceId": "ms-google-asic-2026-08"
           }
         ],
-        "painAxes": [],
+        "painAxes": [
+          {
+            "id": "logic-boundary",
+            "label": "로직 경계",
+            "mentions": 1,
+            "trend": "up",
+            "productIds": [
+              "custom-hbm"
+            ]
+          }
+        ],
         "supplierRelations": [],
         "decisionFocus": []
       },
@@ -2907,7 +2917,9 @@
       },
       "executiveLens": {
         "question": "HBM 구매 주체·I/O 인터페이스·최종 패키징 책임 확인 · 매출 총액보다 부가가치·수율 부담·운전자본 검토",
-        "painSignals": [],
+        "painSignals": [
+          "로직 경계"
+        ],
         "riskSignals": [],
         "recommendedProducts": [],
         "actions": [
@@ -3341,7 +3353,15 @@
         ],
         "basis": "기준선"
       },
-      "evidence": [],
+      "evidence": [
+        {
+          "title": "Ayar Labs, MediaTek, TSMC의 COUPE 플랫폼에서 여러 광학 엔진을 테이프 아웃",
+          "source": "digitimes.com",
+          "sourceClass": "authoritative-media",
+          "url": "https://www.digitimes.com/news/a20261203pd216/mediatek-tsmc-design-optics-taiwan.html",
+          "date": "2026-12-03"
+        }
+      ],
       "sources": [
         {
           "id": "ms-google-asic-2026-08",
@@ -4708,7 +4728,15 @@
         ],
         "basis": "기준선"
       },
-      "evidence": [],
+      "evidence": [
+        {
+          "title": "Anthropic paper leaves RSA encryption intact as global cybersecurity panic intensifies — November 30 study addresses theoretical attacks on post-quantum algorithms",
+          "source": "tomshardware.com",
+          "sourceClass": "authoritative-media",
+          "url": "https://www.tomshardware.com/tech-industry/cyber-security/anthropic-paper-leaves-rsa-encryption-intact-as-global-cybersecurity-panic-intensifies-november-30-study-addresses-theoretical-attacks-on-post-quantum-algorithms",
+          "date": "2026-12-03"
+        }
+      ],
       "sources": [
         {
           "id": "anthropic-compute",
@@ -7917,9 +7945,7 @@
           "용량",
           "대역폭"
         ],
-        "riskSignals": [
-          "가격 정책"
-        ],
+        "riskSignals": [],
         "recommendedProducts": [
           "ai-d-b",
           "ai-n-d",
@@ -9403,18 +9429,18 @@
           "date": "2026-11-30"
         },
         {
-          "title": "The price has dropped again on this RTX 5090 and Ryzen 9 9950X3D, now $1,650 off",
-          "source": "tomshardware.com",
-          "sourceClass": "authoritative-media",
-          "url": "https://www.tomshardware.com/desktops/gaming-pcs/the-price-has-dropped-again-on-this-rtx-5090-and-ryzen-9-9950x3d-now-usd1-650-off-ibuypowers-prebuilt-gaming-pc-with-4tb-ssd-and-32gb-ram-gets-a-massive-price-cut",
-          "date": "2026-11-30"
-        },
-        {
           "title": "Phison CEO says AI giants won't slow despite Nvidia turmoil, scraps Taoyuan plans over Micron labor dispute",
           "source": "digitimes",
           "sourceClass": "authoritative-media",
           "url": "https://www.digitimes.com/news/a20261120pd201/phison-ceo-nvidia-micron-investment.html",
           "date": "2026-11-20"
+        },
+        {
+          "title": "\"DRAM 대부\" Kau, TSMC DRAM 소문을 거부하고 2년 내 CXMT의 10Fab 램프로 인한 과잉 위험 경고",
+          "source": "TrendForce",
+          "sourceClass": "news",
+          "url": "https://www.trendforce.com/news/2026/11/11/news-dram-godfather-kau-rejects-tsmc-dram-rumors-warns-of-supply-glut-as-cxmts-10-fabs-ramp-up-within-2-years",
+          "date": "2026-11-11"
         }
       ],
       "sources": [
@@ -10379,6 +10405,15 @@
             "productIds": [
               "custom-hbm"
             ]
+          },
+          {
+            "id": "logic-boundary",
+            "label": "로직 경계",
+            "mentions": 1,
+            "trend": "up",
+            "productIds": [
+              "custom-hbm"
+            ]
           }
         ],
         "supplierRelations": [],
@@ -10418,9 +10453,12 @@
       "executiveLens": {
         "question": "Region Ramp · Cluster Goodput · Cost/Task",
         "painSignals": [
-          "패키징·파운드리"
+          "패키징·파운드리",
+          "로직 경계"
         ],
-        "riskSignals": [],
+        "riskSignals": [
+          "스펙 게이트"
+        ],
         "recommendedProducts": [
           "custom-hbm"
         ],
@@ -10532,6 +10570,13 @@
         "basis": "기준선"
       },
       "evidence": [
+        {
+          "title": "Ayar Labs, MediaTek, TSMC의 COUPE 플랫폼에서 여러 광학 엔진을 테이프 아웃",
+          "source": "digitimes.com",
+          "sourceClass": "authoritative-media",
+          "url": "https://www.digitimes.com/news/a20261203pd216/mediatek-tsmc-design-optics-taiwan.html",
+          "date": "2026-12-03"
+        },
         {
           "title": "SK실트론, 6억900만달러에 폴리실리콘 공급 계약",
           "source": "digitimes.com",
@@ -11031,7 +11076,18 @@
             "sourceId": "tesla-ai"
           }
         ],
-        "painAxes": [],
+        "painAxes": [
+          {
+            "id": "bandwidth",
+            "label": "대역폭",
+            "mentions": 2,
+            "trend": "up",
+            "productIds": [
+              "custom-hbm",
+              "ai-n-b"
+            ]
+          }
+        ],
         "supplierRelations": [],
         "decisionFocus": []
       },
@@ -11068,9 +11124,14 @@
       },
       "executiveLens": {
         "question": "AI5 Production · Vehicle Validation",
-        "painSignals": [],
+        "painSignals": [
+          "대역폭"
+        ],
         "riskSignals": [],
-        "recommendedProducts": [],
+        "recommendedProducts": [
+          "custom-hbm",
+          "ai-n-b"
+        ],
         "actions": [
           {
             "phase": "DIAGNOSE",
@@ -11208,7 +11269,22 @@
           }
         ]
       },
-      "evidence": [],
+      "evidence": [
+        {
+          "title": "메모리 대역폭이 계속 정체! Tesla는 자동차용 AI4.5 칩을 취소하고 AI5/AI6으로 대체할 수도 있다고 합니다",
+          "source": "technews.tw",
+          "sourceClass": "authoritative-media",
+          "url": "https://technews.tw/2026/12/03/tesla-scraps-ai4-5-chip-over-memory-bandwidth-issues",
+          "date": "2026-12-03"
+        },
+        {
+          "title": "Tesla는 AI4.5 차량 칩을 폐기하여 자율 주행 하드웨어 로드맵에 공백을 남긴 것으로 알려졌음",
+          "source": "digitimes.com",
+          "sourceClass": "authoritative-media",
+          "url": "https://www.digitimes.com/news/a20261203vl223/tesla-hardware-vehicle-chips-switch.html",
+          "date": "2026-12-03"
+        }
+      ],
       "sources": [
         {
           "id": "tesla-ai",
@@ -11781,7 +11857,17 @@
             "sourceId": "tsmc-3dfabric"
           }
         ],
-        "painAxes": [],
+        "painAxes": [
+          {
+            "id": "logic-boundary",
+            "label": "로직 경계",
+            "mentions": 1,
+            "trend": "up",
+            "productIds": [
+              "custom-hbm"
+            ]
+          }
+        ],
         "supplierRelations": [],
         "decisionFocus": [
           "선단 노드 양산 램프와 고객 제품 전환",
@@ -11820,7 +11906,9 @@
       },
       "executiveLens": {
         "question": "Node Slot · Yield · Package Allocation",
-        "painSignals": [],
+        "painSignals": [
+          "로직 경계"
+        ],
         "riskSignals": [],
         "recommendedProducts": [],
         "actions": [
@@ -12575,6 +12663,13 @@
         "basis": "기준선"
       },
       "evidence": [
+        {
+          "title": "Ayar Labs, MediaTek, TSMC의 COUPE 플랫폼에서 여러 광학 엔진을 테이프 아웃",
+          "source": "digitimes.com",
+          "sourceClass": "authoritative-media",
+          "url": "https://www.digitimes.com/news/a20261203pd216/mediatek-tsmc-design-optics-taiwan.html",
+          "date": "2026-12-03"
+        },
         {
           "title": "Terafab의 성장통은 TSMC에 대한 Intel의 새로운 경쟁 전선을 열어줌",
           "source": "digitimes.com",
@@ -14904,6 +14999,15 @@
         "people": [],
         "statements": [
           {
+            "key": "s:samsung electronics plans to begin sampling its high-performance znand",
+            "text": "Samsung Electronics plans to begin sampling its high-performance zNAND-O flash memory in 2028, initially targeting AI workstations.",
+            "kind": "보도",
+            "attributionVersion": 1,
+            "date": "2026-12-03",
+            "url": "https://www.digitimes.com/news/a20261203PD210/samsung-nand-flash-dram-design.html",
+            "source": "digitimes.com"
+          },
+          {
             "key": "s:samsung electronics plans to use its latest 430-layer-class nand flash",
             "text": "Samsung Electronics plans to use its latest 430-layer-class NAND flash memory in a new product for on-device artificial intelligence (AI).",
             "kind": "보도",
@@ -14938,15 +15042,6 @@
             "date": "2026-11-24",
             "url": "https://technews.tw/2026/11/24/samsung-plans-to-expand-v9-nand-production-capacity-at-xi-an-plant/",
             "source": "technews.tw"
-          },
-          {
-            "key": "s:samsung electronics plans to boost production capacity for its ninth-g",
-            "text": "Samsung Electronics plans to boost production capacity for its ninth-generation (V9) NAND flash memory fivefold at its second plant in Xi'an, China, by November 2027 to meet demand for enterprise solid-state drives (eSSDs) used in AI data centers, reported, citing industry sources.",
-            "kind": "보도",
-            "attributionVersion": 1,
-            "date": "2026-11-24",
-            "url": "https://www.digitimes.com/news/a20261124VL209/samsung-nand-capacity-production-capacity-2027.html",
-            "source": "digitimes.com"
           }
         ]
       },
@@ -17063,7 +17158,19 @@
       "signals": {
         "capex": [],
         "quotes": [],
-        "tech": [],
+        "tech": [
+          {
+            "key": "tech:CXL",
+            "label": "CXL",
+            "headline": "HPE는 CXL 기술을 사용하여 DDR4 메모리를 새 서버로 확장하여 하드웨어 아키텍처에서 IT 장비 재활용을 촉진합니다.",
+            "url": "https://www.ithome.com.tw/news/181001",
+            "source": "ithome.com.tw",
+            "asOf": "2026-12-03",
+            "firstSeen": "2026-12-03",
+            "lastSeen": "2026-12-03",
+            "seenCount": 1
+          }
+        ],
         "stances": [
           {
             "key": "stance:hpe는 네트워킹이 더 큰 수익 역할을 담당함에 따라 메모리 부족이 2028년까지 지속될 것으로 예상합니다.",
@@ -17079,6 +17186,26 @@
           }
         ]
       },
+      "derivedDemand": [
+        {
+          "technology": "CXL",
+          "systemShift": "가속기가 데이터 전송 지연으로 대기하는 유휴시간이 발생",
+          "memoryNeed": "풀링 가능한 공유 용량 계층과 낮은 지연",
+          "productAxis": "AI-DRAM · CXL",
+          "stage": "POC",
+          "gate": "Latency · Pool 활용률 · 상호운용성",
+          "hold": "관측",
+          "firstSeen": "2026-12-03",
+          "lastSeen": "2026-12-03",
+          "evidenceCount": 1,
+          "evidenceIds": [
+            "1f82lt1"
+          ],
+          "evidence": "HPE는 CXL 기술을 사용하여 DDR4 메모리를 새 서버로 확장하여 하드웨어 아키텍처에서 IT 장비 재활용을 촉진합니다.",
+          "source": "ithome.com.tw",
+          "url": "https://www.ithome.com.tw/news/181001"
+        }
+      ],
       "painPoints": [
         {
           "id": "hpe-memory-lens",
