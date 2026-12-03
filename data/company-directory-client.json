@@ -1,8 +1,8 @@
 {
   "schemaVersion": "1.0",
   "clientArtifact": true,
-  "runId": "47014433788",
-  "generatedAt": "2026-12-03T02:03:15.594Z",
+  "runId": "47059104205",
+  "generatedAt": "2026-12-03T07:49:09.518Z",
   "automation": {
     "registry": "data/accounts.json",
     "companyFacts": "data/company-intelligence.json",
@@ -4172,13 +4172,6 @@
           "sourceClass": "public",
           "url": "https://nvidianews.nvidia.com/news/aws-and-nvidia-to-deliver-2-million-additional-gpus-and-next-generation-infrastructure-for-agentic-and-physical-ai",
           "date": "2026-05-20"
-        },
-        {
-          "title": "Solidigm",
-          "source": "amazon.com",
-          "sourceClass": "general-media",
-          "url": "https://www.amazon.com/stores/solidigm/page/fa106b42-cf81-45d7-93e4-cbf31a482ad5",
-          "date": "2026-11-24"
         }
       ],
       "sources": [
@@ -7801,6 +7794,16 @@
         ],
         "painAxes": [
           {
+            "id": "capacity",
+            "label": "용량",
+            "mentions": 2,
+            "trend": "up",
+            "productIds": [
+              "ai-d-b",
+              "ai-n-d"
+            ]
+          },
+          {
             "id": "bandwidth",
             "label": "대역폭",
             "mentions": 1,
@@ -7808,16 +7811,6 @@
             "productIds": [
               "custom-hbm",
               "ai-n-b"
-            ]
-          },
-          {
-            "id": "capacity",
-            "label": "용량",
-            "mentions": 1,
-            "trend": "up",
-            "productIds": [
-              "ai-d-b",
-              "ai-n-d"
             ]
           }
         ],
@@ -7921,17 +7914,17 @@
       "executiveLens": {
         "question": "Qualification · Ramp · Package Capacity",
         "painSignals": [
-          "대역폭",
-          "용량"
+          "용량",
+          "대역폭"
         ],
         "riskSignals": [
           "가격 정책"
         ],
         "recommendedProducts": [
-          "custom-hbm",
-          "ai-n-b",
           "ai-d-b",
-          "ai-n-d"
+          "ai-n-d",
+          "custom-hbm",
+          "ai-n-b"
         ],
         "actions": [
           {
@@ -8535,7 +8528,14 @@
           }
         ],
         "capexBasis": "기준선",
-        "commentBasis": "기준선"
+        "commentBasis": "기준선",
+        "observed": {
+          "headline": "Phison CEO says AI giants won't slow despite Nvidia turmoil, scraps Taoyuan plans over Micron labor dispute",
+          "url": "https://www.digitimes.com/news/a20261120PD201/phison-ceo-nvidia-micron-investment.html",
+          "date": "2026-11-20",
+          "source": "digitimes",
+          "observedCount": 1
+        }
       },
       "signals": {
         "capex": [
@@ -9389,25 +9389,32 @@
           "date": "2026-07-25"
         },
         {
-          "title": "Kioxia와 Nvidia의 고대역 메모리 용량 병목 현상 방지",
+          "title": "분석: 워싱턴의 칩 단속이 어떻게 중국이 억제하려는 중국 반도체 생태계를 촉진하고 있는지",
+          "source": "digitimes.com",
+          "sourceClass": "authoritative-media",
+          "url": "https://www.digitimes.com/news/a20261203vl210/nvidia-technology.html",
+          "date": "2026-12-03"
+        },
+        {
+          "title": "High-band memory capacity bottleneck avoidance by Kioxia and Nvidia",
           "source": "blocksandfiles.com",
           "sourceClass": "authoritative-media",
           "url": "https://www.blocksandfiles.com/flash/2026/11/30/high-band-memory-capacity-bottleneck-avoidance-by-kioxia-and-nvidia/5313350",
           "date": "2026-11-30"
         },
         {
-          "title": "이 RTX 5090 및 Ryzen 9 9950X3D의 가격이 다시 인하되어 현재 1,650달러 할인",
+          "title": "The price has dropped again on this RTX 5090 and Ryzen 9 9950X3D, now $1,650 off",
           "source": "tomshardware.com",
           "sourceClass": "authoritative-media",
           "url": "https://www.tomshardware.com/desktops/gaming-pcs/the-price-has-dropped-again-on-this-rtx-5090-and-ryzen-9-9950x3d-now-usd1-650-off-ibuypowers-prebuilt-gaming-pc-with-4tb-ssd-and-32gb-ram-gets-a-massive-price-cut",
           "date": "2026-11-30"
         },
         {
-          "title": "\"DRAM 대부\" Kau, TSMC DRAM 소문을 거부하고 2년 내 CXMT의 10Fab 램프로 인한 과잉 위험 경고",
-          "source": "TrendForce",
-          "sourceClass": "news",
-          "url": "https://www.trendforce.com/news/2026/11/11/news-dram-godfather-kau-rejects-tsmc-dram-rumors-warns-of-supply-glut-as-cxmts-10-fabs-ramp-up-within-2-years",
-          "date": "2026-11-11"
+          "title": "Phison CEO says AI giants won't slow despite Nvidia turmoil, scraps Taoyuan plans over Micron labor dispute",
+          "source": "digitimes",
+          "sourceClass": "authoritative-media",
+          "url": "https://www.digitimes.com/news/a20261120pd201/phison-ceo-nvidia-micron-investment.html",
+          "date": "2026-11-20"
         }
       ],
       "sources": [
@@ -10363,7 +10370,17 @@
             "sourceId": "oracle-ai-infrastructure"
           }
         ],
-        "painAxes": [],
+        "painAxes": [
+          {
+            "id": "package-foundry",
+            "label": "패키징·파운드리",
+            "mentions": 1,
+            "trend": "up",
+            "productIds": [
+              "custom-hbm"
+            ]
+          }
+        ],
         "supplierRelations": [],
         "decisionFocus": []
       },
@@ -10400,9 +10417,13 @@
       },
       "executiveLens": {
         "question": "Region Ramp · Cluster Goodput · Cost/Task",
-        "painSignals": [],
+        "painSignals": [
+          "패키징·파운드리"
+        ],
         "riskSignals": [],
-        "recommendedProducts": [],
+        "recommendedProducts": [
+          "custom-hbm"
+        ],
         "actions": [
           {
             "phase": "DIAGNOSE",
@@ -10510,7 +10531,15 @@
         ],
         "basis": "기준선"
       },
-      "evidence": [],
+      "evidence": [
+        {
+          "title": "SK실트론, 6억900만달러에 폴리실리콘 공급 계약",
+          "source": "digitimes.com",
+          "sourceClass": "authoritative-media",
+          "url": "https://www.digitimes.com/news/a20261203vl208/sk-siltron-polysilicon-silicon-wafer-shipments-2027.html",
+          "date": "2026-12-03"
+        }
+      ],
       "sources": [
         {
           "id": "oracle-ai-infrastructure",
@@ -12546,6 +12575,13 @@
         "basis": "기준선"
       },
       "evidence": [
+        {
+          "title": "Terafab의 성장통은 TSMC에 대한 Intel의 새로운 경쟁 전선을 열어줌",
+          "source": "digitimes.com",
+          "sourceClass": "authoritative-media",
+          "url": "https://www.digitimes.com/news/a20261203vl204/manufacturing-intel-tsmc-elon-musk-tesla.html",
+          "date": "2026-12-03"
+        },
         {
           "title": "\"DRAM 대부\" Kau, TSMC DRAM 소문을 거부하고 2년 내 CXMT의 10Fab 램프로 인한 과잉 위험 경고",
           "source": "TrendForce",
