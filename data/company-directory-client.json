@@ -1,8 +1,8 @@
 {
   "schemaVersion": "1.0",
   "clientArtifact": true,
-  "runId": "47185235106",
-  "generatedAt": "2026-12-03T19:44:32.638Z",
+  "runId": "47241846123",
+  "generatedAt": "2026-12-04T01:34:23.682Z",
   "automation": {
     "registry": "data/accounts.json",
     "companyFacts": "data/company-intelligence.json",
@@ -578,7 +578,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-07-31",
-        "ageDays": 125
+        "ageDays": 126
       }
     },
     {
@@ -896,7 +896,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-08-29",
-        "ageDays": 96
+        "ageDays": 97
       }
     },
     {
@@ -1651,7 +1651,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-09-02",
-        "ageDays": 92
+        "ageDays": 93
       }
     },
     {
@@ -1935,7 +1935,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-08-29",
-        "ageDays": 96
+        "ageDays": 97
       }
     },
     {
@@ -2769,7 +2769,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-08-27",
-        "ageDays": 98
+        "ageDays": 99
       }
     },
     {
@@ -2877,17 +2877,7 @@
             "sourceId": "ms-google-asic-2026-08"
           }
         ],
-        "painAxes": [
-          {
-            "id": "logic-boundary",
-            "label": "로직 경계",
-            "mentions": 1,
-            "trend": "up",
-            "productIds": [
-              "custom-hbm"
-            ]
-          }
-        ],
+        "painAxes": [],
         "supplierRelations": [],
         "decisionFocus": []
       },
@@ -2917,9 +2907,7 @@
       },
       "executiveLens": {
         "question": "HBM 구매 주체·I/O 인터페이스·최종 패키징 책임 확인 · 매출 총액보다 부가가치·수율 부담·운전자본 검토",
-        "painSignals": [
-          "로직 경계"
-        ],
+        "painSignals": [],
         "riskSignals": [],
         "recommendedProducts": [],
         "actions": [
@@ -3382,7 +3370,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-08-29",
-        "ageDays": 96
+        "ageDays": 97
       }
     },
     {
@@ -4267,7 +4255,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-08-27",
-        "ageDays": 98
+        "ageDays": 99
       }
     },
     {
@@ -4829,7 +4817,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-08-27",
-        "ageDays": 98
+        "ageDays": 99
       }
     },
     {
@@ -5255,7 +5243,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-07-08",
-        "ageDays": 148
+        "ageDays": 149
       }
     },
     {
@@ -5491,7 +5479,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-08-29",
-        "ageDays": 96
+        "ageDays": 97
       }
     },
     {
@@ -6574,7 +6562,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-08-27",
-        "ageDays": 98
+        "ageDays": 99
       }
     },
     {
@@ -7095,7 +7083,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-08-27",
-        "ageDays": 98
+        "ageDays": 99
       }
     },
     {
@@ -7656,7 +7644,15 @@
           }
         ]
       },
-      "evidence": [],
+      "evidence": [
+        {
+          "title": "공개 근거",
+          "source": "Microsoft Official Blog",
+          "sourceClass": "public",
+          "url": "https://blogs.microsoft.com/blog/2026/01/26/maia-200-the-ai-accelerator-built-for-inference",
+          "date": "2026-01-26"
+        }
+      ],
       "sources": [
         {
           "id": "microsoft-ai-infra",
@@ -7693,7 +7689,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-08-27",
-        "ageDays": 98
+        "ageDays": 99
       }
     },
     {
@@ -7814,16 +7810,6 @@
         ],
         "painAxes": [
           {
-            "id": "capacity",
-            "label": "용량",
-            "mentions": 2,
-            "trend": "up",
-            "productIds": [
-              "ai-d-b",
-              "ai-n-d"
-            ]
-          },
-          {
             "id": "bandwidth",
             "label": "대역폭",
             "mentions": 1,
@@ -7831,6 +7817,16 @@
             "productIds": [
               "custom-hbm",
               "ai-n-b"
+            ]
+          },
+          {
+            "id": "capacity",
+            "label": "용량",
+            "mentions": 1,
+            "trend": "up",
+            "productIds": [
+              "ai-d-b",
+              "ai-n-d"
             ]
           }
         ],
@@ -7934,15 +7930,15 @@
       "executiveLens": {
         "question": "Qualification · Ramp · Package Capacity",
         "painSignals": [
-          "용량",
-          "대역폭"
+          "대역폭",
+          "용량"
         ],
         "riskSignals": [],
         "recommendedProducts": [
-          "ai-d-b",
-          "ai-n-d",
           "custom-hbm",
-          "ai-n-b"
+          "ai-n-b",
+          "ai-d-b",
+          "ai-n-d"
         ],
         "actions": [
           {
@@ -8546,14 +8542,7 @@
           }
         ],
         "capexBasis": "기준선",
-        "commentBasis": "기준선",
-        "observed": {
-          "headline": "Phison CEO says AI giants won't slow despite Nvidia turmoil, scraps Taoyuan plans over Micron labor dispute",
-          "url": "https://www.digitimes.com/news/a20261120PD201/phison-ceo-nvidia-micron-investment.html",
-          "date": "2026-11-20",
-          "source": "digitimes",
-          "observedCount": 1
-        }
+        "commentBasis": "기준선"
       },
       "signals": {
         "capex": [
@@ -9414,14 +9403,7 @@
           "date": "2026-11-30"
         },
         {
-          "title": "Phison CEO says AI giants won't slow despite Nvidia turmoil, scraps Taoyuan plans over Micron labor dispute",
-          "source": "digitimes",
-          "sourceClass": "authoritative-media",
-          "url": "https://www.digitimes.com/news/a20261120pd201/phison-ceo-nvidia-micron-investment.html",
-          "date": "2026-11-20"
-        },
-        {
-          "title": "\"DRAM 대부\" Kau, TSMC DRAM 소문을 거부하고 2년 내 CXMT의 10Fab 램프로 인한 과잉 위험 경고",
+          "title": "“DRAM Godfather” Kau Rejects TSMC DRAM Rumors, Flags Glut Risk from CXMT’s 10-Fab Ramp Within 2 Years",
           "source": "TrendForce",
           "sourceClass": "news",
           "url": "https://www.trendforce.com/news/2026/11/11/news-dram-godfather-kau-rejects-tsmc-dram-rumors-warns-of-supply-glut-as-cxmts-10-fabs-ramp-up-within-2-years",
@@ -9580,7 +9562,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-10-13",
-        "ageDays": 51
+        "ageDays": 52
       }
     },
     {
@@ -10271,7 +10253,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-08-27",
-        "ageDays": 98
+        "ageDays": 99
       }
     },
     {
@@ -10381,17 +10363,7 @@
             "sourceId": "oracle-ai-infrastructure"
           }
         ],
-        "painAxes": [
-          {
-            "id": "logic-boundary",
-            "label": "로직 경계",
-            "mentions": 1,
-            "trend": "up",
-            "productIds": [
-              "custom-hbm"
-            ]
-          }
-        ],
+        "painAxes": [],
         "supplierRelations": [],
         "decisionFocus": []
       },
@@ -10428,15 +10400,11 @@
       },
       "executiveLens": {
         "question": "Region Ramp · Cluster Goodput · Cost/Task",
-        "painSignals": [
-          "로직 경계"
-        ],
+        "painSignals": [],
         "riskSignals": [
           "스펙 게이트"
         ],
-        "recommendedProducts": [
-          "custom-hbm"
-        ],
+        "recommendedProducts": [],
         "actions": [
           {
             "phase": "DIAGNOSE",
@@ -10573,7 +10541,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-09-10",
-        "ageDays": 84
+        "ageDays": 85
       }
     },
     {
@@ -10934,7 +10902,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-08-27",
-        "ageDays": 98
+        "ageDays": 99
       }
     },
     {
@@ -11048,7 +11016,7 @@
           {
             "id": "bandwidth",
             "label": "대역폭",
-            "mentions": 2,
+            "mentions": 1,
             "trend": "up",
             "productIds": [
               "custom-hbm",
@@ -11244,13 +11212,6 @@
           "sourceClass": "authoritative-media",
           "url": "https://technews.tw/2026/12/03/tesla-scraps-ai4-5-chip-over-memory-bandwidth-issues",
           "date": "2026-12-03"
-        },
-        {
-          "title": "Tesla는 AI4.5 차량 칩을 폐기하여 자율 주행 하드웨어 로드맵에 공백을 남긴 것으로 알려졌음",
-          "source": "digitimes.com",
-          "sourceClass": "authoritative-media",
-          "url": "https://www.digitimes.com/news/a20261203vl223/tesla-hardware-vehicle-chips-switch.html",
-          "date": "2026-12-03"
         }
       ],
       "sources": [
@@ -11265,7 +11226,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-08-27",
-        "ageDays": 98
+        "ageDays": 99
       }
     },
     {
@@ -11498,13 +11459,13 @@
           {
             "key": "tech:Silicon Photonics",
             "label": "Silicon Photonics",
-            "headline": "주간 뉴스 정리: 메모리 거대 기업이 다년간 계약을 체결했습니다. 인텔 18A, 수율 70% 달성",
-            "url": "https://www.digitimes.com/news/a20261130VL200/weekly-news-roundup-micron-samsung-sk-hynix-intel-capacity-demand-2026.html",
+            "headline": "MA-tek shifts growth engine toward silicon photonics as Japan and US revenues surge",
+            "url": "https://www.digitimes.com/news/a20261202PD238/ma-tek-siph-cpo-revenue-growth-2026.html",
             "source": "digitimes.com",
-            "asOf": "2026-11-30",
+            "asOf": "2026-12-03",
             "firstSeen": "2026-10-17",
-            "lastSeen": "2026-11-30",
-            "seenCount": 12
+            "lastSeen": "2026-12-03",
+            "seenCount": 13
           },
           {
             "key": "tech:CPO",
@@ -11530,8 +11491,8 @@
           "gate": "Energy/Task · 상호운용성",
           "hold": "지속",
           "firstSeen": "2026-10-17",
-          "lastSeen": "2026-11-30",
-          "evidenceCount": 12,
+          "lastSeen": "2026-12-03",
+          "evidenceCount": 13,
           "evidenceIds": [
             "0x8jxps",
             "0pap1z3",
@@ -11544,11 +11505,12 @@
             "1tz1p8c",
             "12990h7",
             "1rc0vl8",
-            "166se8l"
+            "166se8l",
+            "1tjcze4"
           ],
-          "evidence": "주간 뉴스 정리: 메모리 거대 기업이 다년간 계약을 체결했습니다. 인텔 18A, 수율 70% 달성",
+          "evidence": "MA-tek shifts growth engine toward silicon photonics as Japan and US revenues surge",
           "source": "digitimes.com",
-          "url": "https://www.digitimes.com/news/a20261130VL200/weekly-news-roundup-micron-samsung-sk-hynix-intel-capacity-demand-2026.html"
+          "url": "https://www.digitimes.com/news/a20261202PD238/ma-tek-siph-cpo-revenue-growth-2026.html"
         },
         {
           "technology": "CPO",
@@ -11599,11 +11561,11 @@
           "executionGate": "Energy/Task · 상호운용성",
           "stage": "EXPLORE",
           "evidence": {
-            "title": "주간 뉴스 정리: 메모리 거대 기업이 다년간 계약을 체결했습니다. 인텔 18A, 수율 70% 달성",
+            "title": "MA-tek shifts growth engine toward silicon photonics as Japan and US revenues surge",
             "source": "digitimes.com",
-            "url": "https://www.digitimes.com/news/a20261130VL200/weekly-news-roundup-micron-samsung-sk-hynix-intel-capacity-demand-2026.html",
-            "asOf": "2026-11-30",
-            "count": 12
+            "url": "https://www.digitimes.com/news/a20261202PD238/ma-tek-siph-cpo-revenue-growth-2026.html",
+            "asOf": "2026-12-03",
+            "count": 13
           }
         },
         {
@@ -11689,6 +11651,13 @@
           "sourceClass": "public",
           "url": "https://nvidianews.nvidia.com/news/nvidia-and-coherent-announce-strategic-partnership-to-develop-optics-technology-to-scale-next-generation-data-center-architecture",
           "date": "2026-03-02"
+        },
+        {
+          "title": "MA-tek shifts growth engine toward silicon photonics as Japan and US revenues surge",
+          "source": "digitimes.com",
+          "sourceClass": "authoritative-media",
+          "url": "https://www.digitimes.com/news/a20261202pd238/ma-tek-siph-cpo-revenue-growth-2026.html",
+          "date": "2026-12-03"
         }
       ],
       "sources": [
@@ -11704,7 +11673,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-08-29",
-        "ageDays": 96
+        "ageDays": 97
       }
     },
     {
@@ -11825,17 +11794,7 @@
             "sourceId": "tsmc-3dfabric"
           }
         ],
-        "painAxes": [
-          {
-            "id": "logic-boundary",
-            "label": "로직 경계",
-            "mentions": 1,
-            "trend": "up",
-            "productIds": [
-              "custom-hbm"
-            ]
-          }
-        ],
+        "painAxes": [],
         "supplierRelations": [],
         "decisionFocus": [
           "선단 노드 양산 램프와 고객 제품 전환",
@@ -11874,9 +11833,7 @@
       },
       "executiveLens": {
         "question": "Node Slot · Yield · Package Allocation",
-        "painSignals": [
-          "로직 경계"
-        ],
+        "painSignals": [],
         "riskSignals": [],
         "recommendedProducts": [],
         "actions": [
@@ -12639,7 +12596,7 @@
           "date": "2026-12-03"
         },
         {
-          "title": "\"DRAM 대부\" Kau, TSMC DRAM 소문을 거부하고 2년 내 CXMT의 10Fab 램프로 인한 과잉 위험 경고",
+          "title": "“DRAM Godfather” Kau Rejects TSMC DRAM Rumors, Flags Glut Risk from CXMT’s 10-Fab Ramp Within 2 Years",
           "source": "TrendForce",
           "sourceClass": "news",
           "url": "https://www.trendforce.com/news/2026/11/11/news-dram-godfather-kau-rejects-tsmc-dram-rumors-warns-of-supply-glut-as-cxmts-10-fabs-ramp-up-within-2-years",
@@ -12682,7 +12639,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-10-13",
-        "ageDays": 51
+        "ageDays": 52
       }
     },
     {
@@ -13222,7 +13179,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-08-29",
-        "ageDays": 96
+        "ageDays": 97
       }
     },
     {
@@ -14114,7 +14071,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-10-13",
-        "ageDays": 51
+        "ageDays": 52
       }
     },
     {
@@ -15116,7 +15073,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-10-08",
-        "ageDays": 56
+        "ageDays": 57
       }
     },
     {
@@ -16457,7 +16414,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-10-13",
-        "ageDays": 51
+        "ageDays": 52
       }
     },
     {
@@ -16927,7 +16884,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-09-09",
-        "ageDays": 85
+        "ageDays": 86
       }
     },
     {
@@ -17223,7 +17180,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-09-02",
-        "ageDays": 92
+        "ageDays": 93
       }
     },
     {
@@ -17467,7 +17424,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-08-29",
-        "ageDays": 96
+        "ageDays": 97
       }
     },
     {
@@ -17786,7 +17743,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-08-11",
-        "ageDays": 114
+        "ageDays": 115
       }
     },
     {
@@ -18043,7 +18000,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-08-29",
-        "ageDays": 96
+        "ageDays": 97
       }
     },
     {
@@ -18271,7 +18228,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-05-26",
-        "ageDays": 191
+        "ageDays": 192
       }
     },
     {
@@ -18481,7 +18438,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-03-16",
-        "ageDays": 262
+        "ageDays": 263
       }
     },
     {
@@ -18734,7 +18691,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-08-24",
-        "ageDays": 101
+        "ageDays": 102
       }
     },
     {
@@ -19014,7 +18971,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-06-01",
-        "ageDays": 185
+        "ageDays": 186
       }
     },
     {
@@ -19237,7 +19194,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-07-31",
-        "ageDays": 125
+        "ageDays": 126
       }
     },
     {
@@ -19539,7 +19496,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-10-13",
-        "ageDays": 51
+        "ageDays": 52
       }
     },
     {
@@ -19763,7 +19720,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-07-31",
-        "ageDays": 125
+        "ageDays": 126
       }
     },
     {
@@ -19972,7 +19929,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-07-31",
-        "ageDays": 125
+        "ageDays": 126
       }
     },
     {
@@ -20223,7 +20180,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-07-31",
-        "ageDays": 125
+        "ageDays": 126
       }
     }
   ],
