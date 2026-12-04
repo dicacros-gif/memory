@@ -1,12 +1,12 @@
 {
   "schemaVersion": "1.0",
   "clientArtifact": true,
-  "runId": "47338175008",
-  "generatedAt": "2026-12-04T13:06:37.502Z",
+  "runId": "47399890157",
+  "generatedAt": "2026-12-04T18:52:50.125Z",
   "coverage": {
-    "companiesObserved": 36,
-    "companiesWithDerivedDemand": 29,
-    "derivedRequirements": 116,
+    "companiesObserved": 37,
+    "companiesWithDerivedDemand": 30,
+    "derivedRequirements": 118,
     "rules": 40,
     "unmappedTechnologies": []
   },
@@ -227,6 +227,35 @@
     "skhynix": {
       "requirements": [
         {
+          "technology": "HBF",
+          "systemShift": "Context 데이터가 HBM 용량을 넘어서며 별도 계층이 필요",
+          "memoryNeed": "Hot·Warm·Cold 수명별 용량 계층",
+          "productAxis": "AI-NAND",
+          "stage": "POC",
+          "gate": "Lighthouse Workload · 상호운용성 · Cost/Query",
+          "hold": "지속",
+          "firstSeen": "2026-08-24",
+          "lastSeen": "2026-12-04",
+          "evidenceCount": 12,
+          "evidenceIds": [
+            "0gftxol",
+            "0fv1za0",
+            "1etr26h",
+            "0g51kyz",
+            "1ejrghi",
+            "0ua1xwd",
+            "04mscny",
+            "0mv3g4i",
+            "0o7c4j5",
+            "1t0k2ik",
+            "0sl0qr4",
+            "00g8wom"
+          ],
+          "evidence": "SK Hynix faces hurdles in bringing HBF to market",
+          "source": "digitimes.com",
+          "url": "https://www.digitimes.com/news/a20261204PD208/sk-hynix-nand-development-flash-data.html"
+        },
+        {
           "technology": "HBM4",
           "systemShift": "가속기 세대 전환으로 스택당 대역폭과 적층 높이가 함께 상승",
           "memoryNeed": "대역폭·용량·열·수율을 같은 일정으로 동시 확보",
@@ -273,34 +302,6 @@
           "evidence": "AWS, 삼성·SKHY와 차세대 HBM 논의 중",
           "source": "digitimes.com",
           "url": "https://www.digitimes.com/news/a20261204VL222/aws-amazon-hbm-sk-hynix-samsung.html"
-        },
-        {
-          "technology": "HBF",
-          "systemShift": "Context 데이터가 HBM 용량을 넘어서며 별도 계층이 필요",
-          "memoryNeed": "Hot·Warm·Cold 수명별 용량 계층",
-          "productAxis": "AI-NAND",
-          "stage": "POC",
-          "gate": "Lighthouse Workload · 상호운용성 · Cost/Query",
-          "hold": "지속",
-          "firstSeen": "2026-08-24",
-          "lastSeen": "2026-11-30",
-          "evidenceCount": 11,
-          "evidenceIds": [
-            "0gftxol",
-            "0fv1za0",
-            "1etr26h",
-            "0g51kyz",
-            "1ejrghi",
-            "0ua1xwd",
-            "04mscny",
-            "0mv3g4i",
-            "0o7c4j5",
-            "1t0k2ik",
-            "0sl0qr4"
-          ],
-          "evidence": "SKHY, 맞춤형 HBM 확장 위해 TSMC 3nm 인재 노린다",
-          "source": "digitimes.com",
-          "url": "https://www.digitimes.com/news/a20261130PD208/sk-hynix-hbm-3nm-tsmc-talent.html"
         },
         {
           "technology": "eSSD",
@@ -599,6 +600,24 @@
           "evidence": "Skymizer는 Egis와 협력하여 12nm 및 6nm AI 가속기 개발",
           "source": "digitimes.com",
           "url": "https://www.digitimes.com/news/a20261027PD246/skymizer-startup-12nm-6nm-egistec.html"
+        },
+        {
+          "technology": "CPO",
+          "systemShift": "랙·팟 규모에서 Fabric 전력이 메모리와 같은 예산을 다투고, 광연결이 프로세서 간을 넘어 메모리 인터페이스까지 확장 검토",
+          "memoryNeed": "Memory와 Fabric을 한 아키텍처에서 함께 비교 · 로드맵 목표는 노드당 100Tb/s 초과 · 1pJ/bit 미만 · 칩간 지연 10ns 미만 (Nature Electronics 리뷰 2026 · 2D CPO → 2.5D 인터포저 → 3D 이종적층)",
+          "productAxis": "System",
+          "stage": "SELECTIVE",
+          "gate": "Goodput/MW · Bytes/Task · 열관리 · 양산 복잡도 · 표준화",
+          "hold": "관측",
+          "firstSeen": "2026-12-04",
+          "lastSeen": "2026-12-04",
+          "evidenceCount": 1,
+          "evidenceIds": [
+            "1h8bz74"
+          ],
+          "evidence": "JCET, XDIPE로 TSMC의 COUPE와 맞붙어 3.2T CPO 광학 엔진 출시",
+          "source": "digitimes.com",
+          "url": "https://www.digitimes.com/news/a20261204PD217/jcet-osat-cpo-tsmc-packaging.html"
         },
         {
           "technology": "HBF",
@@ -1765,8 +1784,8 @@
           "gate": "Lighthouse Workload · 상호운용성 · Cost/Query",
           "hold": "지속",
           "firstSeen": "2026-08-28",
-          "lastSeen": "2026-11-24",
-          "evidenceCount": 12,
+          "lastSeen": "2026-12-04",
+          "evidenceCount": 13,
           "evidenceIds": [
             "0fv1za0",
             "1etr26h",
@@ -1779,7 +1798,8 @@
             "1t0k2ik",
             "0hmnpt6",
             "0hco447",
-            "0hcr9m6"
+            "0hcr9m6",
+            "16k6wh3"
           ],
           "evidence": "메모리 벽 확장: AI용 Sandisk의 고대역폭 플래시 뒤에 ...",
           "source": "sandisk.com",
@@ -2441,6 +2461,28 @@
           "evidence": "HPE는 CXL 기술을 사용하여 DDR4 메모리를 새 서버로 확장하여 하드웨어 아키텍처에서 IT 장비 재활용을 촉진합니다.",
           "source": "ithome.com.tw",
           "url": "https://www.ithome.com.tw/news/181001"
+        }
+      ]
+    },
+    "jcet": {
+      "requirements": [
+        {
+          "technology": "CPO",
+          "systemShift": "랙·팟 규모에서 Fabric 전력이 메모리와 같은 예산을 다투고, 광연결이 프로세서 간을 넘어 메모리 인터페이스까지 확장 검토",
+          "memoryNeed": "Memory와 Fabric을 한 아키텍처에서 함께 비교 · 로드맵 목표는 노드당 100Tb/s 초과 · 1pJ/bit 미만 · 칩간 지연 10ns 미만 (Nature Electronics 리뷰 2026 · 2D CPO → 2.5D 인터포저 → 3D 이종적층)",
+          "productAxis": "System",
+          "stage": "SELECTIVE",
+          "gate": "Goodput/MW · Bytes/Task · 열관리 · 양산 복잡도 · 표준화",
+          "hold": "관측",
+          "firstSeen": "2026-12-04",
+          "lastSeen": "2026-12-04",
+          "evidenceCount": 1,
+          "evidenceIds": [
+            "1h8bz74"
+          ],
+          "evidence": "JCET, XDIPE로 TSMC의 COUPE와 맞붙어 3.2T CPO 광학 엔진 출시",
+          "source": "digitimes.com",
+          "url": "https://www.digitimes.com/news/a20261204PD217/jcet-osat-cpo-tsmc-packaging.html"
         }
       ]
     }

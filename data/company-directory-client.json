@@ -1,8 +1,8 @@
 {
   "schemaVersion": "1.0",
   "clientArtifact": true,
-  "runId": "47338175008",
-  "generatedAt": "2026-12-04T13:06:37.502Z",
+  "runId": "47399890157",
+  "generatedAt": "2026-12-04T18:52:50.125Z",
   "automation": {
     "registry": "data/accounts.json",
     "companyFacts": "data/company-intelligence.json",
@@ -3510,18 +3510,7 @@
             "sourceId": "nvidia-nvhbm-2026"
           }
         ],
-        "painAxes": [
-          {
-            "id": "bandwidth",
-            "label": "대역폭",
-            "mentions": 1,
-            "trend": "up",
-            "productIds": [
-              "custom-hbm",
-              "ai-n-b"
-            ]
-          }
-        ],
+        "painAxes": [],
         "supplierRelations": [
           {
             "supplierId": "skhynix",
@@ -3625,14 +3614,9 @@
       },
       "executiveLens": {
         "question": "NVHBM Qualification · NVLink/MGX Interop · Rack Power/TCO",
-        "painSignals": [
-          "대역폭"
-        ],
+        "painSignals": [],
         "riskSignals": [],
-        "recommendedProducts": [
-          "custom-hbm",
-          "ai-n-b"
-        ],
+        "recommendedProducts": [],
         "actions": [
           {
             "phase": "DIAGNOSE",
@@ -4356,13 +4340,6 @@
           "sourceClass": "public",
           "url": "https://nvidianews.nvidia.com/news/aws-and-nvidia-to-deliver-2-million-additional-gpus-and-next-generation-infrastructure-for-agentic-and-physical-ai",
           "date": "2026-05-20"
-        },
-        {
-          "title": "AWS, 삼성·SKHY와 차세대 HBM 논의 중",
-          "source": "digitimes.com",
-          "sourceClass": "authoritative-media",
-          "url": "https://www.digitimes.com/news/a20261204vl222/aws-amazon-hbm-sk-hynix-samsung.html",
-          "date": "2026-12-04"
         },
         {
           "title": "SKHY, 2027년 조직 개편 발표: 미국 기술 대기업 전담팀 구성, 미국·일본·대만 AI R&D 레이아웃 확대",
@@ -8000,6 +7977,16 @@
         ],
         "painAxes": [
           {
+            "id": "capacity",
+            "label": "용량",
+            "mentions": 2,
+            "trend": "up",
+            "productIds": [
+              "ai-d-b",
+              "ai-n-d"
+            ]
+          },
+          {
             "id": "bandwidth",
             "label": "대역폭",
             "mentions": 1,
@@ -8007,16 +7994,6 @@
             "productIds": [
               "custom-hbm",
               "ai-n-b"
-            ]
-          },
-          {
-            "id": "capacity",
-            "label": "용량",
-            "mentions": 1,
-            "trend": "up",
-            "productIds": [
-              "ai-d-b",
-              "ai-n-d"
             ]
           }
         ],
@@ -8120,15 +8097,15 @@
       "executiveLens": {
         "question": "Qualification · Ramp · Package Capacity",
         "painSignals": [
-          "대역폭",
-          "용량"
+          "용량",
+          "대역폭"
         ],
         "riskSignals": [],
         "recommendedProducts": [
-          "custom-hbm",
-          "ai-n-b",
           "ai-d-b",
-          "ai-n-d"
+          "ai-n-d",
+          "custom-hbm",
+          "ai-n-b"
         ],
         "actions": [
           {
@@ -8732,7 +8709,14 @@
           }
         ],
         "capexBasis": "기준선",
-        "commentBasis": "기준선"
+        "commentBasis": "기준선",
+        "observed": {
+          "headline": "삼성, SKHY, 미국의 Nvidia 칩 규제로 인해 새로운 위험에 직면",
+          "url": "https://www.digitimes.com/news/a20261204VL234/chips-sk-hynix-samsung-nvidia-data.html",
+          "date": "2026-12-04",
+          "source": "digitimes.com",
+          "observedCount": 2
+        }
       },
       "signals": {
         "capex": [
@@ -9586,6 +9570,13 @@
           "date": "2026-07-25"
         },
         {
+          "title": "삼성, SKHY, 미국의 Nvidia 칩 규제로 인해 새로운 위험에 직면",
+          "source": "digitimes.com",
+          "sourceClass": "authoritative-media",
+          "url": "https://www.digitimes.com/news/a20261204vl234/chips-sk-hynix-samsung-nvidia-data.html",
+          "date": "2026-12-04"
+        },
+        {
           "title": "SKHY, 2027년 조직 개편 발표: 미국 기술 대기업 전담팀 구성, 미국·일본·대만 AI R&D 레이아웃 확대",
           "source": "finance.technews.tw",
           "sourceClass": "authoritative-media",
@@ -9600,11 +9591,11 @@
           "date": "2026-11-30"
         },
         {
-          "title": "\"DRAM 대부\" Kau, TSMC DRAM 소문을 거부하고 2년 내 CXMT의 10Fab 램프로 인한 과잉 위험 경고",
-          "source": "TrendForce",
-          "sourceClass": "news",
-          "url": "https://www.trendforce.com/news/2026/11/11/news-dram-godfather-kau-rejects-tsmc-dram-rumors-warns-of-supply-glut-as-cxmts-10-fabs-ramp-up-within-2-years",
-          "date": "2026-11-11"
+          "title": "Phison CEO says AI giants won't slow despite Nvidia turmoil, scraps Taoyuan plans over Micron labor dispute",
+          "source": "digitimes",
+          "sourceClass": "authoritative-media",
+          "url": "https://www.digitimes.com/news/a20261120pd201/phison-ceo-nvidia-micron-investment.html",
+          "date": "2026-11-20"
         }
       ],
       "sources": [
@@ -11814,13 +11805,6 @@
           "sourceClass": "public",
           "url": "https://nvidianews.nvidia.com/news/nvidia-and-coherent-announce-strategic-partnership-to-develop-optics-technology-to-scale-next-generation-data-center-architecture",
           "date": "2026-03-02"
-        },
-        {
-          "title": "MA-tek, 일본과 미국 매출 급증에 따라 성장 엔진을 실리콘 포토닉스로 전환",
-          "source": "digitimes.com",
-          "sourceClass": "authoritative-media",
-          "url": "https://www.digitimes.com/news/a20261202pd238/ma-tek-siph-cpo-revenue-growth-2026.html",
-          "date": "2026-12-03"
         }
       ],
       "sources": [
@@ -11961,7 +11945,7 @@
           {
             "id": "package-foundry",
             "label": "패키징·파운드리",
-            "mentions": 1,
+            "mentions": 2,
             "trend": "up",
             "productIds": [
               "custom-hbm"
@@ -12270,6 +12254,17 @@
             "seenCount": 2
           },
           {
+            "key": "tech:CPO",
+            "label": "CPO",
+            "headline": "JCET, XDIPE로 TSMC의 COUPE와 맞붙어 3.2T CPO 광학 엔진 출시",
+            "url": "https://www.digitimes.com/news/a20261204PD217/jcet-osat-cpo-tsmc-packaging.html",
+            "source": "digitimes.com",
+            "asOf": "2026-12-04",
+            "firstSeen": "2026-12-04",
+            "lastSeen": "2026-12-04",
+            "seenCount": 1
+          },
+          {
             "key": "tech:HBF",
             "label": "HBF",
             "headline": "SKHY, 맞춤형 HBM 확장 위해 TSMC 3nm 인재 노린다",
@@ -12490,6 +12485,24 @@
           "url": "https://www.digitimes.com/news/a20261027PD246/skymizer-startup-12nm-6nm-egistec.html"
         },
         {
+          "technology": "CPO",
+          "systemShift": "랙·팟 규모에서 Fabric 전력이 메모리와 같은 예산을 다투고, 광연결이 프로세서 간을 넘어 메모리 인터페이스까지 확장 검토",
+          "memoryNeed": "Memory와 Fabric을 한 아키텍처에서 함께 비교 · 로드맵 목표는 노드당 100Tb/s 초과 · 1pJ/bit 미만 · 칩간 지연 10ns 미만 (Nature Electronics 리뷰 2026 · 2D CPO → 2.5D 인터포저 → 3D 이종적층)",
+          "productAxis": "System",
+          "stage": "SELECTIVE",
+          "gate": "Goodput/MW · Bytes/Task · 열관리 · 양산 복잡도 · 표준화",
+          "hold": "관측",
+          "firstSeen": "2026-12-04",
+          "lastSeen": "2026-12-04",
+          "evidenceCount": 1,
+          "evidenceIds": [
+            "1h8bz74"
+          ],
+          "evidence": "JCET, XDIPE로 TSMC의 COUPE와 맞붙어 3.2T CPO 광학 엔진 출시",
+          "source": "digitimes.com",
+          "url": "https://www.digitimes.com/news/a20261204PD217/jcet-osat-cpo-tsmc-packaging.html"
+        },
+        {
           "technology": "HBF",
           "systemShift": "Context 데이터가 HBM 용량을 넘어서며 별도 계층이 필요",
           "memoryNeed": "Hot·Warm·Cold 수명별 용량 계층",
@@ -12581,6 +12594,34 @@
           }
         },
         {
+          "id": "tsmc:cpo:foundry-package",
+          "accountId": "tsmc",
+          "account": "TSMC",
+          "layer": "foundry-package",
+          "status": "watch",
+          "statusLabel": "추가 검증",
+          "signal": "CPO · 관측",
+          "systemShift": "랙·팟 규모에서 Fabric 전력이 메모리와 같은 예산을 다투고, 광연결이 프로세서 간을 넘어 메모리 인터페이스까지 확장 검토",
+          "painPoint": "랙·팟 규모에서 Fabric 전력이 메모리와 같은 예산을 다투고, 광연결이 프로세서 간을 넘어 메모리 인터페이스까지 확장 검토가 Package Yield·Capacity 일정과 동시에 걸림",
+          "memoryRequirement": "Memory와 Fabric을 한 아키텍처에서 함께 비교 · 로드맵 목표는 노드당 100Tb/s 초과 · 1pJ/bit 미만 · 칩간 지연 10ns 미만 (Nature Electronics 리뷰 2026 · 2D CPO → 2.5D 인터포저 → 3D 이종적층)",
+          "productAxis": "System",
+          "solution": "System와 Logic·Package 공정의 공동 Ramp 계획",
+          "products": [
+            "System"
+          ],
+          "newBiz": "Known-good-die·Package Capacity 연동 공급",
+          "economics": "Package Throughput · Yield · Ramp Lead Time",
+          "executionGate": "Goodput/MW · Bytes/Task · 열관리 · 양산 복잡도 · 표준화",
+          "stage": "SELECTIVE",
+          "evidence": {
+            "title": "JCET, XDIPE로 TSMC의 COUPE와 맞붙어 3.2T CPO 광학 엔진 출시",
+            "source": "digitimes.com",
+            "url": "https://www.digitimes.com/news/a20261204PD217/jcet-osat-cpo-tsmc-packaging.html",
+            "asOf": "2026-12-04",
+            "count": 1
+          }
+        },
+        {
           "id": "tsmc:cowos:foundry-package",
           "accountId": "tsmc",
           "account": "TSMC",
@@ -12632,34 +12673,6 @@
             "title": "SKHY, 맞춤형 HBM 확장 위해 TSMC 3nm 인재 노린다",
             "source": "digitimes.com",
             "url": "https://www.digitimes.com/news/a20261130PD208/sk-hynix-hbm-3nm-tsmc-talent.html",
-            "asOf": "2026-11-30",
-            "count": 1
-          }
-        },
-        {
-          "id": "tsmc:hbm5:foundry-package",
-          "accountId": "tsmc",
-          "account": "TSMC",
-          "layer": "foundry-package",
-          "status": "watch",
-          "statusLabel": "추가 검증",
-          "signal": "HBM5 · 관측",
-          "systemShift": "차차세대 논의가 시작되며 구조 선택지가 다시 열림",
-          "painPoint": "차차세대 논의가 시작되며 구조 선택지가 다시 열림가 Package Yield·Capacity 일정과 동시에 걸림",
-          "memoryRequirement": "적층 구조와 인터페이스를 고객 로드맵과 함께 선정",
-          "productAxis": "HBM",
-          "solution": "HBM와 Logic·Package 공정의 공동 Ramp 계획",
-          "products": [
-            "HBM"
-          ],
-          "newBiz": "Known-good-die·Package Capacity 연동 공급",
-          "economics": "Package Throughput · Yield · Ramp Lead Time",
-          "executionGate": "Architecture Freeze 전 공동 정의",
-          "stage": "EXPLORE",
-          "evidence": {
-            "title": "Google은 맞춤형 HBM5 디자인을 위해 MediaTek을 활용할 수 있습니다.",
-            "source": "digitimes.com",
-            "url": "https://www.digitimes.com/news/a20261130VL209/google-design-mediatek-hbm-accelerator.html",
             "asOf": "2026-11-30",
             "count": 1
           }
@@ -12776,6 +12789,13 @@
         "basis": "기준선"
       },
       "evidence": [
+        {
+          "title": "JCET, XDIPE로 TSMC의 COUPE와 맞붙어 3.2T CPO 광학 엔진 출시",
+          "source": "digitimes.com",
+          "sourceClass": "authoritative-media",
+          "url": "https://www.digitimes.com/news/a20261204pd217/jcet-osat-cpo-tsmc-packaging.html",
+          "date": "2026-12-04"
+        },
         {
           "title": "TSMC, 170억 달러 투자로 구마모토 팹을 3nm로 업그레이드",
           "source": "digitimes.com",
@@ -15976,13 +15996,13 @@
           {
             "key": "tech:HBF",
             "label": "HBF",
-            "headline": "SKHY, 맞춤형 HBM 확장 위해 TSMC 3nm 인재 노린다",
-            "url": "https://www.digitimes.com/news/a20261130PD208/sk-hynix-hbm-3nm-tsmc-talent.html",
+            "headline": "SK Hynix faces hurdles in bringing HBF to market",
+            "url": "https://www.digitimes.com/news/a20261204PD208/sk-hynix-nand-development-flash-data.html",
             "source": "digitimes.com",
-            "asOf": "2026-11-30",
+            "asOf": "2026-12-04",
             "firstSeen": "2026-08-24",
-            "lastSeen": "2026-11-30",
-            "seenCount": 11
+            "lastSeen": "2026-12-04",
+            "seenCount": 12
           },
           {
             "key": "tech:HBM4",
@@ -16171,6 +16191,35 @@
       },
       "derivedDemand": [
         {
+          "technology": "HBF",
+          "systemShift": "Context 데이터가 HBM 용량을 넘어서며 별도 계층이 필요",
+          "memoryNeed": "Hot·Warm·Cold 수명별 용량 계층",
+          "productAxis": "AI-NAND",
+          "stage": "POC",
+          "gate": "Lighthouse Workload · 상호운용성 · Cost/Query",
+          "hold": "지속",
+          "firstSeen": "2026-08-24",
+          "lastSeen": "2026-12-04",
+          "evidenceCount": 12,
+          "evidenceIds": [
+            "0gftxol",
+            "0fv1za0",
+            "1etr26h",
+            "0g51kyz",
+            "1ejrghi",
+            "0ua1xwd",
+            "04mscny",
+            "0mv3g4i",
+            "0o7c4j5",
+            "1t0k2ik",
+            "0sl0qr4",
+            "00g8wom"
+          ],
+          "evidence": "SK Hynix faces hurdles in bringing HBF to market",
+          "source": "digitimes.com",
+          "url": "https://www.digitimes.com/news/a20261204PD208/sk-hynix-nand-development-flash-data.html"
+        },
+        {
           "technology": "HBM4",
           "systemShift": "가속기 세대 전환으로 스택당 대역폭과 적층 높이가 함께 상승",
           "memoryNeed": "대역폭·용량·열·수율을 같은 일정으로 동시 확보",
@@ -16217,34 +16266,6 @@
           "evidence": "AWS, 삼성·SKHY와 차세대 HBM 논의 중",
           "source": "digitimes.com",
           "url": "https://www.digitimes.com/news/a20261204VL222/aws-amazon-hbm-sk-hynix-samsung.html"
-        },
-        {
-          "technology": "HBF",
-          "systemShift": "Context 데이터가 HBM 용량을 넘어서며 별도 계층이 필요",
-          "memoryNeed": "Hot·Warm·Cold 수명별 용량 계층",
-          "productAxis": "AI-NAND",
-          "stage": "POC",
-          "gate": "Lighthouse Workload · 상호운용성 · Cost/Query",
-          "hold": "지속",
-          "firstSeen": "2026-08-24",
-          "lastSeen": "2026-11-30",
-          "evidenceCount": 11,
-          "evidenceIds": [
-            "0gftxol",
-            "0fv1za0",
-            "1etr26h",
-            "0g51kyz",
-            "1ejrghi",
-            "0ua1xwd",
-            "04mscny",
-            "0mv3g4i",
-            "0o7c4j5",
-            "1t0k2ik",
-            "0sl0qr4"
-          ],
-          "evidence": "SKHY, 맞춤형 HBM 확장 위해 TSMC 3nm 인재 노린다",
-          "source": "digitimes.com",
-          "url": "https://www.digitimes.com/news/a20261130PD208/sk-hynix-hbm-3nm-tsmc-talent.html"
         },
         {
           "technology": "eSSD",
@@ -19853,6 +19874,44 @@
           "detail": "설계·테스트 프로그램·범핑·프로브·다이 적층·최종 테스트·출하를 단일 서비스로 제공",
           "owner": "기술·영업",
           "sourceUrl": "https://www.jcetglobal.com/en"
+        }
+      ],
+      "signals": {
+        "capex": [],
+        "quotes": [],
+        "tech": [
+          {
+            "key": "tech:CPO",
+            "label": "CPO",
+            "headline": "JCET, XDIPE로 TSMC의 COUPE와 맞붙어 3.2T CPO 광학 엔진 출시",
+            "url": "https://www.digitimes.com/news/a20261204PD217/jcet-osat-cpo-tsmc-packaging.html",
+            "source": "digitimes.com",
+            "asOf": "2026-12-04",
+            "firstSeen": "2026-12-04",
+            "lastSeen": "2026-12-04",
+            "seenCount": 1
+          }
+        ],
+        "stances": []
+      },
+      "derivedDemand": [
+        {
+          "technology": "CPO",
+          "systemShift": "랙·팟 규모에서 Fabric 전력이 메모리와 같은 예산을 다투고, 광연결이 프로세서 간을 넘어 메모리 인터페이스까지 확장 검토",
+          "memoryNeed": "Memory와 Fabric을 한 아키텍처에서 함께 비교 · 로드맵 목표는 노드당 100Tb/s 초과 · 1pJ/bit 미만 · 칩간 지연 10ns 미만 (Nature Electronics 리뷰 2026 · 2D CPO → 2.5D 인터포저 → 3D 이종적층)",
+          "productAxis": "System",
+          "stage": "SELECTIVE",
+          "gate": "Goodput/MW · Bytes/Task · 열관리 · 양산 복잡도 · 표준화",
+          "hold": "관측",
+          "firstSeen": "2026-12-04",
+          "lastSeen": "2026-12-04",
+          "evidenceCount": 1,
+          "evidenceIds": [
+            "1h8bz74"
+          ],
+          "evidence": "JCET, XDIPE로 TSMC의 COUPE와 맞붙어 3.2T CPO 광학 엔진 출시",
+          "source": "digitimes.com",
+          "url": "https://www.digitimes.com/news/a20261204PD217/jcet-osat-cpo-tsmc-packaging.html"
         }
       ],
       "painPoints": [
