@@ -1,14 +1,14 @@
 {
   "schemaVersion": "1.1",
-  "runId": "47241846123",
-  "generatedAt": "2026-12-04T01:34:23.682Z",
-  "expiresAt": "2026-12-05T03:34:22.219Z",
+  "runId": "47286475262",
+  "generatedAt": "2026-12-04T07:20:08.040Z",
+  "expiresAt": "2026-12-05T09:20:06.580Z",
   "clientArtifact": true,
   "decisionIntelligence": {
     "schemaVersion": "1.3",
     "status": "pass",
-    "generatedAt": "2026-12-04T01:32:59.696Z",
-    "runId": "47241846123",
+    "generatedAt": "2026-12-04T07:18:43.765Z",
+    "runId": "47286475262",
     "refreshTrigger": "full",
     "metrics": [
       {
@@ -122,69 +122,6 @@
     ],
     "eventTriggers": [
       {
-        "id": "b1ad659ab406e0d68dc4",
-        "ruleId": "capacity-commitment",
-        "label": "CapEx·Capacity·장기 물량",
-        "priority": "quarterly",
-        "sourceId": "vllm-kv-offloading",
-        "source": "vLLM KV Offloading",
-        "sourceClass": "official",
-        "title": "KV Offloading Usage Guide - vLLM",
-        "url": "https://docs.vllm.ai/en/latest/features/kv_offloading_usage",
-        "publishedAt": "2026-01-08",
-        "changed": true
-      },
-      {
-        "id": "0b1e326b2d86dba919ef",
-        "ruleId": "partner-codesign",
-        "label": "Customer·Foundry Co-Design",
-        "priority": "immediate",
-        "sourceId": "vllm-kv-offloading",
-        "source": "vLLM KV Offloading",
-        "sourceClass": "official",
-        "title": "KV Offloading Usage Guide - vLLM",
-        "url": "https://docs.vllm.ai/en/latest/features/kv_offloading_usage",
-        "publishedAt": "2026-01-08",
-        "changed": true
-      },
-      {
-        "id": "98486b6ab77fdc8c4061",
-        "ruleId": "customer-silicon-roadmap",
-        "label": "Customer Silicon · Memory Requirement",
-        "priority": "immediate",
-        "sourceId": "vllm-kv-offloading",
-        "source": "vLLM KV Offloading",
-        "sourceClass": "official",
-        "title": "KV Offloading Usage Guide - vLLM",
-        "url": "https://docs.vllm.ai/en/latest/features/kv_offloading_usage",
-        "publishedAt": "2026-01-08",
-        "changed": true
-      },
-      {
-        "id": "dff57348873b43ac1df8",
-        "ruleId": "partner-codesign",
-        "label": "Customer·Foundry Co-Design",
-        "priority": "immediate",
-        "sourceId": "llm-serving-systems-research",
-        "source": "LLM Serving Systems Research",
-        "sourceClass": "research",
-        "title": "[2309.06180] Efficient Memory Management for Large Language Model Serving with PagedAttention",
-        "url": "https://arxiv.org/abs/2309.06180",
-        "changed": true
-      },
-      {
-        "id": "eb4f168190781a3a450f",
-        "ruleId": "customer-silicon-roadmap",
-        "label": "Customer Silicon · Memory Requirement",
-        "priority": "immediate",
-        "sourceId": "llm-serving-systems-research",
-        "source": "LLM Serving Systems Research",
-        "sourceClass": "research",
-        "title": "[2309.06180] Efficient Memory Management for Large Language Model Serving with PagedAttention",
-        "url": "https://arxiv.org/abs/2309.06180",
-        "changed": true
-      },
-      {
         "id": "48bb67145d1b0dd9f78e",
         "ruleId": "earnings-release",
         "label": "분기 실적·어닝콜",
@@ -250,6 +187,19 @@
         "changed": false
       },
       {
+        "id": "ee2e8a588f82c8b7b3e4",
+        "ruleId": "customer-silicon-roadmap",
+        "label": "Customer Silicon · Memory Requirement",
+        "priority": "immediate",
+        "sourceId": "marvell-custom-hbm",
+        "source": "Marvell Custom HBM Compute",
+        "sourceClass": "official",
+        "title": "Accelerating AI Infrastructure with Marvell Structera A and SK hynix CXL Memory: Enabling Efficient Near-Memory Processing",
+        "url": "https://www.marvell.com/blogs/accelerating-ai-infrastructure-marvell-structera-sk-hynix-cxl-memory.html",
+        "publishedAt": "2026-08-05",
+        "changed": false
+      },
+      {
         "id": "b09f11bbb8d2e4ae8fac",
         "ruleId": "hbf-standardization-stage",
         "label": "HBF Standard → Lighthouse PoC",
@@ -274,17 +224,69 @@
         "url": "https://news.skhynix.com/en/hbf-at-fms-2026",
         "publishedAt": "2026-08-04",
         "changed": false
+      },
+      {
+        "id": "d68f89e9a3676800c266",
+        "ruleId": "earnings-release",
+        "label": "분기 실적·어닝콜",
+        "priority": "immediate",
+        "sourceId": "skhynix-newsroom",
+        "source": "SK hynix Newsroom",
+        "sourceClass": "official",
+        "title": "SK hynix Announces 2Q26 Financial Results",
+        "url": "https://news.skhynix.com/en/q2-2026-business-results",
+        "publishedAt": "2026-07-29",
+        "changed": false
+      },
+      {
+        "id": "fa5f7151388fbece7d36",
+        "ruleId": "hbm4-production-stage",
+        "label": "HBM4 Sample → Qualification → Ramp",
+        "priority": "immediate",
+        "sourceId": "skhynix-newsroom",
+        "source": "SK hynix Newsroom",
+        "sourceClass": "official",
+        "title": "SK hynix Announces 2Q26 Financial Results",
+        "url": "https://news.skhynix.com/en/q2-2026-business-results",
+        "publishedAt": "2026-07-29",
+        "changed": false
+      },
+      {
+        "id": "e713dfa1c21c0922c992",
+        "ruleId": "capacity-commitment",
+        "label": "CapEx·Capacity·장기 물량",
+        "priority": "quarterly",
+        "sourceId": "skhynix-newsroom",
+        "source": "SK hynix Newsroom",
+        "sourceClass": "official",
+        "title": "SK hynix Announces 2Q26 Financial Results",
+        "url": "https://news.skhynix.com/en/q2-2026-business-results",
+        "publishedAt": "2026-07-29",
+        "changed": false
+      },
+      {
+        "id": "08a3dd4aa908ce9d524c",
+        "ruleId": "partner-codesign",
+        "label": "Customer·Foundry Co-Design",
+        "priority": "immediate",
+        "sourceId": "skhynix-newsroom",
+        "source": "SK hynix Newsroom",
+        "sourceClass": "official",
+        "title": "SK Group and NVIDIA Expand Strategic Partnership Across AI Factories and Next-Generation Memory",
+        "url": "https://news.skhynix.com/en/skhynix-nvidia-partnership-2026",
+        "publishedAt": "2026-07-25",
+        "changed": false
       }
     ],
     "claimEvents": {
       "schemaVersion": "1.1",
-      "generatedAt": "2026-12-04T01:32:59.696Z",
+      "generatedAt": "2026-12-04T07:18:43.765Z",
       "stats": {
         "eligibleDocuments": 41,
-        "structuredEvents": 37,
-        "verifiedEvents": 32,
-        "currentStages": 31,
-        "newEvents": 0,
+        "structuredEvents": 38,
+        "verifiedEvents": 33,
+        "currentStages": 32,
+        "newEvents": 1,
         "contradictionReviews": 0
       },
       "events": [
@@ -666,6 +668,40 @@
           "isCurrentStage": true
         },
         {
+          "id": "01c89b9521e41dbbc40d",
+          "ruleId": "customer-silicon-roadmap",
+          "eventType": "customer-roadmap",
+          "label": "Customer Silicon · Memory Requirement",
+          "entity": {
+            "id": "sk-hynix",
+            "label": "SK hynix"
+          },
+          "product": {
+            "id": "cxl",
+            "label": "CXL"
+          },
+          "stage": {
+            "id": "DISCLOSED",
+            "rank": 25
+          },
+          "metrics": [
+            "512 GB",
+            "32 GB"
+          ],
+          "evidenceSpan": "The CMM-Ax Applied LLM inference System was tested against standard GPU and CPU-offloading baselines using the Llama3-8B-1048K model1 across 128K–1024K token sequences, with accuracy validated by the RULER benchmark.2 Reported metrics reflect a projected 512 GB per-device configuration (scaled from the 32 GB prototype), focusing on decode throughput (tokens/s) as the primary efficiency metric",
+          "source": "Marvell Custom HBM Compute",
+          "sourceId": "marvell-custom-hbm",
+          "sourceClass": "official",
+          "sourceUrl": "https://www.marvell.com/blogs/accelerating-ai-infrastructure-marvell-structera-sk-hynix-cxl-memory.html",
+          "publishedAt": "2026-08-05",
+          "confidence": "confirmed-primary",
+          "claimType": "verified-fact",
+          "asOf": "2026-08-05",
+          "promotionStatus": "verified-primary",
+          "contradictionStatus": "clear",
+          "isCurrentStage": true
+        },
+        {
           "id": "cf015c32d7166653e4c8",
           "ruleId": "customer-silicon-roadmap",
           "eventType": "customer-roadmap",
@@ -757,40 +793,6 @@
           "promotionStatus": "verified-primary",
           "contradictionStatus": "clear",
           "isCurrentStage": true
-        },
-        {
-          "id": "463cdf3a25b0e315775d",
-          "ruleId": "customer-silicon-roadmap",
-          "eventType": "customer-roadmap",
-          "label": "Customer Silicon · Memory Requirement",
-          "entity": {
-            "id": "industry",
-            "label": "Memory industry"
-          },
-          "product": {
-            "id": "maia",
-            "label": "Maia"
-          },
-          "stage": {
-            "id": "DISCLOSED",
-            "rank": 25
-          },
-          "metrics": [
-            "216 GB",
-            "7 TB/s"
-          ],
-          "evidenceSpan": "Maia 200 is an AI inference powerhouse: an accelerator built on TSMC’s 3nm process with native FP8/FP4 tensor cores, a redesigned memory system with 216GB HBM3e at 7 TB/s and 272MB of on-chip SRAM, plus data movement engines that keep massive models fed, fast and highly utilized",
-          "source": "Microsoft Official Blog",
-          "sourceId": "microsoft-ai-infra",
-          "sourceClass": "official",
-          "sourceUrl": "https://blogs.microsoft.com/blog/2026/01/26/maia-200-the-ai-accelerator-built-for-inference",
-          "publishedAt": "2026-01-26",
-          "confidence": "confirmed-primary",
-          "claimType": "verified-fact",
-          "asOf": "2026-01-26",
-          "promotionStatus": "verified-primary",
-          "contradictionStatus": "clear",
-          "isCurrentStage": true
         }
       ]
     },
@@ -825,17 +827,17 @@
       "state": "DECISION_READY",
       "funnel": {
         "sourceDocuments": 159,
-        "structuredEvents": 37,
-        "verifiedEvents": 32,
+        "structuredEvents": 38,
+        "verifiedEvents": 33,
         "decisionReadyBriefs": 4,
         "executionTrackingBriefs": 0
       },
       "sourceOperations": {
         "configured": 41,
-        "observed": 35,
+        "observed": 36,
         "useful": 30,
-        "observationRatePct": 85.4,
-        "usefulYieldPct": 85.7,
+        "observationRatePct": 87.8,
+        "usefulYieldPct": 83.3,
         "sources": [
           {
             "id": "counterpoint-hbm-quarterly-share",
@@ -854,8 +856,8 @@
             "refreshMode": "poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-04T01:32:57.461Z",
-            "lastUsefulObservationAt": "2026-12-04T01:32:57.461Z",
+            "lastSuccessAt": "2026-12-04T07:18:37.608Z",
+            "lastUsefulObservationAt": "2026-12-04T07:18:37.608Z",
             "usefulObservation": true,
             "eventYield": 3
           },
@@ -866,8 +868,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-04T01:32:57.461Z",
-            "lastUsefulObservationAt": "2026-12-04T01:32:57.461Z",
+            "lastSuccessAt": "2026-12-04T07:18:37.608Z",
+            "lastUsefulObservationAt": "2026-12-04T07:18:37.608Z",
             "usefulObservation": true,
             "eventYield": 0
           },
@@ -878,7 +880,7 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-04T01:32:57.461Z",
+            "lastSuccessAt": "2026-12-04T07:18:37.608Z",
             "usefulObservation": false,
             "eventYield": 0
           },
@@ -889,8 +891,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-04T01:32:57.461Z",
-            "lastUsefulObservationAt": "2026-12-04T01:32:57.461Z",
+            "lastSuccessAt": "2026-12-04T07:18:37.608Z",
+            "lastUsefulObservationAt": "2026-12-04T07:18:37.608Z",
             "usefulObservation": true,
             "eventYield": 1
           },
@@ -901,8 +903,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-04T01:32:57.461Z",
-            "lastUsefulObservationAt": "2026-12-04T01:32:57.461Z",
+            "lastSuccessAt": "2026-12-04T07:18:37.608Z",
+            "lastUsefulObservationAt": "2026-12-04T07:18:37.608Z",
             "usefulObservation": true,
             "eventYield": 2
           },
@@ -913,8 +915,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-04T01:32:57.461Z",
-            "lastUsefulObservationAt": "2026-12-04T01:32:57.461Z",
+            "lastSuccessAt": "2026-12-04T07:18:37.608Z",
+            "lastUsefulObservationAt": "2026-12-04T07:18:37.608Z",
             "usefulObservation": true,
             "eventYield": 1
           },
@@ -925,7 +927,7 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-04T01:32:57.461Z",
+            "lastSuccessAt": "2026-12-04T07:18:37.608Z",
             "usefulObservation": false,
             "eventYield": 0
           },
@@ -936,8 +938,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-04T01:32:57.461Z",
-            "lastUsefulObservationAt": "2026-12-04T01:32:57.461Z",
+            "lastSuccessAt": "2026-12-04T07:18:37.608Z",
+            "lastUsefulObservationAt": "2026-12-04T07:18:37.608Z",
             "usefulObservation": true,
             "eventYield": 3
           },
@@ -948,8 +950,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-04T01:32:57.461Z",
-            "lastUsefulObservationAt": "2026-12-04T01:32:57.461Z",
+            "lastSuccessAt": "2026-12-04T07:18:37.608Z",
+            "lastUsefulObservationAt": "2026-12-04T07:18:37.608Z",
             "usefulObservation": true,
             "eventYield": 1
           },
@@ -960,8 +962,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-04T01:32:57.461Z",
-            "lastUsefulObservationAt": "2026-12-04T01:32:57.461Z",
+            "lastSuccessAt": "2026-12-04T07:18:37.608Z",
+            "lastUsefulObservationAt": "2026-12-04T07:18:37.608Z",
             "usefulObservation": true,
             "eventYield": 1
           },
@@ -972,8 +974,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-04T01:32:57.461Z",
-            "lastUsefulObservationAt": "2026-12-04T01:32:57.461Z",
+            "lastSuccessAt": "2026-12-04T07:18:37.608Z",
+            "lastUsefulObservationAt": "2026-12-04T07:18:37.608Z",
             "usefulObservation": true,
             "eventYield": 2
           },
@@ -984,8 +986,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-04T01:32:57.461Z",
-            "lastUsefulObservationAt": "2026-12-04T01:32:57.461Z",
+            "lastSuccessAt": "2026-12-04T07:18:37.608Z",
+            "lastUsefulObservationAt": "2026-12-04T07:18:37.608Z",
             "usefulObservation": true,
             "eventYield": 2
           },
@@ -996,8 +998,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-04T01:32:57.461Z",
-            "lastUsefulObservationAt": "2026-12-04T01:32:57.461Z",
+            "lastSuccessAt": "2026-12-04T07:18:37.608Z",
+            "lastUsefulObservationAt": "2026-12-04T07:18:37.608Z",
             "usefulObservation": true,
             "eventYield": 3
           },
@@ -1008,8 +1010,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-04T01:32:57.461Z",
-            "lastUsefulObservationAt": "2026-12-04T01:32:57.461Z",
+            "lastSuccessAt": "2026-12-04T07:18:37.608Z",
+            "lastUsefulObservationAt": "2026-12-04T07:18:37.608Z",
             "usefulObservation": true,
             "eventYield": 1
           },
@@ -1020,8 +1022,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-04T01:32:57.461Z",
-            "lastUsefulObservationAt": "2026-12-04T01:32:57.461Z",
+            "lastSuccessAt": "2026-12-04T07:18:37.608Z",
+            "lastUsefulObservationAt": "2026-12-04T07:18:37.608Z",
             "usefulObservation": true,
             "eventYield": 1
           },
@@ -1032,7 +1034,7 @@
             "refreshMode": "poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-04T01:32:57.461Z",
+            "lastSuccessAt": "2026-12-04T07:18:37.608Z",
             "usefulObservation": false,
             "eventYield": 0
           },
@@ -1043,8 +1045,8 @@
             "refreshMode": "poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-04T01:32:57.461Z",
-            "lastUsefulObservationAt": "2026-12-04T01:32:57.461Z",
+            "lastSuccessAt": "2026-12-04T07:18:37.608Z",
+            "lastUsefulObservationAt": "2026-12-04T07:18:37.608Z",
             "usefulObservation": true,
             "eventYield": 2
           },
@@ -1055,8 +1057,8 @@
             "refreshMode": "poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-04T01:32:57.461Z",
-            "lastUsefulObservationAt": "2026-12-04T01:32:57.461Z",
+            "lastSuccessAt": "2026-12-04T07:18:37.608Z",
+            "lastUsefulObservationAt": "2026-12-04T07:18:37.608Z",
             "usefulObservation": true,
             "eventYield": 1
           },
@@ -1067,8 +1069,8 @@
             "refreshMode": "poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-04T01:32:57.461Z",
-            "lastUsefulObservationAt": "2026-12-04T01:32:57.461Z",
+            "lastSuccessAt": "2026-12-04T07:18:37.608Z",
+            "lastUsefulObservationAt": "2026-12-04T07:18:37.608Z",
             "usefulObservation": true,
             "eventYield": 0
           },
@@ -1079,8 +1081,8 @@
             "refreshMode": "poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-04T01:32:57.461Z",
-            "lastUsefulObservationAt": "2026-12-04T01:32:57.461Z",
+            "lastSuccessAt": "2026-12-04T07:18:37.608Z",
+            "lastUsefulObservationAt": "2026-12-04T07:18:37.608Z",
             "usefulObservation": true,
             "eventYield": 0
           },
@@ -1091,8 +1093,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-04T01:32:57.461Z",
-            "lastUsefulObservationAt": "2026-12-04T01:32:57.461Z",
+            "lastSuccessAt": "2026-12-04T07:18:37.608Z",
+            "lastUsefulObservationAt": "2026-12-04T07:18:37.608Z",
             "usefulObservation": true,
             "eventYield": 1
           },
@@ -1103,8 +1105,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-04T01:32:57.461Z",
-            "lastUsefulObservationAt": "2026-12-04T01:32:57.461Z",
+            "lastSuccessAt": "2026-12-04T07:18:37.608Z",
+            "lastUsefulObservationAt": "2026-12-04T07:18:37.608Z",
             "usefulObservation": true,
             "eventYield": 1
           },
@@ -1115,7 +1117,7 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-04T01:32:57.461Z",
+            "lastSuccessAt": "2026-12-04T07:18:37.608Z",
             "usefulObservation": false,
             "eventYield": 0
           },
@@ -1126,8 +1128,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-04T01:32:57.461Z",
-            "lastUsefulObservationAt": "2026-12-04T01:32:57.461Z",
+            "lastSuccessAt": "2026-12-04T07:18:37.608Z",
+            "lastUsefulObservationAt": "2026-12-04T07:18:37.608Z",
             "usefulObservation": true,
             "eventYield": 1
           },
@@ -1138,8 +1140,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-04T01:32:57.461Z",
-            "lastUsefulObservationAt": "2026-12-04T01:32:57.461Z",
+            "lastSuccessAt": "2026-12-04T07:18:37.608Z",
+            "lastUsefulObservationAt": "2026-12-04T07:18:37.608Z",
             "usefulObservation": true,
             "eventYield": 1
           },
@@ -1160,8 +1162,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-04T01:32:57.461Z",
-            "lastUsefulObservationAt": "2026-12-04T01:32:57.461Z",
+            "lastSuccessAt": "2026-12-04T07:18:37.608Z",
+            "lastUsefulObservationAt": "2026-12-04T07:18:37.608Z",
             "usefulObservation": true,
             "eventYield": 1
           },
@@ -1172,7 +1174,7 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched-metadata",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-04T01:32:57.461Z",
+            "lastSuccessAt": "2026-12-04T07:18:37.608Z",
             "usefulObservation": false,
             "eventYield": 0
           },
@@ -1183,8 +1185,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-04T01:32:57.461Z",
-            "lastUsefulObservationAt": "2026-12-04T01:32:57.461Z",
+            "lastSuccessAt": "2026-12-04T07:18:37.608Z",
+            "lastUsefulObservationAt": "2026-12-04T07:18:37.608Z",
             "usefulObservation": true,
             "eventYield": 1
           },
@@ -1195,7 +1197,7 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-04T01:32:57.461Z",
+            "lastSuccessAt": "2026-12-04T07:18:37.608Z",
             "usefulObservation": false,
             "eventYield": 0
           },
@@ -1206,8 +1208,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-04T01:32:57.461Z",
-            "lastUsefulObservationAt": "2026-12-04T01:32:57.461Z",
+            "lastSuccessAt": "2026-12-04T07:18:37.608Z",
+            "lastUsefulObservationAt": "2026-12-04T07:18:37.608Z",
             "usefulObservation": true,
             "eventYield": 1
           },
@@ -1218,8 +1220,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-04T01:32:57.461Z",
-            "lastUsefulObservationAt": "2026-12-04T01:32:57.461Z",
+            "lastSuccessAt": "2026-12-04T07:18:37.608Z",
+            "lastUsefulObservationAt": "2026-12-04T07:18:37.608Z",
             "usefulObservation": true,
             "eventYield": 1
           },
@@ -1230,8 +1232,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-04T01:32:57.461Z",
-            "lastUsefulObservationAt": "2026-12-04T01:32:57.461Z",
+            "lastSuccessAt": "2026-12-04T07:18:37.608Z",
+            "lastUsefulObservationAt": "2026-12-04T07:18:37.608Z",
             "usefulObservation": true,
             "eventYield": 0
           },
@@ -1240,11 +1242,12 @@
             "sourceId": "marvell-custom-hbm",
             "latencyClass": "technology-validation",
             "refreshMode": "event+poll",
-            "transportStatus": "unavailable",
-            "attempts": 0,
-            "lastUsefulObservationAt": "2026-12-04T01:32:59.696Z",
+            "transportStatus": "fetched",
+            "attempts": 1,
+            "lastSuccessAt": "2026-12-04T07:18:37.608Z",
+            "lastUsefulObservationAt": "2026-12-04T07:18:37.608Z",
             "usefulObservation": true,
-            "eventYield": 0
+            "eventYield": 1
           },
           {
             "id": "openai-jalapeno-2026",
@@ -1253,8 +1256,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-04T01:32:57.461Z",
-            "lastUsefulObservationAt": "2026-12-04T01:32:57.461Z",
+            "lastSuccessAt": "2026-12-04T07:18:37.608Z",
+            "lastUsefulObservationAt": "2026-12-04T07:18:37.608Z",
             "usefulObservation": true,
             "eventYield": 0
           },
@@ -1265,8 +1268,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-04T01:32:57.461Z",
-            "lastUsefulObservationAt": "2026-12-04T01:32:57.461Z",
+            "lastSuccessAt": "2026-12-04T07:18:37.608Z",
+            "lastUsefulObservationAt": "2026-12-04T07:18:37.608Z",
             "usefulObservation": true,
             "eventYield": 1
           },
@@ -1277,8 +1280,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-04T01:32:57.461Z",
-            "lastUsefulObservationAt": "2026-12-04T01:32:57.461Z",
+            "lastSuccessAt": "2026-12-04T07:18:37.608Z",
+            "lastUsefulObservationAt": "2026-12-04T07:18:37.608Z",
             "usefulObservation": true,
             "eventYield": 2
           },
@@ -1289,7 +1292,7 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-04T01:32:57.461Z",
+            "lastSuccessAt": "2026-12-04T07:18:37.608Z",
             "usefulObservation": false,
             "eventYield": 0
           },
@@ -1324,7 +1327,7 @@
           "decisionStage": "CUSTOMER_QUALIFICATION",
           "deliverable": "Customer Fact Base · Pain Map · Requirement Matrix · Memory Proposal",
           "status": "DECISION_READY",
-          "updatedAt": "2026-12-04T01:32:59.696Z",
+          "updatedAt": "2026-12-04T07:18:43.765Z",
           "whatChanged": "HBM4 상업화 신호를 고객별 Custom Qualification·계약 Gate로 전환할 것인가",
           "latestSignal": "NVIDIA’s Supply Commitments Soar to $279B as Memory Costs Surge; New NVHBM Boosts Bandwidth 30%",
           "sourceStage": "COMMERCIAL_SHIPMENT",
@@ -1454,7 +1457,7 @@
           "decisionStage": "ARCHITECTURE_BENCHMARK",
           "deliverable": "Workload Trace · Bottleneck Tree · Architecture Benchmark · TCO",
           "status": "DECISION_READY",
-          "updatedAt": "2026-12-04T01:32:59.696Z",
+          "updatedAt": "2026-12-04T07:18:43.765Z",
           "whatChanged": "KV Cache 지배 병목을 HBM·Host DRAM/CXL·eSSD 계층화로 낮출 것인가",
           "latestSignal": "뉴스 아카이브 | 솔리다임 뉴스룸",
           "sourceStage": "COMMERCIAL_SHIPMENT",
@@ -1584,9 +1587,9 @@
           "decisionStage": "BUSINESS_CASE",
           "deliverable": "Tech/Market Insight · Opportunity Thesis · Partner Screen · Business Case",
           "status": "DECISION_READY",
-          "updatedAt": "2026-12-04T01:32:59.696Z",
+          "updatedAt": "2026-12-04T07:18:43.765Z",
           "whatChanged": "RAG·Agentic AI의 Memory Tier를 CXL Pool·AI-N/HBF 서비스로 확장할 것인가",
-          "latestSignal": "뉴스 아카이브 | 솔리다임 뉴스룸",
+          "latestSignal": "Solidigm, 새로운 공동 CEO Xin Guo와 Richard Chin 발표",
           "sourceStage": "DISCLOSED",
           "stage": "BUSINESS_CASE",
           "confidence": "verified-primary",
@@ -1620,10 +1623,25 @@
           "evidenceCount": 8,
           "officialFactCount": 7,
           "marketEstimateCount": 1,
-          "independentSources": 5,
+          "independentSources": 4,
           "primaryEvidence": 7,
           "verifiedClaims": 9,
           "evidence": [
+            {
+              "score": 1.75,
+              "chunkId": "ac6a8a33909268274891",
+              "title": "Solidigm, 새로운 공동 CEO Xin Guo와 Richard Chin 발표",
+              "excerpt": "Solidigm Announces New Co-CEOs Xin Guo and Richard Chin Solidigm, a pioneer in enterprise data storage, announced new co-chief executive officers, Xin Guo and Richard Chin",
+              "sourceId": "solidigm-newsroom",
+              "source": "news.solidigm.com",
+              "sourceClass": "official",
+              "url": "https://news.solidigm.com/en-WW/266116-solidigm-announces-new-co-ceos-xin-guo-and-richard-chin",
+              "publishedAt": "2026-12-03",
+              "indexedAt": "2026-11-25T01:56:51.140Z",
+              "sourceChangeDetectedAt": "2026-11-25T01:55:27.573Z",
+              "freshnessDays": 180,
+              "documentStatus": "current"
+            },
             {
               "score": 1.75,
               "chunkId": "a0e6463c36f708d6eb6e",
@@ -1638,22 +1656,6 @@
               "sourceChangeDetectedAt": "2026-11-16T14:50:11.426Z",
               "freshnessDays": 180,
               "documentStatus": "retained-last-verified"
-            },
-            {
-              "score": 1.75,
-              "chunkId": "a9195038cfd33a683701",
-              "title": "OpenAI and Broadcom unveil LLM-optimized inference chip | OpenAI",
-              "excerpt": "more steps with less waiting, an API product that is cheaper to build, or more dependable access when demand is high. Democratizing AI means making advanced models available, dependable, and affordable enough for more people to use every day. Jalapeño helps OpenAI turn more of its infrastructure into useful intelligen…",
-              "sourceId": "openai-infrastructure",
-              "feedId": "openai-jalapeno-2026",
-              "source": "OpenAI Infrastructure",
-              "sourceClass": "official",
-              "url": "https://openai.com/index/openai-broadcom-jalapeno-inference-chip",
-              "publishedAt": "2026-12-02",
-              "indexedAt": "2026-12-03T02:01:47.694Z",
-              "sourceChangeDetectedAt": "2026-12-03T02:01:44.562Z",
-              "freshnessDays": 365,
-              "documentStatus": "current"
             },
             {
               "id": "31aaf477ab2c38aa4a80",
@@ -1712,7 +1714,7 @@
           "decisionStage": "SCALE_GATE",
           "deliverable": "Partner Model · Execution Roadmap · RACI · KPI/Trigger/Kill Dashboard",
           "status": "DECISION_READY",
-          "updatedAt": "2026-12-04T01:32:59.696Z",
+          "updatedAt": "2026-12-04T07:18:43.765Z",
           "whatChanged": "전력·냉각·Fabric·Storage Gate를 통과한 Rack Cell만 파트너와 확장할 것인가",
           "latestSignal": "OpenAI and Broadcom unveil LLM-optimized inference chip | OpenAI",
           "sourceStage": "ANNOUNCED",
@@ -1838,9 +1840,9 @@
       ],
       "catalogCoverage": {
         "configured": 147,
-        "observed": 11,
-        "fresh": 3,
-        "observationRatePct": 7.5,
+        "observed": 10,
+        "fresh": 5,
+        "observationRatePct": 6.8,
         "officialConfigured": 123,
         "officialObserved": 1,
         "officialFresh": 1,
@@ -2056,7 +2058,7 @@
         "id": "marvell-cmm-ax-pnm-2026",
         "sourceId": "marvell-custom-hbm",
         "kind": "event",
-        "status": "unavailable"
+        "status": "fetched"
       },
       {
         "id": "openai-jalapeno-2026",
@@ -2100,11 +2102,11 @@
       "stats": {
         "documents": 159,
         "chunks": 604,
-        "added": 1,
-        "changed": 2,
-        "unchanged": 38,
+        "added": 0,
+        "changed": 0,
+        "unchanged": 41,
         "retained": 118,
-        "reindexed": 3
+        "reindexed": 0
       },
       "packs": [
         {
@@ -2198,7 +2200,7 @@
               "publishedAt": "2026-08-05",
               "indexedAt": "2026-11-20T17:29:09.682Z",
               "sourceChangeDetectedAt": "2026-11-20T17:29:02.562Z",
-              "stale": true
+              "stale": false
             },
             {
               "title": "Accelerating AI Infrastructure with Marvell Structera A and SK hynix CXL Memory: Enabling Efficient Near-Memory Processing",
@@ -2208,7 +2210,7 @@
               "publishedAt": "2026-08-05",
               "indexedAt": "2026-11-20T17:29:09.682Z",
               "sourceChangeDetectedAt": "2026-11-20T17:29:02.562Z",
-              "stale": true
+              "stale": false
             }
           ]
         },
@@ -2333,14 +2335,14 @@
               "stale": false
             },
             {
-              "title": "뉴스 아카이브 | 솔리다임 뉴스룸",
+              "title": "Solidigm, 새로운 공동 CEO Xin Guo와 Richard Chin 발표",
               "source": "news.solidigm.com",
               "sourceClass": "official",
-              "url": "https://news.solidigm.com/en-WW/releases",
+              "url": "https://news.solidigm.com/en-WW/266116-solidigm-announces-new-co-ceos-xin-guo-and-richard-chin",
               "publishedAt": "2026-12-03",
-              "indexedAt": "2026-11-16T14:52:11.037Z",
-              "sourceChangeDetectedAt": "2026-11-16T14:50:11.426Z",
-              "stale": true
+              "indexedAt": "2026-11-25T01:56:51.140Z",
+              "sourceChangeDetectedAt": "2026-11-25T01:55:27.573Z",
+              "stale": false
             }
           ]
         },
@@ -2464,7 +2466,7 @@
     },
     "freshness": {
       "framework": "evidence-freshness-v1",
-      "score": 90.8,
+      "score": 92.1,
       "status": "current",
       "label": "최신",
       "revalidationRequired": false,
@@ -2479,28 +2481,28 @@
         "coverageDrift": 0.2
       },
       "components": {
-        "contentAge": 96.6,
+        "contentAge": 96.7,
         "embeddingLag": 100,
-        "staleRetrievalRate": 69.2,
-        "coverageDrift": 98.4
+        "staleRetrievalRate": 73.1,
+        "coverageDrift": 100
       },
       "diagnostics": {
-        "staleRetrievalRatePct": 30.8,
-        "feedCoveragePct": 85.4,
+        "staleRetrievalRatePct": 26.9,
+        "feedCoveragePct": 87.8,
         "trackCoveragePct": 100,
         "metricCoveragePct": 100,
-        "coverageDropPctPoint": 0.8,
-        "activeDocumentCount": 23
+        "coverageDropPctPoint": 0,
+        "activeDocumentCount": 24
       },
       "coverage": {
-        "currentPct": 95.1,
-        "previousPct": 95.9
+        "currentPct": 95.9,
+        "previousPct": 95.1
       },
       "timestamps": {
         "sourceChangeDetectedAt": "2026-12-04T01:32:57.461Z",
         "indexedAt": "2026-12-04T01:32:59.696Z"
       },
-      "generatedAt": "2026-12-04T01:32:59.696Z"
+      "generatedAt": "2026-12-04T07:18:43.765Z"
     },
     "evaluation": {
       "framework": "grounded-retrieval-quality-loop",
@@ -2519,7 +2521,7 @@
   },
   "strategyBoard": {
     "schemaVersion": "1.0",
-    "generatedAt": "2026-12-04T01:34:23.682Z",
+    "generatedAt": "2026-12-04T07:20:08.040Z",
     "status": "evidence-connected",
     "tech": {
       "eyebrow": "TECH & MARKET INSIGHTS",
@@ -3653,12 +3655,10 @@
               "Microsoft Maia HBM"
             ],
             "evidence": {
-              "status": "official-fact",
-              "label": "공식 확인",
-              "stage": "공개",
+              "status": "official-monitoring",
+              "label": "OFFICIAL",
               "source": "Microsoft Official Blog",
-              "url": "https://blogs.microsoft.com/blog/2026/01/26/maia-200-the-ai-accelerator-built-for-inference",
-              "asOf": "2026-01-26"
+              "url": "https://blogs.microsoft.com/blog/2026/01/26/maia-200-the-ai-accelerator-built-for-inference/"
             },
             "servesAccounts": [],
             "buyingCriteria": [],
@@ -4258,8 +4258,8 @@
             },
             "servesAccounts": [],
             "buyingCriteria": [],
-            "mentions": 0,
-            "sourceCount": 0,
+            "mentions": 1,
+            "sourceCount": 1,
             "officialEvidenceCount": 0,
             "weekly": [
               {
@@ -4292,7 +4292,7 @@
               },
               {
                 "week": "2026-11-30",
-                "count": 0
+                "count": 1
               }
             ],
             "painAxes": [
@@ -4305,8 +4305,8 @@
                   "custom-hbm",
                   "ai-n-b"
                 ],
-                "mentions": 0,
-                "sourceCount": 0,
+                "mentions": 1,
+                "sourceCount": 1,
                 "weekly": [
                   {
                     "week": "2026-10-12",
@@ -4338,12 +4338,23 @@
                   },
                   {
                     "week": "2026-11-30",
-                    "count": 0
+                    "count": 1
                   }
                 ],
-                "trend": "flat",
-                "delta": 0,
-                "risingTwoWeeks": false
+                "trend": "up",
+                "delta": 1,
+                "risingTwoWeeks": false,
+                "latest": {
+                  "id": "1039bf3d0b7e2a17f365",
+                  "title": "AWS, 삼성·SKHY와 차세대 HBM 논의 중",
+                  "summary": "아마존웹서비스(AWS)가 삼성전자, SKHY와 자사의 트레인니움4 인공지능(AI) 가속기에 탑재할 HBM4, HBM4E 등 차세대 고대역폭 메모리(HBM) 공급을 논의하고 있는 것으로 알려졌다",
+                  "text": "digitimes.com hbm aws in talks with samsung, sk hynix for next-gen hbm amazon web services (aws) is in talks with samsung electronics and sk hynix over supplies of next-generation high-bandwidth memory (hbm), including hbm4 and hbm4e, for its trainium4 artificial intelligence (ai) accelerator, south korea's reported. aws, 삼성·skhy와 차세대 hbm 논의 중 아마존웹서비스(aws)가 삼성전자, skhy와 자사의 트레인니움4 인공지능(ai) 가속기에 탑재할 hbm4, hbm4e 등 차세대 고대역폭 메모리(hbm) 공급을 논의하고 있는 것으로 알려졌다",
+                  "source": "digitimes.com",
+                  "sourceClass": "authoritative-media",
+                  "origin": "live-crawl",
+                  "url": "https://www.digitimes.com/news/a20261204vl222/aws-amazon-hbm-sk-hynix-samsung.html",
+                  "date": "2026-12-04"
+                }
               },
               {
                 "id": "capacity",
@@ -4725,7 +4736,15 @@
               "status": "insufficient",
               "generations": []
             },
-            "evidenceStream": [],
+            "evidenceStream": [
+              {
+                "title": "AWS, 삼성·SKHY와 차세대 HBM 논의 중",
+                "source": "digitimes.com",
+                "sourceClass": "authoritative-media",
+                "url": "https://www.digitimes.com/news/a20261204vl222/aws-amazon-hbm-sk-hynix-samsung.html",
+                "date": "2026-12-04"
+              }
+            ],
             "chipStage": "Trainium4 · NVHBM 공동 설계",
             "stageLedger": {
               "stage": "DESIGN",
@@ -5940,7 +5959,7 @@
                 "date": "2026-11-30"
               },
               {
-                "title": "“DRAM Godfather” Kau Rejects TSMC DRAM Rumors, Flags Glut Risk from CXMT’s 10-Fab Ramp Within 2 Years",
+                "title": "\"DRAM 대부\" Kau, TSMC DRAM 소문을 거부하고 2년 내 CXMT의 10Fab 램프로 인한 과잉 위험 경고",
                 "source": "TrendForce",
                 "sourceClass": "news",
                 "url": "https://www.trendforce.com/news/2026/11/11/news-dram-godfather-kau-rejects-tsmc-dram-rumors-warns-of-supply-glut-as-cxmts-10-fabs-ramp-up-within-2-years",
@@ -6712,8 +6731,8 @@
             },
             "servesAccounts": [],
             "buyingCriteria": [],
-            "mentions": 1,
-            "sourceCount": 1,
+            "mentions": 0,
+            "sourceCount": 0,
             "officialEvidenceCount": 0,
             "weekly": [
               {
@@ -6746,7 +6765,7 @@
               },
               {
                 "week": "2026-11-30",
-                "count": 1
+                "count": 0
               }
             ],
             "painAxes": [
@@ -6759,8 +6778,8 @@
                   "custom-hbm",
                   "ai-n-b"
                 ],
-                "mentions": 1,
-                "sourceCount": 1,
+                "mentions": 0,
+                "sourceCount": 0,
                 "weekly": [
                   {
                     "week": "2026-10-12",
@@ -6792,22 +6811,12 @@
                   },
                   {
                     "week": "2026-11-30",
-                    "count": 1
+                    "count": 0
                   }
                 ],
-                "trend": "up",
-                "delta": 1,
-                "risingTwoWeeks": false,
-                "latest": {
-                  "id": "a62bcee2418fb6cd1f74",
-                  "title": "메모리 대역폭이 계속 정체! Tesla는 자동차용 AI4.5 칩을 취소하고 AI5/AI6으로 대체할 수도 있다고 합니다",
-                  "summary": "\"The Information\"은 Tesla가 AI4.5 자동차 칩을 개발할 때 메모리 대역폭 문제에 직면했다고 보도 · 머스크는 이 칩을 포기하고 원래 차량용 로봇 및 데이터 센터용으로 설계된 AI5 및 AI6 사용을 고려하기로 결정",
-                  "source": "technews.tw",
-                  "sourceClass": "authoritative-media",
-                  "origin": "live-crawl",
-                  "url": "https://technews.tw/2026/12/03/tesla-scraps-ai4-5-chip-over-memory-bandwidth-issues",
-                  "date": "2026-12-03"
-                }
+                "trend": "flat",
+                "delta": 0,
+                "risingTwoWeeks": false
               },
               {
                 "id": "capacity",
@@ -7189,15 +7198,7 @@
               "status": "insufficient",
               "generations": []
             },
-            "evidenceStream": [
-              {
-                "title": "메모리 대역폭이 계속 정체! Tesla는 자동차용 AI4.5 칩을 취소하고 AI5/AI6으로 대체할 수도 있다고 합니다",
-                "source": "technews.tw",
-                "sourceClass": "authoritative-media",
-                "url": "https://technews.tw/2026/12/03/tesla-scraps-ai4-5-chip-over-memory-bandwidth-issues",
-                "date": "2026-12-03"
-              }
-            ],
+            "evidenceStream": [],
             "chipStage": "공식 Roadmap 모니터",
             "stageLedger": {
               "stage": "UNVERIFIED",
@@ -9948,7 +9949,7 @@
                 {
                   "id": "bandwidth",
                   "label": "대역폭",
-                  "mentions": 0
+                  "mentions": 1
                 },
                 {
                   "id": "capacity",
@@ -10508,7 +10509,7 @@
               {
                 "id": "bandwidth",
                 "label": "대역폭",
-                "mentions": 0
+                "mentions": 1
               },
               {
                 "id": "capacity",
@@ -10560,7 +10561,7 @@
               {
                 "id": "bandwidth",
                 "label": "대역폭",
-                "mentions": 0
+                "mentions": 1
               },
               {
                 "id": "capacity",
@@ -11548,7 +11549,7 @@
               "date": "2026-11-30"
             },
             {
-              "title": "“DRAM Godfather” Kau Rejects TSMC DRAM Rumors, Flags Glut Risk from CXMT’s 10-Fab Ramp Within 2 Years",
+              "title": "\"DRAM 대부\" Kau, TSMC DRAM 소문을 거부하고 2년 내 CXMT의 10Fab 램프로 인한 과잉 위험 경고",
               "source": "TrendForce",
               "sourceClass": "news",
               "url": "https://www.trendforce.com/news/2026/11/11/news-dram-godfather-kau-rejects-tsmc-dram-rumors-warns-of-supply-glut-as-cxmts-10-fabs-ramp-up-within-2-years",
@@ -12918,12 +12919,10 @@
             "Microsoft Maia HBM"
           ],
           "evidence": {
-            "status": "official-fact",
-            "label": "공식 확인",
-            "stage": "공개",
+            "status": "official-monitoring",
+            "label": "OFFICIAL",
             "source": "Microsoft Official Blog",
-            "url": "https://blogs.microsoft.com/blog/2026/01/26/maia-200-the-ai-accelerator-built-for-inference",
-            "asOf": "2026-01-26"
+            "url": "https://blogs.microsoft.com/blog/2026/01/26/maia-200-the-ai-accelerator-built-for-inference/"
           },
           "servesAccounts": [],
           "buyingCriteria": [],
@@ -13523,6 +13522,593 @@
           },
           "servesAccounts": [],
           "buyingCriteria": [],
+          "mentions": 1,
+          "sourceCount": 1,
+          "officialEvidenceCount": 0,
+          "weekly": [
+            {
+              "week": "2026-10-12",
+              "count": 0
+            },
+            {
+              "week": "2026-10-19",
+              "count": 0
+            },
+            {
+              "week": "2026-10-26",
+              "count": 0
+            },
+            {
+              "week": "2026-11-02",
+              "count": 0
+            },
+            {
+              "week": "2026-11-09",
+              "count": 0
+            },
+            {
+              "week": "2026-11-16",
+              "count": 0
+            },
+            {
+              "week": "2026-11-23",
+              "count": 0
+            },
+            {
+              "week": "2026-11-30",
+              "count": 1
+            }
+          ],
+          "painAxes": [
+            {
+              "id": "bandwidth",
+              "index": "1",
+              "label": "대역폭",
+              "accent": "#447BA6",
+              "productIds": [
+                "custom-hbm",
+                "ai-n-b"
+              ],
+              "mentions": 1,
+              "sourceCount": 1,
+              "weekly": [
+                {
+                  "week": "2026-10-12",
+                  "count": 0
+                },
+                {
+                  "week": "2026-10-19",
+                  "count": 0
+                },
+                {
+                  "week": "2026-10-26",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-02",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-09",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-16",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-23",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-30",
+                  "count": 1
+                }
+              ],
+              "trend": "up",
+              "delta": 1,
+              "risingTwoWeeks": false,
+              "latest": {
+                "id": "1039bf3d0b7e2a17f365",
+                "title": "AWS, 삼성·SKHY와 차세대 HBM 논의 중",
+                "summary": "아마존웹서비스(AWS)가 삼성전자, SKHY와 자사의 트레인니움4 인공지능(AI) 가속기에 탑재할 HBM4, HBM4E 등 차세대 고대역폭 메모리(HBM) 공급을 논의하고 있는 것으로 알려졌다",
+                "text": "digitimes.com hbm aws in talks with samsung, sk hynix for next-gen hbm amazon web services (aws) is in talks with samsung electronics and sk hynix over supplies of next-generation high-bandwidth memory (hbm), including hbm4 and hbm4e, for its trainium4 artificial intelligence (ai) accelerator, south korea's reported. aws, 삼성·skhy와 차세대 hbm 논의 중 아마존웹서비스(aws)가 삼성전자, skhy와 자사의 트레인니움4 인공지능(ai) 가속기에 탑재할 hbm4, hbm4e 등 차세대 고대역폭 메모리(hbm) 공급을 논의하고 있는 것으로 알려졌다",
+                "source": "digitimes.com",
+                "sourceClass": "authoritative-media",
+                "origin": "live-crawl",
+                "url": "https://www.digitimes.com/news/a20261204vl222/aws-amazon-hbm-sk-hynix-samsung.html",
+                "date": "2026-12-04"
+              }
+            },
+            {
+              "id": "capacity",
+              "index": "2",
+              "label": "용량",
+              "accent": "#3E7198",
+              "productIds": [
+                "ai-d-b",
+                "ai-n-d"
+              ],
+              "mentions": 0,
+              "sourceCount": 0,
+              "weekly": [
+                {
+                  "week": "2026-10-12",
+                  "count": 0
+                },
+                {
+                  "week": "2026-10-19",
+                  "count": 0
+                },
+                {
+                  "week": "2026-10-26",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-02",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-09",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-16",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-23",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-30",
+                  "count": 0
+                }
+              ],
+              "trend": "flat",
+              "delta": 0,
+              "risingTwoWeeks": false
+            },
+            {
+              "id": "power-thermal",
+              "index": "3",
+              "label": "전력·열",
+              "accent": "#30A59D",
+              "productIds": [
+                "ai-d-o"
+              ],
+              "mentions": 0,
+              "sourceCount": 0,
+              "weekly": [
+                {
+                  "week": "2026-10-12",
+                  "count": 0
+                },
+                {
+                  "week": "2026-10-19",
+                  "count": 0
+                },
+                {
+                  "week": "2026-10-26",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-02",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-09",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-16",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-23",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-30",
+                  "count": 0
+                }
+              ],
+              "trend": "flat",
+              "delta": 0,
+              "risingTwoWeeks": false
+            },
+            {
+              "id": "package-foundry",
+              "index": "4",
+              "label": "패키징·파운드리",
+              "accent": "#B48E46",
+              "productIds": [
+                "custom-hbm"
+              ],
+              "mentions": 0,
+              "sourceCount": 0,
+              "weekly": [
+                {
+                  "week": "2026-10-12",
+                  "count": 0
+                },
+                {
+                  "week": "2026-10-19",
+                  "count": 0
+                },
+                {
+                  "week": "2026-10-26",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-02",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-09",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-16",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-23",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-30",
+                  "count": 0
+                }
+              ],
+              "trend": "flat",
+              "delta": 0,
+              "risingTwoWeeks": false
+            },
+            {
+              "id": "logic-boundary",
+              "index": "5",
+              "label": "로직 경계",
+              "accent": "#C26262",
+              "productIds": [
+                "custom-hbm"
+              ],
+              "mentions": 0,
+              "sourceCount": 0,
+              "weekly": [
+                {
+                  "week": "2026-10-12",
+                  "count": 0
+                },
+                {
+                  "week": "2026-10-19",
+                  "count": 0
+                },
+                {
+                  "week": "2026-10-26",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-02",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-09",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-16",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-23",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-30",
+                  "count": 0
+                }
+              ],
+              "trend": "flat",
+              "delta": 0,
+              "risingTwoWeeks": false
+            }
+          ],
+          "whyLost": [
+            {
+              "id": "pricing",
+              "index": "1",
+              "label": "가격 정책",
+              "productIds": [],
+              "mentions": 0,
+              "sourceCount": 0,
+              "weekly": [
+                {
+                  "week": "2026-10-12",
+                  "count": 0
+                },
+                {
+                  "week": "2026-10-19",
+                  "count": 0
+                },
+                {
+                  "week": "2026-10-26",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-02",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-09",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-16",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-23",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-30",
+                  "count": 0
+                }
+              ],
+              "trend": "flat",
+              "delta": 0,
+              "risingTwoWeeks": false
+            },
+            {
+              "id": "one-stop",
+              "index": "2",
+              "label": "원스톱 통합",
+              "productIds": [],
+              "mentions": 0,
+              "sourceCount": 0,
+              "weekly": [
+                {
+                  "week": "2026-10-12",
+                  "count": 0
+                },
+                {
+                  "week": "2026-10-19",
+                  "count": 0
+                },
+                {
+                  "week": "2026-10-26",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-02",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-09",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-16",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-23",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-30",
+                  "count": 0
+                }
+              ],
+              "trend": "flat",
+              "delta": 0,
+              "risingTwoWeeks": false
+            },
+            {
+              "id": "spec-gate",
+              "index": "3",
+              "label": "스펙 게이트",
+              "productIds": [],
+              "mentions": 0,
+              "sourceCount": 0,
+              "weekly": [
+                {
+                  "week": "2026-10-12",
+                  "count": 0
+                },
+                {
+                  "week": "2026-10-19",
+                  "count": 0
+                },
+                {
+                  "week": "2026-10-26",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-02",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-09",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-16",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-23",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-30",
+                  "count": 0
+                }
+              ],
+              "trend": "flat",
+              "delta": 0,
+              "risingTwoWeeks": false
+            },
+            {
+              "id": "diversification",
+              "index": "4",
+              "label": "의도적 다변화",
+              "productIds": [],
+              "mentions": 0,
+              "sourceCount": 0,
+              "weekly": [
+                {
+                  "week": "2026-10-12",
+                  "count": 0
+                },
+                {
+                  "week": "2026-10-19",
+                  "count": 0
+                },
+                {
+                  "week": "2026-10-26",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-02",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-09",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-16",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-23",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-30",
+                  "count": 0
+                }
+              ],
+              "trend": "flat",
+              "delta": 0,
+              "risingTwoWeeks": false
+            }
+          ],
+          "generationProgression": {
+            "status": "insufficient",
+            "generations": []
+          },
+          "evidenceStream": [
+            {
+              "title": "AWS, 삼성·SKHY와 차세대 HBM 논의 중",
+              "source": "digitimes.com",
+              "sourceClass": "authoritative-media",
+              "url": "https://www.digitimes.com/news/a20261204vl222/aws-amazon-hbm-sk-hynix-samsung.html",
+              "date": "2026-12-04"
+            }
+          ],
+          "chipStage": "Trainium4 · NVHBM 공동 설계",
+          "stageLedger": {
+            "stage": "DESIGN",
+            "label": "Custom HBM 공동설계 근거",
+            "source": {
+              "id": "aws-nvidia-trainium4-nvhbm-2026",
+              "name": "AWS × NVIDIA Trainium4 and NVHBM",
+              "tier": "primary-customer",
+              "sourceClass": "official",
+              "url": "https://nvidianews.nvidia.com/news/aws-and-nvidia-to-deliver-2-million-additional-gpus-and-next-generation-infrastructure-for-agentic-and-physical-ai",
+              "domains": [
+                "nvidianews.nvidia.com"
+              ],
+              "topics": [
+                "trainium4",
+                "nvlink-fusion",
+                "nvhbm",
+                "annapurna-labs",
+                "rack-scale"
+              ],
+              "roles": [
+                "customer",
+                "partnership",
+                "technology",
+                "demand"
+              ],
+              "languages": [
+                "en"
+              ],
+              "freshnessHours": 168,
+              "discoveryQueries": [
+                "site:nvidianews.nvidia.com AWS Trainium4 NVHBM NVLink Fusion"
+              ],
+              "enabled": true
+            }
+          }
+        },
+        {
+          "id": "oracle",
+          "layer": "end-customer",
+          "focus": true,
+          "demandClass": "gpu-cloud",
+          "group": "hyperscaler-asic",
+          "company": "Oracle",
+          "chip": "OCI AI Infrastructure",
+          "aliases": [
+            "oracle",
+            "oracle cloud",
+            "oci",
+            "oracle cloud infrastructure",
+            "gpu supercluster"
+          ],
+          "baseline": [
+            {
+              "label": "PLATFORM",
+              "value": "OCI AI Infrastructure · GPU Supercluster",
+              "sourceId": "oracle-ai-infrastructure",
+              "source": {
+                "id": "oracle-ai-infrastructure",
+                "name": "Oracle Cloud Infrastructure AI",
+                "url": "https://www.oracle.com/ai-infrastructure/"
+              }
+            }
+          ],
+          "chipPortfolio": [
+            {
+              "name": "OCI AI Infrastructure",
+              "type": "GPU CLOUD · AI SUPERCLUSTER",
+              "workload": "Training · Inference · Distributed AI",
+              "publicSpec": "GPU Supercluster · RDMA Cluster Network",
+              "memoryPain": "Region Capacity · Fabric · Checkpoint · Memory/Storage TCO",
+              "memoryProposal": "HBM · AI-DRAM · AI-NAND/eSSD Reference Architecture",
+              "evidenceLabel": "OFFICIAL PLATFORM",
+              "sourceId": "oracle-ai-infrastructure",
+              "source": {
+                "id": "oracle-ai-infrastructure",
+                "name": "Oracle Cloud Infrastructure AI",
+                "url": "https://www.oracle.com/ai-infrastructure/",
+                "sourceClass": "official"
+              }
+            }
+          ],
+          "stage": "고객 제안 단계 검토",
+          "pain": "Region Capacity·Fabric·Checkpoint·Memory/Storage TCO",
+          "memory": "HBM · AI-DRAM · AI-NAND/eSSD",
+          "gate": "Region Ramp · Cluster Goodput · Cost/Task",
+          "relationship": "GPU Cloud 수요와 OpenAI 인프라 이벤트를 분리 추적",
+          "accent": "#B94C4C",
+          "newsQueries": [
+            "Oracle Cloud AI infrastructure memory",
+            "OCI GPU Supercluster data center"
+          ],
+          "evidence": {
+            "status": "official-monitoring",
+            "label": "OFFICIAL",
+            "source": "Oracle Cloud Infrastructure AI",
+            "url": "https://www.oracle.com/ai-infrastructure/"
+          },
+          "servesAccounts": [],
+          "buyingCriteria": [],
           "mentions": 0,
           "sourceCount": 0,
           "officialEvidenceCount": 0,
@@ -13991,592 +14577,6 @@
             "generations": []
           },
           "evidenceStream": [],
-          "chipStage": "Trainium4 · NVHBM 공동 설계",
-          "stageLedger": {
-            "stage": "DESIGN",
-            "label": "Custom HBM 공동설계 근거",
-            "source": {
-              "id": "aws-nvidia-trainium4-nvhbm-2026",
-              "name": "AWS × NVIDIA Trainium4 and NVHBM",
-              "tier": "primary-customer",
-              "sourceClass": "official",
-              "url": "https://nvidianews.nvidia.com/news/aws-and-nvidia-to-deliver-2-million-additional-gpus-and-next-generation-infrastructure-for-agentic-and-physical-ai",
-              "domains": [
-                "nvidianews.nvidia.com"
-              ],
-              "topics": [
-                "trainium4",
-                "nvlink-fusion",
-                "nvhbm",
-                "annapurna-labs",
-                "rack-scale"
-              ],
-              "roles": [
-                "customer",
-                "partnership",
-                "technology",
-                "demand"
-              ],
-              "languages": [
-                "en"
-              ],
-              "freshnessHours": 168,
-              "discoveryQueries": [
-                "site:nvidianews.nvidia.com AWS Trainium4 NVHBM NVLink Fusion"
-              ],
-              "enabled": true
-            }
-          }
-        },
-        {
-          "id": "oracle",
-          "layer": "end-customer",
-          "focus": true,
-          "demandClass": "gpu-cloud",
-          "group": "hyperscaler-asic",
-          "company": "Oracle",
-          "chip": "OCI AI Infrastructure",
-          "aliases": [
-            "oracle",
-            "oracle cloud",
-            "oci",
-            "oracle cloud infrastructure",
-            "gpu supercluster"
-          ],
-          "baseline": [
-            {
-              "label": "PLATFORM",
-              "value": "OCI AI Infrastructure · GPU Supercluster",
-              "sourceId": "oracle-ai-infrastructure",
-              "source": {
-                "id": "oracle-ai-infrastructure",
-                "name": "Oracle Cloud Infrastructure AI",
-                "url": "https://www.oracle.com/ai-infrastructure/"
-              }
-            }
-          ],
-          "chipPortfolio": [
-            {
-              "name": "OCI AI Infrastructure",
-              "type": "GPU CLOUD · AI SUPERCLUSTER",
-              "workload": "Training · Inference · Distributed AI",
-              "publicSpec": "GPU Supercluster · RDMA Cluster Network",
-              "memoryPain": "Region Capacity · Fabric · Checkpoint · Memory/Storage TCO",
-              "memoryProposal": "HBM · AI-DRAM · AI-NAND/eSSD Reference Architecture",
-              "evidenceLabel": "OFFICIAL PLATFORM",
-              "sourceId": "oracle-ai-infrastructure",
-              "source": {
-                "id": "oracle-ai-infrastructure",
-                "name": "Oracle Cloud Infrastructure AI",
-                "url": "https://www.oracle.com/ai-infrastructure/",
-                "sourceClass": "official"
-              }
-            }
-          ],
-          "stage": "고객 제안 단계 검토",
-          "pain": "Region Capacity·Fabric·Checkpoint·Memory/Storage TCO",
-          "memory": "HBM · AI-DRAM · AI-NAND/eSSD",
-          "gate": "Region Ramp · Cluster Goodput · Cost/Task",
-          "relationship": "GPU Cloud 수요와 OpenAI 인프라 이벤트를 분리 추적",
-          "accent": "#B94C4C",
-          "newsQueries": [
-            "Oracle Cloud AI infrastructure memory",
-            "OCI GPU Supercluster data center"
-          ],
-          "evidence": {
-            "status": "official-monitoring",
-            "label": "OFFICIAL",
-            "source": "Oracle Cloud Infrastructure AI",
-            "url": "https://www.oracle.com/ai-infrastructure/"
-          },
-          "servesAccounts": [],
-          "buyingCriteria": [],
-          "mentions": 1,
-          "sourceCount": 1,
-          "officialEvidenceCount": 0,
-          "weekly": [
-            {
-              "week": "2026-10-12",
-              "count": 0
-            },
-            {
-              "week": "2026-10-19",
-              "count": 0
-            },
-            {
-              "week": "2026-10-26",
-              "count": 0
-            },
-            {
-              "week": "2026-11-02",
-              "count": 0
-            },
-            {
-              "week": "2026-11-09",
-              "count": 0
-            },
-            {
-              "week": "2026-11-16",
-              "count": 0
-            },
-            {
-              "week": "2026-11-23",
-              "count": 0
-            },
-            {
-              "week": "2026-11-30",
-              "count": 1
-            }
-          ],
-          "painAxes": [
-            {
-              "id": "bandwidth",
-              "index": "1",
-              "label": "대역폭",
-              "accent": "#447BA6",
-              "productIds": [
-                "custom-hbm",
-                "ai-n-b"
-              ],
-              "mentions": 0,
-              "sourceCount": 0,
-              "weekly": [
-                {
-                  "week": "2026-10-12",
-                  "count": 0
-                },
-                {
-                  "week": "2026-10-19",
-                  "count": 0
-                },
-                {
-                  "week": "2026-10-26",
-                  "count": 0
-                },
-                {
-                  "week": "2026-11-02",
-                  "count": 0
-                },
-                {
-                  "week": "2026-11-09",
-                  "count": 0
-                },
-                {
-                  "week": "2026-11-16",
-                  "count": 0
-                },
-                {
-                  "week": "2026-11-23",
-                  "count": 0
-                },
-                {
-                  "week": "2026-11-30",
-                  "count": 0
-                }
-              ],
-              "trend": "flat",
-              "delta": 0,
-              "risingTwoWeeks": false
-            },
-            {
-              "id": "capacity",
-              "index": "2",
-              "label": "용량",
-              "accent": "#3E7198",
-              "productIds": [
-                "ai-d-b",
-                "ai-n-d"
-              ],
-              "mentions": 0,
-              "sourceCount": 0,
-              "weekly": [
-                {
-                  "week": "2026-10-12",
-                  "count": 0
-                },
-                {
-                  "week": "2026-10-19",
-                  "count": 0
-                },
-                {
-                  "week": "2026-10-26",
-                  "count": 0
-                },
-                {
-                  "week": "2026-11-02",
-                  "count": 0
-                },
-                {
-                  "week": "2026-11-09",
-                  "count": 0
-                },
-                {
-                  "week": "2026-11-16",
-                  "count": 0
-                },
-                {
-                  "week": "2026-11-23",
-                  "count": 0
-                },
-                {
-                  "week": "2026-11-30",
-                  "count": 0
-                }
-              ],
-              "trend": "flat",
-              "delta": 0,
-              "risingTwoWeeks": false
-            },
-            {
-              "id": "power-thermal",
-              "index": "3",
-              "label": "전력·열",
-              "accent": "#30A59D",
-              "productIds": [
-                "ai-d-o"
-              ],
-              "mentions": 0,
-              "sourceCount": 0,
-              "weekly": [
-                {
-                  "week": "2026-10-12",
-                  "count": 0
-                },
-                {
-                  "week": "2026-10-19",
-                  "count": 0
-                },
-                {
-                  "week": "2026-10-26",
-                  "count": 0
-                },
-                {
-                  "week": "2026-11-02",
-                  "count": 0
-                },
-                {
-                  "week": "2026-11-09",
-                  "count": 0
-                },
-                {
-                  "week": "2026-11-16",
-                  "count": 0
-                },
-                {
-                  "week": "2026-11-23",
-                  "count": 0
-                },
-                {
-                  "week": "2026-11-30",
-                  "count": 0
-                }
-              ],
-              "trend": "flat",
-              "delta": 0,
-              "risingTwoWeeks": false
-            },
-            {
-              "id": "package-foundry",
-              "index": "4",
-              "label": "패키징·파운드리",
-              "accent": "#B48E46",
-              "productIds": [
-                "custom-hbm"
-              ],
-              "mentions": 0,
-              "sourceCount": 0,
-              "weekly": [
-                {
-                  "week": "2026-10-12",
-                  "count": 0
-                },
-                {
-                  "week": "2026-10-19",
-                  "count": 0
-                },
-                {
-                  "week": "2026-10-26",
-                  "count": 0
-                },
-                {
-                  "week": "2026-11-02",
-                  "count": 0
-                },
-                {
-                  "week": "2026-11-09",
-                  "count": 0
-                },
-                {
-                  "week": "2026-11-16",
-                  "count": 0
-                },
-                {
-                  "week": "2026-11-23",
-                  "count": 0
-                },
-                {
-                  "week": "2026-11-30",
-                  "count": 0
-                }
-              ],
-              "trend": "flat",
-              "delta": 0,
-              "risingTwoWeeks": false
-            },
-            {
-              "id": "logic-boundary",
-              "index": "5",
-              "label": "로직 경계",
-              "accent": "#C26262",
-              "productIds": [
-                "custom-hbm"
-              ],
-              "mentions": 0,
-              "sourceCount": 0,
-              "weekly": [
-                {
-                  "week": "2026-10-12",
-                  "count": 0
-                },
-                {
-                  "week": "2026-10-19",
-                  "count": 0
-                },
-                {
-                  "week": "2026-10-26",
-                  "count": 0
-                },
-                {
-                  "week": "2026-11-02",
-                  "count": 0
-                },
-                {
-                  "week": "2026-11-09",
-                  "count": 0
-                },
-                {
-                  "week": "2026-11-16",
-                  "count": 0
-                },
-                {
-                  "week": "2026-11-23",
-                  "count": 0
-                },
-                {
-                  "week": "2026-11-30",
-                  "count": 0
-                }
-              ],
-              "trend": "flat",
-              "delta": 0,
-              "risingTwoWeeks": false
-            }
-          ],
-          "whyLost": [
-            {
-              "id": "spec-gate",
-              "index": "3",
-              "label": "스펙 게이트",
-              "productIds": [],
-              "mentions": 1,
-              "sourceCount": 1,
-              "weekly": [
-                {
-                  "week": "2026-10-12",
-                  "count": 0
-                },
-                {
-                  "week": "2026-10-19",
-                  "count": 0
-                },
-                {
-                  "week": "2026-10-26",
-                  "count": 0
-                },
-                {
-                  "week": "2026-11-02",
-                  "count": 0
-                },
-                {
-                  "week": "2026-11-09",
-                  "count": 0
-                },
-                {
-                  "week": "2026-11-16",
-                  "count": 0
-                },
-                {
-                  "week": "2026-11-23",
-                  "count": 0
-                },
-                {
-                  "week": "2026-11-30",
-                  "count": 1
-                }
-              ],
-              "trend": "up",
-              "delta": 1,
-              "risingTwoWeeks": false,
-              "latest": {
-                "id": "4ade454a3919f34ddb85",
-                "title": "Ayar Labs, MediaTek, TSMC의 COUPE 플랫폼에서 여러 광학 엔진을 테이프 아웃",
-                "text": "digitimes.com aidemand ayar labs, mediatek tape out multiple optical engines on tsmc's coupe platform ayar labs and mediatek have taped out multiple optical engines developed on taiwan semiconductor manufacturing co.'s (tsmc) coupe platform, a key step toward sampling their first chips to customers for evaluation. the lineup spans several generations of the optical compute interconnect multi-source agreement (oci-msa) specification and includes a single-wavelength 200 gbps version, giving custom ai chip designers a range of optical interface options on a platform built for high-volume manufacturing. ayar labs, mediatek, tsmc의 coupe 플랫폼에서 여러 광학 엔진을 테이프 아웃",
-                "source": "digitimes.com",
-                "sourceClass": "authoritative-media",
-                "origin": "live-crawl",
-                "url": "https://www.digitimes.com/news/a20261203pd216/mediatek-tsmc-design-optics-taiwan.html",
-                "date": "2026-12-03"
-              }
-            },
-            {
-              "id": "pricing",
-              "index": "1",
-              "label": "가격 정책",
-              "productIds": [],
-              "mentions": 0,
-              "sourceCount": 0,
-              "weekly": [
-                {
-                  "week": "2026-10-12",
-                  "count": 0
-                },
-                {
-                  "week": "2026-10-19",
-                  "count": 0
-                },
-                {
-                  "week": "2026-10-26",
-                  "count": 0
-                },
-                {
-                  "week": "2026-11-02",
-                  "count": 0
-                },
-                {
-                  "week": "2026-11-09",
-                  "count": 0
-                },
-                {
-                  "week": "2026-11-16",
-                  "count": 0
-                },
-                {
-                  "week": "2026-11-23",
-                  "count": 0
-                },
-                {
-                  "week": "2026-11-30",
-                  "count": 0
-                }
-              ],
-              "trend": "flat",
-              "delta": 0,
-              "risingTwoWeeks": false
-            },
-            {
-              "id": "one-stop",
-              "index": "2",
-              "label": "원스톱 통합",
-              "productIds": [],
-              "mentions": 0,
-              "sourceCount": 0,
-              "weekly": [
-                {
-                  "week": "2026-10-12",
-                  "count": 0
-                },
-                {
-                  "week": "2026-10-19",
-                  "count": 0
-                },
-                {
-                  "week": "2026-10-26",
-                  "count": 0
-                },
-                {
-                  "week": "2026-11-02",
-                  "count": 0
-                },
-                {
-                  "week": "2026-11-09",
-                  "count": 0
-                },
-                {
-                  "week": "2026-11-16",
-                  "count": 0
-                },
-                {
-                  "week": "2026-11-23",
-                  "count": 0
-                },
-                {
-                  "week": "2026-11-30",
-                  "count": 0
-                }
-              ],
-              "trend": "flat",
-              "delta": 0,
-              "risingTwoWeeks": false
-            },
-            {
-              "id": "diversification",
-              "index": "4",
-              "label": "의도적 다변화",
-              "productIds": [],
-              "mentions": 0,
-              "sourceCount": 0,
-              "weekly": [
-                {
-                  "week": "2026-10-12",
-                  "count": 0
-                },
-                {
-                  "week": "2026-10-19",
-                  "count": 0
-                },
-                {
-                  "week": "2026-10-26",
-                  "count": 0
-                },
-                {
-                  "week": "2026-11-02",
-                  "count": 0
-                },
-                {
-                  "week": "2026-11-09",
-                  "count": 0
-                },
-                {
-                  "week": "2026-11-16",
-                  "count": 0
-                },
-                {
-                  "week": "2026-11-23",
-                  "count": 0
-                },
-                {
-                  "week": "2026-11-30",
-                  "count": 0
-                }
-              ],
-              "trend": "flat",
-              "delta": 0,
-              "risingTwoWeeks": false
-            }
-          ],
-          "generationProgression": {
-            "status": "insufficient",
-            "generations": []
-          },
-          "evidenceStream": [
-            {
-              "title": "Ayar Labs, MediaTek, TSMC의 COUPE 플랫폼에서 여러 광학 엔진을 테이프 아웃",
-              "source": "digitimes.com",
-              "sourceClass": "authoritative-media",
-              "url": "https://www.digitimes.com/news/a20261203pd216/mediatek-tsmc-design-optics-taiwan.html",
-              "date": "2026-12-03"
-            }
-          ],
           "chipStage": "공식 서비스",
           "stageLedger": {
             "stage": "UNVERIFIED",
@@ -15311,8 +15311,8 @@
           },
           "servesAccounts": [],
           "buyingCriteria": [],
-          "mentions": 1,
-          "sourceCount": 1,
+          "mentions": 0,
+          "sourceCount": 0,
           "officialEvidenceCount": 0,
           "weekly": [
             {
@@ -15345,7 +15345,7 @@
             },
             {
               "week": "2026-11-30",
-              "count": 1
+              "count": 0
             }
           ],
           "painAxes": [
@@ -15358,8 +15358,8 @@
                 "custom-hbm",
                 "ai-n-b"
               ],
-              "mentions": 1,
-              "sourceCount": 1,
+              "mentions": 0,
+              "sourceCount": 0,
               "weekly": [
                 {
                   "week": "2026-10-12",
@@ -15391,22 +15391,12 @@
                 },
                 {
                   "week": "2026-11-30",
-                  "count": 1
+                  "count": 0
                 }
               ],
-              "trend": "up",
-              "delta": 1,
-              "risingTwoWeeks": false,
-              "latest": {
-                "id": "a62bcee2418fb6cd1f74",
-                "title": "메모리 대역폭이 계속 정체! Tesla는 자동차용 AI4.5 칩을 취소하고 AI5/AI6으로 대체할 수도 있다고 합니다",
-                "summary": "\"The Information\"은 Tesla가 AI4.5 자동차 칩을 개발할 때 메모리 대역폭 문제에 직면했다고 보도 · 머스크는 이 칩을 포기하고 원래 차량용 로봇 및 데이터 센터용으로 설계된 AI5 및 AI6 사용을 고려하기로 결정",
-                "source": "technews.tw",
-                "sourceClass": "authoritative-media",
-                "origin": "live-crawl",
-                "url": "https://technews.tw/2026/12/03/tesla-scraps-ai4-5-chip-over-memory-bandwidth-issues",
-                "date": "2026-12-03"
-              }
+              "trend": "flat",
+              "delta": 0,
+              "risingTwoWeeks": false
             },
             {
               "id": "capacity",
@@ -15788,15 +15778,7 @@
             "status": "insufficient",
             "generations": []
           },
-          "evidenceStream": [
-            {
-              "title": "메모리 대역폭이 계속 정체! Tesla는 자동차용 AI4.5 칩을 취소하고 AI5/AI6으로 대체할 수도 있다고 합니다",
-              "source": "technews.tw",
-              "sourceClass": "authoritative-media",
-              "url": "https://technews.tw/2026/12/03/tesla-scraps-ai4-5-chip-over-memory-bandwidth-issues",
-              "date": "2026-12-03"
-            }
-          ],
+          "evidenceStream": [],
           "chipStage": "공식 Roadmap 모니터",
           "stageLedger": {
             "stage": "UNVERIFIED",
@@ -20330,7 +20312,7 @@
           },
           "evidenceStream": [
             {
-              "title": "MA-tek shifts growth engine toward silicon photonics as Japan and US revenues surge",
+              "title": "MA-tek, 일본과 미국 매출 급증에 따라 성장 엔진을 실리콘 포토닉스로 전환",
               "source": "digitimes.com",
               "sourceClass": "authoritative-media",
               "url": "https://www.digitimes.com/news/a20261202pd238/ma-tek-siph-cpo-revenue-growth-2026.html",
@@ -20431,6 +20413,65 @@
           ],
           "painAxes": [
             {
+              "id": "package-foundry",
+              "index": "4",
+              "label": "패키징·파운드리",
+              "accent": "#B48E46",
+              "productIds": [
+                "custom-hbm"
+              ],
+              "mentions": 1,
+              "sourceCount": 1,
+              "weekly": [
+                {
+                  "week": "2026-10-12",
+                  "count": 0
+                },
+                {
+                  "week": "2026-10-19",
+                  "count": 0
+                },
+                {
+                  "week": "2026-10-26",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-02",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-09",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-16",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-23",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-30",
+                  "count": 1
+                }
+              ],
+              "trend": "up",
+              "delta": 1,
+              "risingTwoWeeks": false,
+              "latest": {
+                "id": "5516163deac391cefbae",
+                "title": "TSMC, 170억 달러 투자로 구마모토 팹을 3nm로 업그레이드",
+                "summary": "TSMC is expanding its semiconductor footprint in Japan, extending its Kumamoto investment from mature-process foundry manufacturing to 3nm advanced processes. In February 2026, TSMC announced it would upgrade the process technology planned for JASM's second Kumamoto fab from 6nm to 3nm, while investment would rise from US$12.2 billion to US$17 billion, with production expected to begin in 2028",
+                "text": "digitimes.com aidemand tsmc upgrades kumamoto fab to 3nm with us$17 billion investment tsmc is expanding its semiconductor footprint in japan, extending its kumamoto investment from mature-process foundry manufacturing to 3nm advanced processes. in february 2026, tsmc announced it would upgrade the process technology planned for jasm's second kumamoto fab from 6nm to 3nm, while investment would rise from us$12.2 billion to us$17 billion, with production expected to begin in 2028. tsmc, 170억 달러 투자로 구마모토 팹을 3nm로 업그레이드 tsmc is expanding its semiconductor footprint in japan, extending its kumamoto investment from mature-process foundry manufacturing to 3nm advanced processes. in february 2026, tsmc announced it would upgrade the process technology planned for jasm's second kumamoto fab from 6nm to 3nm, while investment would rise from us$12.2 billion to us$17 billion, with production expected to begin in 2028",
+                "source": "digitimes.com",
+                "sourceClass": "authoritative-media",
+                "origin": "live-crawl",
+                "url": "https://www.digitimes.com/news/a20261204pd210/tsmc-kumamoto-fab-investment-3nm.html",
+                "date": "2026-12-04"
+              }
+            },
+            {
               "id": "bandwidth",
               "index": "1",
               "label": "대역폭",
@@ -20577,54 +20618,6 @@
               "risingTwoWeeks": false
             },
             {
-              "id": "package-foundry",
-              "index": "4",
-              "label": "패키징·파운드리",
-              "accent": "#B48E46",
-              "productIds": [
-                "custom-hbm"
-              ],
-              "mentions": 0,
-              "sourceCount": 0,
-              "weekly": [
-                {
-                  "week": "2026-10-12",
-                  "count": 0
-                },
-                {
-                  "week": "2026-10-19",
-                  "count": 0
-                },
-                {
-                  "week": "2026-10-26",
-                  "count": 0
-                },
-                {
-                  "week": "2026-11-02",
-                  "count": 0
-                },
-                {
-                  "week": "2026-11-09",
-                  "count": 0
-                },
-                {
-                  "week": "2026-11-16",
-                  "count": 0
-                },
-                {
-                  "week": "2026-11-23",
-                  "count": 0
-                },
-                {
-                  "week": "2026-11-30",
-                  "count": 0
-                }
-              ],
-              "trend": "flat",
-              "delta": 0,
-              "risingTwoWeeks": false
-            },
-            {
               "id": "logic-boundary",
               "index": "5",
               "label": "로직 경계",
@@ -20675,61 +20668,6 @@
           ],
           "whyLost": [
             {
-              "id": "spec-gate",
-              "index": "3",
-              "label": "스펙 게이트",
-              "productIds": [],
-              "mentions": 1,
-              "sourceCount": 1,
-              "weekly": [
-                {
-                  "week": "2026-10-12",
-                  "count": 0
-                },
-                {
-                  "week": "2026-10-19",
-                  "count": 0
-                },
-                {
-                  "week": "2026-10-26",
-                  "count": 0
-                },
-                {
-                  "week": "2026-11-02",
-                  "count": 0
-                },
-                {
-                  "week": "2026-11-09",
-                  "count": 0
-                },
-                {
-                  "week": "2026-11-16",
-                  "count": 0
-                },
-                {
-                  "week": "2026-11-23",
-                  "count": 0
-                },
-                {
-                  "week": "2026-11-30",
-                  "count": 1
-                }
-              ],
-              "trend": "up",
-              "delta": 1,
-              "risingTwoWeeks": false,
-              "latest": {
-                "id": "4ade454a3919f34ddb85",
-                "title": "Ayar Labs, MediaTek, TSMC의 COUPE 플랫폼에서 여러 광학 엔진을 테이프 아웃",
-                "text": "digitimes.com aidemand ayar labs, mediatek tape out multiple optical engines on tsmc's coupe platform ayar labs and mediatek have taped out multiple optical engines developed on taiwan semiconductor manufacturing co.'s (tsmc) coupe platform, a key step toward sampling their first chips to customers for evaluation. the lineup spans several generations of the optical compute interconnect multi-source agreement (oci-msa) specification and includes a single-wavelength 200 gbps version, giving custom ai chip designers a range of optical interface options on a platform built for high-volume manufacturing. ayar labs, mediatek, tsmc의 coupe 플랫폼에서 여러 광학 엔진을 테이프 아웃",
-                "source": "digitimes.com",
-                "sourceClass": "authoritative-media",
-                "origin": "live-crawl",
-                "url": "https://www.digitimes.com/news/a20261203pd216/mediatek-tsmc-design-optics-taiwan.html",
-                "date": "2026-12-03"
-              }
-            },
-            {
               "id": "pricing",
               "index": "1",
               "label": "가격 정책",
@@ -20778,6 +20716,51 @@
               "id": "one-stop",
               "index": "2",
               "label": "원스톱 통합",
+              "productIds": [],
+              "mentions": 0,
+              "sourceCount": 0,
+              "weekly": [
+                {
+                  "week": "2026-10-12",
+                  "count": 0
+                },
+                {
+                  "week": "2026-10-19",
+                  "count": 0
+                },
+                {
+                  "week": "2026-10-26",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-02",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-09",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-16",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-23",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-30",
+                  "count": 0
+                }
+              ],
+              "trend": "flat",
+              "delta": 0,
+              "risingTwoWeeks": false
+            },
+            {
+              "id": "spec-gate",
+              "index": "3",
+              "label": "스펙 게이트",
               "productIds": [],
               "mentions": 0,
               "sourceCount": 0,
@@ -20871,14 +20854,14 @@
           },
           "evidenceStream": [
             {
-              "title": "Ayar Labs, MediaTek, TSMC의 COUPE 플랫폼에서 여러 광학 엔진을 테이프 아웃",
+              "title": "TSMC, 170억 달러 투자로 구마모토 팹을 3nm로 업그레이드",
               "source": "digitimes.com",
               "sourceClass": "authoritative-media",
-              "url": "https://www.digitimes.com/news/a20261203pd216/mediatek-tsmc-design-optics-taiwan.html",
-              "date": "2026-12-03"
+              "url": "https://www.digitimes.com/news/a20261204pd210/tsmc-kumamoto-fab-investment-3nm.html",
+              "date": "2026-12-04"
             },
             {
-              "title": "“DRAM Godfather” Kau Rejects TSMC DRAM Rumors, Flags Glut Risk from CXMT’s 10-Fab Ramp Within 2 Years",
+              "title": "\"DRAM 대부\" Kau, TSMC DRAM 소문을 거부하고 2년 내 CXMT의 10Fab 램프로 인한 과잉 위험 경고",
               "source": "TrendForce",
               "sourceClass": "news",
               "url": "https://www.trendforce.com/news/2026/11/11/news-dram-godfather-kau-rejects-tsmc-dram-rumors-warns-of-supply-glut-as-cxmts-10-fabs-ramp-up-within-2-years",
@@ -20931,8 +20914,8 @@
             "url": "https://www.morganstanley.com/research"
           },
           "buyingCriteria": [],
-          "mentions": 1,
-          "sourceCount": 1,
+          "mentions": 0,
+          "sourceCount": 0,
           "officialEvidenceCount": 0,
           "weekly": [
             {
@@ -20965,7 +20948,7 @@
             },
             {
               "week": "2026-11-30",
-              "count": 1
+              "count": 0
             }
           ],
           "painAxes": [
@@ -21214,61 +21197,6 @@
           ],
           "whyLost": [
             {
-              "id": "spec-gate",
-              "index": "3",
-              "label": "스펙 게이트",
-              "productIds": [],
-              "mentions": 1,
-              "sourceCount": 1,
-              "weekly": [
-                {
-                  "week": "2026-10-12",
-                  "count": 0
-                },
-                {
-                  "week": "2026-10-19",
-                  "count": 0
-                },
-                {
-                  "week": "2026-10-26",
-                  "count": 0
-                },
-                {
-                  "week": "2026-11-02",
-                  "count": 0
-                },
-                {
-                  "week": "2026-11-09",
-                  "count": 0
-                },
-                {
-                  "week": "2026-11-16",
-                  "count": 0
-                },
-                {
-                  "week": "2026-11-23",
-                  "count": 0
-                },
-                {
-                  "week": "2026-11-30",
-                  "count": 1
-                }
-              ],
-              "trend": "up",
-              "delta": 1,
-              "risingTwoWeeks": false,
-              "latest": {
-                "id": "4ade454a3919f34ddb85",
-                "title": "Ayar Labs, MediaTek, TSMC의 COUPE 플랫폼에서 여러 광학 엔진을 테이프 아웃",
-                "text": "digitimes.com aidemand ayar labs, mediatek tape out multiple optical engines on tsmc's coupe platform ayar labs and mediatek have taped out multiple optical engines developed on taiwan semiconductor manufacturing co.'s (tsmc) coupe platform, a key step toward sampling their first chips to customers for evaluation. the lineup spans several generations of the optical compute interconnect multi-source agreement (oci-msa) specification and includes a single-wavelength 200 gbps version, giving custom ai chip designers a range of optical interface options on a platform built for high-volume manufacturing. ayar labs, mediatek, tsmc의 coupe 플랫폼에서 여러 광학 엔진을 테이프 아웃",
-                "source": "digitimes.com",
-                "sourceClass": "authoritative-media",
-                "origin": "live-crawl",
-                "url": "https://www.digitimes.com/news/a20261203pd216/mediatek-tsmc-design-optics-taiwan.html",
-                "date": "2026-12-03"
-              }
-            },
-            {
               "id": "pricing",
               "index": "1",
               "label": "가격 정책",
@@ -21317,6 +21245,51 @@
               "id": "one-stop",
               "index": "2",
               "label": "원스톱 통합",
+              "productIds": [],
+              "mentions": 0,
+              "sourceCount": 0,
+              "weekly": [
+                {
+                  "week": "2026-10-12",
+                  "count": 0
+                },
+                {
+                  "week": "2026-10-19",
+                  "count": 0
+                },
+                {
+                  "week": "2026-10-26",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-02",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-09",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-16",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-23",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-30",
+                  "count": 0
+                }
+              ],
+              "trend": "flat",
+              "delta": 0,
+              "risingTwoWeeks": false
+            },
+            {
+              "id": "spec-gate",
+              "index": "3",
+              "label": "스펙 게이트",
               "productIds": [],
               "mentions": 0,
               "sourceCount": 0,
@@ -21408,15 +21381,7 @@
             "status": "insufficient",
             "generations": []
           },
-          "evidenceStream": [
-            {
-              "title": "Ayar Labs, MediaTek, TSMC의 COUPE 플랫폼에서 여러 광학 엔진을 테이프 아웃",
-              "source": "digitimes.com",
-              "sourceClass": "authoritative-media",
-              "url": "https://www.digitimes.com/news/a20261203pd216/mediatek-tsmc-design-optics-taiwan.html",
-              "date": "2026-12-03"
-            }
-          ],
+          "evidenceStream": [],
           "chipStage": "브로커 추정",
           "chipPortfolio": [],
           "stageLedger": {
@@ -22484,7 +22449,7 @@
       "competitiveDynamics": {
         "eyebrow": "COMPETITIVE DYNAMICS · VALUE CHAIN",
         "description": "AI 수요 → 가속기 → ASIC → 파운드리·패키징 → 네트워크 → 메모리 → OEM/ODM · 공식 원문 관계만",
-        "updatedAt": "2026-12-04T01:34:23.682Z",
+        "updatedAt": "2026-12-04T07:20:08.040Z",
         "defaultView": "skhynixVerified",
         "views": {
           "skhynixVerified": {
@@ -23186,7 +23151,7 @@
                 "logo": "https://www.google.com/s2/favicons?domain_url=https%3A%2F%2Fmicrosoft.com&sz=128",
                 "source": {
                   "name": "Microsoft Official Blog",
-                  "url": "https://blogs.microsoft.com/blog/2026/01/26/maia-200-the-ai-accelerator-built-for-inference"
+                  "url": "https://blogs.microsoft.com/blog/2026/01/26/maia-200-the-ai-accelerator-built-for-inference/"
                 },
                 "relationCount": 3
               },
@@ -23246,7 +23211,14 @@
                 "stage": "Custom HBM 공동설계 근거",
                 "demandClass": "asic",
                 "servesAccounts": [],
-                "evidenceCount": 0,
+                "latestSignal": {
+                  "title": "AWS, 삼성·SKHY와 차세대 HBM 논의 중",
+                  "source": "digitimes.com",
+                  "sourceClass": "authoritative-media",
+                  "url": "https://www.digitimes.com/news/a20261204vl222/aws-amazon-hbm-sk-hynix-samsung.html",
+                  "date": "2026-12-04"
+                },
+                "evidenceCount": 1,
                 "accent": "#B48E46",
                 "logo": "https://www.google.com/s2/favicons?domain_url=https%3A%2F%2Faws.amazon.com&sz=128",
                 "source": {
@@ -23281,14 +23253,7 @@
                 "stage": "고객 제안 단계 검토",
                 "demandClass": "gpu-cloud",
                 "servesAccounts": [],
-                "latestSignal": {
-                  "title": "Ayar Labs, MediaTek, TSMC의 COUPE 플랫폼에서 여러 광학 엔진을 테이프 아웃",
-                  "source": "digitimes.com",
-                  "sourceClass": "authoritative-media",
-                  "url": "https://www.digitimes.com/news/a20261203pd216/mediatek-tsmc-design-optics-taiwan.html",
-                  "date": "2026-12-03"
-                },
-                "evidenceCount": 1,
+                "evidenceCount": 0,
                 "accent": "#B94C4C",
                 "logo": "https://www.google.com/s2/favicons?domain_url=https%3A%2F%2Foracle.com&sz=128",
                 "source": {
@@ -23906,11 +23871,11 @@
                   "Marvell"
                 ],
                 "latestSignal": {
-                  "title": "Ayar Labs, MediaTek, TSMC의 COUPE 플랫폼에서 여러 광학 엔진을 테이프 아웃",
+                  "title": "TSMC, 170억 달러 투자로 구마모토 팹을 3nm로 업그레이드",
                   "source": "digitimes.com",
                   "sourceClass": "authoritative-media",
-                  "url": "https://www.digitimes.com/news/a20261203pd216/mediatek-tsmc-design-optics-taiwan.html",
-                  "date": "2026-12-03"
+                  "url": "https://www.digitimes.com/news/a20261204pd210/tsmc-kumamoto-fab-investment-3nm.html",
+                  "date": "2026-12-04"
                 },
                 "evidenceCount": 2,
                 "accent": "#647785",
@@ -23961,7 +23926,7 @@
                 "demandClass": "interconnect",
                 "servesAccounts": [],
                 "latestSignal": {
-                  "title": "MA-tek shifts growth engine toward silicon photonics as Japan and US revenues surge",
+                  "title": "MA-tek, 일본과 미국 매출 급증에 따라 성장 엔진을 실리콘 포토닉스로 전환",
                   "source": "digitimes.com",
                   "sourceClass": "authoritative-media",
                   "url": "https://www.digitimes.com/news/a20261202pd238/ma-tek-siph-cpo-revenue-growth-2026.html",
@@ -24672,7 +24637,7 @@
             "logo": "https://www.google.com/s2/favicons?domain_url=https%3A%2F%2Fmicrosoft.com&sz=128",
             "source": {
               "name": "Microsoft Official Blog",
-              "url": "https://blogs.microsoft.com/blog/2026/01/26/maia-200-the-ai-accelerator-built-for-inference"
+              "url": "https://blogs.microsoft.com/blog/2026/01/26/maia-200-the-ai-accelerator-built-for-inference/"
             },
             "relationCount": 3
           },
@@ -24732,7 +24697,14 @@
             "stage": "Custom HBM 공동설계 근거",
             "demandClass": "asic",
             "servesAccounts": [],
-            "evidenceCount": 0,
+            "latestSignal": {
+              "title": "AWS, 삼성·SKHY와 차세대 HBM 논의 중",
+              "source": "digitimes.com",
+              "sourceClass": "authoritative-media",
+              "url": "https://www.digitimes.com/news/a20261204vl222/aws-amazon-hbm-sk-hynix-samsung.html",
+              "date": "2026-12-04"
+            },
+            "evidenceCount": 1,
             "accent": "#B48E46",
             "logo": "https://www.google.com/s2/favicons?domain_url=https%3A%2F%2Faws.amazon.com&sz=128",
             "source": {
@@ -24767,14 +24739,7 @@
             "stage": "고객 제안 단계 검토",
             "demandClass": "gpu-cloud",
             "servesAccounts": [],
-            "latestSignal": {
-              "title": "Ayar Labs, MediaTek, TSMC의 COUPE 플랫폼에서 여러 광학 엔진을 테이프 아웃",
-              "source": "digitimes.com",
-              "sourceClass": "authoritative-media",
-              "url": "https://www.digitimes.com/news/a20261203pd216/mediatek-tsmc-design-optics-taiwan.html",
-              "date": "2026-12-03"
-            },
-            "evidenceCount": 1,
+            "evidenceCount": 0,
             "accent": "#B94C4C",
             "logo": "https://www.google.com/s2/favicons?domain_url=https%3A%2F%2Foracle.com&sz=128",
             "source": {
@@ -25199,7 +25164,7 @@
             "demandClass": "interconnect",
             "servesAccounts": [],
             "latestSignal": {
-              "title": "MA-tek shifts growth engine toward silicon photonics as Japan and US revenues surge",
+              "title": "MA-tek, 일본과 미국 매출 급증에 따라 성장 엔진을 실리콘 포토닉스로 전환",
               "source": "digitimes.com",
               "sourceClass": "authoritative-media",
               "url": "https://www.digitimes.com/news/a20261202pd238/ma-tek-siph-cpo-revenue-growth-2026.html",
@@ -25249,11 +25214,11 @@
               "Marvell"
             ],
             "latestSignal": {
-              "title": "Ayar Labs, MediaTek, TSMC의 COUPE 플랫폼에서 여러 광학 엔진을 테이프 아웃",
+              "title": "TSMC, 170억 달러 투자로 구마모토 팹을 3nm로 업그레이드",
               "source": "digitimes.com",
               "sourceClass": "authoritative-media",
-              "url": "https://www.digitimes.com/news/a20261203pd216/mediatek-tsmc-design-optics-taiwan.html",
-              "date": "2026-12-03"
+              "url": "https://www.digitimes.com/news/a20261204pd210/tsmc-kumamoto-fab-investment-3nm.html",
+              "date": "2026-12-04"
             },
             "evidenceCount": 2,
             "accent": "#647785",
@@ -27174,8 +27139,8 @@
             "sourceClass": "official",
             "evidenceGrade": "OFFICIAL",
             "effectiveAt": "2026-05-05",
-            "ageMonths": 6,
-            "freshnessBand": "current",
+            "ageMonths": 7,
+            "freshnessBand": "recent",
             "status": "공식 플랫폼 지원·출하",
             "source": {
               "id": "micron-dell-6600-ion-2026",
@@ -27923,7 +27888,7 @@
               "date": "2026-11-30"
             },
             {
-              "title": "“DRAM Godfather” Kau Rejects TSMC DRAM Rumors, Flags Glut Risk from CXMT’s 10-Fab Ramp Within 2 Years",
+              "title": "\"DRAM 대부\" Kau, TSMC DRAM 소문을 거부하고 2년 내 CXMT의 10Fab 램프로 인한 과잉 위험 경고",
               "source": "TrendForce",
               "sourceClass": "news",
               "url": "https://www.trendforce.com/news/2026/11/11/news-dram-godfather-kau-rejects-tsmc-dram-rumors-warns-of-supply-glut-as-cxmts-10-fabs-ramp-up-within-2-years",
@@ -28014,121 +27979,6 @@
           "headline": "Amazon AWS · Trainium4 · Inferentia2 · Bedrock",
           "layer": "end-customer",
           "decisionQuestion": "NVHBM Qualification · NVLink/MGX Interop · Rack Power/TCO",
-          "topPainAxes": [],
-          "whyLost": [],
-          "generationProgression": {
-            "status": "insufficient",
-            "generations": []
-          },
-          "recommendedProductIds": [],
-          "dealEvents": [],
-          "supplierAlerts": [],
-          "whatChanged": [],
-          "evidence": []
-        },
-        {
-          "accountId": "oracle",
-          "headline": "Oracle · OCI AI Infrastructure",
-          "layer": "end-customer",
-          "decisionQuestion": "Region Ramp · Cluster Goodput · Cost/Task",
-          "topPainAxes": [],
-          "whyLost": [
-            {
-              "id": "spec-gate",
-              "index": "3",
-              "label": "스펙 게이트",
-              "productIds": [],
-              "mentions": 1,
-              "sourceCount": 1,
-              "weekly": [
-                {
-                  "week": "2026-10-12",
-                  "count": 0
-                },
-                {
-                  "week": "2026-10-19",
-                  "count": 0
-                },
-                {
-                  "week": "2026-10-26",
-                  "count": 0
-                },
-                {
-                  "week": "2026-11-02",
-                  "count": 0
-                },
-                {
-                  "week": "2026-11-09",
-                  "count": 0
-                },
-                {
-                  "week": "2026-11-16",
-                  "count": 0
-                },
-                {
-                  "week": "2026-11-23",
-                  "count": 0
-                },
-                {
-                  "week": "2026-11-30",
-                  "count": 1
-                }
-              ],
-              "trend": "up",
-              "delta": 1,
-              "risingTwoWeeks": false,
-              "latest": {
-                "id": "4ade454a3919f34ddb85",
-                "title": "Ayar Labs, MediaTek, TSMC의 COUPE 플랫폼에서 여러 광학 엔진을 테이프 아웃",
-                "text": "digitimes.com aidemand ayar labs, mediatek tape out multiple optical engines on tsmc's coupe platform ayar labs and mediatek have taped out multiple optical engines developed on taiwan semiconductor manufacturing co.'s (tsmc) coupe platform, a key step toward sampling their first chips to customers for evaluation. the lineup spans several generations of the optical compute interconnect multi-source agreement (oci-msa) specification and includes a single-wavelength 200 gbps version, giving custom ai chip designers a range of optical interface options on a platform built for high-volume manufacturing. ayar labs, mediatek, tsmc의 coupe 플랫폼에서 여러 광학 엔진을 테이프 아웃",
-                "source": "digitimes.com",
-                "sourceClass": "authoritative-media",
-                "origin": "live-crawl",
-                "url": "https://www.digitimes.com/news/a20261203pd216/mediatek-tsmc-design-optics-taiwan.html",
-                "date": "2026-12-03"
-              }
-            }
-          ],
-          "generationProgression": {
-            "status": "insufficient",
-            "generations": []
-          },
-          "recommendedProductIds": [],
-          "dealEvents": [],
-          "supplierAlerts": [],
-          "whatChanged": [],
-          "evidence": [
-            {
-              "title": "Ayar Labs, MediaTek, TSMC의 COUPE 플랫폼에서 여러 광학 엔진을 테이프 아웃",
-              "source": "digitimes.com",
-              "sourceClass": "authoritative-media",
-              "url": "https://www.digitimes.com/news/a20261203pd216/mediatek-tsmc-design-optics-taiwan.html",
-              "date": "2026-12-03"
-            }
-          ]
-        },
-        {
-          "accountId": "meta",
-          "headline": "Meta · MTIA 300 · 400/450/500",
-          "layer": "end-customer",
-          "decisionQuestion": "Generation별 HBM GB/BW · Package · Goodput/W · Qualification",
-          "topPainAxes": [],
-          "whyLost": [],
-          "generationProgression": {
-            "status": "insufficient",
-            "generations": []
-          },
-          "recommendedProductIds": [],
-          "dealEvents": [],
-          "supplierAlerts": [],
-          "whatChanged": [],
-          "evidence": []
-        },
-        {
-          "accountId": "tesla",
-          "headline": "Tesla · AI5 · Dojo",
-          "layer": "end-customer",
-          "decisionQuestion": "AI5 Production · Vehicle Validation",
           "topPainAxes": [
             {
               "id": "bandwidth",
@@ -28179,14 +28029,15 @@
               "delta": 1,
               "risingTwoWeeks": false,
               "latest": {
-                "id": "a62bcee2418fb6cd1f74",
-                "title": "메모리 대역폭이 계속 정체! Tesla는 자동차용 AI4.5 칩을 취소하고 AI5/AI6으로 대체할 수도 있다고 합니다",
-                "summary": "\"The Information\"은 Tesla가 AI4.5 자동차 칩을 개발할 때 메모리 대역폭 문제에 직면했다고 보도 · 머스크는 이 칩을 포기하고 원래 차량용 로봇 및 데이터 센터용으로 설계된 AI5 및 AI6 사용을 고려하기로 결정",
-                "source": "technews.tw",
+                "id": "1039bf3d0b7e2a17f365",
+                "title": "AWS, 삼성·SKHY와 차세대 HBM 논의 중",
+                "summary": "아마존웹서비스(AWS)가 삼성전자, SKHY와 자사의 트레인니움4 인공지능(AI) 가속기에 탑재할 HBM4, HBM4E 등 차세대 고대역폭 메모리(HBM) 공급을 논의하고 있는 것으로 알려졌다",
+                "text": "digitimes.com hbm aws in talks with samsung, sk hynix for next-gen hbm amazon web services (aws) is in talks with samsung electronics and sk hynix over supplies of next-generation high-bandwidth memory (hbm), including hbm4 and hbm4e, for its trainium4 artificial intelligence (ai) accelerator, south korea's reported. aws, 삼성·skhy와 차세대 hbm 논의 중 아마존웹서비스(aws)가 삼성전자, skhy와 자사의 트레인니움4 인공지능(ai) 가속기에 탑재할 hbm4, hbm4e 등 차세대 고대역폭 메모리(hbm) 공급을 논의하고 있는 것으로 알려졌다",
+                "source": "digitimes.com",
                 "sourceClass": "authoritative-media",
                 "origin": "live-crawl",
-                "url": "https://technews.tw/2026/12/03/tesla-scraps-ai4-5-chip-over-memory-bandwidth-issues",
-                "date": "2026-12-03"
+                "url": "https://www.digitimes.com/news/a20261204vl222/aws-amazon-hbm-sk-hynix-samsung.html",
+                "date": "2026-12-04"
               }
             }
           ],
@@ -28204,13 +28055,64 @@
           "whatChanged": [],
           "evidence": [
             {
-              "title": "메모리 대역폭이 계속 정체! Tesla는 자동차용 AI4.5 칩을 취소하고 AI5/AI6으로 대체할 수도 있다고 합니다",
-              "source": "technews.tw",
+              "title": "AWS, 삼성·SKHY와 차세대 HBM 논의 중",
+              "source": "digitimes.com",
               "sourceClass": "authoritative-media",
-              "url": "https://technews.tw/2026/12/03/tesla-scraps-ai4-5-chip-over-memory-bandwidth-issues",
-              "date": "2026-12-03"
+              "url": "https://www.digitimes.com/news/a20261204vl222/aws-amazon-hbm-sk-hynix-samsung.html",
+              "date": "2026-12-04"
             }
           ]
+        },
+        {
+          "accountId": "oracle",
+          "headline": "Oracle · OCI AI Infrastructure",
+          "layer": "end-customer",
+          "decisionQuestion": "Region Ramp · Cluster Goodput · Cost/Task",
+          "topPainAxes": [],
+          "whyLost": [],
+          "generationProgression": {
+            "status": "insufficient",
+            "generations": []
+          },
+          "recommendedProductIds": [],
+          "dealEvents": [],
+          "supplierAlerts": [],
+          "whatChanged": [],
+          "evidence": []
+        },
+        {
+          "accountId": "meta",
+          "headline": "Meta · MTIA 300 · 400/450/500",
+          "layer": "end-customer",
+          "decisionQuestion": "Generation별 HBM GB/BW · Package · Goodput/W · Qualification",
+          "topPainAxes": [],
+          "whyLost": [],
+          "generationProgression": {
+            "status": "insufficient",
+            "generations": []
+          },
+          "recommendedProductIds": [],
+          "dealEvents": [],
+          "supplierAlerts": [],
+          "whatChanged": [],
+          "evidence": []
+        },
+        {
+          "accountId": "tesla",
+          "headline": "Tesla · AI5 · Dojo",
+          "layer": "end-customer",
+          "decisionQuestion": "AI5 Production · Vehicle Validation",
+          "topPainAxes": [],
+          "whyLost": [],
+          "generationProgression": {
+            "status": "insufficient",
+            "generations": []
+          },
+          "recommendedProductIds": [],
+          "dealEvents": [],
+          "supplierAlerts": [],
+          "whatChanged": [],
+          "evidence": []
         },
         {
           "accountId": "spacexai",
@@ -28315,7 +28217,7 @@
           "evidence": []
         }
       ],
-      "verifiedAccounts": 5,
+      "verifiedAccounts": 4,
       "monitoredAccounts": 20,
       "focusAccounts": [
         {
@@ -28890,7 +28792,7 @@
               "date": "2026-11-30"
             },
             {
-              "title": "“DRAM Godfather” Kau Rejects TSMC DRAM Rumors, Flags Glut Risk from CXMT’s 10-Fab Ramp Within 2 Years",
+              "title": "\"DRAM 대부\" Kau, TSMC DRAM 소문을 거부하고 2년 내 CXMT의 10Fab 램프로 인한 과잉 위험 경고",
               "source": "TrendForce",
               "sourceClass": "news",
               "url": "https://www.trendforce.com/news/2026/11/11/news-dram-godfather-kau-rejects-tsmc-dram-rumors-warns-of-supply-glut-as-cxmts-10-fabs-ramp-up-within-2-years",
@@ -30260,12 +30162,10 @@
             "Microsoft Maia HBM"
           ],
           "evidence": {
-            "status": "official-fact",
-            "label": "공식 확인",
-            "stage": "공개",
+            "status": "official-monitoring",
+            "label": "OFFICIAL",
             "source": "Microsoft Official Blog",
-            "url": "https://blogs.microsoft.com/blog/2026/01/26/maia-200-the-ai-accelerator-built-for-inference",
-            "asOf": "2026-01-26"
+            "url": "https://blogs.microsoft.com/blog/2026/01/26/maia-200-the-ai-accelerator-built-for-inference/"
           },
           "servesAccounts": [],
           "buyingCriteria": [],
@@ -30865,6 +30765,593 @@
           },
           "servesAccounts": [],
           "buyingCriteria": [],
+          "mentions": 1,
+          "sourceCount": 1,
+          "officialEvidenceCount": 0,
+          "weekly": [
+            {
+              "week": "2026-10-12",
+              "count": 0
+            },
+            {
+              "week": "2026-10-19",
+              "count": 0
+            },
+            {
+              "week": "2026-10-26",
+              "count": 0
+            },
+            {
+              "week": "2026-11-02",
+              "count": 0
+            },
+            {
+              "week": "2026-11-09",
+              "count": 0
+            },
+            {
+              "week": "2026-11-16",
+              "count": 0
+            },
+            {
+              "week": "2026-11-23",
+              "count": 0
+            },
+            {
+              "week": "2026-11-30",
+              "count": 1
+            }
+          ],
+          "painAxes": [
+            {
+              "id": "bandwidth",
+              "index": "1",
+              "label": "대역폭",
+              "accent": "#447BA6",
+              "productIds": [
+                "custom-hbm",
+                "ai-n-b"
+              ],
+              "mentions": 1,
+              "sourceCount": 1,
+              "weekly": [
+                {
+                  "week": "2026-10-12",
+                  "count": 0
+                },
+                {
+                  "week": "2026-10-19",
+                  "count": 0
+                },
+                {
+                  "week": "2026-10-26",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-02",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-09",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-16",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-23",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-30",
+                  "count": 1
+                }
+              ],
+              "trend": "up",
+              "delta": 1,
+              "risingTwoWeeks": false,
+              "latest": {
+                "id": "1039bf3d0b7e2a17f365",
+                "title": "AWS, 삼성·SKHY와 차세대 HBM 논의 중",
+                "summary": "아마존웹서비스(AWS)가 삼성전자, SKHY와 자사의 트레인니움4 인공지능(AI) 가속기에 탑재할 HBM4, HBM4E 등 차세대 고대역폭 메모리(HBM) 공급을 논의하고 있는 것으로 알려졌다",
+                "text": "digitimes.com hbm aws in talks with samsung, sk hynix for next-gen hbm amazon web services (aws) is in talks with samsung electronics and sk hynix over supplies of next-generation high-bandwidth memory (hbm), including hbm4 and hbm4e, for its trainium4 artificial intelligence (ai) accelerator, south korea's reported. aws, 삼성·skhy와 차세대 hbm 논의 중 아마존웹서비스(aws)가 삼성전자, skhy와 자사의 트레인니움4 인공지능(ai) 가속기에 탑재할 hbm4, hbm4e 등 차세대 고대역폭 메모리(hbm) 공급을 논의하고 있는 것으로 알려졌다",
+                "source": "digitimes.com",
+                "sourceClass": "authoritative-media",
+                "origin": "live-crawl",
+                "url": "https://www.digitimes.com/news/a20261204vl222/aws-amazon-hbm-sk-hynix-samsung.html",
+                "date": "2026-12-04"
+              }
+            },
+            {
+              "id": "capacity",
+              "index": "2",
+              "label": "용량",
+              "accent": "#3E7198",
+              "productIds": [
+                "ai-d-b",
+                "ai-n-d"
+              ],
+              "mentions": 0,
+              "sourceCount": 0,
+              "weekly": [
+                {
+                  "week": "2026-10-12",
+                  "count": 0
+                },
+                {
+                  "week": "2026-10-19",
+                  "count": 0
+                },
+                {
+                  "week": "2026-10-26",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-02",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-09",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-16",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-23",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-30",
+                  "count": 0
+                }
+              ],
+              "trend": "flat",
+              "delta": 0,
+              "risingTwoWeeks": false
+            },
+            {
+              "id": "power-thermal",
+              "index": "3",
+              "label": "전력·열",
+              "accent": "#30A59D",
+              "productIds": [
+                "ai-d-o"
+              ],
+              "mentions": 0,
+              "sourceCount": 0,
+              "weekly": [
+                {
+                  "week": "2026-10-12",
+                  "count": 0
+                },
+                {
+                  "week": "2026-10-19",
+                  "count": 0
+                },
+                {
+                  "week": "2026-10-26",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-02",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-09",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-16",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-23",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-30",
+                  "count": 0
+                }
+              ],
+              "trend": "flat",
+              "delta": 0,
+              "risingTwoWeeks": false
+            },
+            {
+              "id": "package-foundry",
+              "index": "4",
+              "label": "패키징·파운드리",
+              "accent": "#B48E46",
+              "productIds": [
+                "custom-hbm"
+              ],
+              "mentions": 0,
+              "sourceCount": 0,
+              "weekly": [
+                {
+                  "week": "2026-10-12",
+                  "count": 0
+                },
+                {
+                  "week": "2026-10-19",
+                  "count": 0
+                },
+                {
+                  "week": "2026-10-26",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-02",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-09",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-16",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-23",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-30",
+                  "count": 0
+                }
+              ],
+              "trend": "flat",
+              "delta": 0,
+              "risingTwoWeeks": false
+            },
+            {
+              "id": "logic-boundary",
+              "index": "5",
+              "label": "로직 경계",
+              "accent": "#C26262",
+              "productIds": [
+                "custom-hbm"
+              ],
+              "mentions": 0,
+              "sourceCount": 0,
+              "weekly": [
+                {
+                  "week": "2026-10-12",
+                  "count": 0
+                },
+                {
+                  "week": "2026-10-19",
+                  "count": 0
+                },
+                {
+                  "week": "2026-10-26",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-02",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-09",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-16",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-23",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-30",
+                  "count": 0
+                }
+              ],
+              "trend": "flat",
+              "delta": 0,
+              "risingTwoWeeks": false
+            }
+          ],
+          "whyLost": [
+            {
+              "id": "pricing",
+              "index": "1",
+              "label": "가격 정책",
+              "productIds": [],
+              "mentions": 0,
+              "sourceCount": 0,
+              "weekly": [
+                {
+                  "week": "2026-10-12",
+                  "count": 0
+                },
+                {
+                  "week": "2026-10-19",
+                  "count": 0
+                },
+                {
+                  "week": "2026-10-26",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-02",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-09",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-16",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-23",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-30",
+                  "count": 0
+                }
+              ],
+              "trend": "flat",
+              "delta": 0,
+              "risingTwoWeeks": false
+            },
+            {
+              "id": "one-stop",
+              "index": "2",
+              "label": "원스톱 통합",
+              "productIds": [],
+              "mentions": 0,
+              "sourceCount": 0,
+              "weekly": [
+                {
+                  "week": "2026-10-12",
+                  "count": 0
+                },
+                {
+                  "week": "2026-10-19",
+                  "count": 0
+                },
+                {
+                  "week": "2026-10-26",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-02",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-09",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-16",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-23",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-30",
+                  "count": 0
+                }
+              ],
+              "trend": "flat",
+              "delta": 0,
+              "risingTwoWeeks": false
+            },
+            {
+              "id": "spec-gate",
+              "index": "3",
+              "label": "스펙 게이트",
+              "productIds": [],
+              "mentions": 0,
+              "sourceCount": 0,
+              "weekly": [
+                {
+                  "week": "2026-10-12",
+                  "count": 0
+                },
+                {
+                  "week": "2026-10-19",
+                  "count": 0
+                },
+                {
+                  "week": "2026-10-26",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-02",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-09",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-16",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-23",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-30",
+                  "count": 0
+                }
+              ],
+              "trend": "flat",
+              "delta": 0,
+              "risingTwoWeeks": false
+            },
+            {
+              "id": "diversification",
+              "index": "4",
+              "label": "의도적 다변화",
+              "productIds": [],
+              "mentions": 0,
+              "sourceCount": 0,
+              "weekly": [
+                {
+                  "week": "2026-10-12",
+                  "count": 0
+                },
+                {
+                  "week": "2026-10-19",
+                  "count": 0
+                },
+                {
+                  "week": "2026-10-26",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-02",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-09",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-16",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-23",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-30",
+                  "count": 0
+                }
+              ],
+              "trend": "flat",
+              "delta": 0,
+              "risingTwoWeeks": false
+            }
+          ],
+          "generationProgression": {
+            "status": "insufficient",
+            "generations": []
+          },
+          "evidenceStream": [
+            {
+              "title": "AWS, 삼성·SKHY와 차세대 HBM 논의 중",
+              "source": "digitimes.com",
+              "sourceClass": "authoritative-media",
+              "url": "https://www.digitimes.com/news/a20261204vl222/aws-amazon-hbm-sk-hynix-samsung.html",
+              "date": "2026-12-04"
+            }
+          ],
+          "chipStage": "Trainium4 · NVHBM 공동 설계",
+          "stageLedger": {
+            "stage": "DESIGN",
+            "label": "Custom HBM 공동설계 근거",
+            "source": {
+              "id": "aws-nvidia-trainium4-nvhbm-2026",
+              "name": "AWS × NVIDIA Trainium4 and NVHBM",
+              "tier": "primary-customer",
+              "sourceClass": "official",
+              "url": "https://nvidianews.nvidia.com/news/aws-and-nvidia-to-deliver-2-million-additional-gpus-and-next-generation-infrastructure-for-agentic-and-physical-ai",
+              "domains": [
+                "nvidianews.nvidia.com"
+              ],
+              "topics": [
+                "trainium4",
+                "nvlink-fusion",
+                "nvhbm",
+                "annapurna-labs",
+                "rack-scale"
+              ],
+              "roles": [
+                "customer",
+                "partnership",
+                "technology",
+                "demand"
+              ],
+              "languages": [
+                "en"
+              ],
+              "freshnessHours": 168,
+              "discoveryQueries": [
+                "site:nvidianews.nvidia.com AWS Trainium4 NVHBM NVLink Fusion"
+              ],
+              "enabled": true
+            }
+          }
+        },
+        {
+          "id": "oracle",
+          "layer": "end-customer",
+          "focus": true,
+          "demandClass": "gpu-cloud",
+          "group": "hyperscaler-asic",
+          "company": "Oracle",
+          "chip": "OCI AI Infrastructure",
+          "aliases": [
+            "oracle",
+            "oracle cloud",
+            "oci",
+            "oracle cloud infrastructure",
+            "gpu supercluster"
+          ],
+          "baseline": [
+            {
+              "label": "PLATFORM",
+              "value": "OCI AI Infrastructure · GPU Supercluster",
+              "sourceId": "oracle-ai-infrastructure",
+              "source": {
+                "id": "oracle-ai-infrastructure",
+                "name": "Oracle Cloud Infrastructure AI",
+                "url": "https://www.oracle.com/ai-infrastructure/"
+              }
+            }
+          ],
+          "chipPortfolio": [
+            {
+              "name": "OCI AI Infrastructure",
+              "type": "GPU CLOUD · AI SUPERCLUSTER",
+              "workload": "Training · Inference · Distributed AI",
+              "publicSpec": "GPU Supercluster · RDMA Cluster Network",
+              "memoryPain": "Region Capacity · Fabric · Checkpoint · Memory/Storage TCO",
+              "memoryProposal": "HBM · AI-DRAM · AI-NAND/eSSD Reference Architecture",
+              "evidenceLabel": "OFFICIAL PLATFORM",
+              "sourceId": "oracle-ai-infrastructure",
+              "source": {
+                "id": "oracle-ai-infrastructure",
+                "name": "Oracle Cloud Infrastructure AI",
+                "url": "https://www.oracle.com/ai-infrastructure/",
+                "sourceClass": "official"
+              }
+            }
+          ],
+          "stage": "고객 제안 단계 검토",
+          "pain": "Region Capacity·Fabric·Checkpoint·Memory/Storage TCO",
+          "memory": "HBM · AI-DRAM · AI-NAND/eSSD",
+          "gate": "Region Ramp · Cluster Goodput · Cost/Task",
+          "relationship": "GPU Cloud 수요와 OpenAI 인프라 이벤트를 분리 추적",
+          "accent": "#B94C4C",
+          "newsQueries": [
+            "Oracle Cloud AI infrastructure memory",
+            "OCI GPU Supercluster data center"
+          ],
+          "evidence": {
+            "status": "official-monitoring",
+            "label": "OFFICIAL",
+            "source": "Oracle Cloud Infrastructure AI",
+            "url": "https://www.oracle.com/ai-infrastructure/"
+          },
+          "servesAccounts": [],
+          "buyingCriteria": [],
           "mentions": 0,
           "sourceCount": 0,
           "officialEvidenceCount": 0,
@@ -31333,592 +31820,6 @@
             "generations": []
           },
           "evidenceStream": [],
-          "chipStage": "Trainium4 · NVHBM 공동 설계",
-          "stageLedger": {
-            "stage": "DESIGN",
-            "label": "Custom HBM 공동설계 근거",
-            "source": {
-              "id": "aws-nvidia-trainium4-nvhbm-2026",
-              "name": "AWS × NVIDIA Trainium4 and NVHBM",
-              "tier": "primary-customer",
-              "sourceClass": "official",
-              "url": "https://nvidianews.nvidia.com/news/aws-and-nvidia-to-deliver-2-million-additional-gpus-and-next-generation-infrastructure-for-agentic-and-physical-ai",
-              "domains": [
-                "nvidianews.nvidia.com"
-              ],
-              "topics": [
-                "trainium4",
-                "nvlink-fusion",
-                "nvhbm",
-                "annapurna-labs",
-                "rack-scale"
-              ],
-              "roles": [
-                "customer",
-                "partnership",
-                "technology",
-                "demand"
-              ],
-              "languages": [
-                "en"
-              ],
-              "freshnessHours": 168,
-              "discoveryQueries": [
-                "site:nvidianews.nvidia.com AWS Trainium4 NVHBM NVLink Fusion"
-              ],
-              "enabled": true
-            }
-          }
-        },
-        {
-          "id": "oracle",
-          "layer": "end-customer",
-          "focus": true,
-          "demandClass": "gpu-cloud",
-          "group": "hyperscaler-asic",
-          "company": "Oracle",
-          "chip": "OCI AI Infrastructure",
-          "aliases": [
-            "oracle",
-            "oracle cloud",
-            "oci",
-            "oracle cloud infrastructure",
-            "gpu supercluster"
-          ],
-          "baseline": [
-            {
-              "label": "PLATFORM",
-              "value": "OCI AI Infrastructure · GPU Supercluster",
-              "sourceId": "oracle-ai-infrastructure",
-              "source": {
-                "id": "oracle-ai-infrastructure",
-                "name": "Oracle Cloud Infrastructure AI",
-                "url": "https://www.oracle.com/ai-infrastructure/"
-              }
-            }
-          ],
-          "chipPortfolio": [
-            {
-              "name": "OCI AI Infrastructure",
-              "type": "GPU CLOUD · AI SUPERCLUSTER",
-              "workload": "Training · Inference · Distributed AI",
-              "publicSpec": "GPU Supercluster · RDMA Cluster Network",
-              "memoryPain": "Region Capacity · Fabric · Checkpoint · Memory/Storage TCO",
-              "memoryProposal": "HBM · AI-DRAM · AI-NAND/eSSD Reference Architecture",
-              "evidenceLabel": "OFFICIAL PLATFORM",
-              "sourceId": "oracle-ai-infrastructure",
-              "source": {
-                "id": "oracle-ai-infrastructure",
-                "name": "Oracle Cloud Infrastructure AI",
-                "url": "https://www.oracle.com/ai-infrastructure/",
-                "sourceClass": "official"
-              }
-            }
-          ],
-          "stage": "고객 제안 단계 검토",
-          "pain": "Region Capacity·Fabric·Checkpoint·Memory/Storage TCO",
-          "memory": "HBM · AI-DRAM · AI-NAND/eSSD",
-          "gate": "Region Ramp · Cluster Goodput · Cost/Task",
-          "relationship": "GPU Cloud 수요와 OpenAI 인프라 이벤트를 분리 추적",
-          "accent": "#B94C4C",
-          "newsQueries": [
-            "Oracle Cloud AI infrastructure memory",
-            "OCI GPU Supercluster data center"
-          ],
-          "evidence": {
-            "status": "official-monitoring",
-            "label": "OFFICIAL",
-            "source": "Oracle Cloud Infrastructure AI",
-            "url": "https://www.oracle.com/ai-infrastructure/"
-          },
-          "servesAccounts": [],
-          "buyingCriteria": [],
-          "mentions": 1,
-          "sourceCount": 1,
-          "officialEvidenceCount": 0,
-          "weekly": [
-            {
-              "week": "2026-10-12",
-              "count": 0
-            },
-            {
-              "week": "2026-10-19",
-              "count": 0
-            },
-            {
-              "week": "2026-10-26",
-              "count": 0
-            },
-            {
-              "week": "2026-11-02",
-              "count": 0
-            },
-            {
-              "week": "2026-11-09",
-              "count": 0
-            },
-            {
-              "week": "2026-11-16",
-              "count": 0
-            },
-            {
-              "week": "2026-11-23",
-              "count": 0
-            },
-            {
-              "week": "2026-11-30",
-              "count": 1
-            }
-          ],
-          "painAxes": [
-            {
-              "id": "bandwidth",
-              "index": "1",
-              "label": "대역폭",
-              "accent": "#447BA6",
-              "productIds": [
-                "custom-hbm",
-                "ai-n-b"
-              ],
-              "mentions": 0,
-              "sourceCount": 0,
-              "weekly": [
-                {
-                  "week": "2026-10-12",
-                  "count": 0
-                },
-                {
-                  "week": "2026-10-19",
-                  "count": 0
-                },
-                {
-                  "week": "2026-10-26",
-                  "count": 0
-                },
-                {
-                  "week": "2026-11-02",
-                  "count": 0
-                },
-                {
-                  "week": "2026-11-09",
-                  "count": 0
-                },
-                {
-                  "week": "2026-11-16",
-                  "count": 0
-                },
-                {
-                  "week": "2026-11-23",
-                  "count": 0
-                },
-                {
-                  "week": "2026-11-30",
-                  "count": 0
-                }
-              ],
-              "trend": "flat",
-              "delta": 0,
-              "risingTwoWeeks": false
-            },
-            {
-              "id": "capacity",
-              "index": "2",
-              "label": "용량",
-              "accent": "#3E7198",
-              "productIds": [
-                "ai-d-b",
-                "ai-n-d"
-              ],
-              "mentions": 0,
-              "sourceCount": 0,
-              "weekly": [
-                {
-                  "week": "2026-10-12",
-                  "count": 0
-                },
-                {
-                  "week": "2026-10-19",
-                  "count": 0
-                },
-                {
-                  "week": "2026-10-26",
-                  "count": 0
-                },
-                {
-                  "week": "2026-11-02",
-                  "count": 0
-                },
-                {
-                  "week": "2026-11-09",
-                  "count": 0
-                },
-                {
-                  "week": "2026-11-16",
-                  "count": 0
-                },
-                {
-                  "week": "2026-11-23",
-                  "count": 0
-                },
-                {
-                  "week": "2026-11-30",
-                  "count": 0
-                }
-              ],
-              "trend": "flat",
-              "delta": 0,
-              "risingTwoWeeks": false
-            },
-            {
-              "id": "power-thermal",
-              "index": "3",
-              "label": "전력·열",
-              "accent": "#30A59D",
-              "productIds": [
-                "ai-d-o"
-              ],
-              "mentions": 0,
-              "sourceCount": 0,
-              "weekly": [
-                {
-                  "week": "2026-10-12",
-                  "count": 0
-                },
-                {
-                  "week": "2026-10-19",
-                  "count": 0
-                },
-                {
-                  "week": "2026-10-26",
-                  "count": 0
-                },
-                {
-                  "week": "2026-11-02",
-                  "count": 0
-                },
-                {
-                  "week": "2026-11-09",
-                  "count": 0
-                },
-                {
-                  "week": "2026-11-16",
-                  "count": 0
-                },
-                {
-                  "week": "2026-11-23",
-                  "count": 0
-                },
-                {
-                  "week": "2026-11-30",
-                  "count": 0
-                }
-              ],
-              "trend": "flat",
-              "delta": 0,
-              "risingTwoWeeks": false
-            },
-            {
-              "id": "package-foundry",
-              "index": "4",
-              "label": "패키징·파운드리",
-              "accent": "#B48E46",
-              "productIds": [
-                "custom-hbm"
-              ],
-              "mentions": 0,
-              "sourceCount": 0,
-              "weekly": [
-                {
-                  "week": "2026-10-12",
-                  "count": 0
-                },
-                {
-                  "week": "2026-10-19",
-                  "count": 0
-                },
-                {
-                  "week": "2026-10-26",
-                  "count": 0
-                },
-                {
-                  "week": "2026-11-02",
-                  "count": 0
-                },
-                {
-                  "week": "2026-11-09",
-                  "count": 0
-                },
-                {
-                  "week": "2026-11-16",
-                  "count": 0
-                },
-                {
-                  "week": "2026-11-23",
-                  "count": 0
-                },
-                {
-                  "week": "2026-11-30",
-                  "count": 0
-                }
-              ],
-              "trend": "flat",
-              "delta": 0,
-              "risingTwoWeeks": false
-            },
-            {
-              "id": "logic-boundary",
-              "index": "5",
-              "label": "로직 경계",
-              "accent": "#C26262",
-              "productIds": [
-                "custom-hbm"
-              ],
-              "mentions": 0,
-              "sourceCount": 0,
-              "weekly": [
-                {
-                  "week": "2026-10-12",
-                  "count": 0
-                },
-                {
-                  "week": "2026-10-19",
-                  "count": 0
-                },
-                {
-                  "week": "2026-10-26",
-                  "count": 0
-                },
-                {
-                  "week": "2026-11-02",
-                  "count": 0
-                },
-                {
-                  "week": "2026-11-09",
-                  "count": 0
-                },
-                {
-                  "week": "2026-11-16",
-                  "count": 0
-                },
-                {
-                  "week": "2026-11-23",
-                  "count": 0
-                },
-                {
-                  "week": "2026-11-30",
-                  "count": 0
-                }
-              ],
-              "trend": "flat",
-              "delta": 0,
-              "risingTwoWeeks": false
-            }
-          ],
-          "whyLost": [
-            {
-              "id": "spec-gate",
-              "index": "3",
-              "label": "스펙 게이트",
-              "productIds": [],
-              "mentions": 1,
-              "sourceCount": 1,
-              "weekly": [
-                {
-                  "week": "2026-10-12",
-                  "count": 0
-                },
-                {
-                  "week": "2026-10-19",
-                  "count": 0
-                },
-                {
-                  "week": "2026-10-26",
-                  "count": 0
-                },
-                {
-                  "week": "2026-11-02",
-                  "count": 0
-                },
-                {
-                  "week": "2026-11-09",
-                  "count": 0
-                },
-                {
-                  "week": "2026-11-16",
-                  "count": 0
-                },
-                {
-                  "week": "2026-11-23",
-                  "count": 0
-                },
-                {
-                  "week": "2026-11-30",
-                  "count": 1
-                }
-              ],
-              "trend": "up",
-              "delta": 1,
-              "risingTwoWeeks": false,
-              "latest": {
-                "id": "4ade454a3919f34ddb85",
-                "title": "Ayar Labs, MediaTek, TSMC의 COUPE 플랫폼에서 여러 광학 엔진을 테이프 아웃",
-                "text": "digitimes.com aidemand ayar labs, mediatek tape out multiple optical engines on tsmc's coupe platform ayar labs and mediatek have taped out multiple optical engines developed on taiwan semiconductor manufacturing co.'s (tsmc) coupe platform, a key step toward sampling their first chips to customers for evaluation. the lineup spans several generations of the optical compute interconnect multi-source agreement (oci-msa) specification and includes a single-wavelength 200 gbps version, giving custom ai chip designers a range of optical interface options on a platform built for high-volume manufacturing. ayar labs, mediatek, tsmc의 coupe 플랫폼에서 여러 광학 엔진을 테이프 아웃",
-                "source": "digitimes.com",
-                "sourceClass": "authoritative-media",
-                "origin": "live-crawl",
-                "url": "https://www.digitimes.com/news/a20261203pd216/mediatek-tsmc-design-optics-taiwan.html",
-                "date": "2026-12-03"
-              }
-            },
-            {
-              "id": "pricing",
-              "index": "1",
-              "label": "가격 정책",
-              "productIds": [],
-              "mentions": 0,
-              "sourceCount": 0,
-              "weekly": [
-                {
-                  "week": "2026-10-12",
-                  "count": 0
-                },
-                {
-                  "week": "2026-10-19",
-                  "count": 0
-                },
-                {
-                  "week": "2026-10-26",
-                  "count": 0
-                },
-                {
-                  "week": "2026-11-02",
-                  "count": 0
-                },
-                {
-                  "week": "2026-11-09",
-                  "count": 0
-                },
-                {
-                  "week": "2026-11-16",
-                  "count": 0
-                },
-                {
-                  "week": "2026-11-23",
-                  "count": 0
-                },
-                {
-                  "week": "2026-11-30",
-                  "count": 0
-                }
-              ],
-              "trend": "flat",
-              "delta": 0,
-              "risingTwoWeeks": false
-            },
-            {
-              "id": "one-stop",
-              "index": "2",
-              "label": "원스톱 통합",
-              "productIds": [],
-              "mentions": 0,
-              "sourceCount": 0,
-              "weekly": [
-                {
-                  "week": "2026-10-12",
-                  "count": 0
-                },
-                {
-                  "week": "2026-10-19",
-                  "count": 0
-                },
-                {
-                  "week": "2026-10-26",
-                  "count": 0
-                },
-                {
-                  "week": "2026-11-02",
-                  "count": 0
-                },
-                {
-                  "week": "2026-11-09",
-                  "count": 0
-                },
-                {
-                  "week": "2026-11-16",
-                  "count": 0
-                },
-                {
-                  "week": "2026-11-23",
-                  "count": 0
-                },
-                {
-                  "week": "2026-11-30",
-                  "count": 0
-                }
-              ],
-              "trend": "flat",
-              "delta": 0,
-              "risingTwoWeeks": false
-            },
-            {
-              "id": "diversification",
-              "index": "4",
-              "label": "의도적 다변화",
-              "productIds": [],
-              "mentions": 0,
-              "sourceCount": 0,
-              "weekly": [
-                {
-                  "week": "2026-10-12",
-                  "count": 0
-                },
-                {
-                  "week": "2026-10-19",
-                  "count": 0
-                },
-                {
-                  "week": "2026-10-26",
-                  "count": 0
-                },
-                {
-                  "week": "2026-11-02",
-                  "count": 0
-                },
-                {
-                  "week": "2026-11-09",
-                  "count": 0
-                },
-                {
-                  "week": "2026-11-16",
-                  "count": 0
-                },
-                {
-                  "week": "2026-11-23",
-                  "count": 0
-                },
-                {
-                  "week": "2026-11-30",
-                  "count": 0
-                }
-              ],
-              "trend": "flat",
-              "delta": 0,
-              "risingTwoWeeks": false
-            }
-          ],
-          "generationProgression": {
-            "status": "insufficient",
-            "generations": []
-          },
-          "evidenceStream": [
-            {
-              "title": "Ayar Labs, MediaTek, TSMC의 COUPE 플랫폼에서 여러 광학 엔진을 테이프 아웃",
-              "source": "digitimes.com",
-              "sourceClass": "authoritative-media",
-              "url": "https://www.digitimes.com/news/a20261203pd216/mediatek-tsmc-design-optics-taiwan.html",
-              "date": "2026-12-03"
-            }
-          ],
           "chipStage": "공식 서비스",
           "stageLedger": {
             "stage": "UNVERIFIED",
@@ -32653,8 +32554,8 @@
           },
           "servesAccounts": [],
           "buyingCriteria": [],
-          "mentions": 1,
-          "sourceCount": 1,
+          "mentions": 0,
+          "sourceCount": 0,
           "officialEvidenceCount": 0,
           "weekly": [
             {
@@ -32687,7 +32588,7 @@
             },
             {
               "week": "2026-11-30",
-              "count": 1
+              "count": 0
             }
           ],
           "painAxes": [
@@ -32700,8 +32601,8 @@
                 "custom-hbm",
                 "ai-n-b"
               ],
-              "mentions": 1,
-              "sourceCount": 1,
+              "mentions": 0,
+              "sourceCount": 0,
               "weekly": [
                 {
                   "week": "2026-10-12",
@@ -32733,22 +32634,12 @@
                 },
                 {
                   "week": "2026-11-30",
-                  "count": 1
+                  "count": 0
                 }
               ],
-              "trend": "up",
-              "delta": 1,
-              "risingTwoWeeks": false,
-              "latest": {
-                "id": "a62bcee2418fb6cd1f74",
-                "title": "메모리 대역폭이 계속 정체! Tesla는 자동차용 AI4.5 칩을 취소하고 AI5/AI6으로 대체할 수도 있다고 합니다",
-                "summary": "\"The Information\"은 Tesla가 AI4.5 자동차 칩을 개발할 때 메모리 대역폭 문제에 직면했다고 보도 · 머스크는 이 칩을 포기하고 원래 차량용 로봇 및 데이터 센터용으로 설계된 AI5 및 AI6 사용을 고려하기로 결정",
-                "source": "technews.tw",
-                "sourceClass": "authoritative-media",
-                "origin": "live-crawl",
-                "url": "https://technews.tw/2026/12/03/tesla-scraps-ai4-5-chip-over-memory-bandwidth-issues",
-                "date": "2026-12-03"
-              }
+              "trend": "flat",
+              "delta": 0,
+              "risingTwoWeeks": false
             },
             {
               "id": "capacity",
@@ -33130,15 +33021,7 @@
             "status": "insufficient",
             "generations": []
           },
-          "evidenceStream": [
-            {
-              "title": "메모리 대역폭이 계속 정체! Tesla는 자동차용 AI4.5 칩을 취소하고 AI5/AI6으로 대체할 수도 있다고 합니다",
-              "source": "technews.tw",
-              "sourceClass": "authoritative-media",
-              "url": "https://technews.tw/2026/12/03/tesla-scraps-ai4-5-chip-over-memory-bandwidth-issues",
-              "date": "2026-12-03"
-            }
-          ],
+          "evidenceStream": [],
           "chipStage": "공식 Roadmap 모니터",
           "stageLedger": {
             "stage": "UNVERIFIED",
@@ -38396,9 +38279,7 @@
           },
           "mentions": 1,
           "sourceCount": 1,
-          "accountIds": [
-            "tesla"
-          ],
+          "accountIds": [],
           "weekly": [
             {
               "week": "2026-10-12",
@@ -38434,14 +38315,15 @@
             }
           ],
           "latest": {
-            "id": "a62bcee2418fb6cd1f74",
-            "title": "메모리 대역폭이 계속 정체! Tesla는 자동차용 AI4.5 칩을 취소하고 AI5/AI6으로 대체할 수도 있다고 합니다",
-            "summary": "\"The Information\"은 Tesla가 AI4.5 자동차 칩을 개발할 때 메모리 대역폭 문제에 직면했다고 보도 · 머스크는 이 칩을 포기하고 원래 차량용 로봇 및 데이터 센터용으로 설계된 AI5 및 AI6 사용을 고려하기로 결정",
-            "source": "technews.tw",
+            "id": "c9eb7a6fc84d8bd61135",
+            "title": "대만 공급망은 물리적 AI가 실제 사용으로 전환함에 따라 세 가지 테스트에 직면해 있음",
+            "summary": "AI가 클라우드 컴퓨팅에서 물리적 AI로 이동함에 따라 대만의 공급망은 상업적 배포를 위한 실제 심사 기간에 진입하고 있음 · 반도체 업계 관계자들은 유럽과 미국의 높은 지정학적 장벽과 자동차 및 산업 제어 아키텍처의 급격한 변화 속에서 대만 기업들이 유럽 현지 공장 설립 장벽, 공장 네트워크 통합, AI 로봇을 위한 완전한 애플리케이션 루프 부족이라는 세 가지 주요 과제에 직면했다고 말했음",
+            "text": "digitimes.com aidemand taiwan supply chain faces three tests as physical ai moves toward real-world use as ai moves from cloud computing toward physical ai, taiwan's supply chain is entering a period of practical screening for commercial deployment. semiconductor industry players said that, amid high geopolitical barriers in europe and the us and rapid changes in automotive and industrial control architectures, taiwanese companies face three major challenges: barriers to establishing local factories in europe, factory network integration, and the lack of a complete application loop for ai robots. 대만 공급망은 물리적 ai가 실제 사용으로 전환함에 따라 세 가지 테스트에 직면해 있음 · ai가 클라우드 컴퓨팅에서 물리적 ai로 이동함에 따라 대만의 공급망은 상업적 배포를 위한 실제 심사 기간에 진입하고 있음 · 반도체 업계 관계자들은 유럽과 미국의 높은 지정학적 장벽과 자동차 및 산업 제어 아키텍처의 급격한 변화 속에서 대만 기업들이 유럽 현지 공장 설립 장벽, 공장 네트워크 통합, ai 로봇을 위한 완전한 애플리케이션 루프 부족이라는 세 가지 주요 과제에 직면했다고 말했음",
+            "source": "digitimes.com",
             "sourceClass": "authoritative-media",
             "origin": "live-crawl",
-            "url": "https://technews.tw/2026/12/03/tesla-scraps-ai4-5-chip-over-memory-bandwidth-issues",
-            "date": "2026-12-03"
+            "url": "https://www.digitimes.com/news/a20261204pd205/physical-ai-automotive-commercial-robotics-taiwan-supply-chain.html",
+            "date": "2026-12-04"
           },
           "promotionStatus": "monitoring"
         },
@@ -38845,8 +38727,9 @@
           ],
           "latest": {
             "id": "54716c7f64ea5d026d85",
-            "title": "MA-tek shifts growth engine toward silicon photonics as Japan and US revenues surge",
-            "text": "digitimes.com aidemand ma-tek shifts growth engine toward silicon photonics as japan and us revenues surge semiconductor testing and analysis provider materials analysis technology (ma-tek) entered a pivotal transformation phase in 2026, posting simultaneous growth in revenue, gross profit, and operating profit during the first three quarters. with japan and the us emerging as its primary overseas growth engines, ma-tek is reallocating capital and operational resources toward high-end analysis, overseas expansion, and emerging technologies following the divestment of a majority stake in its china subsidiary. ma-tek shifts growth engine toward silicon photonics as japan and us revenues surge",
+            "title": "MA-tek, 일본과 미국 매출 급증에 따라 성장 엔진을 실리콘 포토닉스로 전환",
+            "summary": "Semiconductor testing and analysis provider Materials Analysis Technology (MA-tek) entered a pivotal transformation phase in 2026, posting simultaneous growth in revenue, gross profit, and operating profit during the first three quarters. With Japan and the US emerging as its primary overseas growth engines, MA-tek is reallocating capital and operational resources toward high-end analysis, overseas expansion, and emerging technologies following the divestment of a majority stake in its China subsidiary",
+            "text": "digitimes.com aidemand ma-tek shifts growth engine toward silicon photonics as japan and us revenues surge semiconductor testing and analysis provider materials analysis technology (ma-tek) entered a pivotal transformation phase in 2026, posting simultaneous growth in revenue, gross profit, and operating profit during the first three quarters. with japan and the us emerging as its primary overseas growth engines, ma-tek is reallocating capital and operational resources toward high-end analysis, overseas expansion, and emerging technologies following the divestment of a majority stake in its china subsidiary. ma-tek, 일본과 미국 매출 급증에 따라 성장 엔진을 실리콘 포토닉스로 전환 semiconductor testing and analysis provider materials analysis technology (ma-tek) entered a pivotal transformation phase in 2026, posting simultaneous growth in revenue, gross profit, and operating profit during the first three quarters. with japan and the us emerging as its primary overseas growth engines, ma-tek is reallocating capital and operational resources toward high-end analysis, overseas expansion, and emerging technologies following the divestment of a majority stake in its china subsidiary",
             "source": "digitimes.com",
             "sourceClass": "authoritative-media",
             "origin": "live-crawl",
@@ -39667,7 +39550,7 @@
       ],
       "whatChanged": {
         "windowDays": 7,
-        "generatedAt": "2026-12-04T01:33:00.029Z",
+        "generatedAt": "2026-12-04T07:18:44.079Z",
         "items": [],
         "newItems": [],
         "newCount": 0,
@@ -39785,26 +39668,11 @@
     "disclosure": "전략 플레이북 · 실제 고객 성과가 아닌 공개 근거 기반 검증 가설",
     "reports": [
       {
-        "title": "The Memory Wall: Past, Present, and Future of DRAM",
-        "url": "https://newsletter.semianalysis.com/p/the-memory-wall",
-        "source": "newsletter.semianalysis.com",
-        "publishedAt": "2026-11-29",
-        "sourceClass": "research",
-        "evidenceLevel": "Watch",
-        "topics": [
-          {
-            "id": "accelerator",
-            "label": "ACCELERATOR / MEMORY"
-          }
-        ],
-        "freshness": "fresh",
-        "ageDays": 5
-      },
-      {
-        "title": "Kioxia XD8 E1.S 1.92TB SSD Review",
-        "url": "https://www.servethehome.com/kioxia-xd8-e1-s-1-92tb-ssd-review/",
-        "source": "servethehome.com",
-        "publishedAt": "2026-12-03",
+        "title": "한국 주식은 등락을 거듭하며 강세장에 진입한 후 흑자로 변했음 · 전문가들은 AI 수요가 여전히 강하다고 추정",
+        "summary": "양대 메모리 대기업인 삼성전자와 SKHY를 중심으로 한국 증시는 11월 저점에서 강하게 반등 · 4일 초반 거래에서 기술적 강세장 문턱을 넘은 뒤 흑자로 변한 적도 있음 · 불안정한 시장 상황에도 불구하고 전문가들은 AI 칩에 대한 수요가 여전히 강세를 유지하고 경제 성장을 주도할 것이라고 낙관하고 있음",
+        "url": "https://finance.technews.tw/2026/12/04/korean-stocks-fluctuate-bull-market-ai-demand-strong/",
+        "source": "finance.technews.tw",
+        "publishedAt": "2026-12-04",
         "sourceClass": "authoritative-media",
         "evidenceLevel": "Watch",
         "topics": [
@@ -39814,14 +39682,14 @@
           }
         ],
         "freshness": "fresh",
-        "ageDays": 1
+        "ageDays": 0
       },
       {
-        "title": "기술 포럼 2027: CXMT, 서버 DRAM 글로벌화",
-        "summary": "AI 수요로 인해 DRAM 공급이 타이트해졌고, CXMT도 Capa 확대를 지속하고 있음 · 서버 메모리 수요는 여전히 DRAM 공급보다 훨씬 빠르게 증가하고 있어 중국 메모리 제조업체는 업계 슈퍼사이클의 혜택을 누릴 수 있음 · CXMT는 이미 중국 서버 제조사를 통해 서버 메모리를 해외로 출하하고 있음 · 2026년…",
-        "url": "https://www.digitimes.com/news/a20261203PD208/cxmt-dram-2027-demand-2026.html",
+        "title": "AWS, 삼성·SKHY와 차세대 HBM 논의 중",
+        "summary": "아마존웹서비스(AWS)가 삼성전자, SKHY와 자사의 트레인니움4 인공지능(AI) 가속기에 탑재할 HBM4, HBM4E 등 차세대 고대역폭 메모리(HBM) 공급을 논의하고 있는 것으로 알려졌다",
+        "url": "https://www.digitimes.com/news/a20261204VL222/aws-amazon-hbm-sk-hynix-samsung.html",
         "source": "digitimes.com",
-        "publishedAt": "2026-12-03",
+        "publishedAt": "2026-12-04",
         "sourceClass": "authoritative-media",
         "evidenceLevel": "Watch",
         "topics": [
@@ -39831,14 +39699,13 @@
           }
         ],
         "freshness": "fresh",
-        "ageDays": 1
+        "ageDays": 0
       },
       {
-        "title": "메모리 대역폭이 계속 정체! Tesla는 자동차용 AI4.5 칩을 취소하고 AI5/AI6으로 대체할 수도 있다고 합니다",
-        "summary": "\"The Information\"은 Tesla가 AI4.5 자동차 칩을 개발할 때 메모리 대역폭 문제에 직면했다고 보도 · 머스크는 이 칩을 포기하고 원래 차량용 로봇 및 데이터 센터용으로 설계된 AI5 및 AI6 사용을 고려하기로 결정",
-        "url": "https://technews.tw/2026/12/03/tesla-scraps-ai4-5-chip-over-memory-bandwidth-issues/",
+        "title": "메모리 및 부품 가격 상승이 주도! 전자 조립품의 생산량은 올해 최고치에 도달했으며 이후의 모멘텀은 점차 냉각",
+        "url": "https://technews.tw/2026/12/04/2026-global-electronics-assembly-report/",
         "source": "technews.tw",
-        "publishedAt": "2026-12-03",
+        "publishedAt": "2026-12-04",
         "sourceClass": "authoritative-media",
         "evidenceLevel": "Watch",
         "topics": [
@@ -39848,13 +39715,14 @@
           }
         ],
         "freshness": "fresh",
-        "ageDays": 1
+        "ageDays": 0
       },
       {
-        "title": "Nanya moves beyond DRAM with 3D IC plant after record November",
-        "url": "https://www.digitimes.com/news/a20261203PD239/revenue-nanya-technology-plant-dram-3d-ic.html",
+        "title": "South Korea has 1 to 2 years to defend memory chip lead, experts warn",
+        "summary": "The NAEK’s Semiconductor Special Committee estimates that South Korea has only one to two years left to safeguard its competitive advantages in the memory sector, including DRAM,…",
+        "url": "https://www.digitimes.com/news/a20261203PD244/dram-market-share-market-hbm-competitiveness.html",
         "source": "digitimes.com",
-        "publishedAt": "2026-12-03",
+        "publishedAt": "2026-12-04",
         "sourceClass": "authoritative-media",
         "evidenceLevel": "Watch",
         "topics": [
@@ -39864,13 +39732,14 @@
           }
         ],
         "freshness": "fresh",
-        "ageDays": 1
+        "ageDays": 0
       },
       {
-        "title": "삼성, AI 메모리 비용 절감 위해 NAND 활용 기대",
-        "url": "https://www.digitimes.com/news/a20261203PD210/samsung-nand-flash-dram-design.html",
+        "title": "검찰, CXMT D램 유출 사건 삼성 전 엔지니어에 징역 10년 구형",
+        "summary": "South Korean prosecutors on December 3 sought prison terms of 10 and seven years for two former Samsung Electronics employees accused of involvement in leaking the company's 18nm…",
+        "url": "https://www.digitimes.com/news/a20261204VL215/cxmt-technology-dram-samsung-manufacturing.html",
         "source": "digitimes.com",
-        "publishedAt": "2026-12-03",
+        "publishedAt": "2026-12-04",
         "sourceClass": "authoritative-media",
         "evidenceLevel": "Watch",
         "topics": [
@@ -39880,7 +39749,24 @@
           }
         ],
         "freshness": "fresh",
-        "ageDays": 1
+        "ageDays": 0
+      },
+      {
+        "title": "CXMT의 1억 3,500만 달러 규모의 ASIC 지분은 AI 칩 야망을 암시",
+        "summary": "중국 최고의 DRAM 제조사인 CXMT가 처음으로 국내 ASIC 디자이너의 지분을 인수 · 전체 지분을 소유한 자회사 Changxin Xinyue는 ASR Chuangxin(예: ASR 칩 맞춤화)의 20%에 약 1억 3,500만 달러를 투자하고 있음 · 이번 거래는 CXMT의 범위를 업스트림 DRAM에서 다운스트림 로…",
+        "url": "https://www.digitimes.com/news/a20261204PD204/cxmt-asic-dram-chips-3d.html",
+        "source": "digitimes.com",
+        "publishedAt": "2026-12-04",
+        "sourceClass": "authoritative-media",
+        "evidenceLevel": "Watch",
+        "topics": [
+          {
+            "id": "accelerator",
+            "label": "ACCELERATOR / MEMORY"
+          }
+        ],
+        "freshness": "fresh",
+        "ageDays": 0
       }
     ],
     "reportPolicy": {
@@ -40025,12 +39911,12 @@
           "microsoft-ai-infra"
         ],
         "currentSignal": {
-          "title": "HBM4: PC용 차세대 고대역폭 메모리 | 톰의 하드웨어",
+          "title": "AWS, 삼성·SKHY와 차세대 HBM 논의 중",
           "decision": "고객 인증·공급 일정·베이스 다이·패키징 병목을 함께 확인한 뒤 프리미엄 캐파를 배분",
-          "source": "tomshardware.com",
-          "url": "https://www.tomshardware.com/tag/hbm4",
-          "publishedAt": "2026-12-03",
-          "evidenceLevel": "Watch"
+          "source": "digitimes.com",
+          "url": "https://www.digitimes.com/news/a20261204VL222/aws-amazon-hbm-sk-hynix-samsung.html",
+          "publishedAt": "2026-12-04",
+          "evidenceLevel": "Reported"
         }
       },
       {
@@ -40167,8 +40053,8 @@
       },
       "enabled": true
     },
-    "runId": "47241846123",
-    "generatedAt": "2026-12-04T01:34:23.682Z",
+    "runId": "47286475262",
+    "generatedAt": "2026-12-04T07:20:08.040Z",
     "liveEvidenceCount": 3,
     "automation": {
       "taxonomy": "three-pillar-mece",
@@ -40506,8 +40392,8 @@
         "gate": "Thermal · Reliability · Density · Supply · Commercial Ramp"
       }
     ],
-    "runId": "47241846123",
-    "generatedAt": "2026-12-04T01:34:23.682Z",
+    "runId": "47286475262",
+    "generatedAt": "2026-12-04T07:20:08.040Z",
     "sources": [
       {
         "id": "skhynix-dtf-2026",
@@ -41279,8 +41165,8 @@
       "scheduleHours": 6,
       "failClosed": true
     },
-    "generatedAt": "2026-12-04T01:34:23.682Z",
-    "runId": "47241846123"
+    "generatedAt": "2026-12-04T07:20:08.040Z",
+    "runId": "47286475262"
   },
   "workloadOptimization": {
     "title": "Data Center Workload Optimization · Bottleneck-to-PoC",
@@ -41521,7 +41407,7 @@
         "근거 없는 답변율"
       ],
       "liveControl": {
-        "freshnessScore": 90.8,
+        "freshnessScore": 92.1,
         "freshnessStatus": "current",
         "retrievalStatus": "pass",
         "citationCoveragePct": 100,
@@ -41663,8 +41549,8 @@
       }
     ],
     "currentSignals": [],
-    "generatedAt": "2026-12-04T01:34:23.682Z",
-    "runId": "47241846123"
+    "generatedAt": "2026-12-04T07:20:08.040Z",
+    "runId": "47286475262"
   },
   "agentCouncil": {
     "title": "AI Infra Planning Agent Council",
@@ -41678,7 +41564,7 @@
         "phase": "NOW",
         "tabLabel": "Custom HBM",
         "title": "Customized Memory Consulting · Custom HBM",
-        "subtitle": "tomshardware.com · 2026-12-03",
+        "subtitle": "digitimes.com · 2026-12-04",
         "answerTitle": "검증된 Ramp와 Custom Co-Design을 분리 운영",
         "recommendation": "TWO-TRACK",
         "question": "고객별 Workload 요구를 HBM·Base-Die·Package·Capacity 공동설계와 수익성으로 어떻게 연결할 것인가?",
@@ -41691,20 +41577,20 @@
         "stop": "고객별 HBM4 인증 일정, 패키징 할당 또는 양산 수율의 공식 변경",
         "latest": {
           "pending": false,
-          "title": "HBM4: PC용 차세대 고대역폭 메모리 | 톰의 하드웨어",
-          "summary": "2048비트 메모리 인터페이스를 갖춘 HBM4 메모리 스택은 처리량과 대역폭을 극적으로 증가시킬 수 있음 · Tom's Hardware에는 모든 세부 정보가 있음",
-          "source": "tomshardware.com",
-          "url": "https://www.tomshardware.com/tag/hbm4",
-          "publishedAt": "2026-12-03",
-          "evidenceLevel": "Watch",
+          "title": "AWS, 삼성·SKHY와 차세대 HBM 논의 중",
+          "summary": "아마존웹서비스(AWS)가 삼성전자, SKHY와 자사의 트레인니움4 인공지능(AI) 가속기에 탑재할 HBM4, HBM4E 등 차세대 고대역폭 메모리(HBM) 공급을 논의하고 있는 것으로 알려졌다",
+          "source": "digitimes.com",
+          "url": "https://www.digitimes.com/news/a20261204VL222/aws-amazon-hbm-sk-hynix-samsung.html",
+          "publishedAt": "2026-12-04",
+          "evidenceLevel": "Reported",
           "sourceClass": "authoritative-media"
         },
         "evidenceCount": 2,
         "signals": [
           [
-            "Watch · AUTHORITATIVE-MEDIA",
-            "HBM4: PC용 차세대 고대역폭 메모리 | 톰의 하드웨어",
-            "2048비트 메모리 인터페이스를 갖춘 HBM4 메모리 스택은 처리량과 대역폭을 극적으로 증가시킬 수 있음 · Tom's Hardware에는 모든 세부 정보가 있음"
+            "Reported · AUTHORITATIVE-MEDIA",
+            "AWS, 삼성·SKHY와 차세대 HBM 논의 중",
+            "아마존웹서비스(AWS)가 삼성전자, SKHY와 자사의 트레인니움4 인공지능(AI) 가속기에 탑재할 HBM4, HBM4E 등 차세대 고대역폭 메모리(HBM) 공급을 논의하고 있는 것으로 알려졌다"
           ],
           [
             "EXECUTIVE DECISION",
@@ -41791,9 +41677,9 @@
         "useCase": "MODELED STRATEGY CASE · AI Accelerator · Workload Trace → Base-Die 공동설계 → Qualification → Capacity Gate",
         "sources": [
           [
-            "Watch",
-            "tomshardware.com · 2026-12-03",
-            "https://www.tomshardware.com/tag/hbm4"
+            "Reported",
+            "digitimes.com · 2026-12-04",
+            "https://www.digitimes.com/news/a20261204VL222/aws-amazon-hbm-sk-hynix-samsung.html"
           ],
           [
             "CONTROL",
@@ -41830,9 +41716,9 @@
           "pending": true,
           "title": "Agentic Inference를 Serving SW × Data Placement로 판단",
           "summary": "Compute·Memory·Network·Serving SW 가운데 무엇이 SLO-constrained Goodput을 제한하며, 어떤 조합이 고객 경제성을 개선하는가?",
-          "publishedAt": "2026-12-04T01:34:23.682Z"
+          "publishedAt": "2026-12-04T07:20:08.040Z"
         },
-        "evidenceCount": 7,
+        "evidenceCount": 9,
         "signals": [
           [
             "EXECUTIVE DECISION",
@@ -41952,9 +41838,9 @@
           "pending": true,
           "title": "eSSD를 AI 추론의 독립 성장축으로 운영",
           "summary": "RAG의 Index·Cache·Document 경로에서 DRAM/CXL과 TLC/QLC eSSD를 어떻게 배치해야 P99 · 신뢰성·Cost/Query가 개선되는가?",
-          "publishedAt": "2026-12-04T01:34:23.682Z"
+          "publishedAt": "2026-12-04T07:20:08.040Z"
         },
-        "evidenceCount": 10,
+        "evidenceCount": 8,
         "signals": [
           [
             "EXECUTIVE DECISION",
@@ -42082,7 +41968,7 @@
           "evidenceLevel": "Reported",
           "sourceClass": "authoritative-media"
         },
-        "evidenceCount": 7,
+        "evidenceCount": 8,
         "signals": [
           [
             "Reported · AUTHORITATIVE-MEDIA",
@@ -42218,7 +42104,7 @@
           "evidenceLevel": "Watch",
           "sourceClass": "authoritative-media"
         },
-        "evidenceCount": 7,
+        "evidenceCount": 9,
         "signals": [
           [
             "Watch · AUTHORITATIVE-MEDIA",
@@ -42350,9 +42236,9 @@
           "pending": true,
           "title": "검증 결과를 반복 가능한 공동사업 패키지로 전환",
           "summary": "AI 개발사·데이터센터·OEM·컨설팅 파트너를 어떤 RACI로 묶어 Pain 진단부터 Qualification·반복주문까지 연결할 것인가?",
-          "publishedAt": "2026-12-04T01:34:23.682Z"
+          "publishedAt": "2026-12-04T07:20:08.040Z"
         },
-        "evidenceCount": 7,
+        "evidenceCount": 9,
         "signals": [
           [
             "EXECUTIVE DECISION",

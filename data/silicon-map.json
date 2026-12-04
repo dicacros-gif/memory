@@ -1,13 +1,13 @@
 {
   "schemaVersion": "1.0",
   "clientArtifact": true,
-  "runId": "47241846123",
-  "generatedAt": "2026-12-04T01:34:23.682Z",
+  "runId": "47286475262",
+  "generatedAt": "2026-12-04T07:20:08.040Z",
   "coverage": {
     "programsInRegistry": 14,
-    "accountsWithPrograms": 4,
-    "observedPairs": 5,
-    "newThisRun": 0
+    "accountsWithPrograms": 5,
+    "observedPairs": 6,
+    "newThisRun": 1
   },
   "accounts": {
     "nvidia": {
@@ -152,6 +152,32 @@
       "coversInference": true,
       "designers": [
         "Google"
+      ]
+    },
+    "aws": {
+      "programs": [
+        {
+          "program": "Trainium",
+          "designer": "AWS",
+          "role": "training",
+          "roleLabel": "학습",
+          "family": "AWS Neuron",
+          "memoryProfile": "학습 축 · 대역폭과 Collective 처리량이 지배",
+          "relation": "자체 설계",
+          "seenCount": 1,
+          "evidenceIds": [
+            "https://www.digitimes.com/news/a20261204vl222/aws-amazon-hbm-sk-hynix-samsung.html"
+          ],
+          "firstSeen": "2026-12-04",
+          "lastSeen": "2026-12-04",
+          "headline": "AWS, 삼성·SKHY와 차세대 HBM 논의 중",
+          "url": "https://www.digitimes.com/news/a20261204VL222/aws-amazon-hbm-sk-hynix-samsung.html"
+        }
+      ],
+      "coversTraining": true,
+      "coversInference": false,
+      "designers": [
+        "AWS"
       ]
     }
   }

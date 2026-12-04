@@ -1,12 +1,12 @@
 {
   "schemaVersion": "1.0",
   "clientArtifact": true,
-  "runId": "47241846123",
-  "generatedAt": "2026-12-04T01:34:23.682Z",
+  "runId": "47286475262",
+  "generatedAt": "2026-12-04T07:20:08.040Z",
   "coverage": {
     "companiesObserved": 36,
     "companiesWithDerivedDemand": 29,
-    "derivedRequirements": 113,
+    "derivedRequirements": 116,
     "rules": 40,
     "unmappedTechnologies": []
   },
@@ -227,6 +227,54 @@
     "skhynix": {
       "requirements": [
         {
+          "technology": "HBM4",
+          "systemShift": "가속기 세대 전환으로 스택당 대역폭과 적층 높이가 함께 상승",
+          "memoryNeed": "대역폭·용량·열·수율을 같은 일정으로 동시 확보",
+          "productAxis": "HBM",
+          "stage": "SCALE",
+          "gate": "Time-to-qualification · Design Win",
+          "hold": "지속",
+          "firstSeen": "2026-08-26",
+          "lastSeen": "2026-12-04",
+          "evidenceCount": 9,
+          "evidenceIds": [
+            "0fyqwvp",
+            "026p40z",
+            "1kz6kxx",
+            "0ykarzn",
+            "0t4d89z",
+            "0x1uyey",
+            "0m0c6m2",
+            "11j8bad",
+            "0ff1erm"
+          ],
+          "evidence": "AWS, 삼성·SKHY와 차세대 HBM 논의 중",
+          "source": "digitimes.com",
+          "url": "https://www.digitimes.com/news/a20261204VL222/aws-amazon-hbm-sk-hynix-samsung.html"
+        },
+        {
+          "technology": "HBM4E",
+          "systemShift": "세대 내 개선으로 사양 확정 시점이 앞당겨짐",
+          "memoryNeed": "Base Die·Bonding·Package Capacity를 사양과 동시에 잠금",
+          "productAxis": "HBM",
+          "stage": "SCALE",
+          "gate": "Thermal · Yield · Qualification Schedule",
+          "hold": "지속",
+          "firstSeen": "2026-08-24",
+          "lastSeen": "2026-12-04",
+          "evidenceCount": 5,
+          "evidenceIds": [
+            "105urmn",
+            "0m4djqm",
+            "0fyqwvp",
+            "0ykarzn",
+            "0ff1erm"
+          ],
+          "evidence": "AWS, 삼성·SKHY와 차세대 HBM 논의 중",
+          "source": "digitimes.com",
+          "url": "https://www.digitimes.com/news/a20261204VL222/aws-amazon-hbm-sk-hynix-samsung.html"
+        },
+        {
           "technology": "HBF",
           "systemShift": "Context 데이터가 HBM 용량을 넘어서며 별도 계층이 필요",
           "memoryNeed": "Hot·Warm·Cold 수명별 용량 계층",
@@ -253,31 +301,6 @@
           "evidence": "SKHY, 맞춤형 HBM 확장 위해 TSMC 3nm 인재 노린다",
           "source": "digitimes.com",
           "url": "https://www.digitimes.com/news/a20261130PD208/sk-hynix-hbm-3nm-tsmc-talent.html"
-        },
-        {
-          "technology": "HBM4",
-          "systemShift": "가속기 세대 전환으로 스택당 대역폭과 적층 높이가 함께 상승",
-          "memoryNeed": "대역폭·용량·열·수율을 같은 일정으로 동시 확보",
-          "productAxis": "HBM",
-          "stage": "SCALE",
-          "gate": "Time-to-qualification · Design Win",
-          "hold": "지속",
-          "firstSeen": "2026-08-26",
-          "lastSeen": "2026-11-23",
-          "evidenceCount": 8,
-          "evidenceIds": [
-            "0fyqwvp",
-            "026p40z",
-            "1kz6kxx",
-            "0ykarzn",
-            "0t4d89z",
-            "0x1uyey",
-            "0m0c6m2",
-            "11j8bad"
-          ],
-          "evidence": "주간 뉴스 정리: 새로운 미국 규정을 준수하는 TSMC; 머스크, 장비 확보 위해 한국 기업에 접근",
-          "source": "digitimes.com",
-          "url": "https://www.digitimes.com/news/a20261123VL200/weekly-news-roundup-tsmc-sk-hynix-chips-equipment-investment.html"
         },
         {
           "technology": "eSSD",
@@ -379,27 +402,6 @@
           "url": "https://www.digitimes.com/news/a20261102VL215/sk-hynix-pcb-production-materials-nvidia.html"
         },
         {
-          "technology": "HBM4E",
-          "systemShift": "세대 내 개선으로 사양 확정 시점이 앞당겨짐",
-          "memoryNeed": "Base Die·Bonding·Package Capacity를 사양과 동시에 잠금",
-          "productAxis": "HBM",
-          "stage": "SCALE",
-          "gate": "Thermal · Yield · Qualification Schedule",
-          "hold": "반복",
-          "firstSeen": "2026-08-24",
-          "lastSeen": "2026-10-26",
-          "evidenceCount": 4,
-          "evidenceIds": [
-            "105urmn",
-            "0m4djqm",
-            "0fyqwvp",
-            "0ykarzn"
-          ],
-          "evidence": "NVIDIA’s Memory Shake-Up: Rubin Ultra Rethinks 12-Hi HBM4E for 8 ...",
-          "source": "trendforce.com",
-          "url": "https://www.trendforce.com/news/2026/10/27/news-nvidias-memory-shake-up-rubin-ultra-rethinks-12-hi-hbm4e-for-8-hi-hbm4-rubin-gpu-bandwidth-cut-13/"
-        },
-        {
           "technology": "HBM5",
           "systemShift": "차차세대 논의가 시작되며 구조 선택지가 다시 열림",
           "memoryNeed": "적층 구조와 인터페이스를 고객 로드맵과 함께 선정",
@@ -417,6 +419,24 @@
           "evidence": "SK Hynix reportedly engages suppliers to bring 30% more efficient iHBM cooling to HBM5 production",
           "source": "digitimes.com",
           "url": "https://www.digitimes.com/news/a20261022VL218/sk-hynix-cooling-production-materials-equipment.html"
+        },
+        {
+          "technology": "Trainium",
+          "systemShift": "자체 가속기가 표준 플랫폼과 다른 메모리 인터페이스를 요구",
+          "memoryNeed": "세대별 인터페이스를 고객과 공동 정의",
+          "productAxis": "Custom HBM",
+          "stage": "QUALIFY",
+          "gate": "직접 조달 구조 · 세대 동기화",
+          "hold": "관측",
+          "firstSeen": "2026-12-04",
+          "lastSeen": "2026-12-04",
+          "evidenceCount": 1,
+          "evidenceIds": [
+            "0ff1erm"
+          ],
+          "evidence": "AWS, 삼성·SKHY와 차세대 HBM 논의 중",
+          "source": "digitimes.com",
+          "url": "https://www.digitimes.com/news/a20261204VL222/aws-amazon-hbm-sk-hynix-samsung.html"
         },
         {
           "technology": "TLC eSSD",
@@ -453,29 +473,42 @@
           "evidence": "SK Hynix ramps up SOCAMM2 as material shortages push up PCB prices",
           "source": "digitimes.com",
           "url": "https://www.digitimes.com/news/a20261102VL215/sk-hynix-pcb-production-materials-nvidia.html"
-        },
-        {
-          "technology": "CPO",
-          "systemShift": "랙·팟 규모에서 Fabric 전력이 메모리와 같은 예산을 다투고, 광연결이 프로세서 간을 넘어 메모리 인터페이스까지 확장 검토",
-          "memoryNeed": "Memory와 Fabric을 한 아키텍처에서 함께 비교 · 로드맵 목표는 노드당 100Tb/s 초과 · 1pJ/bit 미만 · 칩간 지연 10ns 미만 (Nature Electronics 리뷰 2026 · 2D CPO → 2.5D 인터포저 → 3D 이종적층)",
-          "productAxis": "System",
-          "stage": "SELECTIVE",
-          "gate": "Goodput/MW · Bytes/Task · 열관리 · 양산 복잡도 · 표준화",
-          "hold": "관측",
-          "firstSeen": "2026-08-24",
-          "lastSeen": "2026-08-24",
-          "evidenceCount": 1,
-          "evidenceIds": [
-            "0gftxol"
-          ],
-          "evidence": "분석: SKHY, HBF와 CPO로 HBM을 뛰어넘다",
-          "source": "digitimes",
-          "url": "https://www.digitimes.com/news/a20260824PD216/sk-hynix-hbm-cpo-capacity-competition.html"
         }
       ]
     },
     "tsmc": {
       "requirements": [
+        {
+          "technology": "3nm",
+          "systemShift": "직전 세대 공정에서 대량 생산 구간이 형성",
+          "memoryNeed": "현행 세대 물량의 안정 공급",
+          "productAxis": "HBM",
+          "stage": "SCALE",
+          "gate": "공급 확실성 · 물량 약정",
+          "hold": "지속",
+          "firstSeen": "2026-08-25",
+          "lastSeen": "2026-12-04",
+          "evidenceCount": 14,
+          "evidenceIds": [
+            "0wd2d4f",
+            "0o0ayvo",
+            "0d63qpl",
+            "01buukn",
+            "1x2je9l",
+            "106hb70",
+            "1ar8pkx",
+            "0roiupr",
+            "01jl2rz",
+            "0r8jdnc",
+            "1312ti8",
+            "0i10fbo",
+            "0sl0qr4",
+            "0xl5kkw"
+          ],
+          "evidence": "TSMC, 170억 달러 투자로 구마모토 팹을 3nm로 업그레이드",
+          "source": "digitimes.com",
+          "url": "https://www.digitimes.com/news/a20261204PD210/tsmc-kumamoto-fab-investment-3nm.html"
+        },
         {
           "technology": "CoWoS",
           "systemShift": "패키징 용량이 가속기 출하 상한을 결정",
@@ -502,36 +535,6 @@
           "evidence": "AI 첨단 패키징으로 테스트 비즈니스 기회 폭발, 프로브 카드 트리오가 기록적인 성능 달성, 생산 확장을 향해 질주",
           "source": "finance.technews.tw",
           "url": "https://finance.technews.tw/2026/12/01/top-three-probe-card-makers-hit-record-highs-aggressively-expand-production/"
-        },
-        {
-          "technology": "3nm",
-          "systemShift": "직전 세대 공정에서 대량 생산 구간이 형성",
-          "memoryNeed": "현행 세대 물량의 안정 공급",
-          "productAxis": "HBM",
-          "stage": "SCALE",
-          "gate": "공급 확실성 · 물량 약정",
-          "hold": "지속",
-          "firstSeen": "2026-08-25",
-          "lastSeen": "2026-11-30",
-          "evidenceCount": 13,
-          "evidenceIds": [
-            "0wd2d4f",
-            "0o0ayvo",
-            "0d63qpl",
-            "01buukn",
-            "1x2je9l",
-            "106hb70",
-            "1ar8pkx",
-            "0roiupr",
-            "01jl2rz",
-            "0r8jdnc",
-            "1312ti8",
-            "0i10fbo",
-            "0sl0qr4"
-          ],
-          "evidence": "SKHY, 맞춤형 HBM 확장 위해 TSMC 3nm 인재 노린다",
-          "source": "digitimes.com",
-          "url": "https://www.digitimes.com/news/a20261130PD208/sk-hynix-hbm-3nm-tsmc-talent.html"
         },
         {
           "technology": "2nm",
@@ -924,8 +927,8 @@
           "gate": "Time-to-qualification · Design Win",
           "hold": "지속",
           "firstSeen": "2026-08-26",
-          "lastSeen": "2026-12-01",
-          "evidenceCount": 16,
+          "lastSeen": "2026-12-04",
+          "evidenceCount": 17,
           "evidenceIds": [
             "0fyqwvp",
             "1nzsr90",
@@ -942,11 +945,12 @@
             "11ui1nt",
             "11kifyu",
             "11aforw",
-            "1jbhf4u"
+            "1jbhf4u",
+            "0ff1erm"
           ],
-          "evidence": "삼성의 평균 HBM 가격은 2027년에 150% 상승할 수 있습니다.",
+          "evidence": "AWS, 삼성·SKHY와 차세대 HBM 논의 중",
           "source": "digitimes.com",
-          "url": "https://www.digitimes.com/news/a20261201VL212/samsung-hbm-hbm4-price-2027.html"
+          "url": "https://www.digitimes.com/news/a20261204VL222/aws-amazon-hbm-sk-hynix-samsung.html"
         },
         {
           "technology": "Custom HBM",
@@ -1019,6 +1023,27 @@
           "url": "https://www.digitimes.com/news/a20261023PD235/tsmc-3nm-demand-samsung-hbm.html"
         },
         {
+          "technology": "HBM4E",
+          "systemShift": "세대 내 개선으로 사양 확정 시점이 앞당겨짐",
+          "memoryNeed": "Base Die·Bonding·Package Capacity를 사양과 동시에 잠금",
+          "productAxis": "HBM",
+          "stage": "SCALE",
+          "gate": "Thermal · Yield · Qualification Schedule",
+          "hold": "반복",
+          "firstSeen": "2026-08-24",
+          "lastSeen": "2026-12-04",
+          "evidenceCount": 4,
+          "evidenceIds": [
+            "0m4djqm",
+            "0fyqwvp",
+            "0ykarzn",
+            "0ff1erm"
+          ],
+          "evidence": "AWS, 삼성·SKHY와 차세대 HBM 논의 중",
+          "source": "digitimes.com",
+          "url": "https://www.digitimes.com/news/a20261204VL222/aws-amazon-hbm-sk-hynix-samsung.html"
+        },
+        {
           "technology": "LPDDR",
           "systemShift": "엣지와 온디바이스 추론이 별도 수요축으로 분리",
           "memoryNeed": "저전력 우선의 메모리 구성",
@@ -1038,26 +1063,6 @@
           "url": "https://www.digitimes.com/news/a20261120PD204/samsung-memory-module-efficiency-data-bandwidth.html"
         },
         {
-          "technology": "HBM4E",
-          "systemShift": "세대 내 개선으로 사양 확정 시점이 앞당겨짐",
-          "memoryNeed": "Base Die·Bonding·Package Capacity를 사양과 동시에 잠금",
-          "productAxis": "HBM",
-          "stage": "SCALE",
-          "gate": "Thermal · Yield · Qualification Schedule",
-          "hold": "반복",
-          "firstSeen": "2026-08-24",
-          "lastSeen": "2026-10-26",
-          "evidenceCount": 3,
-          "evidenceIds": [
-            "0m4djqm",
-            "0fyqwvp",
-            "0ykarzn"
-          ],
-          "evidence": "NVIDIA’s Memory Shake-Up: Rubin Ultra Rethinks 12-Hi HBM4E for 8 ...",
-          "source": "trendforce.com",
-          "url": "https://www.trendforce.com/news/2026/10/27/news-nvidias-memory-shake-up-rubin-ultra-rethinks-12-hi-hbm4e-for-8-hi-hbm4-rubin-gpu-bandwidth-cut-13/"
-        },
-        {
           "technology": "PIM",
           "systemShift": "반복적인 메모리 바운드 연산에서 데이터 이동 전력이 지배",
           "memoryNeed": "저장과 연산을 붙여 이동량 자체를 축소",
@@ -1075,6 +1080,24 @@
           "evidence": "삼성전자 세계 최초 LPDD RPMIM 메모리, 휴대폰 AI 성능 2.3배 급증",
           "source": "新浪财经",
           "url": "https://finance.sina.com.cn/tech/roll/2026-08-26/doc-iniprqcu2268156.shtml"
+        },
+        {
+          "technology": "Trainium",
+          "systemShift": "자체 가속기가 표준 플랫폼과 다른 메모리 인터페이스를 요구",
+          "memoryNeed": "세대별 인터페이스를 고객과 공동 정의",
+          "productAxis": "Custom HBM",
+          "stage": "QUALIFY",
+          "gate": "직접 조달 구조 · 세대 동기화",
+          "hold": "관측",
+          "firstSeen": "2026-12-04",
+          "lastSeen": "2026-12-04",
+          "evidenceCount": 1,
+          "evidenceIds": [
+            "0ff1erm"
+          ],
+          "evidence": "AWS, 삼성·SKHY와 차세대 HBM 논의 중",
+          "source": "digitimes.com",
+          "url": "https://www.digitimes.com/news/a20261204VL222/aws-amazon-hbm-sk-hynix-samsung.html"
         },
         {
           "technology": "SOCAMM",
@@ -1541,8 +1564,8 @@
           "gate": "Thermal · Yield · Qualification Schedule",
           "hold": "지속",
           "firstSeen": "2026-08-26",
-          "lastSeen": "2026-11-22",
-          "evidenceCount": 7,
+          "lastSeen": "2026-12-04",
+          "evidenceCount": 8,
           "evidenceIds": [
             "06l7v1e",
             "07f6o4b",
@@ -1550,11 +1573,12 @@
             "1xylrhd",
             "1xom5se",
             "1wuncph",
-            "1u2xmrp"
+            "1u2xmrp",
+            "0ff1erm"
           ],
-          "evidence": "NVHBM: Micron’s NVIDIA custom base die specs and 15% power cut",
-          "source": "troy-technical.com",
-          "url": "https://troy-technical.com/2026/10/04/nvhbm-microns-nvidia-custom-base-die-specs-and-15-power-cut/"
+          "evidence": "AWS, 삼성·SKHY와 차세대 HBM 논의 중",
+          "source": "digitimes.com",
+          "url": "https://www.digitimes.com/news/a20261204VL222/aws-amazon-hbm-sk-hynix-samsung.html"
         },
         {
           "technology": "3nm",
@@ -1597,6 +1621,42 @@
           "evidence": "NVHBM: Micron’s bandwidth and power specs for NVIDIA",
           "source": "troy-technical.com",
           "url": "https://troy-technical.com/2026/10/11/nvhbm-microns-bandwidth-and-power-specs-for-nvidia/"
+        },
+        {
+          "technology": "HBM4",
+          "systemShift": "가속기 세대 전환으로 스택당 대역폭과 적층 높이가 함께 상승",
+          "memoryNeed": "대역폭·용량·열·수율을 같은 일정으로 동시 확보",
+          "productAxis": "HBM",
+          "stage": "SCALE",
+          "gate": "Time-to-qualification · Design Win",
+          "hold": "관측",
+          "firstSeen": "2026-12-04",
+          "lastSeen": "2026-12-04",
+          "evidenceCount": 1,
+          "evidenceIds": [
+            "0ff1erm"
+          ],
+          "evidence": "AWS, 삼성·SKHY와 차세대 HBM 논의 중",
+          "source": "digitimes.com",
+          "url": "https://www.digitimes.com/news/a20261204VL222/aws-amazon-hbm-sk-hynix-samsung.html"
+        },
+        {
+          "technology": "Trainium",
+          "systemShift": "자체 가속기가 표준 플랫폼과 다른 메모리 인터페이스를 요구",
+          "memoryNeed": "세대별 인터페이스를 고객과 공동 정의",
+          "productAxis": "Custom HBM",
+          "stage": "QUALIFY",
+          "gate": "직접 조달 구조 · 세대 동기화",
+          "hold": "관측",
+          "firstSeen": "2026-12-04",
+          "lastSeen": "2026-12-04",
+          "evidenceCount": 1,
+          "evidenceIds": [
+            "0ff1erm"
+          ],
+          "evidence": "AWS, 삼성·SKHY와 차세대 HBM 논의 중",
+          "source": "digitimes.com",
+          "url": "https://www.digitimes.com/news/a20261204VL222/aws-amazon-hbm-sk-hynix-samsung.html"
         }
       ]
     },
@@ -2387,6 +2447,31 @@
   },
   "rollup": [
     {
+      "memoryNeed": "대역폭·용량·열·수율을 같은 일정으로 동시 확보",
+      "productAxis": "HBM",
+      "stage": "SCALE",
+      "gate": "Time-to-qualification · Design Win",
+      "technologies": [
+        "HBM4"
+      ],
+      "accountCount": 12,
+      "accounts": [
+        "amd",
+        "apple",
+        "aws",
+        "cxmt",
+        "gigabyte",
+        "google",
+        "micron",
+        "microsoft",
+        "nvidia",
+        "samsung",
+        "skhynix",
+        "tesla"
+      ],
+      "weight": 38
+    },
+    {
       "memoryNeed": "Base Die 단계부터 고객 사양에 맞춘 공동 설계",
       "productAxis": "Custom HBM",
       "stage": "QUALIFY",
@@ -2410,30 +2495,6 @@
         "tsmc"
       ],
       "weight": 30
-    },
-    {
-      "memoryNeed": "대역폭·용량·열·수율을 같은 일정으로 동시 확보",
-      "productAxis": "HBM",
-      "stage": "SCALE",
-      "gate": "Time-to-qualification · Design Win",
-      "technologies": [
-        "HBM4"
-      ],
-      "accountCount": 11,
-      "accounts": [
-        "amd",
-        "apple",
-        "cxmt",
-        "gigabyte",
-        "google",
-        "micron",
-        "microsoft",
-        "nvidia",
-        "samsung",
-        "skhynix",
-        "tesla"
-      ],
-      "weight": 37
     },
     {
       "memoryNeed": "Base Die 공정 선택과 메모리 인터페이스 전력의 재조정",
@@ -2515,7 +2576,7 @@
         "samsung",
         "skhynix"
       ],
-      "weight": 28
+      "weight": 31
     },
     {
       "memoryNeed": "Hot·Warm·Cold 수명별 용량 계층",
