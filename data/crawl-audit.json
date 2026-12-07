@@ -1,39 +1,39 @@
 {
   "schemaVersion": "1.0",
-  "runId": "47666098600",
-  "generatedAt": "2026-12-06T15:31:39.296Z",
+  "runId": "47722302728",
+  "generatedAt": "2026-12-07T00:42:10.365Z",
   "status": "verified",
   "methodologyVersion": "4.0-source-provenance",
   "promoted": {
-    "news": 43,
+    "news": 38,
     "priceRows": 41,
     "communitySignals": 6,
-    "benchmarkSignals": 9,
-    "intelligenceBriefs": 6,
+    "benchmarkSignals": 7,
+    "intelligenceBriefs": 5,
     "factEvents": 0,
     "sourceChannels": 9
   },
   "referenceOnly": {
-    "news": 2556,
+    "news": 2559,
     "communitySignals": 64,
     "benchmarkSignals": 8,
     "benchmarkDiscoveries": 2
   },
   "quarantined": {
-    "news": 7,
+    "news": 8,
     "reasonCounts": {
-      "source_summary_missing": 5,
+      "source_summary_missing": 6,
       "retail_deal": 2,
-      "source_not_observed_this_run": 3
+      "source_not_observed_this_run": 4
     }
   },
   "sourceClasses": {
-    "general-media": 3,
-    "authoritative-media": 39,
-    "official": 1
+    "authoritative-media": 34,
+    "general-media": 2,
+    "official": 2
   },
   "origins": {
-    "live-crawl": 43
+    "live-crawl": 38
   },
   "translation": {
     "verified": 41,
@@ -44,9 +44,9 @@
       "retryPolicy": "unverified rows are not cached and are retried first on the next run",
       "requests": 16,
       "retries": 0,
-      "cacheHits": 55,
-      "translated": 5,
-      "qualityRejected": 76,
+      "cacheHits": 54,
+      "translated": 8,
+      "qualityRejected": 73,
       "markerFallbacks": 0,
       "batches": 16,
       "singleFallbackRequests": 0,
@@ -55,9 +55,9 @@
       "networkErrors": 0,
       "nonRetryableFailures": 0,
       "deadlineSkipped": 0,
-      "pending": 76
+      "pending": 73
     },
-    "averageTokenMatchPct": 75
+    "averageTokenMatchPct": 71.7
   },
   "priceVerification": {
     "sourceCount": 0,
@@ -72,37 +72,41 @@
     "configuredSources": 147,
     "discoveryQueries": 117,
     "healthChecks": 94,
-    "connectedHealthChecks": 78,
-    "observedSources": 9,
-    "freshObservedSources": 2,
-    "staleObservedSources": 7,
+    "connectedHealthChecks": 77,
+    "observedSources": 11,
+    "freshObservedSources": 3,
+    "staleObservedSources": 8,
     "staleSourceIds": [
       "blocksandfiles-feed",
       "digitimes-en-feed",
       "eetimes-japan-feed",
       "ithome-tw-feed",
       "servethehome-feed",
-      "technews-tw-feed",
+      "solidot-feed",
+      "technews-tw-finance-feed",
       "tomshardware-feed"
     ],
-    "observationCoveragePct": 6.1,
+    "observationCoveragePct": 7.5,
     "officialConfigured": 123,
-    "officialObserved": 1,
-    "officialFreshObserved": 1,
+    "officialObserved": 2,
+    "officialFreshObserved": 2,
     "observedSourceIds": [
       "blocksandfiles-feed",
       "digitimes-en-feed",
       "eetimes-japan-feed",
       "ithome-tw-feed",
-      "micron-meta-lpddr5x-2026",
+      "sandisk-newsroom",
       "servethehome-feed",
+      "solidigm-newsroom",
+      "solidot-feed",
       "technews-tw-feed",
       "technews-tw-finance-feed",
       "tomshardware-feed"
     ],
     "freshSourceIds": [
-      "micron-meta-lpddr5x-2026",
-      "technews-tw-finance-feed"
+      "sandisk-newsroom",
+      "solidigm-newsroom",
+      "technews-tw-feed"
     ],
     "byTier": {
       "primary-company": 61,
@@ -114,8 +118,8 @@
       "industry-research": 11
     },
     "observedByTier": {
-      "primary-company": 1,
-      "authoritative-media": 8
+      "primary-company": 2,
+      "authoritative-media": 9
     },
     "roleCoverage": {
       "technology": 108,
@@ -442,11 +446,11 @@
     }
   },
   "channelAsOf": {
-    "prices": "2026-12-06T15:23:40.271Z",
-    "news": "2026-12-06T15:31:39.296Z",
-    "community": "2026-12-06T15:23:54.022Z",
-    "brokerResearch": "2026-12-06T15:29:06.417Z",
-    "markets": "2026-12-06T15:28:08.024Z"
+    "prices": "2026-12-07T00:34:04.167Z",
+    "news": "2026-12-07T00:42:10.365Z",
+    "community": "2026-12-07T00:34:17.478Z",
+    "brokerResearch": "2026-12-07T00:39:29.209Z",
+    "markets": "2026-12-07T00:38:35.009Z"
   },
   "checks": [
     {
@@ -460,21 +464,21 @@
       "id": "news_total",
       "critical": true,
       "passed": true,
-      "observed": 43,
+      "observed": 38,
       "threshold": 24
     },
     {
       "id": "news_english",
       "critical": true,
       "passed": true,
-      "observed": 25,
+      "observed": 20,
       "threshold": 6
     },
     {
       "id": "news_chinese",
       "critical": false,
       "passed": true,
-      "observed": 12,
+      "observed": 13,
       "threshold": 4
     },
     {
@@ -502,35 +506,35 @@
       "id": "news_live_only",
       "critical": true,
       "passed": true,
-      "observed": 43,
-      "threshold": 43
+      "observed": 38,
+      "threshold": 38
     },
     {
       "id": "news_current",
       "critical": true,
       "passed": true,
-      "observed": 43,
+      "observed": 38,
       "threshold": 12
     },
     {
       "id": "news_observed_this_run",
       "critical": true,
       "passed": true,
-      "observed": 43,
+      "observed": 38,
       "threshold": 12
     },
     {
       "id": "news_observed_english",
       "critical": true,
       "passed": true,
-      "observed": 25,
+      "observed": 20,
       "threshold": 6
     },
     {
       "id": "news_observed_chinese",
       "critical": false,
       "passed": true,
-      "observed": 12,
+      "observed": 13,
       "threshold": 2
     },
     {
@@ -558,14 +562,14 @@
       "id": "benchmark_live_only",
       "critical": true,
       "passed": true,
-      "observed": 9,
-      "threshold": 9
+      "observed": 7,
+      "threshold": 7
     },
     {
       "id": "decision_briefs",
       "critical": true,
       "passed": true,
-      "observed": 6,
+      "observed": 5,
       "threshold": 3
     },
     {
@@ -600,7 +604,7 @@
       "id": "source_catalog_observed",
       "critical": false,
       "passed": true,
-      "observed": 9,
+      "observed": 11,
       "threshold": 4
     },
     {

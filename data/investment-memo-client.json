@@ -1,8 +1,8 @@
 {
   "schemaVersion": "1.0",
   "clientArtifact": true,
-  "runId": "47666098600",
-  "generatedAt": "2026-12-06T15:31:39.296Z",
+  "runId": "47722302728",
+  "generatedAt": "2026-12-07T00:42:10.365Z",
   "market": {
     "markets": {
       "us": {
@@ -22,17 +22,17 @@
       },
       "korea": {
         "count": 2,
-        "advancing": 1,
-        "ret1m": -2.6,
-        "ret1y": 123.3,
-        "fromHigh52": -51.6,
+        "advancing": 2,
+        "ret1m": 6.7,
+        "ret1y": 121.4,
+        "fromHigh52": -51.5,
         "leader": {
           "name": "SK hynix",
-          "ret1y": 146.4
+          "ret1y": 147.2
         },
         "laggard": {
           "name": "Samsung",
-          "ret1y": 100.2
+          "ret1y": 95.6
         }
       },
       "china": {
@@ -52,17 +52,17 @@
       },
       "japan": {
         "count": 7,
-        "advancing": 2,
-        "ret1m": -9.2,
-        "ret1y": 40.6,
-        "fromHigh52": -48.1,
+        "advancing": 4,
+        "ret1m": 3.2,
+        "ret1y": 34.6,
+        "fromHigh52": -47.5,
         "leader": {
           "name": "Kioxia",
-          "ret1y": 170.2
+          "ret1y": 185.5
         },
         "laggard": {
           "name": "DISCO",
-          "ret1y": 4.4
+          "ret1y": -1.2
         }
       }
     },
@@ -89,8 +89,8 @@
         "label": "제조",
         "count": 27,
         "advancing": 16,
-        "ret1m": 2.5,
-        "ret1y": 36.6,
+        "ret1m": 3.2,
+        "ret1y": 34.6,
         "fromHigh52": -42.4,
         "leader": {
           "name": "KFMI",
@@ -105,9 +105,9 @@
         "id": "integration",
         "label": "통합",
         "count": 22,
-        "advancing": 4,
-        "ret1m": -6.3,
-        "ret1y": 46.4,
+        "advancing": 7,
+        "ret1m": -5.5,
+        "ret1y": 36.5,
         "fromHigh52": -52,
         "leader": {
           "name": "SanDisk",
@@ -153,15 +153,15 @@
         }
       }
     ],
-    "asOf": "2026-12-04"
+    "asOf": "2026-12-07"
   },
   "evidence": {
-    "newsPromoted": 43,
+    "newsPromoted": 38,
     "sourceDocuments": 160,
     "verifiedEvents": 33,
     "decisionReadyBriefs": 4,
     "sourcesConfigured": 41,
-    "sourcesObserved": 36,
+    "sourcesObserved": 35,
     "kills": 2,
     "warns": 2,
     "memoryDram30": -10.28,
@@ -173,8 +173,8 @@
       "asOf": "2026-12-04"
     }
   },
-  "expiresAt": "2026-12-07T17:31:37.985Z",
-  "asOf": "2026-12-06",
+  "expiresAt": "2026-12-08T02:42:08.086Z",
+  "asOf": "2026-12-07",
   "modelVersion": "1.0",
   "verdict": {
     "sector": "글로벌 메모리 업종",
@@ -183,24 +183,17 @@
       "label": "비중축소",
       "labelEn": "Underweight"
     },
-    "composite": 0.35,
+    "composite": 0.65,
     "conviction": {
       "id": "low",
       "label": "낮음"
     },
     "coverage": 100,
     "headline": "글로벌 메모리 업종 비중축소",
-    "summary": "우호 AI 수요, 이익 모멘텀 / 부담 주가 위치·기대 반영 / 점검 지표 경고 2개 · 폐기 조건 2개",
-    "tactic": "펀더멘털 우호 · 주가는 고점 대비 하락 → 계약가·마진 유지 확인 시 분할 확대 · 현물가 하락 전환 시 축소",
+    "summary": "우호 AI 수요, 이익 모멘텀, 주가 위치·기대 반영 / 점검 지표 경고 2개 · 폐기 조건 2개",
+    "tactic": "비중 축소 · 재고와 가격 반등 확인 전 신규 매수 자제",
     "override": "논지 폐기 조건 2개 충족 → 중립에서 한 단계 하향",
     "keyMessages": [
-      {
-        "id": "positioning",
-        "label": "주가 위치·기대 반영",
-        "score": -1,
-        "verdict": "메모리 바스켓 52주 고점 대비 −56.2% · 200일선 대비 −21.1% → 고점 대비 급락 지속 · 사이클 정점 선반영 패턴",
-        "soWhat": "주가가 가격 지표보다 먼저 하락 · 가격 지표 유지 시 괴리 해소 여지, 가격 하락 전환 시 추가 하락 위험"
-      },
       {
         "id": "demand",
         "label": "AI 수요",
@@ -210,16 +203,19 @@
       }
     ],
     "change": {
-      "direction": "flat",
+      "direction": "up",
       "prior": {
-        "asOf": "2026-12-05",
+        "asOf": "2026-12-06",
         "composite": 0.35,
         "stance": "underweight",
         "conviction": "low",
         "kills": 2,
         "warns": 2
       },
-      "items": []
+      "items": [
+        "종합 점수 +0.35 → +0.65",
+        "주가 위치·기대 반영 −1 → +1"
+      ]
     }
   },
   "factors": [
@@ -237,7 +233,7 @@
           "label": "DRAM 현물 90일",
           "value": "−0.4%",
           "detail": "30일 −10.3%",
-          "asOf": "2026-12-06",
+          "asOf": "2026-12-07",
           "source": "TrendForce 공개 테이블 자체 축적 히스토리",
           "tone": "negative"
         },
@@ -245,7 +241,7 @@
           "label": "NAND 현물 90일",
           "value": "+12.1%",
           "detail": "30일 +4.7%",
-          "asOf": "2026-12-06",
+          "asOf": "2026-12-07",
           "source": "TrendForce 공개 테이블 자체 축적 히스토리",
           "tone": "positive"
         },
@@ -405,34 +401,34 @@
       "id": "positioning",
       "label": "주가 위치·기대 반영",
       "weight": 0.15,
-      "score": -1,
-      "weighted": -0.15,
-      "verdict": "메모리 바스켓 52주 고점 대비 −56.2% · 200일선 대비 −21.1% → 고점 대비 급락 지속 · 사이클 정점 선반영 패턴",
-      "soWhat": "주가가 가격 지표보다 먼저 하락 · 가격 지표 유지 시 괴리 해소 여지, 가격 하락 전환 시 추가 하락 위험",
+      "score": 1,
+      "weighted": 0.15,
+      "verdict": "메모리 바스켓 52주 고점 대비 −56.2% · 200일선 대비 −20.9% → 급락 후 1개월 반등",
+      "soWhat": "급락 후 1개월 반등 · 가격 지표 유지 확인 시 비중 확대 여지",
       "note": "배수는 터미널 참고 지표 (N.M.·추정치 지연이 잦아 점수 미반영) · 가격 위치를 기대 반영의 대용 지표로 사용",
       "stale": false,
       "evidence": [
         {
           "label": "바스켓 200일선 대비",
-          "value": "−21.1%",
+          "value": "−20.9%",
           "detail": "5개 종목 중앙값",
-          "asOf": "2026-12-04",
+          "asOf": "2026-12-07",
           "source": "일별 종가",
           "tone": "negative"
         },
         {
           "label": "바스켓 1개월 · 3개월",
-          "value": "−8.6%",
-          "detail": "3개월 −28.5% · 1년 +170%",
-          "asOf": "2026-12-04",
+          "value": "+0.4%",
+          "detail": "3개월 −28.5% · 1년 +186%",
+          "asOf": "2026-12-07",
           "source": "일별 종가",
-          "tone": "negative"
+          "tone": "positive"
         },
         {
           "label": "바스켓 52주 고점 대비",
           "value": "−56.2%",
           "detail": "1년 변동성 중앙값 91%",
-          "asOf": "2026-12-04",
+          "asOf": "2026-12-07",
           "source": "일별 종가",
           "tone": "negative"
         }
@@ -444,23 +440,23 @@
       "weight": 0.1,
       "score": 0,
       "weighted": 0,
-      "verdict": "중국 신호 25 · 환율 위험 제한적",
+      "verdict": "중국 신호 24 · 환율 위험 제한적",
       "soWhat": "외생 위험이 판단을 바꿀 수준 아님",
       "stale": false,
       "evidence": [
         {
           "label": "중국 관련 검증 신호",
-          "value": "25",
-          "detail": "이번 실행 근거 18건 · 0~100",
-          "asOf": "2026-12-06",
+          "value": "24",
+          "detail": "이번 실행 근거 17건 · 0~100",
+          "asOf": "2026-12-07",
           "source": "검증 뉴스·현장 신호",
           "tone": "neutral"
         },
         {
           "label": "USD/KRW 90일",
           "value": "−2.0%",
-          "detail": "현재 1318.1 · 원화 강세 시 한국 상장사 원화 이익 부담",
-          "asOf": "2026-12-06",
+          "detail": "현재 1316.7 · 원화 강세 시 한국 상장사 원화 이익 부담",
+          "asOf": "2026-12-07",
           "source": "환율 일별",
           "tone": "neutral"
         },
@@ -485,11 +481,11 @@
         "SanDisk",
         "Kioxia"
       ],
-      "asOf": "2026-12-04",
-      "vsMa200": -21.1,
-      "ret1y": 170.2,
+      "asOf": "2026-12-07",
+      "vsMa200": -20.9,
+      "ret1y": 185.5,
       "ret3m": -28.5,
-      "ret1m": -8.6,
+      "ret1m": 0.4,
       "fromHigh52": -56.2,
       "volatility": 91.1,
       "maxDrawdown": -64.7
@@ -504,7 +500,7 @@
           "status": "ok",
           "close": 9362.48,
           "asOf": "2026-12-04",
-          "lagDays": 1.8,
+          "lagDays": 2.2,
           "points": 1356,
           "ret1m": -8.8,
           "ret3m": -21.2,
@@ -527,7 +523,7 @@
           "status": "ok",
           "close": 138.81,
           "asOf": "2026-12-04",
-          "lagDays": 2,
+          "lagDays": 2.4,
           "points": 1346,
           "ret1m": -30.5,
           "ret3m": -39.6,
@@ -550,7 +546,7 @@
           "status": "ok",
           "close": 358.41,
           "asOf": "2026-12-04",
-          "lagDays": 2,
+          "lagDays": 2.4,
           "points": 1346,
           "ret1m": -9.4,
           "ret3m": -16.2,
@@ -579,21 +575,21 @@
         "sourceUrl": "https://finance.yahoo.com/quote/000660.KS/",
         "metrics": {
           "status": "ok",
-          "close": 1253000,
-          "asOf": "2026-12-04",
-          "lagDays": 2.6,
-          "points": 1316,
-          "ret1m": 1,
-          "ret3m": -20.8,
-          "ret6m": -45.9,
-          "ret1y": 146.4,
+          "close": 1255000,
+          "asOf": "2026-12-07",
+          "lagDays": 0,
+          "points": 1317,
+          "ret1m": 13,
+          "ret3m": -19.8,
+          "ret6m": -44.3,
+          "ret1y": 147.2,
           "fromHigh52": -56.2,
           "vsMa200": -17.3,
           "ma50AboveMa200": false,
           "volatility": 83.7,
           "maxDrawdown": -64.7,
           "historyYears": 5.4,
-          "vsSox3m": 0.4
+          "vsSox3m": 1.4
         },
         "signal": {
           "id": "broken",
@@ -615,21 +611,21 @@
         "sourceUrl": "https://finance.yahoo.com/quote/005930.KS/",
         "metrics": {
           "status": "ok",
-          "close": 188800,
-          "asOf": "2026-12-04",
-          "lagDays": 2.6,
-          "points": 1316,
-          "ret1m": -6.3,
-          "ret3m": -23.3,
-          "ret6m": -46.7,
-          "ret1y": 100.2,
-          "fromHigh52": -47,
-          "vsMa200": -21.1,
+          "close": 189400,
+          "asOf": "2026-12-07",
+          "lagDays": 0,
+          "points": 1317,
+          "ret1m": 0.4,
+          "ret3m": -22.9,
+          "ret6m": -45.1,
+          "ret1y": 95.6,
+          "fromHigh52": -46.8,
+          "vsMa200": -20.9,
           "ma50AboveMa200": false,
-          "volatility": 65.4,
+          "volatility": 65.5,
           "maxDrawdown": -52,
           "historyYears": 5.4,
-          "vsSox3m": -2.1
+          "vsSox3m": -1.7
         },
         "signal": {
           "id": "broken",
@@ -653,7 +649,7 @@
           "status": "ok",
           "close": 727.08,
           "asOf": "2026-12-04",
-          "lagDays": 2,
+          "lagDays": 2.4,
           "points": 1355,
           "ret1m": -8.6,
           "ret3m": -28.5,
@@ -689,7 +685,7 @@
           "status": "ok",
           "close": 102.46,
           "asOf": "2026-12-04",
-          "lagDays": 2,
+          "lagDays": 2.4,
           "points": 455,
           "ret1m": -21,
           "ret3m": -52.9,
@@ -723,21 +719,21 @@
         "sourceUrl": "https://finance.yahoo.com/quote/285A.T/",
         "metrics": {
           "status": "ok",
-          "close": 9743,
-          "asOf": "2026-12-04",
-          "lagDays": 2.6,
-          "points": 476,
-          "ret1m": -9.2,
-          "ret3m": -41.4,
-          "ret6m": -59.6,
-          "ret1y": 170.2,
-          "fromHigh52": -73.1,
-          "vsMa200": -36.7,
+          "close": 10770,
+          "asOf": "2026-12-07",
+          "lagDays": 0,
+          "points": 477,
+          "ret1m": 15.5,
+          "ret3m": -36.5,
+          "ret6m": -58.3,
+          "ret1y": 185.5,
+          "fromHigh52": -70.2,
+          "vsMa200": -30.2,
           "ma50AboveMa200": false,
-          "volatility": 107,
+          "volatility": 109,
           "maxDrawdown": -80.9,
           "historyYears": 2,
-          "vsSox3m": -20.2
+          "vsSox3m": -15.3
         },
         "signal": {
           "id": "broken",
@@ -761,7 +757,7 @@
           "status": "ok",
           "close": 315.64,
           "asOf": "2026-12-04",
-          "lagDays": 2,
+          "lagDays": 2.4,
           "points": 1353,
           "ret1m": -2.5,
           "ret3m": -32.4,
@@ -797,7 +793,7 @@
           "status": "ok",
           "close": 543.12,
           "asOf": "2026-12-04",
-          "lagDays": 2,
+          "lagDays": 2.4,
           "points": 1346,
           "ret1m": -2.5,
           "ret3m": -36,
@@ -833,7 +829,7 @@
           "status": "short-history",
           "close": 39.3,
           "asOf": "2026-12-04",
-          "lagDays": 2.6,
+          "lagDays": 3,
           "points": 89,
           "ret1m": -7.6,
           "ret3m": -32.3,
@@ -863,7 +859,7 @@
       "status": "kill",
       "statusLabel": "폐기 조건",
       "rationale": "현물가 하락 전환은 계약가 둔화의 선행 신호",
-      "asOf": "2026-12-06",
+      "asOf": "2026-12-07",
       "source": "TrendForce 공개 테이블 자체 축적 히스토리"
     },
     {
@@ -876,7 +872,7 @@
       "status": "ok",
       "statusLabel": "정상",
       "rationale": "NAND 레버리지 종목 이익 추정 하향 경로",
-      "asOf": "2026-12-06",
+      "asOf": "2026-12-07",
       "source": "TrendForce 공개 테이블 자체 축적 히스토리"
     },
     {
@@ -972,7 +968,7 @@
       "status": "kill",
       "statusLabel": "폐기 조건",
       "rationale": "시장이 사이클 정점을 먼저 반영하는지 점검",
-      "asOf": "2026-12-04",
+      "asOf": "2026-12-07",
       "source": "일별 종가"
     }
   ],
@@ -981,8 +977,8 @@
       "id": "bull",
       "label": "Bull",
       "title": "공급 제약이 이익으로 추가 전이",
-      "probability": 15,
-      "reference": "바스켓 52주 고점 대비 −56.2% · 1년 +170%",
+      "probability": 19,
+      "reference": "바스켓 52주 고점 대비 −56.2% · 1년 +186%",
       "watch": [
         {
           "id": "dram-contract-mom",
@@ -1048,7 +1044,7 @@
       "id": "bear",
       "label": "Bear",
       "title": "재고 증가와 가격 하락이 동시 진행",
-      "probability": 35,
+      "probability": 31,
       "reference": "바스켓 가용 이력 최대 낙폭 중앙값 −64.7% · 하방 크기 참고",
       "watch": [
         {
@@ -1076,6 +1072,15 @@
     }
   ],
   "catalysts": [
+    {
+      "date": "2026-12-06",
+      "label": "CapEx·Capacity·장기 물량",
+      "title": "메모리 벽 확장: AI용 Sandisk의 고대역폭 플래시 뒤에 ...",
+      "source": "sandisk.com",
+      "sourceClass": "official",
+      "url": "https://www.sandisk.com/company/newsroom/blogs/2025/scaling-beyond-the-wall-inside-sandisks-high-bandwidth-flash-for-ai",
+      "priority": "분기 점검"
+    },
     {
       "date": "2026-08-26",
       "label": "Full-Stack AI Memory Portfolio · Server OEM · Rack Platform Roadmap",
@@ -1137,15 +1142,6 @@
       "source": "SK hynix Newsroom",
       "sourceClass": "official",
       "url": "https://news.skhynix.com/en/skhynix-nvidia-partnership-2026",
-      "priority": "즉시 반영"
-    },
-    {
-      "date": "2026-07-20",
-      "label": "HBM4 Sample → Qualification → Ramp",
-      "title": "삼성, 2027년 HBM 시장에서 SKHY 추월할 수도",
-      "source": "Digitimes",
-      "sourceClass": "research",
-      "url": "https://www.digitimes.com/news/a20260720PD215/samsung-2027-hbm4-market-sk-hynix.html",
       "priority": "즉시 반영"
     }
   ],
@@ -1409,7 +1405,7 @@
             "label": "DRAM 현물 90일",
             "value": "−0.4%",
             "detail": "30일 −10.3%",
-            "asOf": "2026-12-06",
+            "asOf": "2026-12-07",
             "source": "TrendForce 공개 테이블 자체 축적 히스토리",
             "tone": "negative"
           },
@@ -1417,7 +1413,7 @@
             "label": "NAND 현물 90일",
             "value": "+12.1%",
             "detail": "30일 +4.7%",
-            "asOf": "2026-12-06",
+            "asOf": "2026-12-07",
             "source": "TrendForce 공개 테이블 자체 축적 히스토리",
             "tone": "positive"
           },
@@ -1462,17 +1458,17 @@
         "rows": [
           {
             "label": "중국 관련 검증 신호",
-            "value": "25",
-            "detail": "이번 실행 근거 18건 · 0~100",
-            "asOf": "2026-12-06",
+            "value": "24",
+            "detail": "이번 실행 근거 17건 · 0~100",
+            "asOf": "2026-12-07",
             "source": "검증 뉴스·현장 신호",
             "tone": "neutral"
           },
           {
             "label": "USD/KRW 90일",
             "value": "−2.0%",
-            "detail": "현재 1318.1 · 원화 강세 시 한국 상장사 원화 이익 부담",
-            "asOf": "2026-12-06",
+            "detail": "현재 1316.7 · 원화 강세 시 한국 상장사 원화 이익 부담",
+            "asOf": "2026-12-07",
             "source": "환율 일별",
             "tone": "neutral"
           },
@@ -1491,39 +1487,23 @@
   "ledgerNews": {
     "demand": [
       {
-        "titleKo": "메모리 가격 인상 외에도 아이폰18 양산 지연도 테르누스 결정과 관련 있는 것으로 전해진다",
-        "originalTitle": "除了記憶體漲價，iPhone 18 量產延後傳與 Ternus 決策有關",
-        "source": "finance.technews.tw",
-        "url": "https://finance.technews.tw/2026/12/06/iphone-18-mass-production-delay/",
+        "titleKo": "AI 붐, 글로벌 칩 장비 판매 기록 경신. 대만은 계속해서 한국을 추월하고 있다.",
+        "originalTitle": "AI 旺、全球晶片設備銷售額破紀錄；台灣續超韓國",
+        "source": "technews.tw",
+        "url": "https://technews.tw/2026/12/07/seaj-reports-third-quarter-2026-worldwide-semiconductor-equipment-figures/",
+        "date": "2026-12-07",
+        "title": "AI 붐, 글로벌 칩 장비 판매 기록 경신. 대만은 계속해서 한국을 추월하고 있다."
+      },
+      {
+        "titleKo": "기술 포럼 2027: AI의 다음 하드웨어 전장은 휴머노이드 로봇이 아닌 산업용 카메라일 수 있습니다",
+        "originalTitle": "Tech Forum 2027: AI's next hardware battleground may be the industrial camera, not the humanoid robot",
+        "source": "digitimes.com",
+        "url": "https://www.digitimes.com/news/a20261203VL218/industrial-hardware-robot-2027-commercial.html",
         "date": "2026-12-06",
-        "title": "메모리 가격 인상 외에도 아이폰18 양산 지연도 테르누스 결정과 관련 있는 것으로 전해진다"
-      },
-      {
-        "titleKo": "한국의 기록적인 칩 수출이 중국의 증가하는 위험을 가려줍니다.",
-        "originalTitle": "South Korea's record chip exports mask growing risks in China",
-        "source": "digitimes.com",
-        "url": "https://www.digitimes.com/news/a20261204VL238/exports-shipments-nand-chipmakers-market.html",
-        "date": "2026-12-05",
-        "title": "한국의 기록적인 칩 수출이 중국의 증가하는 위험을 가려줍니다."
-      },
-      {
-        "titleKo": "기술 포럼 2027: 메모리 가격 인상으로 노트북 성장이 방해를 받습니다. 복구에는 5년이 걸릴 수 있음",
-        "originalTitle": "Tech Forum 2027: Memory price hikes disrupt notebook growth; recovery may take 5 years",
-        "source": "digitimes.com",
-        "url": "https://www.digitimes.com/news/a20261202PD237/notebooks-shipments-manufacturing-memory-price-2027.html",
-        "date": "2026-12-05",
-        "title": "기술 포럼 2027: 메모리 가격 인상으로 노트북 성장이 방해를 받습니다. 복구에는 5년이 걸릴 수 있음"
+        "title": "기술 포럼 2027: AI의 다음 하드웨어 전장은 휴머노이드 로봇이 아닌 산업용 카메라일 수 있습니다"
       }
     ],
     "technology": [
-      {
-        "titleKo": "로그인 | 마이크론 테크놀로지 주식회사",
-        "originalTitle": "Login | Micron Technology Inc.",
-        "source": "my.micron.com",
-        "url": "https://my.micron.com/login",
-        "date": "2026-12-05",
-        "title": "로그인 | 마이크론 테크놀로지 주식회사"
-      },
       {
         "titleKo": "JCET, XDIPE로 TSMC의 COUPE와 맞붙어 3.2T CPO 광학 엔진 출시",
         "originalTitle": "JCET takes on TSMC's COUPE with XDIPE, shipping 3.2T CPO optical engines",
@@ -1535,12 +1515,20 @@
     ],
     "risk": [
       {
-        "titleKo": "SK Hynix faces hurdles in bringing HBF to market",
-        "originalTitle": "SK Hynix faces hurdles in bringing HBF to market",
-        "source": "digitimes.com",
-        "url": "https://www.digitimes.com/news/a20261204PD208/sk-hynix-nand-development-flash-data.html",
-        "date": "2026-12-04",
-        "title": "SK Hynix faces hurdles in bringing HBF to market"
+        "titleKo": "메모리 벽 확장: AI용 Sandisk의 고대역폭 플래시 뒤에 ...",
+        "originalTitle": "Scaling the Memory Wall: Behind Sandisk’s High Bandwidth Flash for AI ...",
+        "source": "sandisk.com",
+        "url": "https://www.sandisk.com/company/newsroom/blogs/2025/scaling-beyond-the-wall-inside-sandisks-high-bandwidth-flash-for-ai",
+        "date": "2026-12-06",
+        "title": "메모리 벽 확장: AI용 Sandisk의 고대역폭 플래시 뒤에 ..."
+      },
+      {
+        "titleKo": "Solidigm, 새로운 공동 CEO Xin Guo와 Richard Chin 발표",
+        "originalTitle": "Solidigm Announces New Co-CEOs Xin Guo and Richard Chin",
+        "source": "news.solidigm.com",
+        "url": "https://news.solidigm.com/en-WW/266116-solidigm-announces-new-co-ceos-xin-guo-and-richard-chin/",
+        "date": "2026-12-05",
+        "title": "Solidigm, 새로운 공동 CEO Xin Guo와 Richard Chin 발표"
       },
       {
         "titleKo": "조사된 엔터프라이즈 SSD 로드맵: 누가 512TB 드라이브 및 1억 IOPS를 달성했는지 확인",
@@ -1549,14 +1537,6 @@
         "url": "https://www.tomshardware.com/pc-components/ssds/enterprise-ssd-roadmaps-examined-245tb-drives-shipping-now-512tb-dated-for-2027-and-the-race-to-100-million-iops-rests-on-pcie-7-0",
         "date": "2026-12-04",
         "title": "조사된 엔터프라이즈 SSD 로드맵: 누가 512TB 드라이브 및 1억 IOPS를 달성했는지 확인"
-      },
-      {
-        "titleKo": "NAND 경기가 회복되고 있지만 수혜는 없다! SKHY, 시장점유율·수익성·생산능력 레이아웃 뒤쳐져",
-        "originalTitle": "NAND 景氣復甦卻未受惠！SK 海力士市占、獲利與產能布局全面落後",
-        "source": "finance.technews.tw",
-        "url": "https://finance.technews.tw/2026/12/04/fails-to-benefit-despite-nand-market-recovery/",
-        "date": "2026-12-04",
-        "title": "NAND 경기가 회복되고 있지만 수혜는 없다! SKHY, 시장점유율·수익성·생산능력 레이아웃 뒤쳐져"
       }
     ]
   },
@@ -1924,6 +1904,14 @@
     {
       "asOf": "2026-12-06",
       "composite": 0.35,
+      "stance": "underweight",
+      "conviction": "low",
+      "kills": 2,
+      "warns": 2
+    },
+    {
+      "asOf": "2026-12-07",
+      "composite": 0.65,
       "stance": "underweight",
       "conviction": "low",
       "kills": 2,
