@@ -1,8 +1,8 @@
 {
   "schemaVersion": "1.0",
   "clientArtifact": true,
-  "runId": "47722302728",
-  "generatedAt": "2026-12-07T00:42:10.365Z",
+  "runId": "47762149166",
+  "generatedAt": "2026-12-07T06:31:13.220Z",
   "automation": {
     "registry": "data/accounts.json",
     "companyFacts": "data/company-intelligence.json",
@@ -1586,7 +1586,15 @@
           }
         ]
       },
-      "evidence": [],
+      "evidence": [
+        {
+          "title": "주간 뉴스 정리: 미중 기술 긴장이 심화됨에 따라 AI 수요가 칩 설계, 메모리 공급망 및 제조를 재구성",
+          "source": "digitimes.com",
+          "sourceClass": "authoritative-media",
+          "url": "https://www.digitimes.com/news/a20261207vl200/2026-mediatek-demand-marvell-broadcom.html",
+          "date": "2026-12-07"
+        }
+      ],
       "sources": [
         {
           "id": "broadcom-ai",
@@ -2715,7 +2723,15 @@
           }
         ]
       },
-      "evidence": [],
+      "evidence": [
+        {
+          "title": "주간 뉴스 정리: 미중 기술 긴장이 심화됨에 따라 AI 수요가 칩 설계, 메모리 공급망 및 제조를 재구성",
+          "source": "digitimes.com",
+          "sourceClass": "authoritative-media",
+          "url": "https://www.digitimes.com/news/a20261207vl200/2026-mediatek-demand-marvell-broadcom.html",
+          "date": "2026-12-07"
+        }
+      ],
       "sources": [
         {
           "id": "marvell-custom-asic",
@@ -3353,7 +3369,15 @@
         ],
         "basis": "기준선"
       },
-      "evidence": [],
+      "evidence": [
+        {
+          "title": "주간 뉴스 정리: 미중 기술 긴장이 심화됨에 따라 AI 수요가 칩 설계, 메모리 공급망 및 제조를 재구성",
+          "source": "digitimes.com",
+          "sourceClass": "authoritative-media",
+          "url": "https://www.digitimes.com/news/a20261207vl200/2026-mediatek-demand-marvell-broadcom.html",
+          "date": "2026-12-07"
+        }
+      ],
       "sources": [
         {
           "id": "ms-google-asic-2026-08",
@@ -3510,7 +3534,27 @@
             "sourceId": "nvidia-nvhbm-2026"
           }
         ],
-        "painAxes": [],
+        "painAxes": [
+          {
+            "id": "capacity",
+            "label": "용량",
+            "mentions": 1,
+            "trend": "up",
+            "productIds": [
+              "ai-d-b",
+              "ai-n-d"
+            ]
+          },
+          {
+            "id": "package-foundry",
+            "label": "패키징·파운드리",
+            "mentions": 1,
+            "trend": "up",
+            "productIds": [
+              "custom-hbm"
+            ]
+          }
+        ],
         "supplierRelations": [
           {
             "supplierId": "skhynix",
@@ -3614,9 +3658,16 @@
       },
       "executiveLens": {
         "question": "NVHBM Qualification · NVLink/MGX Interop · Rack Power/TCO",
-        "painSignals": [],
+        "painSignals": [
+          "용량",
+          "패키징·파운드리"
+        ],
         "riskSignals": [],
-        "recommendedProducts": [],
+        "recommendedProducts": [
+          "ai-d-b",
+          "ai-n-d",
+          "custom-hbm"
+        ],
         "actions": [
           {
             "phase": "DIAGNOSE",
@@ -3972,7 +4023,14 @@
           }
         ],
         "capexBasis": "기준선",
-        "commentBasis": "기준선"
+        "commentBasis": "기준선",
+        "observed": {
+          "headline": "AWS는 CoWoS 위기 속에서도 대만 공급업체인 TSMC에 계속 투자하며 더 빠른 용량 확장을 촉구합니다.",
+          "url": "https://www.digitimes.com/news/a20261206PD201/aws-tsmc-amazon-cowos-taiwan.html",
+          "date": "2026-12-07",
+          "source": "digitimes.com",
+          "observedCount": 1
+        }
       },
       "signals": {
         "capex": [],
@@ -4010,6 +4068,17 @@
             "firstSeen": "2026-10-19",
             "lastSeen": "2026-11-11",
             "seenCount": 3
+          },
+          {
+            "key": "tech:CoWoS",
+            "label": "CoWoS",
+            "headline": "AWS는 CoWoS 위기 속에서도 대만 공급업체인 TSMC에 계속 투자하며 더 빠른 용량 확장을 촉구합니다.",
+            "url": "https://www.digitimes.com/news/a20261206PD201/aws-tsmc-amazon-cowos-taiwan.html",
+            "source": "digitimes.com",
+            "asOf": "2026-12-07",
+            "firstSeen": "2026-12-07",
+            "lastSeen": "2026-12-07",
+            "seenCount": 1
           },
           {
             "key": "tech:HBM4",
@@ -4116,6 +4185,24 @@
           "evidence": "NVHBM: Micron’s bandwidth and power specs for NVIDIA",
           "source": "troy-technical.com",
           "url": "https://troy-technical.com/2026/10/11/nvhbm-microns-bandwidth-and-power-specs-for-nvidia/"
+        },
+        {
+          "technology": "CoWoS",
+          "systemShift": "패키징 용량이 가속기 출하 상한을 결정",
+          "memoryNeed": "HBM 매칭 스택을 패키지 일정과 하나로 묶어 확보",
+          "productAxis": "HBM · Package",
+          "stage": "SCALE",
+          "gate": "Package Capacity · Ramp 일정",
+          "hold": "관측",
+          "firstSeen": "2026-12-07",
+          "lastSeen": "2026-12-07",
+          "evidenceCount": 1,
+          "evidenceIds": [
+            "0pe89qg"
+          ],
+          "evidence": "AWS는 CoWoS 위기 속에서도 대만 공급업체인 TSMC에 계속 투자하며 더 빠른 용량 확장을 촉구합니다.",
+          "source": "digitimes.com",
+          "url": "https://www.digitimes.com/news/a20261206PD201/aws-tsmc-amazon-cowos-taiwan.html"
         },
         {
           "technology": "HBM4",
@@ -4256,6 +4343,37 @@
             "asOf": "2026-11-11",
             "count": 3
           }
+        },
+        {
+          "id": "aws:cowos:training-bandwidth",
+          "accountId": "aws",
+          "account": "Amazon AWS",
+          "layer": "end-customer",
+          "status": "watch",
+          "statusLabel": "추가 검증",
+          "signal": "CoWoS · 관측",
+          "systemShift": "패키징 용량이 가속기 출하 상한을 결정",
+          "painPoint": "Amazon AWS · 학습 축에서 대역폭과 Collective 처리량이 스텝 시간을 지배",
+          "memoryRequirement": "HBM 매칭 스택을 패키지 일정과 하나로 묶어 확보",
+          "productAxis": "HBM · Package",
+          "solution": "HBM4·HBM4E 매칭 스택 확보 · iHBM 열관리 · Hybrid Bonding R&D를 상용화 단계와 분리",
+          "products": [
+            "HBM4",
+            "HBM4E",
+            "iHBM 열관리",
+            "Hybrid Bonding · R&D"
+          ],
+          "newBiz": "세대 Ramp 선행 물량 약정 · 공동 개발",
+          "economics": "Bandwidth/$ · 스텝당 시간",
+          "executionGate": "Package Capacity · Ramp 일정",
+          "stage": "SCALE",
+          "evidence": {
+            "title": "AWS는 CoWoS 위기 속에서도 대만 공급업체인 TSMC에 계속 투자하며 더 빠른 용량 확장을 촉구합니다.",
+            "source": "digitimes.com",
+            "url": "https://www.digitimes.com/news/a20261206PD201/aws-tsmc-amazon-cowos-taiwan.html",
+            "asOf": "2026-12-07",
+            "count": 1
+          }
         }
       ],
       "org": {
@@ -4340,6 +4458,13 @@
           "sourceClass": "public",
           "url": "https://nvidianews.nvidia.com/news/aws-and-nvidia-to-deliver-2-million-additional-gpus-and-next-generation-infrastructure-for-agentic-and-physical-ai",
           "date": "2026-05-20"
+        },
+        {
+          "title": "AWS는 CoWoS 위기 속에서도 대만 공급업체인 TSMC에 계속 투자하며 더 빠른 용량 확장을 촉구",
+          "source": "digitimes.com",
+          "sourceClass": "authoritative-media",
+          "url": "https://www.digitimes.com/news/a20261206pd201/aws-tsmc-amazon-cowos-taiwan.html",
+          "date": "2026-12-07"
         }
       ],
       "sources": [
@@ -9584,6 +9709,13 @@
           "date": "2026-07-25"
         },
         {
+          "title": "주간 뉴스 정리: 미중 기술 긴장이 심화됨에 따라 AI 수요가 칩 설계, 메모리 공급망 및 제조를 재구성",
+          "source": "digitimes.com",
+          "sourceClass": "authoritative-media",
+          "url": "https://www.digitimes.com/news/a20261207vl200/2026-mediatek-demand-marvell-broadcom.html",
+          "date": "2026-12-07"
+        },
+        {
           "title": "High-band memory capacity bottleneck avoidance by Kioxia and Nvidia",
           "source": "blocksandfiles.com",
           "sourceClass": "authoritative-media",
@@ -11950,12 +12082,32 @@
         ],
         "painAxes": [
           {
+            "id": "capacity",
+            "label": "용량",
+            "mentions": 2,
+            "trend": "up",
+            "productIds": [
+              "ai-d-b",
+              "ai-n-d"
+            ]
+          },
+          {
             "id": "package-foundry",
             "label": "패키징·파운드리",
-            "mentions": 1,
-            "trend": "down",
+            "mentions": 2,
+            "trend": "up",
             "productIds": [
               "custom-hbm"
+            ]
+          },
+          {
+            "id": "bandwidth",
+            "label": "대역폭",
+            "mentions": 1,
+            "trend": "up",
+            "productIds": [
+              "custom-hbm",
+              "ai-n-b"
             ]
           }
         ],
@@ -11998,7 +12150,9 @@
       "executiveLens": {
         "question": "Node Slot · Yield · Package Allocation",
         "painSignals": [
-          "패키징·파운드리"
+          "용량",
+          "패키징·파운드리",
+          "대역폭"
         ],
         "riskSignals": [],
         "recommendedProducts": [],
@@ -12187,7 +12341,14 @@
           }
         ],
         "capexBasis": "기준선",
-        "commentBasis": "기준선"
+        "commentBasis": "기준선",
+        "observed": {
+          "headline": "AWS는 CoWoS 위기 속에서도 대만 공급업체인 TSMC에 계속 투자하며 더 빠른 용량 확장을 촉구합니다.",
+          "url": "https://www.digitimes.com/news/a20261206PD201/aws-tsmc-amazon-cowos-taiwan.html",
+          "date": "2026-12-07",
+          "source": "digitimes.com",
+          "observedCount": 1
+        }
       },
       "signals": {
         "capex": [],
@@ -12207,13 +12368,13 @@
           {
             "key": "tech:CoWoS",
             "label": "CoWoS",
-            "headline": "AI 첨단 패키징으로 테스트 비즈니스 기회 폭발, 프로브 카드 트리오가 기록적인 성능 달성, 생산 확장을 향해 질주",
-            "url": "https://finance.technews.tw/2026/12/01/top-three-probe-card-makers-hit-record-highs-aggressively-expand-production/",
-            "source": "finance.technews.tw",
-            "asOf": "2026-12-01",
+            "headline": "AWS는 CoWoS 위기 속에서도 대만 공급업체인 TSMC에 계속 투자하며 더 빠른 용량 확장을 촉구합니다.",
+            "url": "https://www.digitimes.com/news/a20261206PD201/aws-tsmc-amazon-cowos-taiwan.html",
+            "source": "digitimes.com",
+            "asOf": "2026-12-07",
             "firstSeen": "2026-11-18",
-            "lastSeen": "2026-12-01",
-            "seenCount": 10
+            "lastSeen": "2026-12-07",
+            "seenCount": 11
           },
           {
             "key": "tech:2nm",
@@ -12358,6 +12519,34 @@
       },
       "derivedDemand": [
         {
+          "technology": "CoWoS",
+          "systemShift": "패키징 용량이 가속기 출하 상한을 결정",
+          "memoryNeed": "HBM 매칭 스택을 패키지 일정과 하나로 묶어 확보",
+          "productAxis": "HBM · Package",
+          "stage": "SCALE",
+          "gate": "Package Capacity · Ramp 일정",
+          "hold": "지속",
+          "firstSeen": "2026-11-18",
+          "lastSeen": "2026-12-07",
+          "evidenceCount": 11,
+          "evidenceIds": [
+            "14nkqu2",
+            "1tz1p8c",
+            "17kbgdy",
+            "14jhoo6",
+            "1c9msl5",
+            "0i10fbo",
+            "166se8l",
+            "1fj0x2z",
+            "0g5qgeb",
+            "1rm95db",
+            "0pe89qg"
+          ],
+          "evidence": "AWS는 CoWoS 위기 속에서도 대만 공급업체인 TSMC에 계속 투자하며 더 빠른 용량 확장을 촉구합니다.",
+          "source": "digitimes.com",
+          "url": "https://www.digitimes.com/news/a20261206PD201/aws-tsmc-amazon-cowos-taiwan.html"
+        },
+        {
           "technology": "3nm",
           "systemShift": "직전 세대 공정에서 대량 생산 구간이 형성",
           "memoryNeed": "현행 세대 물량의 안정 공급",
@@ -12387,33 +12576,6 @@
           "evidence": "TSMC, 170억 달러 투자로 구마모토 팹을 3nm로 업그레이드",
           "source": "digitimes.com",
           "url": "https://www.digitimes.com/news/a20261204PD210/tsmc-kumamoto-fab-investment-3nm.html"
-        },
-        {
-          "technology": "CoWoS",
-          "systemShift": "패키징 용량이 가속기 출하 상한을 결정",
-          "memoryNeed": "HBM 매칭 스택을 패키지 일정과 하나로 묶어 확보",
-          "productAxis": "HBM · Package",
-          "stage": "SCALE",
-          "gate": "Package Capacity · Ramp 일정",
-          "hold": "지속",
-          "firstSeen": "2026-11-18",
-          "lastSeen": "2026-12-01",
-          "evidenceCount": 10,
-          "evidenceIds": [
-            "14nkqu2",
-            "1tz1p8c",
-            "17kbgdy",
-            "14jhoo6",
-            "1c9msl5",
-            "0i10fbo",
-            "166se8l",
-            "1fj0x2z",
-            "0g5qgeb",
-            "1rm95db"
-          ],
-          "evidence": "AI 첨단 패키징으로 테스트 비즈니스 기회 폭발, 프로브 카드 트리오가 기록적인 성능 달성, 생산 확장을 향해 질주",
-          "source": "finance.technews.tw",
-          "url": "https://finance.technews.tw/2026/12/01/top-three-probe-card-makers-hit-record-highs-aggressively-expand-production/"
         },
         {
           "technology": "2nm",
@@ -12561,6 +12723,34 @@
       ],
       "strategyOpportunities": [
         {
+          "id": "tsmc:cowos:foundry-package",
+          "accountId": "tsmc",
+          "account": "TSMC",
+          "layer": "foundry-package",
+          "status": "watch",
+          "statusLabel": "추가 검증",
+          "signal": "CoWoS · 지속",
+          "systemShift": "패키징 용량이 가속기 출하 상한을 결정",
+          "painPoint": "패키징 용량이 가속기 출하 상한을 결정가 Package Yield·Capacity 일정과 동시에 걸림",
+          "memoryRequirement": "HBM 매칭 스택을 패키지 일정과 하나로 묶어 확보",
+          "productAxis": "HBM · Package",
+          "solution": "HBM · Package와 Logic·Package 공정의 공동 Ramp 계획",
+          "products": [
+            "HBM · Package"
+          ],
+          "newBiz": "Known-good-die·Package Capacity 연동 공급",
+          "economics": "Package Throughput · Yield · Ramp Lead Time",
+          "executionGate": "Package Capacity · Ramp 일정",
+          "stage": "SCALE",
+          "evidence": {
+            "title": "AWS는 CoWoS 위기 속에서도 대만 공급업체인 TSMC에 계속 투자하며 더 빠른 용량 확장을 촉구합니다.",
+            "source": "digitimes.com",
+            "url": "https://www.digitimes.com/news/a20261206PD201/aws-tsmc-amazon-cowos-taiwan.html",
+            "asOf": "2026-12-07",
+            "count": 11
+          }
+        },
+        {
           "id": "tsmc:3nm:foundry-package",
           "accountId": "tsmc",
           "account": "TSMC",
@@ -12614,34 +12804,6 @@
             "url": "https://www.digitimes.com/news/a20261204PD217/jcet-osat-cpo-tsmc-packaging.html",
             "asOf": "2026-12-04",
             "count": 1
-          }
-        },
-        {
-          "id": "tsmc:cowos:foundry-package",
-          "accountId": "tsmc",
-          "account": "TSMC",
-          "layer": "foundry-package",
-          "status": "watch",
-          "statusLabel": "추가 검증",
-          "signal": "CoWoS · 지속",
-          "systemShift": "패키징 용량이 가속기 출하 상한을 결정",
-          "painPoint": "패키징 용량이 가속기 출하 상한을 결정가 Package Yield·Capacity 일정과 동시에 걸림",
-          "memoryRequirement": "HBM 매칭 스택을 패키지 일정과 하나로 묶어 확보",
-          "productAxis": "HBM · Package",
-          "solution": "HBM · Package와 Logic·Package 공정의 공동 Ramp 계획",
-          "products": [
-            "HBM · Package"
-          ],
-          "newBiz": "Known-good-die·Package Capacity 연동 공급",
-          "economics": "Package Throughput · Yield · Ramp Lead Time",
-          "executionGate": "Package Capacity · Ramp 일정",
-          "stage": "SCALE",
-          "evidence": {
-            "title": "AI 첨단 패키징으로 테스트 비즈니스 기회 폭발, 프로브 카드 트리오가 기록적인 성능 달성, 생산 확장을 향해 질주",
-            "source": "finance.technews.tw",
-            "url": "https://finance.technews.tw/2026/12/01/top-three-probe-card-makers-hit-record-highs-aggressively-expand-production/",
-            "asOf": "2026-12-01",
-            "count": 10
           }
         },
         {
@@ -12785,11 +12947,18 @@
       },
       "evidence": [
         {
-          "title": "JCET, XDIPE로 TSMC의 COUPE와 맞붙어 3.2T CPO 광학 엔진 출시",
+          "title": "인텔, HBM 인증을 받아 9x 마스크 영역 AI 패키지 대량 생산 시작",
           "source": "digitimes.com",
           "sourceClass": "authoritative-media",
-          "url": "https://www.digitimes.com/news/a20261204pd217/jcet-osat-cpo-tsmc-packaging.html",
-          "date": "2026-12-04"
+          "url": "https://www.digitimes.com/news/a20261207pd217/intel-packaging-hbm-tsmc-technology.html",
+          "date": "2026-12-07"
+        },
+        {
+          "title": "AWS는 CoWoS 위기 속에서도 대만 공급업체인 TSMC에 계속 투자하며 더 빠른 용량 확장을 촉구",
+          "source": "digitimes.com",
+          "sourceClass": "authoritative-media",
+          "url": "https://www.digitimes.com/news/a20261206pd201/aws-tsmc-amazon-cowos-taiwan.html",
+          "date": "2026-12-07"
         },
         {
           "title": "\"DRAM 대부\" Kau, TSMC DRAM 소문을 거부하고 2년 내 CXMT의 10Fab 램프로 인한 과잉 위험 경고",

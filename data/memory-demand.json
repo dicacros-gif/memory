@@ -1,12 +1,12 @@
 {
   "schemaVersion": "1.0",
   "clientArtifact": true,
-  "runId": "47722302728",
-  "generatedAt": "2026-12-07T00:42:10.365Z",
+  "runId": "47762149166",
+  "generatedAt": "2026-12-07T06:31:13.220Z",
   "coverage": {
     "companiesObserved": 37,
     "companiesWithDerivedDemand": 30,
-    "derivedRequirements": 118,
+    "derivedRequirements": 119,
     "rules": 40,
     "unmappedTechnologies": []
   },
@@ -480,6 +480,34 @@
     "tsmc": {
       "requirements": [
         {
+          "technology": "CoWoS",
+          "systemShift": "패키징 용량이 가속기 출하 상한을 결정",
+          "memoryNeed": "HBM 매칭 스택을 패키지 일정과 하나로 묶어 확보",
+          "productAxis": "HBM · Package",
+          "stage": "SCALE",
+          "gate": "Package Capacity · Ramp 일정",
+          "hold": "지속",
+          "firstSeen": "2026-11-18",
+          "lastSeen": "2026-12-07",
+          "evidenceCount": 11,
+          "evidenceIds": [
+            "14nkqu2",
+            "1tz1p8c",
+            "17kbgdy",
+            "14jhoo6",
+            "1c9msl5",
+            "0i10fbo",
+            "166se8l",
+            "1fj0x2z",
+            "0g5qgeb",
+            "1rm95db",
+            "0pe89qg"
+          ],
+          "evidence": "AWS는 CoWoS 위기 속에서도 대만 공급업체인 TSMC에 계속 투자하며 더 빠른 용량 확장을 촉구합니다.",
+          "source": "digitimes.com",
+          "url": "https://www.digitimes.com/news/a20261206PD201/aws-tsmc-amazon-cowos-taiwan.html"
+        },
+        {
           "technology": "3nm",
           "systemShift": "직전 세대 공정에서 대량 생산 구간이 형성",
           "memoryNeed": "현행 세대 물량의 안정 공급",
@@ -509,33 +537,6 @@
           "evidence": "TSMC, 170억 달러 투자로 구마모토 팹을 3nm로 업그레이드",
           "source": "digitimes.com",
           "url": "https://www.digitimes.com/news/a20261204PD210/tsmc-kumamoto-fab-investment-3nm.html"
-        },
-        {
-          "technology": "CoWoS",
-          "systemShift": "패키징 용량이 가속기 출하 상한을 결정",
-          "memoryNeed": "HBM 매칭 스택을 패키지 일정과 하나로 묶어 확보",
-          "productAxis": "HBM · Package",
-          "stage": "SCALE",
-          "gate": "Package Capacity · Ramp 일정",
-          "hold": "지속",
-          "firstSeen": "2026-11-18",
-          "lastSeen": "2026-12-01",
-          "evidenceCount": 10,
-          "evidenceIds": [
-            "14nkqu2",
-            "1tz1p8c",
-            "17kbgdy",
-            "14jhoo6",
-            "1c9msl5",
-            "0i10fbo",
-            "166se8l",
-            "1fj0x2z",
-            "0g5qgeb",
-            "1rm95db"
-          ],
-          "evidence": "AI 첨단 패키징으로 테스트 비즈니스 기회 폭발, 프로브 카드 트리오가 기록적인 성능 달성, 생산 확장을 향해 질주",
-          "source": "finance.technews.tw",
-          "url": "https://finance.technews.tw/2026/12/01/top-three-probe-card-makers-hit-record-highs-aggressively-expand-production/"
         },
         {
           "technology": "2nm",
@@ -1642,6 +1643,24 @@
           "url": "https://troy-technical.com/2026/10/11/nvhbm-microns-bandwidth-and-power-specs-for-nvidia/"
         },
         {
+          "technology": "CoWoS",
+          "systemShift": "패키징 용량이 가속기 출하 상한을 결정",
+          "memoryNeed": "HBM 매칭 스택을 패키지 일정과 하나로 묶어 확보",
+          "productAxis": "HBM · Package",
+          "stage": "SCALE",
+          "gate": "Package Capacity · Ramp 일정",
+          "hold": "관측",
+          "firstSeen": "2026-12-07",
+          "lastSeen": "2026-12-07",
+          "evidenceCount": 1,
+          "evidenceIds": [
+            "0pe89qg"
+          ],
+          "evidence": "AWS는 CoWoS 위기 속에서도 대만 공급업체인 TSMC에 계속 투자하며 더 빠른 용량 확장을 촉구합니다.",
+          "source": "digitimes.com",
+          "url": "https://www.digitimes.com/news/a20261206PD201/aws-tsmc-amazon-cowos-taiwan.html"
+        },
+        {
           "technology": "HBM4",
           "systemShift": "가속기 세대 전환으로 스택당 대역폭과 적층 높이가 함께 상승",
           "memoryNeed": "대역폭·용량·열·수율을 같은 일정으로 동시 확보",
@@ -2590,9 +2609,10 @@
       "technologies": [
         "CoWoS"
       ],
-      "accountCount": 7,
+      "accountCount": 8,
       "accounts": [
         "anthropic",
+        "aws",
         "google",
         "intel",
         "mediatek",
@@ -2600,7 +2620,7 @@
         "nvidia",
         "tsmc"
       ],
-      "weight": 21
+      "weight": 22
     },
     {
       "memoryNeed": "Base Die·Bonding·Package Capacity를 사양과 동시에 잠금",

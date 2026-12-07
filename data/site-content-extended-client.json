@@ -1,14 +1,14 @@
 {
   "schemaVersion": "1.1",
-  "runId": "47722302728",
-  "generatedAt": "2026-12-07T00:42:10.365Z",
-  "expiresAt": "2026-12-08T02:42:08.086Z",
+  "runId": "47762149166",
+  "generatedAt": "2026-12-07T06:31:13.220Z",
+  "expiresAt": "2026-12-08T08:31:11.174Z",
   "clientArtifact": true,
   "decisionIntelligence": {
     "schemaVersion": "1.3",
     "status": "pass",
-    "generatedAt": "2026-12-07T00:40:42.386Z",
-    "runId": "47722302728",
+    "generatedAt": "2026-12-07T06:29:45.096Z",
+    "runId": "47762149166",
     "refreshTrigger": "full",
     "metrics": [
       {
@@ -122,6 +122,69 @@
     ],
     "eventTriggers": [
       {
+        "id": "bcdb7e509264f3c2f480",
+        "ruleId": "capacity-commitment",
+        "label": "CapEx·Capacity·장기 물량",
+        "priority": "quarterly",
+        "sourceId": "vllm-kv-offloading",
+        "source": "vLLM KV Offloading",
+        "sourceClass": "official",
+        "title": "KV Offloading Usage Guide - vLLM",
+        "url": "https://docs.vllm.ai/en/latest/features/kv_offloading_usage",
+        "publishedAt": "2026-01-08",
+        "changed": true
+      },
+      {
+        "id": "cca3a830de18536dda9a",
+        "ruleId": "partner-codesign",
+        "label": "Customer·Foundry Co-Design",
+        "priority": "immediate",
+        "sourceId": "vllm-kv-offloading",
+        "source": "vLLM KV Offloading",
+        "sourceClass": "official",
+        "title": "KV Offloading Usage Guide - vLLM",
+        "url": "https://docs.vllm.ai/en/latest/features/kv_offloading_usage",
+        "publishedAt": "2026-01-08",
+        "changed": true
+      },
+      {
+        "id": "12ee2c0cd5e20956f81d",
+        "ruleId": "customer-silicon-roadmap",
+        "label": "Customer Silicon · Memory Requirement",
+        "priority": "immediate",
+        "sourceId": "vllm-kv-offloading",
+        "source": "vLLM KV Offloading",
+        "sourceClass": "official",
+        "title": "KV Offloading Usage Guide - vLLM",
+        "url": "https://docs.vllm.ai/en/latest/features/kv_offloading_usage",
+        "publishedAt": "2026-01-08",
+        "changed": true
+      },
+      {
+        "id": "dff57348873b43ac1df8",
+        "ruleId": "partner-codesign",
+        "label": "Customer·Foundry Co-Design",
+        "priority": "immediate",
+        "sourceId": "llm-serving-systems-research",
+        "source": "LLM Serving Systems Research",
+        "sourceClass": "research",
+        "title": "[2309.06180] Efficient Memory Management for Large Language Model Serving with PagedAttention",
+        "url": "https://arxiv.org/abs/2309.06180",
+        "changed": true
+      },
+      {
+        "id": "eb4f168190781a3a450f",
+        "ruleId": "customer-silicon-roadmap",
+        "label": "Customer Silicon · Memory Requirement",
+        "priority": "immediate",
+        "sourceId": "llm-serving-systems-research",
+        "source": "LLM Serving Systems Research",
+        "sourceClass": "research",
+        "title": "[2309.06180] Efficient Memory Management for Large Language Model Serving with PagedAttention",
+        "url": "https://arxiv.org/abs/2309.06180",
+        "changed": true
+      },
+      {
         "id": "385b5b41ab6e4924c46c",
         "ruleId": "capacity-commitment",
         "label": "CapEx·Capacity·장기 물량",
@@ -211,81 +274,16 @@
         "url": "https://www.marvell.com/blogs/accelerating-ai-infrastructure-marvell-structera-sk-hynix-cxl-memory.html",
         "publishedAt": "2026-08-05",
         "changed": false
-      },
-      {
-        "id": "b09f11bbb8d2e4ae8fac",
-        "ruleId": "hbf-standardization-stage",
-        "label": "HBF Standard → Lighthouse PoC",
-        "priority": "immediate",
-        "sourceId": "skhynix-newsroom",
-        "source": "SK hynix Newsroom",
-        "sourceClass": "official",
-        "title": "SK hynix Unveils First HBF Standard Specifications with Sandisk, Presenting AI Memory Solutions at ‘FMS 2026’",
-        "url": "https://news.skhynix.com/en/hbf-at-fms-2026",
-        "publishedAt": "2026-08-04",
-        "changed": false
-      },
-      {
-        "id": "03d1894ebe386b1c4d1d",
-        "ruleId": "partner-codesign",
-        "label": "Customer·Foundry Co-Design",
-        "priority": "immediate",
-        "sourceId": "skhynix-newsroom",
-        "source": "SK hynix Newsroom",
-        "sourceClass": "official",
-        "title": "SK hynix Unveils First HBF Standard Specifications with Sandisk, Presenting AI Memory Solutions at ‘FMS 2026’",
-        "url": "https://news.skhynix.com/en/hbf-at-fms-2026",
-        "publishedAt": "2026-08-04",
-        "changed": false
-      },
-      {
-        "id": "d68f89e9a3676800c266",
-        "ruleId": "earnings-release",
-        "label": "분기 실적·어닝콜",
-        "priority": "immediate",
-        "sourceId": "skhynix-newsroom",
-        "source": "SK hynix Newsroom",
-        "sourceClass": "official",
-        "title": "SK hynix Announces 2Q26 Financial Results",
-        "url": "https://news.skhynix.com/en/q2-2026-business-results",
-        "publishedAt": "2026-07-29",
-        "changed": false
-      },
-      {
-        "id": "fa5f7151388fbece7d36",
-        "ruleId": "hbm4-production-stage",
-        "label": "HBM4 Sample → Qualification → Ramp",
-        "priority": "immediate",
-        "sourceId": "skhynix-newsroom",
-        "source": "SK hynix Newsroom",
-        "sourceClass": "official",
-        "title": "SK hynix Announces 2Q26 Financial Results",
-        "url": "https://news.skhynix.com/en/q2-2026-business-results",
-        "publishedAt": "2026-07-29",
-        "changed": false
-      },
-      {
-        "id": "e713dfa1c21c0922c992",
-        "ruleId": "capacity-commitment",
-        "label": "CapEx·Capacity·장기 물량",
-        "priority": "quarterly",
-        "sourceId": "skhynix-newsroom",
-        "source": "SK hynix Newsroom",
-        "sourceClass": "official",
-        "title": "SK hynix Announces 2Q26 Financial Results",
-        "url": "https://news.skhynix.com/en/q2-2026-business-results",
-        "publishedAt": "2026-07-29",
-        "changed": false
       }
     ],
     "claimEvents": {
       "schemaVersion": "1.1",
-      "generatedAt": "2026-12-07T00:40:42.386Z",
+      "generatedAt": "2026-12-07T06:29:45.096Z",
       "stats": {
-        "eligibleDocuments": 41,
-        "structuredEvents": 38,
-        "verifiedEvents": 33,
-        "currentStages": 32,
+        "eligibleDocuments": 42,
+        "structuredEvents": 39,
+        "verifiedEvents": 34,
+        "currentStages": 33,
         "newEvents": 1,
         "contradictionReviews": 0
       },
@@ -828,18 +826,18 @@
       ],
       "state": "DECISION_READY",
       "funnel": {
-        "sourceDocuments": 160,
-        "structuredEvents": 38,
-        "verifiedEvents": 33,
+        "sourceDocuments": 161,
+        "structuredEvents": 39,
+        "verifiedEvents": 34,
         "decisionReadyBriefs": 4,
         "executionTrackingBriefs": 0
       },
       "sourceOperations": {
         "configured": 41,
-        "observed": 35,
+        "observed": 36,
         "useful": 30,
-        "observationRatePct": 85.4,
-        "usefulYieldPct": 85.7,
+        "observationRatePct": 87.8,
+        "usefulYieldPct": 83.3,
         "sources": [
           {
             "id": "counterpoint-hbm-quarterly-share",
@@ -858,8 +856,8 @@
             "refreshMode": "poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-07T00:40:37.896Z",
-            "lastUsefulObservationAt": "2026-12-07T00:40:37.896Z",
+            "lastSuccessAt": "2026-12-07T06:29:37.007Z",
+            "lastUsefulObservationAt": "2026-12-07T06:29:37.007Z",
             "usefulObservation": true,
             "eventYield": 3
           },
@@ -870,8 +868,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-07T00:40:37.896Z",
-            "lastUsefulObservationAt": "2026-12-07T00:40:37.896Z",
+            "lastSuccessAt": "2026-12-07T06:29:37.007Z",
+            "lastUsefulObservationAt": "2026-12-07T06:29:37.007Z",
             "usefulObservation": true,
             "eventYield": 0
           },
@@ -882,7 +880,7 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-07T00:40:37.896Z",
+            "lastSuccessAt": "2026-12-07T06:29:37.007Z",
             "usefulObservation": false,
             "eventYield": 0
           },
@@ -893,8 +891,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-07T00:40:37.896Z",
-            "lastUsefulObservationAt": "2026-12-07T00:40:37.896Z",
+            "lastSuccessAt": "2026-12-07T06:29:37.007Z",
+            "lastUsefulObservationAt": "2026-12-07T06:29:37.007Z",
             "usefulObservation": true,
             "eventYield": 1
           },
@@ -905,8 +903,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-07T00:40:37.896Z",
-            "lastUsefulObservationAt": "2026-12-07T00:40:37.896Z",
+            "lastSuccessAt": "2026-12-07T06:29:37.007Z",
+            "lastUsefulObservationAt": "2026-12-07T06:29:37.007Z",
             "usefulObservation": true,
             "eventYield": 2
           },
@@ -917,8 +915,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-07T00:40:37.896Z",
-            "lastUsefulObservationAt": "2026-12-07T00:40:37.896Z",
+            "lastSuccessAt": "2026-12-07T06:29:37.007Z",
+            "lastUsefulObservationAt": "2026-12-07T06:29:37.007Z",
             "usefulObservation": true,
             "eventYield": 1
           },
@@ -929,7 +927,7 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-07T00:40:37.896Z",
+            "lastSuccessAt": "2026-12-07T06:29:37.007Z",
             "usefulObservation": false,
             "eventYield": 0
           },
@@ -940,8 +938,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-07T00:40:37.896Z",
-            "lastUsefulObservationAt": "2026-12-07T00:40:37.896Z",
+            "lastSuccessAt": "2026-12-07T06:29:37.007Z",
+            "lastUsefulObservationAt": "2026-12-07T06:29:37.007Z",
             "usefulObservation": true,
             "eventYield": 3
           },
@@ -952,8 +950,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-07T00:40:37.896Z",
-            "lastUsefulObservationAt": "2026-12-07T00:40:37.896Z",
+            "lastSuccessAt": "2026-12-07T06:29:37.007Z",
+            "lastUsefulObservationAt": "2026-12-07T06:29:37.007Z",
             "usefulObservation": true,
             "eventYield": 1
           },
@@ -964,8 +962,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-07T00:40:37.896Z",
-            "lastUsefulObservationAt": "2026-12-07T00:40:37.896Z",
+            "lastSuccessAt": "2026-12-07T06:29:37.007Z",
+            "lastUsefulObservationAt": "2026-12-07T06:29:37.007Z",
             "usefulObservation": true,
             "eventYield": 1
           },
@@ -976,8 +974,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-07T00:40:37.896Z",
-            "lastUsefulObservationAt": "2026-12-07T00:40:37.896Z",
+            "lastSuccessAt": "2026-12-07T06:29:37.007Z",
+            "lastUsefulObservationAt": "2026-12-07T06:29:37.007Z",
             "usefulObservation": true,
             "eventYield": 2
           },
@@ -988,8 +986,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-07T00:40:37.896Z",
-            "lastUsefulObservationAt": "2026-12-07T00:40:37.896Z",
+            "lastSuccessAt": "2026-12-07T06:29:37.007Z",
+            "lastUsefulObservationAt": "2026-12-07T06:29:37.007Z",
             "usefulObservation": true,
             "eventYield": 2
           },
@@ -1000,8 +998,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-07T00:40:37.896Z",
-            "lastUsefulObservationAt": "2026-12-07T00:40:37.896Z",
+            "lastSuccessAt": "2026-12-07T06:29:37.007Z",
+            "lastUsefulObservationAt": "2026-12-07T06:29:37.007Z",
             "usefulObservation": true,
             "eventYield": 3
           },
@@ -1012,8 +1010,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-07T00:40:37.896Z",
-            "lastUsefulObservationAt": "2026-12-07T00:40:37.896Z",
+            "lastSuccessAt": "2026-12-07T06:29:37.007Z",
+            "lastUsefulObservationAt": "2026-12-07T06:29:37.007Z",
             "usefulObservation": true,
             "eventYield": 1
           },
@@ -1024,8 +1022,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-07T00:40:37.896Z",
-            "lastUsefulObservationAt": "2026-12-07T00:40:37.896Z",
+            "lastSuccessAt": "2026-12-07T06:29:37.007Z",
+            "lastUsefulObservationAt": "2026-12-07T06:29:37.007Z",
             "usefulObservation": true,
             "eventYield": 1
           },
@@ -1036,7 +1034,7 @@
             "refreshMode": "poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-07T00:40:37.896Z",
+            "lastSuccessAt": "2026-12-07T06:29:37.007Z",
             "usefulObservation": false,
             "eventYield": 0
           },
@@ -1047,8 +1045,8 @@
             "refreshMode": "poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-07T00:40:37.896Z",
-            "lastUsefulObservationAt": "2026-12-07T00:40:37.896Z",
+            "lastSuccessAt": "2026-12-07T06:29:37.007Z",
+            "lastUsefulObservationAt": "2026-12-07T06:29:37.007Z",
             "usefulObservation": true,
             "eventYield": 2
           },
@@ -1057,11 +1055,12 @@
             "sourceId": "vllm-kv-offloading",
             "latencyClass": "knowledge",
             "refreshMode": "poll",
-            "transportStatus": "unavailable",
-            "attempts": 0,
-            "lastUsefulObservationAt": "2026-12-07T00:40:42.386Z",
+            "transportStatus": "fetched",
+            "attempts": 1,
+            "lastSuccessAt": "2026-12-07T06:29:37.007Z",
+            "lastUsefulObservationAt": "2026-12-07T06:29:37.007Z",
             "usefulObservation": true,
-            "eventYield": 0
+            "eventYield": 1
           },
           {
             "id": "llm-serving-systems-research",
@@ -1070,8 +1069,8 @@
             "refreshMode": "poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-07T00:40:37.896Z",
-            "lastUsefulObservationAt": "2026-12-07T00:40:37.896Z",
+            "lastSuccessAt": "2026-12-07T06:29:37.007Z",
+            "lastUsefulObservationAt": "2026-12-07T06:29:37.007Z",
             "usefulObservation": true,
             "eventYield": 0
           },
@@ -1082,8 +1081,8 @@
             "refreshMode": "poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-07T00:40:37.896Z",
-            "lastUsefulObservationAt": "2026-12-07T00:40:37.896Z",
+            "lastSuccessAt": "2026-12-07T06:29:37.007Z",
+            "lastUsefulObservationAt": "2026-12-07T06:29:37.007Z",
             "usefulObservation": true,
             "eventYield": 0
           },
@@ -1094,8 +1093,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-07T00:40:37.896Z",
-            "lastUsefulObservationAt": "2026-12-07T00:40:37.896Z",
+            "lastSuccessAt": "2026-12-07T06:29:37.007Z",
+            "lastUsefulObservationAt": "2026-12-07T06:29:37.007Z",
             "usefulObservation": true,
             "eventYield": 1
           },
@@ -1106,8 +1105,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-07T00:40:37.896Z",
-            "lastUsefulObservationAt": "2026-12-07T00:40:37.896Z",
+            "lastSuccessAt": "2026-12-07T06:29:37.007Z",
+            "lastUsefulObservationAt": "2026-12-07T06:29:37.007Z",
             "usefulObservation": true,
             "eventYield": 1
           },
@@ -1118,7 +1117,7 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-07T00:40:37.896Z",
+            "lastSuccessAt": "2026-12-07T06:29:37.007Z",
             "usefulObservation": false,
             "eventYield": 0
           },
@@ -1129,8 +1128,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-07T00:40:37.896Z",
-            "lastUsefulObservationAt": "2026-12-07T00:40:37.896Z",
+            "lastSuccessAt": "2026-12-07T06:29:37.007Z",
+            "lastUsefulObservationAt": "2026-12-07T06:29:37.007Z",
             "usefulObservation": true,
             "eventYield": 1
           },
@@ -1141,8 +1140,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-07T00:40:37.896Z",
-            "lastUsefulObservationAt": "2026-12-07T00:40:37.896Z",
+            "lastSuccessAt": "2026-12-07T06:29:37.007Z",
+            "lastUsefulObservationAt": "2026-12-07T06:29:37.007Z",
             "usefulObservation": true,
             "eventYield": 1
           },
@@ -1163,8 +1162,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-07T00:40:37.896Z",
-            "lastUsefulObservationAt": "2026-12-07T00:40:37.896Z",
+            "lastSuccessAt": "2026-12-07T06:29:37.007Z",
+            "lastUsefulObservationAt": "2026-12-07T06:29:37.007Z",
             "usefulObservation": true,
             "eventYield": 1
           },
@@ -1175,7 +1174,7 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched-metadata",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-07T00:40:37.896Z",
+            "lastSuccessAt": "2026-12-07T06:29:37.007Z",
             "usefulObservation": false,
             "eventYield": 0
           },
@@ -1186,8 +1185,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-07T00:40:37.896Z",
-            "lastUsefulObservationAt": "2026-12-07T00:40:37.896Z",
+            "lastSuccessAt": "2026-12-07T06:29:37.007Z",
+            "lastUsefulObservationAt": "2026-12-07T06:29:37.007Z",
             "usefulObservation": true,
             "eventYield": 1
           },
@@ -1198,7 +1197,7 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-07T00:40:37.896Z",
+            "lastSuccessAt": "2026-12-07T06:29:37.007Z",
             "usefulObservation": false,
             "eventYield": 0
           },
@@ -1209,8 +1208,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-07T00:40:37.896Z",
-            "lastUsefulObservationAt": "2026-12-07T00:40:37.896Z",
+            "lastSuccessAt": "2026-12-07T06:29:37.007Z",
+            "lastUsefulObservationAt": "2026-12-07T06:29:37.007Z",
             "usefulObservation": true,
             "eventYield": 1
           },
@@ -1221,8 +1220,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-07T00:40:37.896Z",
-            "lastUsefulObservationAt": "2026-12-07T00:40:37.896Z",
+            "lastSuccessAt": "2026-12-07T06:29:37.007Z",
+            "lastUsefulObservationAt": "2026-12-07T06:29:37.007Z",
             "usefulObservation": true,
             "eventYield": 1
           },
@@ -1233,8 +1232,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-07T00:40:37.896Z",
-            "lastUsefulObservationAt": "2026-12-07T00:40:37.896Z",
+            "lastSuccessAt": "2026-12-07T06:29:37.007Z",
+            "lastUsefulObservationAt": "2026-12-07T06:29:37.007Z",
             "usefulObservation": true,
             "eventYield": 0
           },
@@ -1245,8 +1244,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-07T00:40:37.896Z",
-            "lastUsefulObservationAt": "2026-12-07T00:40:37.896Z",
+            "lastSuccessAt": "2026-12-07T06:29:37.007Z",
+            "lastUsefulObservationAt": "2026-12-07T06:29:37.007Z",
             "usefulObservation": true,
             "eventYield": 1
           },
@@ -1257,8 +1256,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-07T00:40:37.896Z",
-            "lastUsefulObservationAt": "2026-12-07T00:40:37.896Z",
+            "lastSuccessAt": "2026-12-07T06:29:37.007Z",
+            "lastUsefulObservationAt": "2026-12-07T06:29:37.007Z",
             "usefulObservation": true,
             "eventYield": 0
           },
@@ -1269,8 +1268,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-07T00:40:37.896Z",
-            "lastUsefulObservationAt": "2026-12-07T00:40:37.896Z",
+            "lastSuccessAt": "2026-12-07T06:29:37.007Z",
+            "lastUsefulObservationAt": "2026-12-07T06:29:37.007Z",
             "usefulObservation": true,
             "eventYield": 1
           },
@@ -1281,8 +1280,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-07T00:40:37.896Z",
-            "lastUsefulObservationAt": "2026-12-07T00:40:37.896Z",
+            "lastSuccessAt": "2026-12-07T06:29:37.007Z",
+            "lastUsefulObservationAt": "2026-12-07T06:29:37.007Z",
             "usefulObservation": true,
             "eventYield": 2
           },
@@ -1293,7 +1292,7 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-07T00:40:37.896Z",
+            "lastSuccessAt": "2026-12-07T06:29:37.007Z",
             "usefulObservation": false,
             "eventYield": 0
           },
@@ -1328,7 +1327,7 @@
           "decisionStage": "CUSTOMER_QUALIFICATION",
           "deliverable": "Customer Fact Base · Pain Map · Requirement Matrix · Memory Proposal",
           "status": "DECISION_READY",
-          "updatedAt": "2026-12-07T00:40:42.386Z",
+          "updatedAt": "2026-12-07T06:29:45.096Z",
           "whatChanged": "HBM4 상업화 신호를 고객별 Custom Qualification·계약 Gate로 전환할 것인가",
           "latestSignal": "Memory industry · HBF · DISCLOSED",
           "sourceStage": "DISCLOSED",
@@ -1457,7 +1456,7 @@
           "decisionStage": "ARCHITECTURE_BENCHMARK",
           "deliverable": "Workload Trace · Bottleneck Tree · Architecture Benchmark · TCO",
           "status": "DECISION_READY",
-          "updatedAt": "2026-12-07T00:40:42.386Z",
+          "updatedAt": "2026-12-07T06:29:45.096Z",
           "whatChanged": "KV Cache 지배 병목을 HBM·Host DRAM/CXL·eSSD 계층화로 낮출 것인가",
           "latestSignal": "Memory industry · HBF · DISCLOSED",
           "sourceStage": "DISCLOSED",
@@ -1586,7 +1585,7 @@
           "decisionStage": "BUSINESS_CASE",
           "deliverable": "Tech/Market Insight · Opportunity Thesis · Partner Screen · Business Case",
           "status": "DECISION_READY",
-          "updatedAt": "2026-12-07T00:40:42.386Z",
+          "updatedAt": "2026-12-07T06:29:45.096Z",
           "whatChanged": "RAG·Agentic AI의 Memory Tier를 CXL Pool·AI-N/HBF 서비스로 확장할 것인가",
           "latestSignal": "Memory industry · HBF · DISCLOSED",
           "sourceStage": "DISCLOSED",
@@ -1654,7 +1653,7 @@
               "indexedAt": "2026-11-25T01:56:51.140Z",
               "sourceChangeDetectedAt": "2026-11-25T01:55:27.573Z",
               "freshnessDays": 180,
-              "documentStatus": "current"
+              "documentStatus": "retained-last-verified"
             },
             {
               "score": 1.75,
@@ -1712,7 +1711,7 @@
           "decisionStage": "SCALE_GATE",
           "deliverable": "Partner Model · Execution Roadmap · RACI · KPI/Trigger/Kill Dashboard",
           "status": "DECISION_READY",
-          "updatedAt": "2026-12-07T00:40:42.386Z",
+          "updatedAt": "2026-12-07T06:29:45.096Z",
           "whatChanged": "전력·냉각·Fabric·Storage Gate를 통과한 Rack Cell만 파트너와 확장할 것인가",
           "latestSignal": "Memory industry · HBF · DISCLOSED",
           "sourceStage": "DISCLOSED",
@@ -1837,12 +1836,12 @@
       ],
       "catalogCoverage": {
         "configured": 147,
-        "observed": 11,
-        "fresh": 3,
-        "observationRatePct": 7.5,
+        "observed": 10,
+        "fresh": 5,
+        "observationRatePct": 6.8,
         "officialConfigured": 123,
-        "officialObserved": 2,
-        "officialFresh": 2,
+        "officialObserved": 1,
+        "officialFresh": 1,
         "targetPct": 90
       }
     },
@@ -1959,7 +1958,7 @@
         "id": "vllm-kv-offloading",
         "sourceId": "vllm-kv-offloading",
         "kind": "knowledge",
-        "status": "unavailable"
+        "status": "fetched"
       },
       {
         "id": "llm-serving-systems-research",
@@ -2097,13 +2096,13 @@
     "retrieval": {
       "mode": "incremental-extractive",
       "stats": {
-        "documents": 160,
-        "chunks": 605,
-        "added": 0,
-        "changed": 0,
-        "unchanged": 41,
+        "documents": 161,
+        "chunks": 606,
+        "added": 1,
+        "changed": 2,
+        "unchanged": 39,
         "retained": 119,
-        "reindexed": 0
+        "reindexed": 3
       },
       "packs": [
         {
@@ -2299,8 +2298,8 @@
               "source": "LLM Serving Systems Research",
               "sourceClass": "research",
               "url": "https://arxiv.org/abs/2309.06180",
-              "indexedAt": "2026-12-06T15:30:16.888Z",
-              "sourceChangeDetectedAt": "2026-12-06T15:30:12.382Z",
+              "indexedAt": "2026-12-07T06:29:45.096Z",
+              "sourceChangeDetectedAt": "2026-12-07T06:29:37.007Z",
               "stale": false
             }
           ]
@@ -2318,9 +2317,9 @@
               "sourceClass": "official",
               "url": "https://docs.vllm.ai/en/latest/features/kv_offloading_usage",
               "publishedAt": "2026-01-08",
-              "indexedAt": "2026-12-06T15:30:16.888Z",
-              "sourceChangeDetectedAt": "2026-12-06T15:30:12.382Z",
-              "stale": true
+              "indexedAt": "2026-12-07T06:29:45.096Z",
+              "sourceChangeDetectedAt": "2026-12-07T06:29:37.007Z",
+              "stale": false
             },
             {
               "title": "Overview | NVIDIA Reference Architectures",
@@ -2339,7 +2338,7 @@
               "publishedAt": "2026-12-05",
               "indexedAt": "2026-11-25T01:56:51.140Z",
               "sourceChangeDetectedAt": "2026-11-25T01:55:27.573Z",
-              "stale": false
+              "stale": true
             }
           ]
         },
@@ -2453,9 +2452,9 @@
               "sourceClass": "official",
               "url": "https://docs.vllm.ai/en/latest/features/kv_offloading_usage",
               "publishedAt": "2026-01-08",
-              "indexedAt": "2026-12-06T15:30:16.888Z",
-              "sourceChangeDetectedAt": "2026-12-06T15:30:12.382Z",
-              "stale": true
+              "indexedAt": "2026-12-07T06:29:45.096Z",
+              "sourceChangeDetectedAt": "2026-12-07T06:29:37.007Z",
+              "stale": false
             }
           ]
         }
@@ -2463,7 +2462,7 @@
     },
     "freshness": {
       "framework": "evidence-freshness-v1",
-      "score": 90.9,
+      "score": 91.7,
       "status": "current",
       "label": "최신",
       "revalidationRequired": false,
@@ -2480,26 +2479,26 @@
       "components": {
         "contentAge": 96.8,
         "embeddingLag": 100,
-        "staleRetrievalRate": 69.2,
-        "coverageDrift": 98.4
+        "staleRetrievalRate": 71.2,
+        "coverageDrift": 100
       },
       "diagnostics": {
-        "staleRetrievalRatePct": 30.8,
-        "feedCoveragePct": 85.4,
+        "staleRetrievalRatePct": 28.8,
+        "feedCoveragePct": 87.8,
         "trackCoveragePct": 100,
         "metricCoveragePct": 100,
-        "coverageDropPctPoint": 0.8,
+        "coverageDropPctPoint": 0,
         "activeDocumentCount": 25
       },
       "coverage": {
-        "currentPct": 95.1,
-        "previousPct": 95.9
+        "currentPct": 95.9,
+        "previousPct": 95.1
       },
       "timestamps": {
-        "sourceChangeDetectedAt": "2026-12-06T15:30:12.382Z",
-        "indexedAt": "2026-12-06T15:30:16.888Z"
+        "sourceChangeDetectedAt": "2026-12-07T06:29:37.007Z",
+        "indexedAt": "2026-12-07T06:29:45.096Z"
       },
-      "generatedAt": "2026-12-07T00:40:42.386Z"
+      "generatedAt": "2026-12-07T06:29:45.096Z"
     },
     "evaluation": {
       "framework": "grounded-retrieval-quality-loop",
@@ -2518,7 +2517,7 @@
   },
   "strategyBoard": {
     "schemaVersion": "1.0",
-    "generatedAt": "2026-12-07T00:42:10.365Z",
+    "generatedAt": "2026-12-07T06:31:13.220Z",
     "status": "evidence-connected",
     "tech": {
       "eyebrow": "TECH & MARKET INSIGHTS",
@@ -4255,8 +4254,8 @@
             },
             "servesAccounts": [],
             "buyingCriteria": [],
-            "mentions": 0,
-            "sourceCount": 0,
+            "mentions": 1,
+            "sourceCount": 1,
             "officialEvidenceCount": 0,
             "weekly": [
               {
@@ -4289,10 +4288,129 @@
               },
               {
                 "week": "2026-12-07",
-                "count": 0
+                "count": 1
               }
             ],
             "painAxes": [
+              {
+                "id": "capacity",
+                "index": "2",
+                "label": "용량",
+                "accent": "#3E7198",
+                "productIds": [
+                  "ai-d-b",
+                  "ai-n-d"
+                ],
+                "mentions": 1,
+                "sourceCount": 1,
+                "weekly": [
+                  {
+                    "week": "2026-10-19",
+                    "count": 0
+                  },
+                  {
+                    "week": "2026-10-26",
+                    "count": 0
+                  },
+                  {
+                    "week": "2026-11-02",
+                    "count": 0
+                  },
+                  {
+                    "week": "2026-11-09",
+                    "count": 0
+                  },
+                  {
+                    "week": "2026-11-16",
+                    "count": 0
+                  },
+                  {
+                    "week": "2026-11-23",
+                    "count": 0
+                  },
+                  {
+                    "week": "2026-11-30",
+                    "count": 0
+                  },
+                  {
+                    "week": "2026-12-07",
+                    "count": 1
+                  }
+                ],
+                "trend": "up",
+                "delta": 1,
+                "risingTwoWeeks": false,
+                "latest": {
+                  "id": "49618b235ca62845211f",
+                  "title": "AWS는 CoWoS 위기 속에서도 대만 공급업체인 TSMC에 계속 투자하며 더 빠른 용량 확장을 촉구",
+                  "summary": "Amazon Web Services(AWS)는 AI 수요로 인해 CoWoS 첨단 패키징에 대한 용량 제약이 있는 가운데 선호 파트너가 TSMC, ASE, Unimicron과 같은 대만 공급업체로 남아 있다고 밝혔음",
+                  "text": "digitimes.com packaging aws still bets on tsmc, taiwan suppliers amid cowos crunch, urges faster capacity expansion amazon web services (aws) stated that its preferred partners remain taiwanese suppliers, such as tsmc, ase, and unimicron, amid capacity constraints for cowos advanced packaging driven by ai demand. aws는 cowos 위기 속에서도 대만 공급업체인 tsmc에 계속 투자하며 더 빠른 용량 확장을 촉구 · amazon web services(aws)는 ai 수요로 인해 cowos 첨단 패키징에 대한 용량 제약이 있는 가운데 선호 파트너가 tsmc, ase, unimicron과 같은 대만 공급업체로 남아 있다고 밝혔음",
+                  "source": "digitimes.com",
+                  "sourceClass": "authoritative-media",
+                  "origin": "live-crawl",
+                  "url": "https://www.digitimes.com/news/a20261206pd201/aws-tsmc-amazon-cowos-taiwan.html",
+                  "date": "2026-12-07"
+                }
+              },
+              {
+                "id": "package-foundry",
+                "index": "4",
+                "label": "패키징·파운드리",
+                "accent": "#B48E46",
+                "productIds": [
+                  "custom-hbm"
+                ],
+                "mentions": 1,
+                "sourceCount": 1,
+                "weekly": [
+                  {
+                    "week": "2026-10-19",
+                    "count": 0
+                  },
+                  {
+                    "week": "2026-10-26",
+                    "count": 0
+                  },
+                  {
+                    "week": "2026-11-02",
+                    "count": 0
+                  },
+                  {
+                    "week": "2026-11-09",
+                    "count": 0
+                  },
+                  {
+                    "week": "2026-11-16",
+                    "count": 0
+                  },
+                  {
+                    "week": "2026-11-23",
+                    "count": 0
+                  },
+                  {
+                    "week": "2026-11-30",
+                    "count": 0
+                  },
+                  {
+                    "week": "2026-12-07",
+                    "count": 1
+                  }
+                ],
+                "trend": "up",
+                "delta": 1,
+                "risingTwoWeeks": false,
+                "latest": {
+                  "id": "49618b235ca62845211f",
+                  "title": "AWS는 CoWoS 위기 속에서도 대만 공급업체인 TSMC에 계속 투자하며 더 빠른 용량 확장을 촉구",
+                  "summary": "Amazon Web Services(AWS)는 AI 수요로 인해 CoWoS 첨단 패키징에 대한 용량 제약이 있는 가운데 선호 파트너가 TSMC, ASE, Unimicron과 같은 대만 공급업체로 남아 있다고 밝혔음",
+                  "text": "digitimes.com packaging aws still bets on tsmc, taiwan suppliers amid cowos crunch, urges faster capacity expansion amazon web services (aws) stated that its preferred partners remain taiwanese suppliers, such as tsmc, ase, and unimicron, amid capacity constraints for cowos advanced packaging driven by ai demand. aws는 cowos 위기 속에서도 대만 공급업체인 tsmc에 계속 투자하며 더 빠른 용량 확장을 촉구 · amazon web services(aws)는 ai 수요로 인해 cowos 첨단 패키징에 대한 용량 제약이 있는 가운데 선호 파트너가 tsmc, ase, unimicron과 같은 대만 공급업체로 남아 있다고 밝혔음",
+                  "source": "digitimes.com",
+                  "sourceClass": "authoritative-media",
+                  "origin": "live-crawl",
+                  "url": "https://www.digitimes.com/news/a20261206pd201/aws-tsmc-amazon-cowos-taiwan.html",
+                  "date": "2026-12-07"
+                }
+              },
               {
                 "id": "bandwidth",
                 "index": "1",
@@ -4343,109 +4461,12 @@
                 "risingTwoWeeks": false
               },
               {
-                "id": "capacity",
-                "index": "2",
-                "label": "용량",
-                "accent": "#3E7198",
-                "productIds": [
-                  "ai-d-b",
-                  "ai-n-d"
-                ],
-                "mentions": 0,
-                "sourceCount": 0,
-                "weekly": [
-                  {
-                    "week": "2026-10-19",
-                    "count": 0
-                  },
-                  {
-                    "week": "2026-10-26",
-                    "count": 0
-                  },
-                  {
-                    "week": "2026-11-02",
-                    "count": 0
-                  },
-                  {
-                    "week": "2026-11-09",
-                    "count": 0
-                  },
-                  {
-                    "week": "2026-11-16",
-                    "count": 0
-                  },
-                  {
-                    "week": "2026-11-23",
-                    "count": 0
-                  },
-                  {
-                    "week": "2026-11-30",
-                    "count": 0
-                  },
-                  {
-                    "week": "2026-12-07",
-                    "count": 0
-                  }
-                ],
-                "trend": "flat",
-                "delta": 0,
-                "risingTwoWeeks": false
-              },
-              {
                 "id": "power-thermal",
                 "index": "3",
                 "label": "전력·열",
                 "accent": "#30A59D",
                 "productIds": [
                   "ai-d-o"
-                ],
-                "mentions": 0,
-                "sourceCount": 0,
-                "weekly": [
-                  {
-                    "week": "2026-10-19",
-                    "count": 0
-                  },
-                  {
-                    "week": "2026-10-26",
-                    "count": 0
-                  },
-                  {
-                    "week": "2026-11-02",
-                    "count": 0
-                  },
-                  {
-                    "week": "2026-11-09",
-                    "count": 0
-                  },
-                  {
-                    "week": "2026-11-16",
-                    "count": 0
-                  },
-                  {
-                    "week": "2026-11-23",
-                    "count": 0
-                  },
-                  {
-                    "week": "2026-11-30",
-                    "count": 0
-                  },
-                  {
-                    "week": "2026-12-07",
-                    "count": 0
-                  }
-                ],
-                "trend": "flat",
-                "delta": 0,
-                "risingTwoWeeks": false
-              },
-              {
-                "id": "package-foundry",
-                "index": "4",
-                "label": "패키징·파운드리",
-                "accent": "#B48E46",
-                "productIds": [
-                  "custom-hbm"
                 ],
                 "mentions": 0,
                 "sourceCount": 0,
@@ -4722,7 +4743,15 @@
               "status": "insufficient",
               "generations": []
             },
-            "evidenceStream": [],
+            "evidenceStream": [
+              {
+                "title": "AWS는 CoWoS 위기 속에서도 대만 공급업체인 TSMC에 계속 투자하며 더 빠른 용량 확장을 촉구",
+                "source": "digitimes.com",
+                "sourceClass": "authoritative-media",
+                "url": "https://www.digitimes.com/news/a20261206pd201/aws-tsmc-amazon-cowos-taiwan.html",
+                "date": "2026-12-07"
+              }
+            ],
             "chipStage": "Trainium4 · NVHBM 공동 설계",
             "stageLedger": {
               "stage": "DESIGN",
@@ -5459,7 +5488,7 @@
             },
             "servesAccounts": [],
             "buyingCriteria": [],
-            "mentions": 3,
+            "mentions": 4,
             "sourceCount": 3,
             "officialEvidenceCount": 0,
             "weekly": [
@@ -5493,7 +5522,7 @@
               },
               {
                 "week": "2026-12-07",
-                "count": 0
+                "count": 1
               }
             ],
             "painAxes": [
@@ -5947,6 +5976,13 @@
               "generations": []
             },
             "evidenceStream": [
+              {
+                "title": "주간 뉴스 정리: 미중 기술 긴장이 심화됨에 따라 AI 수요가 칩 설계, 메모리 공급망 및 제조를 재구성",
+                "source": "digitimes.com",
+                "sourceClass": "authoritative-media",
+                "url": "https://www.digitimes.com/news/a20261207vl200/2026-mediatek-demand-marvell-broadcom.html",
+                "date": "2026-12-07"
+              },
               {
                 "title": "High-band memory capacity bottleneck avoidance by Kioxia and Nvidia",
                 "source": "blocksandfiles.com",
@@ -9347,8 +9383,8 @@
             "source": "Broadcom AI Infrastructure",
             "url": "https://www.broadcom.com/info/ai/3point5d"
           },
-          "mentions": 0,
-          "sourceCount": 0,
+          "mentions": 1,
+          "sourceCount": 1,
           "officialEvidenceCount": 0,
           "weekly": [
             {
@@ -9381,7 +9417,7 @@
             },
             {
               "week": "2026-12-07",
-              "count": 0
+              "count": 1
             }
           ],
           "painAxes": [
@@ -9814,7 +9850,15 @@
             "status": "insufficient",
             "generations": []
           },
-          "evidenceStream": [],
+          "evidenceStream": [
+            {
+              "title": "주간 뉴스 정리: 미중 기술 긴장이 심화됨에 따라 AI 수요가 칩 설계, 메모리 공급망 및 제조를 재구성",
+              "source": "digitimes.com",
+              "sourceClass": "authoritative-media",
+              "url": "https://www.digitimes.com/news/a20261207vl200/2026-mediatek-demand-marvell-broadcom.html",
+              "date": "2026-12-07"
+            }
+          ],
           "chipStage": "공식 플랫폼",
           "chipPortfolio": [],
           "stageLedger": {
@@ -9950,18 +9994,18 @@
             "rollup": {
               "topPainAxes": [
                 {
-                  "id": "bandwidth",
-                  "label": "대역폭",
-                  "mentions": 0
-                },
-                {
                   "id": "capacity",
                   "label": "용량",
-                  "mentions": 0
+                  "mentions": 1
                 },
                 {
-                  "id": "power-thermal",
-                  "label": "전력·열",
+                  "id": "package-foundry",
+                  "label": "패키징·파운드리",
+                  "mentions": 1
+                },
+                {
+                  "id": "bandwidth",
+                  "label": "대역폭",
                   "mentions": 0
                 }
               ]
@@ -10510,18 +10554,18 @@
             ],
             "topPainAxes": [
               {
-                "id": "bandwidth",
-                "label": "대역폭",
-                "mentions": 0
-              },
-              {
                 "id": "capacity",
                 "label": "용량",
-                "mentions": 0
+                "mentions": 1
               },
               {
-                "id": "power-thermal",
-                "label": "전력·열",
+                "id": "package-foundry",
+                "label": "패키징·파운드리",
+                "mentions": 1
+              },
+              {
+                "id": "bandwidth",
+                "label": "대역폭",
                 "mentions": 0
               }
             ]
@@ -10562,18 +10606,18 @@
             "buyingCriteria": [],
             "topPainAxes": [
               {
-                "id": "bandwidth",
-                "label": "대역폭",
-                "mentions": 0
-              },
-              {
                 "id": "capacity",
                 "label": "용량",
-                "mentions": 0
+                "mentions": 1
               },
               {
-                "id": "power-thermal",
-                "label": "전력·열",
+                "id": "package-foundry",
+                "label": "패키징·파운드리",
+                "mentions": 1
+              },
+              {
+                "id": "bandwidth",
+                "label": "대역폭",
                 "mentions": 0
               }
             ]
@@ -11056,7 +11100,7 @@
           },
           "servesAccounts": [],
           "buyingCriteria": [],
-          "mentions": 3,
+          "mentions": 4,
           "sourceCount": 3,
           "officialEvidenceCount": 0,
           "weekly": [
@@ -11090,7 +11134,7 @@
             },
             {
               "week": "2026-12-07",
-              "count": 0
+              "count": 1
             }
           ],
           "painAxes": [
@@ -11544,6 +11588,13 @@
             "generations": []
           },
           "evidenceStream": [
+            {
+              "title": "주간 뉴스 정리: 미중 기술 긴장이 심화됨에 따라 AI 수요가 칩 설계, 메모리 공급망 및 제조를 재구성",
+              "source": "digitimes.com",
+              "sourceClass": "authoritative-media",
+              "url": "https://www.digitimes.com/news/a20261207vl200/2026-mediatek-demand-marvell-broadcom.html",
+              "date": "2026-12-07"
+            },
             {
               "title": "High-band memory capacity bottleneck avoidance by Kioxia and Nvidia",
               "source": "blocksandfiles.com",
@@ -13532,8 +13583,8 @@
           },
           "servesAccounts": [],
           "buyingCriteria": [],
-          "mentions": 0,
-          "sourceCount": 0,
+          "mentions": 1,
+          "sourceCount": 1,
           "officialEvidenceCount": 0,
           "weekly": [
             {
@@ -13566,10 +13617,129 @@
             },
             {
               "week": "2026-12-07",
-              "count": 0
+              "count": 1
             }
           ],
           "painAxes": [
+            {
+              "id": "capacity",
+              "index": "2",
+              "label": "용량",
+              "accent": "#3E7198",
+              "productIds": [
+                "ai-d-b",
+                "ai-n-d"
+              ],
+              "mentions": 1,
+              "sourceCount": 1,
+              "weekly": [
+                {
+                  "week": "2026-10-19",
+                  "count": 0
+                },
+                {
+                  "week": "2026-10-26",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-02",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-09",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-16",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-23",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-30",
+                  "count": 0
+                },
+                {
+                  "week": "2026-12-07",
+                  "count": 1
+                }
+              ],
+              "trend": "up",
+              "delta": 1,
+              "risingTwoWeeks": false,
+              "latest": {
+                "id": "49618b235ca62845211f",
+                "title": "AWS는 CoWoS 위기 속에서도 대만 공급업체인 TSMC에 계속 투자하며 더 빠른 용량 확장을 촉구",
+                "summary": "Amazon Web Services(AWS)는 AI 수요로 인해 CoWoS 첨단 패키징에 대한 용량 제약이 있는 가운데 선호 파트너가 TSMC, ASE, Unimicron과 같은 대만 공급업체로 남아 있다고 밝혔음",
+                "text": "digitimes.com packaging aws still bets on tsmc, taiwan suppliers amid cowos crunch, urges faster capacity expansion amazon web services (aws) stated that its preferred partners remain taiwanese suppliers, such as tsmc, ase, and unimicron, amid capacity constraints for cowos advanced packaging driven by ai demand. aws는 cowos 위기 속에서도 대만 공급업체인 tsmc에 계속 투자하며 더 빠른 용량 확장을 촉구 · amazon web services(aws)는 ai 수요로 인해 cowos 첨단 패키징에 대한 용량 제약이 있는 가운데 선호 파트너가 tsmc, ase, unimicron과 같은 대만 공급업체로 남아 있다고 밝혔음",
+                "source": "digitimes.com",
+                "sourceClass": "authoritative-media",
+                "origin": "live-crawl",
+                "url": "https://www.digitimes.com/news/a20261206pd201/aws-tsmc-amazon-cowos-taiwan.html",
+                "date": "2026-12-07"
+              }
+            },
+            {
+              "id": "package-foundry",
+              "index": "4",
+              "label": "패키징·파운드리",
+              "accent": "#B48E46",
+              "productIds": [
+                "custom-hbm"
+              ],
+              "mentions": 1,
+              "sourceCount": 1,
+              "weekly": [
+                {
+                  "week": "2026-10-19",
+                  "count": 0
+                },
+                {
+                  "week": "2026-10-26",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-02",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-09",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-16",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-23",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-30",
+                  "count": 0
+                },
+                {
+                  "week": "2026-12-07",
+                  "count": 1
+                }
+              ],
+              "trend": "up",
+              "delta": 1,
+              "risingTwoWeeks": false,
+              "latest": {
+                "id": "49618b235ca62845211f",
+                "title": "AWS는 CoWoS 위기 속에서도 대만 공급업체인 TSMC에 계속 투자하며 더 빠른 용량 확장을 촉구",
+                "summary": "Amazon Web Services(AWS)는 AI 수요로 인해 CoWoS 첨단 패키징에 대한 용량 제약이 있는 가운데 선호 파트너가 TSMC, ASE, Unimicron과 같은 대만 공급업체로 남아 있다고 밝혔음",
+                "text": "digitimes.com packaging aws still bets on tsmc, taiwan suppliers amid cowos crunch, urges faster capacity expansion amazon web services (aws) stated that its preferred partners remain taiwanese suppliers, such as tsmc, ase, and unimicron, amid capacity constraints for cowos advanced packaging driven by ai demand. aws는 cowos 위기 속에서도 대만 공급업체인 tsmc에 계속 투자하며 더 빠른 용량 확장을 촉구 · amazon web services(aws)는 ai 수요로 인해 cowos 첨단 패키징에 대한 용량 제약이 있는 가운데 선호 파트너가 tsmc, ase, unimicron과 같은 대만 공급업체로 남아 있다고 밝혔음",
+                "source": "digitimes.com",
+                "sourceClass": "authoritative-media",
+                "origin": "live-crawl",
+                "url": "https://www.digitimes.com/news/a20261206pd201/aws-tsmc-amazon-cowos-taiwan.html",
+                "date": "2026-12-07"
+              }
+            },
             {
               "id": "bandwidth",
               "index": "1",
@@ -13620,109 +13790,12 @@
               "risingTwoWeeks": false
             },
             {
-              "id": "capacity",
-              "index": "2",
-              "label": "용량",
-              "accent": "#3E7198",
-              "productIds": [
-                "ai-d-b",
-                "ai-n-d"
-              ],
-              "mentions": 0,
-              "sourceCount": 0,
-              "weekly": [
-                {
-                  "week": "2026-10-19",
-                  "count": 0
-                },
-                {
-                  "week": "2026-10-26",
-                  "count": 0
-                },
-                {
-                  "week": "2026-11-02",
-                  "count": 0
-                },
-                {
-                  "week": "2026-11-09",
-                  "count": 0
-                },
-                {
-                  "week": "2026-11-16",
-                  "count": 0
-                },
-                {
-                  "week": "2026-11-23",
-                  "count": 0
-                },
-                {
-                  "week": "2026-11-30",
-                  "count": 0
-                },
-                {
-                  "week": "2026-12-07",
-                  "count": 0
-                }
-              ],
-              "trend": "flat",
-              "delta": 0,
-              "risingTwoWeeks": false
-            },
-            {
               "id": "power-thermal",
               "index": "3",
               "label": "전력·열",
               "accent": "#30A59D",
               "productIds": [
                 "ai-d-o"
-              ],
-              "mentions": 0,
-              "sourceCount": 0,
-              "weekly": [
-                {
-                  "week": "2026-10-19",
-                  "count": 0
-                },
-                {
-                  "week": "2026-10-26",
-                  "count": 0
-                },
-                {
-                  "week": "2026-11-02",
-                  "count": 0
-                },
-                {
-                  "week": "2026-11-09",
-                  "count": 0
-                },
-                {
-                  "week": "2026-11-16",
-                  "count": 0
-                },
-                {
-                  "week": "2026-11-23",
-                  "count": 0
-                },
-                {
-                  "week": "2026-11-30",
-                  "count": 0
-                },
-                {
-                  "week": "2026-12-07",
-                  "count": 0
-                }
-              ],
-              "trend": "flat",
-              "delta": 0,
-              "risingTwoWeeks": false
-            },
-            {
-              "id": "package-foundry",
-              "index": "4",
-              "label": "패키징·파운드리",
-              "accent": "#B48E46",
-              "productIds": [
-                "custom-hbm"
               ],
               "mentions": 0,
               "sourceCount": 0,
@@ -13999,7 +14072,15 @@
             "status": "insufficient",
             "generations": []
           },
-          "evidenceStream": [],
+          "evidenceStream": [
+            {
+              "title": "AWS는 CoWoS 위기 속에서도 대만 공급업체인 TSMC에 계속 투자하며 더 빠른 용량 확장을 촉구",
+              "source": "digitimes.com",
+              "sourceClass": "authoritative-media",
+              "url": "https://www.digitimes.com/news/a20261206pd201/aws-tsmc-amazon-cowos-taiwan.html",
+              "date": "2026-12-07"
+            }
+          ],
           "chipStage": "Trainium4 · NVHBM 공동 설계",
           "stageLedger": {
             "stage": "DESIGN",
@@ -17029,8 +17110,8 @@
             "source": "Broadcom AI Infrastructure",
             "url": "https://www.broadcom.com/info/ai/3point5d"
           },
-          "mentions": 0,
-          "sourceCount": 0,
+          "mentions": 1,
+          "sourceCount": 1,
           "officialEvidenceCount": 0,
           "weekly": [
             {
@@ -17063,7 +17144,7 @@
             },
             {
               "week": "2026-12-07",
-              "count": 0
+              "count": 1
             }
           ],
           "painAxes": [
@@ -17496,7 +17577,15 @@
             "status": "insufficient",
             "generations": []
           },
-          "evidenceStream": [],
+          "evidenceStream": [
+            {
+              "title": "주간 뉴스 정리: 미중 기술 긴장이 심화됨에 따라 AI 수요가 칩 설계, 메모리 공급망 및 제조를 재구성",
+              "source": "digitimes.com",
+              "sourceClass": "authoritative-media",
+              "url": "https://www.digitimes.com/news/a20261207vl200/2026-mediatek-demand-marvell-broadcom.html",
+              "date": "2026-12-07"
+            }
+          ],
           "chipStage": "공식 플랫폼",
           "chipPortfolio": [],
           "stageLedger": {
@@ -17597,8 +17686,8 @@
             "source": "Marvell Custom ASIC",
             "url": "https://www.marvell.com/products/custom-asic.html"
           },
-          "mentions": 0,
-          "sourceCount": 0,
+          "mentions": 1,
+          "sourceCount": 1,
           "officialEvidenceCount": 0,
           "weekly": [
             {
@@ -17631,7 +17720,7 @@
             },
             {
               "week": "2026-12-07",
-              "count": 0
+              "count": 1
             }
           ],
           "painAxes": [
@@ -18064,7 +18153,15 @@
             "status": "insufficient",
             "generations": []
           },
-          "evidenceStream": [],
+          "evidenceStream": [
+            {
+              "title": "주간 뉴스 정리: 미중 기술 긴장이 심화됨에 따라 AI 수요가 칩 설계, 메모리 공급망 및 제조를 재구성",
+              "source": "digitimes.com",
+              "sourceClass": "authoritative-media",
+              "url": "https://www.digitimes.com/news/a20261207vl200/2026-mediatek-demand-marvell-broadcom.html",
+              "date": "2026-12-07"
+            }
+          ],
           "chipStage": "공식 Custom ASIC 플랫폼",
           "stageLedger": {
             "stage": "UNVERIFIED",
@@ -20375,7 +20472,7 @@
             "source": "TSMC 3DFabric",
             "url": "https://3dfabric.tsmc.com/english/dedicatedFoundry/technology/3DFabric.htm"
           },
-          "mentions": 2,
+          "mentions": 3,
           "sourceCount": 2,
           "officialEvidenceCount": 0,
           "weekly": [
@@ -20405,14 +20502,74 @@
             },
             {
               "week": "2026-11-30",
-              "count": 1
+              "count": 0
             },
             {
               "week": "2026-12-07",
-              "count": 0
+              "count": 2
             }
           ],
           "painAxes": [
+            {
+              "id": "capacity",
+              "index": "2",
+              "label": "용량",
+              "accent": "#3E7198",
+              "productIds": [
+                "ai-d-b",
+                "ai-n-d"
+              ],
+              "mentions": 2,
+              "sourceCount": 1,
+              "weekly": [
+                {
+                  "week": "2026-10-19",
+                  "count": 0
+                },
+                {
+                  "week": "2026-10-26",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-02",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-09",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-16",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-23",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-30",
+                  "count": 0
+                },
+                {
+                  "week": "2026-12-07",
+                  "count": 2
+                }
+              ],
+              "trend": "up",
+              "delta": 2,
+              "risingTwoWeeks": false,
+              "latest": {
+                "id": "2035d2fe1c2546657b82",
+                "title": "인텔, HBM 인증을 받아 9x 마스크 영역 AI 패키지 대량 생산 시작",
+                "summary": "As advanced packaging capacity at TSMC remains tight, Intel is using embedded multi-die interconnect bridge (EMIB) technology to expand its push into the AI infrastructure market. Intel Foundry said it has completed high-bandwidth memory (HBM) verification with the three major memory makers, understood to be Samsung Electronics, SK Hynix and Micron, and has begun initial production of AI chip packages measuring 9x the reticle exposure limit",
+                "text": "digitimes.com hbm intel begins mass-producing 9x-mask-area ai packages with hbm cleared as advanced packaging capacity at tsmc remains tight, intel is using embedded multi-die interconnect bridge (emib) technology to expand its push into the ai infrastructure market. intel foundry said it has completed high-bandwidth memory (hbm) verification with the three major memory makers, understood to be samsung electronics, sk hynix and micron, and has begun initial production of ai chip packages measuring 9x the reticle exposure limit. 인텔, hbm 인증을 받아 9x 마스크 영역 ai 패키지 대량 생산 시작 as advanced packaging capacity at tsmc remains tight, intel is using embedded multi-die interconnect bridge (emib) technology to expand its push into the ai infrastructure market. intel foundry said it has completed high-bandwidth memory (hbm) verification with the three major memory makers, understood to be samsung electronics, sk hynix and micron, and has begun initial production of ai chip packages measuring 9x the reticle exposure limit",
+                "source": "digitimes.com",
+                "sourceClass": "authoritative-media",
+                "origin": "live-crawl",
+                "url": "https://www.digitimes.com/news/a20261207pd217/intel-packaging-hbm-tsmc-technology.html",
+                "date": "2026-12-07"
+              }
+            },
             {
               "id": "package-foundry",
               "index": "4",
@@ -20420,6 +20577,66 @@
               "accent": "#B48E46",
               "productIds": [
                 "custom-hbm"
+              ],
+              "mentions": 2,
+              "sourceCount": 1,
+              "weekly": [
+                {
+                  "week": "2026-10-19",
+                  "count": 0
+                },
+                {
+                  "week": "2026-10-26",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-02",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-09",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-16",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-23",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-30",
+                  "count": 0
+                },
+                {
+                  "week": "2026-12-07",
+                  "count": 2
+                }
+              ],
+              "trend": "up",
+              "delta": 2,
+              "risingTwoWeeks": false,
+              "latest": {
+                "id": "2035d2fe1c2546657b82",
+                "title": "인텔, HBM 인증을 받아 9x 마스크 영역 AI 패키지 대량 생산 시작",
+                "summary": "As advanced packaging capacity at TSMC remains tight, Intel is using embedded multi-die interconnect bridge (EMIB) technology to expand its push into the AI infrastructure market. Intel Foundry said it has completed high-bandwidth memory (HBM) verification with the three major memory makers, understood to be Samsung Electronics, SK Hynix and Micron, and has begun initial production of AI chip packages measuring 9x the reticle exposure limit",
+                "text": "digitimes.com hbm intel begins mass-producing 9x-mask-area ai packages with hbm cleared as advanced packaging capacity at tsmc remains tight, intel is using embedded multi-die interconnect bridge (emib) technology to expand its push into the ai infrastructure market. intel foundry said it has completed high-bandwidth memory (hbm) verification with the three major memory makers, understood to be samsung electronics, sk hynix and micron, and has begun initial production of ai chip packages measuring 9x the reticle exposure limit. 인텔, hbm 인증을 받아 9x 마스크 영역 ai 패키지 대량 생산 시작 as advanced packaging capacity at tsmc remains tight, intel is using embedded multi-die interconnect bridge (emib) technology to expand its push into the ai infrastructure market. intel foundry said it has completed high-bandwidth memory (hbm) verification with the three major memory makers, understood to be samsung electronics, sk hynix and micron, and has begun initial production of ai chip packages measuring 9x the reticle exposure limit",
+                "source": "digitimes.com",
+                "sourceClass": "authoritative-media",
+                "origin": "live-crawl",
+                "url": "https://www.digitimes.com/news/a20261207pd217/intel-packaging-hbm-tsmc-technology.html",
+                "date": "2026-12-07"
+              }
+            },
+            {
+              "id": "bandwidth",
+              "index": "1",
+              "label": "대역폭",
+              "accent": "#447BA6",
+              "productIds": [
+                "custom-hbm",
+                "ai-n-b"
               ],
               "mentions": 1,
               "sourceCount": 1,
@@ -20450,125 +20667,27 @@
                 },
                 {
                   "week": "2026-11-30",
-                  "count": 1
+                  "count": 0
                 },
                 {
                   "week": "2026-12-07",
-                  "count": 0
+                  "count": 1
                 }
               ],
-              "trend": "down",
-              "delta": -1,
+              "trend": "up",
+              "delta": 1,
               "risingTwoWeeks": false,
               "latest": {
-                "id": "4f60550962e3c7e02882",
-                "title": "JCET, XDIPE로 TSMC의 COUPE와 맞붙어 3.2T CPO 광학 엔진 출시",
-                "summary": "중국 최대 아웃소싱 반도체 조립 및 테스트(OSAT) 회사인 JCET 그룹은 2026 APDC(Advanced Packaging Developers Conference)에서 AI 광학 상호 연결을 위한 포토닉스-전자 패키징 플랫폼인 XDIPE(X-Dimensional Integration of Photonics and Electronics)를 공개했으며 XDFOI 컴퓨팅 통합 플랫폼에 대한 업데이트도 함께 제공 · XDIPE는 광자 및 전자 집적 회로(PIC 및 EIC)의 고밀도 통합을 통해 스위치 및 XPU와 광학 엔진(OE)의 시스템 수준 통합까지 확장",
-                "text": "digitimes.com packaging jcet takes on tsmc's coupe with xdipe, shipping 3.2t cpo optical engines jcet group, china's largest outsourced semiconductor assembly and test (osat) firm, unveiled xdipe (x-dimensional integration of photonics and electronics), a photonics-electronics packaging platform for ai optical interconnects, at the 2026 advanced packaging developers conference (apdc), alongside updates to its xdfoi computing integration platform. xdipe spans high-density integration of photonic and electronic integrated circuits (pics and eics) through to system-level integration of optical engines (oes) with switches and xpus. jcet, xdipe로 tsmc의 coupe와 맞붙어 3.2t cpo 광학 엔진 출시 중국 최대 아웃소싱 반도체 조립 및 테스트(osat) 회사인 jcet 그룹은 2026 apdc(advanced packaging developers conference)에서 ai 광학 상호 연결을 위한 포토닉스-전자 패키징 플랫폼인 xdipe(x-dimensional integration of photonics and electronics)를 공개했으며 xdfoi 컴퓨팅 통합 플랫폼에 대한 업데이트도 함께 제공 · xdipe는 광자 및 전자 집적 회로(pic 및 eic)의 고밀도 통합을 통해 스위치 및 xpu와 광학 엔진(oe)의 시스템 수준 통합까지 확장",
+                "id": "2035d2fe1c2546657b82",
+                "title": "인텔, HBM 인증을 받아 9x 마스크 영역 AI 패키지 대량 생산 시작",
+                "summary": "As advanced packaging capacity at TSMC remains tight, Intel is using embedded multi-die interconnect bridge (EMIB) technology to expand its push into the AI infrastructure market. Intel Foundry said it has completed high-bandwidth memory (HBM) verification with the three major memory makers, understood to be Samsung Electronics, SK Hynix and Micron, and has begun initial production of AI chip packages measuring 9x the reticle exposure limit",
+                "text": "digitimes.com hbm intel begins mass-producing 9x-mask-area ai packages with hbm cleared as advanced packaging capacity at tsmc remains tight, intel is using embedded multi-die interconnect bridge (emib) technology to expand its push into the ai infrastructure market. intel foundry said it has completed high-bandwidth memory (hbm) verification with the three major memory makers, understood to be samsung electronics, sk hynix and micron, and has begun initial production of ai chip packages measuring 9x the reticle exposure limit. 인텔, hbm 인증을 받아 9x 마스크 영역 ai 패키지 대량 생산 시작 as advanced packaging capacity at tsmc remains tight, intel is using embedded multi-die interconnect bridge (emib) technology to expand its push into the ai infrastructure market. intel foundry said it has completed high-bandwidth memory (hbm) verification with the three major memory makers, understood to be samsung electronics, sk hynix and micron, and has begun initial production of ai chip packages measuring 9x the reticle exposure limit",
                 "source": "digitimes.com",
                 "sourceClass": "authoritative-media",
                 "origin": "live-crawl",
-                "url": "https://www.digitimes.com/news/a20261204pd217/jcet-osat-cpo-tsmc-packaging.html",
-                "date": "2026-12-04"
+                "url": "https://www.digitimes.com/news/a20261207pd217/intel-packaging-hbm-tsmc-technology.html",
+                "date": "2026-12-07"
               }
-            },
-            {
-              "id": "bandwidth",
-              "index": "1",
-              "label": "대역폭",
-              "accent": "#447BA6",
-              "productIds": [
-                "custom-hbm",
-                "ai-n-b"
-              ],
-              "mentions": 0,
-              "sourceCount": 0,
-              "weekly": [
-                {
-                  "week": "2026-10-19",
-                  "count": 0
-                },
-                {
-                  "week": "2026-10-26",
-                  "count": 0
-                },
-                {
-                  "week": "2026-11-02",
-                  "count": 0
-                },
-                {
-                  "week": "2026-11-09",
-                  "count": 0
-                },
-                {
-                  "week": "2026-11-16",
-                  "count": 0
-                },
-                {
-                  "week": "2026-11-23",
-                  "count": 0
-                },
-                {
-                  "week": "2026-11-30",
-                  "count": 0
-                },
-                {
-                  "week": "2026-12-07",
-                  "count": 0
-                }
-              ],
-              "trend": "flat",
-              "delta": 0,
-              "risingTwoWeeks": false
-            },
-            {
-              "id": "capacity",
-              "index": "2",
-              "label": "용량",
-              "accent": "#3E7198",
-              "productIds": [
-                "ai-d-b",
-                "ai-n-d"
-              ],
-              "mentions": 0,
-              "sourceCount": 0,
-              "weekly": [
-                {
-                  "week": "2026-10-19",
-                  "count": 0
-                },
-                {
-                  "week": "2026-10-26",
-                  "count": 0
-                },
-                {
-                  "week": "2026-11-02",
-                  "count": 0
-                },
-                {
-                  "week": "2026-11-09",
-                  "count": 0
-                },
-                {
-                  "week": "2026-11-16",
-                  "count": 0
-                },
-                {
-                  "week": "2026-11-23",
-                  "count": 0
-                },
-                {
-                  "week": "2026-11-30",
-                  "count": 0
-                },
-                {
-                  "week": "2026-12-07",
-                  "count": 0
-                }
-              ],
-              "trend": "flat",
-              "delta": 0,
-              "risingTwoWeeks": false
             },
             {
               "id": "power-thermal",
@@ -20855,11 +20974,18 @@
           },
           "evidenceStream": [
             {
-              "title": "JCET, XDIPE로 TSMC의 COUPE와 맞붙어 3.2T CPO 광학 엔진 출시",
+              "title": "인텔, HBM 인증을 받아 9x 마스크 영역 AI 패키지 대량 생산 시작",
               "source": "digitimes.com",
               "sourceClass": "authoritative-media",
-              "url": "https://www.digitimes.com/news/a20261204pd217/jcet-osat-cpo-tsmc-packaging.html",
-              "date": "2026-12-04"
+              "url": "https://www.digitimes.com/news/a20261207pd217/intel-packaging-hbm-tsmc-technology.html",
+              "date": "2026-12-07"
+            },
+            {
+              "title": "AWS는 CoWoS 위기 속에서도 대만 공급업체인 TSMC에 계속 투자하며 더 빠른 용량 확장을 촉구",
+              "source": "digitimes.com",
+              "sourceClass": "authoritative-media",
+              "url": "https://www.digitimes.com/news/a20261206pd201/aws-tsmc-amazon-cowos-taiwan.html",
+              "date": "2026-12-07"
             },
             {
               "title": "\"DRAM 대부\" Kau, TSMC DRAM 소문을 거부하고 2년 내 CXMT의 10Fab 램프로 인한 과잉 위험 경고",
@@ -20915,8 +21041,8 @@
             "url": "https://www.morganstanley.com/research"
           },
           "buyingCriteria": [],
-          "mentions": 0,
-          "sourceCount": 0,
+          "mentions": 1,
+          "sourceCount": 1,
           "officialEvidenceCount": 0,
           "weekly": [
             {
@@ -20949,7 +21075,7 @@
             },
             {
               "week": "2026-12-07",
-              "count": 0
+              "count": 1
             }
           ],
           "painAxes": [
@@ -21382,7 +21508,15 @@
             "status": "insufficient",
             "generations": []
           },
-          "evidenceStream": [],
+          "evidenceStream": [
+            {
+              "title": "주간 뉴스 정리: 미중 기술 긴장이 심화됨에 따라 AI 수요가 칩 설계, 메모리 공급망 및 제조를 재구성",
+              "source": "digitimes.com",
+              "sourceClass": "authoritative-media",
+              "url": "https://www.digitimes.com/news/a20261207vl200/2026-mediatek-demand-marvell-broadcom.html",
+              "date": "2026-12-07"
+            }
+          ],
           "chipStage": "브로커 추정",
           "chipPortfolio": [],
           "stageLedger": {
@@ -22450,7 +22584,7 @@
       "competitiveDynamics": {
         "eyebrow": "COMPETITIVE DYNAMICS · VALUE CHAIN",
         "description": "AI 수요 → 가속기 → ASIC → 파운드리·패키징 → 네트워크 → 메모리 → OEM/ODM · 공식 원문 관계만",
-        "updatedAt": "2026-12-07T00:42:10.365Z",
+        "updatedAt": "2026-12-07T06:31:13.220Z",
         "defaultView": "skhynixVerified",
         "views": {
           "skhynixVerified": {
@@ -23212,7 +23346,14 @@
                 "stage": "Custom HBM 공동설계 근거",
                 "demandClass": "asic",
                 "servesAccounts": [],
-                "evidenceCount": 0,
+                "latestSignal": {
+                  "title": "AWS는 CoWoS 위기 속에서도 대만 공급업체인 TSMC에 계속 투자하며 더 빠른 용량 확장을 촉구",
+                  "source": "digitimes.com",
+                  "sourceClass": "authoritative-media",
+                  "url": "https://www.digitimes.com/news/a20261206pd201/aws-tsmc-amazon-cowos-taiwan.html",
+                  "date": "2026-12-07"
+                },
+                "evidenceCount": 1,
                 "accent": "#B48E46",
                 "logo": "https://www.google.com/s2/favicons?domain_url=https%3A%2F%2Faws.amazon.com&sz=128",
                 "source": {
@@ -23593,13 +23734,13 @@
                 "demandClass": "gpu",
                 "servesAccounts": [],
                 "latestSignal": {
-                  "title": "High-band memory capacity bottleneck avoidance by Kioxia and Nvidia",
-                  "source": "blocksandfiles.com",
+                  "title": "주간 뉴스 정리: 미중 기술 긴장이 심화됨에 따라 AI 수요가 칩 설계, 메모리 공급망 및 제조를 재구성",
+                  "source": "digitimes.com",
                   "sourceClass": "authoritative-media",
-                  "url": "https://www.blocksandfiles.com/flash/2026/11/30/high-band-memory-capacity-bottleneck-avoidance-by-kioxia-and-nvidia/5313350",
-                  "date": "2026-11-30"
+                  "url": "https://www.digitimes.com/news/a20261207vl200/2026-mediatek-demand-marvell-broadcom.html",
+                  "date": "2026-12-07"
                 },
-                "evidenceCount": 3,
+                "evidenceCount": 4,
                 "accent": "#447BA6",
                 "logo": "https://www.google.com/s2/favicons?domain_url=https%3A%2F%2Fnvidia.com&sz=128",
                 "source": {
@@ -23694,7 +23835,14 @@
                   "OpenAI",
                   "Anthropic"
                 ],
-                "evidenceCount": 0,
+                "latestSignal": {
+                  "title": "주간 뉴스 정리: 미중 기술 긴장이 심화됨에 따라 AI 수요가 칩 설계, 메모리 공급망 및 제조를 재구성",
+                  "source": "digitimes.com",
+                  "sourceClass": "authoritative-media",
+                  "url": "https://www.digitimes.com/news/a20261207vl200/2026-mediatek-demand-marvell-broadcom.html",
+                  "date": "2026-12-07"
+                },
+                "evidenceCount": 1,
                 "accent": "#C26262",
                 "logo": "https://www.google.com/s2/favicons?domain_url=https%3A%2F%2Fbroadcom.com&sz=128",
                 "source": {
@@ -23748,7 +23896,14 @@
                   "Microsoft",
                   "Amazon AWS"
                 ],
-                "evidenceCount": 0,
+                "latestSignal": {
+                  "title": "주간 뉴스 정리: 미중 기술 긴장이 심화됨에 따라 AI 수요가 칩 설계, 메모리 공급망 및 제조를 재구성",
+                  "source": "digitimes.com",
+                  "sourceClass": "authoritative-media",
+                  "url": "https://www.digitimes.com/news/a20261207vl200/2026-mediatek-demand-marvell-broadcom.html",
+                  "date": "2026-12-07"
+                },
+                "evidenceCount": 1,
                 "accent": "#876527",
                 "logo": "https://www.google.com/s2/favicons?domain_url=https%3A%2F%2Fmarvell.com&sz=128",
                 "source": {
@@ -23872,13 +24027,13 @@
                   "Marvell"
                 ],
                 "latestSignal": {
-                  "title": "JCET, XDIPE로 TSMC의 COUPE와 맞붙어 3.2T CPO 광학 엔진 출시",
+                  "title": "인텔, HBM 인증을 받아 9x 마스크 영역 AI 패키지 대량 생산 시작",
                   "source": "digitimes.com",
                   "sourceClass": "authoritative-media",
-                  "url": "https://www.digitimes.com/news/a20261204pd217/jcet-osat-cpo-tsmc-packaging.html",
-                  "date": "2026-12-04"
+                  "url": "https://www.digitimes.com/news/a20261207pd217/intel-packaging-hbm-tsmc-technology.html",
+                  "date": "2026-12-07"
                 },
-                "evidenceCount": 2,
+                "evidenceCount": 3,
                 "accent": "#647785",
                 "logo": "https://www.google.com/s2/favicons?domain_url=https%3A%2F%2Ftsmc.com&sz=128",
                 "source": {
@@ -24482,13 +24637,13 @@
             "demandClass": "gpu",
             "servesAccounts": [],
             "latestSignal": {
-              "title": "High-band memory capacity bottleneck avoidance by Kioxia and Nvidia",
-              "source": "blocksandfiles.com",
+              "title": "주간 뉴스 정리: 미중 기술 긴장이 심화됨에 따라 AI 수요가 칩 설계, 메모리 공급망 및 제조를 재구성",
+              "source": "digitimes.com",
               "sourceClass": "authoritative-media",
-              "url": "https://www.blocksandfiles.com/flash/2026/11/30/high-band-memory-capacity-bottleneck-avoidance-by-kioxia-and-nvidia/5313350",
-              "date": "2026-11-30"
+              "url": "https://www.digitimes.com/news/a20261207vl200/2026-mediatek-demand-marvell-broadcom.html",
+              "date": "2026-12-07"
             },
-            "evidenceCount": 3,
+            "evidenceCount": 4,
             "accent": "#447BA6",
             "logo": "https://www.google.com/s2/favicons?domain_url=https%3A%2F%2Fnvidia.com&sz=128",
             "source": {
@@ -24691,7 +24846,14 @@
             "stage": "Custom HBM 공동설계 근거",
             "demandClass": "asic",
             "servesAccounts": [],
-            "evidenceCount": 0,
+            "latestSignal": {
+              "title": "AWS는 CoWoS 위기 속에서도 대만 공급업체인 TSMC에 계속 투자하며 더 빠른 용량 확장을 촉구",
+              "source": "digitimes.com",
+              "sourceClass": "authoritative-media",
+              "url": "https://www.digitimes.com/news/a20261206pd201/aws-tsmc-amazon-cowos-taiwan.html",
+              "date": "2026-12-07"
+            },
+            "evidenceCount": 1,
             "accent": "#B48E46",
             "logo": "https://www.google.com/s2/favicons?domain_url=https%3A%2F%2Faws.amazon.com&sz=128",
             "source": {
@@ -24943,7 +25105,14 @@
               "OpenAI",
               "Anthropic"
             ],
-            "evidenceCount": 0,
+            "latestSignal": {
+              "title": "주간 뉴스 정리: 미중 기술 긴장이 심화됨에 따라 AI 수요가 칩 설계, 메모리 공급망 및 제조를 재구성",
+              "source": "digitimes.com",
+              "sourceClass": "authoritative-media",
+              "url": "https://www.digitimes.com/news/a20261207vl200/2026-mediatek-demand-marvell-broadcom.html",
+              "date": "2026-12-07"
+            },
+            "evidenceCount": 1,
             "accent": "#C26262",
             "logo": "https://www.google.com/s2/favicons?domain_url=https%3A%2F%2Fbroadcom.com&sz=128",
             "source": {
@@ -24997,7 +25166,14 @@
               "Microsoft",
               "Amazon AWS"
             ],
-            "evidenceCount": 0,
+            "latestSignal": {
+              "title": "주간 뉴스 정리: 미중 기술 긴장이 심화됨에 따라 AI 수요가 칩 설계, 메모리 공급망 및 제조를 재구성",
+              "source": "digitimes.com",
+              "sourceClass": "authoritative-media",
+              "url": "https://www.digitimes.com/news/a20261207vl200/2026-mediatek-demand-marvell-broadcom.html",
+              "date": "2026-12-07"
+            },
+            "evidenceCount": 1,
             "accent": "#876527",
             "logo": "https://www.google.com/s2/favicons?domain_url=https%3A%2F%2Fmarvell.com&sz=128",
             "source": {
@@ -25201,13 +25377,13 @@
               "Marvell"
             ],
             "latestSignal": {
-              "title": "JCET, XDIPE로 TSMC의 COUPE와 맞붙어 3.2T CPO 광학 엔진 출시",
+              "title": "인텔, HBM 인증을 받아 9x 마스크 영역 AI 패키지 대량 생산 시작",
               "source": "digitimes.com",
               "sourceClass": "authoritative-media",
-              "url": "https://www.digitimes.com/news/a20261204pd217/jcet-osat-cpo-tsmc-packaging.html",
-              "date": "2026-12-04"
+              "url": "https://www.digitimes.com/news/a20261207pd217/intel-packaging-hbm-tsmc-technology.html",
+              "date": "2026-12-07"
             },
-            "evidenceCount": 2,
+            "evidenceCount": 3,
             "accent": "#647785",
             "logo": "https://www.google.com/s2/favicons?domain_url=https%3A%2F%2Ftsmc.com&sz=128",
             "source": {
@@ -27712,7 +27888,7 @@
             "sourceClass": "official",
             "evidenceGrade": "OFFICIAL",
             "effectiveAt": "2026-07-08",
-            "ageMonths": 4,
+            "ageMonths": 5,
             "freshnessBand": "current",
             "status": "다년 커스텀 실리콘 약정",
             "source": {
@@ -27868,6 +28044,13 @@
           "whatChanged": [],
           "evidence": [
             {
+              "title": "주간 뉴스 정리: 미중 기술 긴장이 심화됨에 따라 AI 수요가 칩 설계, 메모리 공급망 및 제조를 재구성",
+              "source": "digitimes.com",
+              "sourceClass": "authoritative-media",
+              "url": "https://www.digitimes.com/news/a20261207vl200/2026-mediatek-demand-marvell-broadcom.html",
+              "date": "2026-12-07"
+            },
+            {
               "title": "High-band memory capacity bottleneck avoidance by Kioxia and Nvidia",
               "source": "blocksandfiles.com",
               "sourceClass": "authoritative-media",
@@ -27973,17 +28156,149 @@
           "headline": "Amazon AWS · Trainium4 · Inferentia2 · Bedrock",
           "layer": "end-customer",
           "decisionQuestion": "NVHBM Qualification · NVLink/MGX Interop · Rack Power/TCO",
-          "topPainAxes": [],
+          "topPainAxes": [
+            {
+              "id": "capacity",
+              "index": "2",
+              "label": "용량",
+              "accent": "#3E7198",
+              "productIds": [
+                "ai-d-b",
+                "ai-n-d"
+              ],
+              "mentions": 1,
+              "sourceCount": 1,
+              "weekly": [
+                {
+                  "week": "2026-10-19",
+                  "count": 0
+                },
+                {
+                  "week": "2026-10-26",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-02",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-09",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-16",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-23",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-30",
+                  "count": 0
+                },
+                {
+                  "week": "2026-12-07",
+                  "count": 1
+                }
+              ],
+              "trend": "up",
+              "delta": 1,
+              "risingTwoWeeks": false,
+              "latest": {
+                "id": "49618b235ca62845211f",
+                "title": "AWS는 CoWoS 위기 속에서도 대만 공급업체인 TSMC에 계속 투자하며 더 빠른 용량 확장을 촉구",
+                "summary": "Amazon Web Services(AWS)는 AI 수요로 인해 CoWoS 첨단 패키징에 대한 용량 제약이 있는 가운데 선호 파트너가 TSMC, ASE, Unimicron과 같은 대만 공급업체로 남아 있다고 밝혔음",
+                "text": "digitimes.com packaging aws still bets on tsmc, taiwan suppliers amid cowos crunch, urges faster capacity expansion amazon web services (aws) stated that its preferred partners remain taiwanese suppliers, such as tsmc, ase, and unimicron, amid capacity constraints for cowos advanced packaging driven by ai demand. aws는 cowos 위기 속에서도 대만 공급업체인 tsmc에 계속 투자하며 더 빠른 용량 확장을 촉구 · amazon web services(aws)는 ai 수요로 인해 cowos 첨단 패키징에 대한 용량 제약이 있는 가운데 선호 파트너가 tsmc, ase, unimicron과 같은 대만 공급업체로 남아 있다고 밝혔음",
+                "source": "digitimes.com",
+                "sourceClass": "authoritative-media",
+                "origin": "live-crawl",
+                "url": "https://www.digitimes.com/news/a20261206pd201/aws-tsmc-amazon-cowos-taiwan.html",
+                "date": "2026-12-07"
+              }
+            },
+            {
+              "id": "package-foundry",
+              "index": "4",
+              "label": "패키징·파운드리",
+              "accent": "#B48E46",
+              "productIds": [
+                "custom-hbm"
+              ],
+              "mentions": 1,
+              "sourceCount": 1,
+              "weekly": [
+                {
+                  "week": "2026-10-19",
+                  "count": 0
+                },
+                {
+                  "week": "2026-10-26",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-02",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-09",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-16",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-23",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-30",
+                  "count": 0
+                },
+                {
+                  "week": "2026-12-07",
+                  "count": 1
+                }
+              ],
+              "trend": "up",
+              "delta": 1,
+              "risingTwoWeeks": false,
+              "latest": {
+                "id": "49618b235ca62845211f",
+                "title": "AWS는 CoWoS 위기 속에서도 대만 공급업체인 TSMC에 계속 투자하며 더 빠른 용량 확장을 촉구",
+                "summary": "Amazon Web Services(AWS)는 AI 수요로 인해 CoWoS 첨단 패키징에 대한 용량 제약이 있는 가운데 선호 파트너가 TSMC, ASE, Unimicron과 같은 대만 공급업체로 남아 있다고 밝혔음",
+                "text": "digitimes.com packaging aws still bets on tsmc, taiwan suppliers amid cowos crunch, urges faster capacity expansion amazon web services (aws) stated that its preferred partners remain taiwanese suppliers, such as tsmc, ase, and unimicron, amid capacity constraints for cowos advanced packaging driven by ai demand. aws는 cowos 위기 속에서도 대만 공급업체인 tsmc에 계속 투자하며 더 빠른 용량 확장을 촉구 · amazon web services(aws)는 ai 수요로 인해 cowos 첨단 패키징에 대한 용량 제약이 있는 가운데 선호 파트너가 tsmc, ase, unimicron과 같은 대만 공급업체로 남아 있다고 밝혔음",
+                "source": "digitimes.com",
+                "sourceClass": "authoritative-media",
+                "origin": "live-crawl",
+                "url": "https://www.digitimes.com/news/a20261206pd201/aws-tsmc-amazon-cowos-taiwan.html",
+                "date": "2026-12-07"
+              }
+            }
+          ],
           "whyLost": [],
           "generationProgression": {
             "status": "insufficient",
             "generations": []
           },
-          "recommendedProductIds": [],
+          "recommendedProductIds": [
+            "ai-d-b",
+            "ai-n-d",
+            "custom-hbm"
+          ],
           "dealEvents": [],
           "supplierAlerts": [],
           "whatChanged": [],
-          "evidence": []
+          "evidence": [
+            {
+              "title": "AWS는 CoWoS 위기 속에서도 대만 공급업체인 TSMC에 계속 투자하며 더 빠른 용량 확장을 촉구",
+              "source": "digitimes.com",
+              "sourceClass": "authoritative-media",
+              "url": "https://www.digitimes.com/news/a20261206pd201/aws-tsmc-amazon-cowos-taiwan.html",
+              "date": "2026-12-07"
+            }
+          ]
         },
         {
           "accountId": "oracle",
@@ -28149,7 +28464,15 @@
           "dealEvents": [],
           "supplierAlerts": [],
           "whatChanged": [],
-          "evidence": []
+          "evidence": [
+            {
+              "title": "주간 뉴스 정리: 미중 기술 긴장이 심화됨에 따라 AI 수요가 칩 설계, 메모리 공급망 및 제조를 재구성",
+              "source": "digitimes.com",
+              "sourceClass": "authoritative-media",
+              "url": "https://www.digitimes.com/news/a20261207vl200/2026-mediatek-demand-marvell-broadcom.html",
+              "date": "2026-12-07"
+            }
+          ]
         },
         {
           "accountId": "openai",
@@ -28282,7 +28605,7 @@
           },
           "servesAccounts": [],
           "buyingCriteria": [],
-          "mentions": 3,
+          "mentions": 4,
           "sourceCount": 3,
           "officialEvidenceCount": 0,
           "weekly": [
@@ -28316,7 +28639,7 @@
             },
             {
               "week": "2026-12-07",
-              "count": 0
+              "count": 1
             }
           ],
           "painAxes": [
@@ -28770,6 +29093,13 @@
             "generations": []
           },
           "evidenceStream": [
+            {
+              "title": "주간 뉴스 정리: 미중 기술 긴장이 심화됨에 따라 AI 수요가 칩 설계, 메모리 공급망 및 제조를 재구성",
+              "source": "digitimes.com",
+              "sourceClass": "authoritative-media",
+              "url": "https://www.digitimes.com/news/a20261207vl200/2026-mediatek-demand-marvell-broadcom.html",
+              "date": "2026-12-07"
+            },
             {
               "title": "High-band memory capacity bottleneck avoidance by Kioxia and Nvidia",
               "source": "blocksandfiles.com",
@@ -30758,8 +31088,8 @@
           },
           "servesAccounts": [],
           "buyingCriteria": [],
-          "mentions": 0,
-          "sourceCount": 0,
+          "mentions": 1,
+          "sourceCount": 1,
           "officialEvidenceCount": 0,
           "weekly": [
             {
@@ -30792,10 +31122,129 @@
             },
             {
               "week": "2026-12-07",
-              "count": 0
+              "count": 1
             }
           ],
           "painAxes": [
+            {
+              "id": "capacity",
+              "index": "2",
+              "label": "용량",
+              "accent": "#3E7198",
+              "productIds": [
+                "ai-d-b",
+                "ai-n-d"
+              ],
+              "mentions": 1,
+              "sourceCount": 1,
+              "weekly": [
+                {
+                  "week": "2026-10-19",
+                  "count": 0
+                },
+                {
+                  "week": "2026-10-26",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-02",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-09",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-16",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-23",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-30",
+                  "count": 0
+                },
+                {
+                  "week": "2026-12-07",
+                  "count": 1
+                }
+              ],
+              "trend": "up",
+              "delta": 1,
+              "risingTwoWeeks": false,
+              "latest": {
+                "id": "49618b235ca62845211f",
+                "title": "AWS는 CoWoS 위기 속에서도 대만 공급업체인 TSMC에 계속 투자하며 더 빠른 용량 확장을 촉구",
+                "summary": "Amazon Web Services(AWS)는 AI 수요로 인해 CoWoS 첨단 패키징에 대한 용량 제약이 있는 가운데 선호 파트너가 TSMC, ASE, Unimicron과 같은 대만 공급업체로 남아 있다고 밝혔음",
+                "text": "digitimes.com packaging aws still bets on tsmc, taiwan suppliers amid cowos crunch, urges faster capacity expansion amazon web services (aws) stated that its preferred partners remain taiwanese suppliers, such as tsmc, ase, and unimicron, amid capacity constraints for cowos advanced packaging driven by ai demand. aws는 cowos 위기 속에서도 대만 공급업체인 tsmc에 계속 투자하며 더 빠른 용량 확장을 촉구 · amazon web services(aws)는 ai 수요로 인해 cowos 첨단 패키징에 대한 용량 제약이 있는 가운데 선호 파트너가 tsmc, ase, unimicron과 같은 대만 공급업체로 남아 있다고 밝혔음",
+                "source": "digitimes.com",
+                "sourceClass": "authoritative-media",
+                "origin": "live-crawl",
+                "url": "https://www.digitimes.com/news/a20261206pd201/aws-tsmc-amazon-cowos-taiwan.html",
+                "date": "2026-12-07"
+              }
+            },
+            {
+              "id": "package-foundry",
+              "index": "4",
+              "label": "패키징·파운드리",
+              "accent": "#B48E46",
+              "productIds": [
+                "custom-hbm"
+              ],
+              "mentions": 1,
+              "sourceCount": 1,
+              "weekly": [
+                {
+                  "week": "2026-10-19",
+                  "count": 0
+                },
+                {
+                  "week": "2026-10-26",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-02",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-09",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-16",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-23",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-30",
+                  "count": 0
+                },
+                {
+                  "week": "2026-12-07",
+                  "count": 1
+                }
+              ],
+              "trend": "up",
+              "delta": 1,
+              "risingTwoWeeks": false,
+              "latest": {
+                "id": "49618b235ca62845211f",
+                "title": "AWS는 CoWoS 위기 속에서도 대만 공급업체인 TSMC에 계속 투자하며 더 빠른 용량 확장을 촉구",
+                "summary": "Amazon Web Services(AWS)는 AI 수요로 인해 CoWoS 첨단 패키징에 대한 용량 제약이 있는 가운데 선호 파트너가 TSMC, ASE, Unimicron과 같은 대만 공급업체로 남아 있다고 밝혔음",
+                "text": "digitimes.com packaging aws still bets on tsmc, taiwan suppliers amid cowos crunch, urges faster capacity expansion amazon web services (aws) stated that its preferred partners remain taiwanese suppliers, such as tsmc, ase, and unimicron, amid capacity constraints for cowos advanced packaging driven by ai demand. aws는 cowos 위기 속에서도 대만 공급업체인 tsmc에 계속 투자하며 더 빠른 용량 확장을 촉구 · amazon web services(aws)는 ai 수요로 인해 cowos 첨단 패키징에 대한 용량 제약이 있는 가운데 선호 파트너가 tsmc, ase, unimicron과 같은 대만 공급업체로 남아 있다고 밝혔음",
+                "source": "digitimes.com",
+                "sourceClass": "authoritative-media",
+                "origin": "live-crawl",
+                "url": "https://www.digitimes.com/news/a20261206pd201/aws-tsmc-amazon-cowos-taiwan.html",
+                "date": "2026-12-07"
+              }
+            },
             {
               "id": "bandwidth",
               "index": "1",
@@ -30846,109 +31295,12 @@
               "risingTwoWeeks": false
             },
             {
-              "id": "capacity",
-              "index": "2",
-              "label": "용량",
-              "accent": "#3E7198",
-              "productIds": [
-                "ai-d-b",
-                "ai-n-d"
-              ],
-              "mentions": 0,
-              "sourceCount": 0,
-              "weekly": [
-                {
-                  "week": "2026-10-19",
-                  "count": 0
-                },
-                {
-                  "week": "2026-10-26",
-                  "count": 0
-                },
-                {
-                  "week": "2026-11-02",
-                  "count": 0
-                },
-                {
-                  "week": "2026-11-09",
-                  "count": 0
-                },
-                {
-                  "week": "2026-11-16",
-                  "count": 0
-                },
-                {
-                  "week": "2026-11-23",
-                  "count": 0
-                },
-                {
-                  "week": "2026-11-30",
-                  "count": 0
-                },
-                {
-                  "week": "2026-12-07",
-                  "count": 0
-                }
-              ],
-              "trend": "flat",
-              "delta": 0,
-              "risingTwoWeeks": false
-            },
-            {
               "id": "power-thermal",
               "index": "3",
               "label": "전력·열",
               "accent": "#30A59D",
               "productIds": [
                 "ai-d-o"
-              ],
-              "mentions": 0,
-              "sourceCount": 0,
-              "weekly": [
-                {
-                  "week": "2026-10-19",
-                  "count": 0
-                },
-                {
-                  "week": "2026-10-26",
-                  "count": 0
-                },
-                {
-                  "week": "2026-11-02",
-                  "count": 0
-                },
-                {
-                  "week": "2026-11-09",
-                  "count": 0
-                },
-                {
-                  "week": "2026-11-16",
-                  "count": 0
-                },
-                {
-                  "week": "2026-11-23",
-                  "count": 0
-                },
-                {
-                  "week": "2026-11-30",
-                  "count": 0
-                },
-                {
-                  "week": "2026-12-07",
-                  "count": 0
-                }
-              ],
-              "trend": "flat",
-              "delta": 0,
-              "risingTwoWeeks": false
-            },
-            {
-              "id": "package-foundry",
-              "index": "4",
-              "label": "패키징·파운드리",
-              "accent": "#B48E46",
-              "productIds": [
-                "custom-hbm"
               ],
               "mentions": 0,
               "sourceCount": 0,
@@ -31225,7 +31577,15 @@
             "status": "insufficient",
             "generations": []
           },
-          "evidenceStream": [],
+          "evidenceStream": [
+            {
+              "title": "AWS는 CoWoS 위기 속에서도 대만 공급업체인 TSMC에 계속 투자하며 더 빠른 용량 확장을 촉구",
+              "source": "digitimes.com",
+              "sourceClass": "authoritative-media",
+              "url": "https://www.digitimes.com/news/a20261206pd201/aws-tsmc-amazon-cowos-taiwan.html",
+              "date": "2026-12-07"
+            }
+          ],
           "chipStage": "Trainium4 · NVHBM 공동 설계",
           "stageLedger": {
             "stage": "DESIGN",
@@ -34294,8 +34654,8 @@
             "source": "Marvell Custom ASIC",
             "url": "https://www.marvell.com/products/custom-asic.html"
           },
-          "mentions": 0,
-          "sourceCount": 0,
+          "mentions": 1,
+          "sourceCount": 1,
           "officialEvidenceCount": 0,
           "weekly": [
             {
@@ -34328,7 +34688,7 @@
             },
             {
               "week": "2026-12-07",
-              "count": 0
+              "count": 1
             }
           ],
           "painAxes": [
@@ -34761,7 +35121,15 @@
             "status": "insufficient",
             "generations": []
           },
-          "evidenceStream": [],
+          "evidenceStream": [
+            {
+              "title": "주간 뉴스 정리: 미중 기술 긴장이 심화됨에 따라 AI 수요가 칩 설계, 메모리 공급망 및 제조를 재구성",
+              "source": "digitimes.com",
+              "sourceClass": "authoritative-media",
+              "url": "https://www.digitimes.com/news/a20261207vl200/2026-mediatek-demand-marvell-broadcom.html",
+              "date": "2026-12-07"
+            }
+          ],
           "chipStage": "공식 Custom ASIC 플랫폼",
           "stageLedger": {
             "stage": "UNVERIFIED",
@@ -38615,8 +38983,8 @@
             "minMentions": 2,
             "minSources": 2
           },
-          "mentions": 0,
-          "sourceCount": 0,
+          "mentions": 1,
+          "sourceCount": 1,
           "weekly": [
             {
               "week": "2026-10-19",
@@ -38648,9 +39016,20 @@
             },
             {
               "week": "2026-12-07",
-              "count": 0
+              "count": 1
             }
           ],
+          "latest": {
+            "id": "0e178dfdf8452cd2bdc9",
+            "title": "DNP invests JPY43B in TGV glass core substrate line",
+            "summary": "다이닛폰프린팅(DNP)은 차세대 반도체용 TGV(Through Glass Via) 유리 코어 기판을 대량 생산하기 위해 일본 사이타마현 구키 공장에 새로운 생산 라인을 구축한다고 3일 밝혔다",
+            "text": "digitimes.com aidemand dnp invests jpy43b in tgv glass core substrate line dai nippon printing (dnp) announced on december 3 that it will build a new production line at its kuki plant in saitama prefecture, japan to mass-produce through-glass via (tgv) glass core substrates for next-generation semiconductors. dnp invests jpy43b in tgv glass core substrate line 다이닛폰프린팅(dnp)은 차세대 반도체용 tgv(through glass via) 유리 코어 기판을 대량 생산하기 위해 일본 사이타마현 구키 공장에 새로운 생산 라인을 구축한다고 3일 밝혔다",
+            "source": "digitimes.com",
+            "sourceClass": "authoritative-media",
+            "origin": "live-crawl",
+            "url": "https://www.digitimes.com/news/a20261204pd229/substrate-dai-nippon-printing-production-tgv-plant.html",
+            "date": "2026-12-07"
+          },
           "status": "monitoring",
           "evidenceStatus": "insufficient",
           "evidenceLabel": "MONITORING",
@@ -38692,8 +39071,8 @@
             "minMentions": 2,
             "minSources": 2
           },
-          "mentions": 1,
-          "sourceCount": 1,
+          "mentions": 0,
+          "sourceCount": 0,
           "weekly": [
             {
               "week": "2026-10-19",
@@ -38721,24 +39100,13 @@
             },
             {
               "week": "2026-11-30",
-              "count": 1
+              "count": 0
             },
             {
               "week": "2026-12-07",
               "count": 0
             }
           ],
-          "latest": {
-            "id": "4f60550962e3c7e02882",
-            "title": "JCET, XDIPE로 TSMC의 COUPE와 맞붙어 3.2T CPO 광학 엔진 출시",
-            "summary": "중국 최대 아웃소싱 반도체 조립 및 테스트(OSAT) 회사인 JCET 그룹은 2026 APDC(Advanced Packaging Developers Conference)에서 AI 광학 상호 연결을 위한 포토닉스-전자 패키징 플랫폼인 XDIPE(X-Dimensional Integration of Photonics and Electronics)를 공개했으며 XDFOI 컴퓨팅 통합 플랫폼에 대한 업데이트도 함께 제공 · XDIPE는 광자 및 전자 집적 회로(PIC 및 EIC)의 고밀도 통합을 통해 스위치 및 XPU와 광학 엔진(OE)의 시스템 수준 통합까지 확장",
-            "text": "digitimes.com packaging jcet takes on tsmc's coupe with xdipe, shipping 3.2t cpo optical engines jcet group, china's largest outsourced semiconductor assembly and test (osat) firm, unveiled xdipe (x-dimensional integration of photonics and electronics), a photonics-electronics packaging platform for ai optical interconnects, at the 2026 advanced packaging developers conference (apdc), alongside updates to its xdfoi computing integration platform. xdipe spans high-density integration of photonic and electronic integrated circuits (pics and eics) through to system-level integration of optical engines (oes) with switches and xpus. jcet, xdipe로 tsmc의 coupe와 맞붙어 3.2t cpo 광학 엔진 출시 중국 최대 아웃소싱 반도체 조립 및 테스트(osat) 회사인 jcet 그룹은 2026 apdc(advanced packaging developers conference)에서 ai 광학 상호 연결을 위한 포토닉스-전자 패키징 플랫폼인 xdipe(x-dimensional integration of photonics and electronics)를 공개했으며 xdfoi 컴퓨팅 통합 플랫폼에 대한 업데이트도 함께 제공 · xdipe는 광자 및 전자 집적 회로(pic 및 eic)의 고밀도 통합을 통해 스위치 및 xpu와 광학 엔진(oe)의 시스템 수준 통합까지 확장",
-            "source": "digitimes.com",
-            "sourceClass": "authoritative-media",
-            "origin": "live-crawl",
-            "url": "https://www.digitimes.com/news/a20261204pd217/jcet-osat-cpo-tsmc-packaging.html",
-            "date": "2026-12-04"
-          },
           "status": "monitoring",
           "evidenceStatus": "insufficient",
           "evidenceLabel": "MONITORING",
@@ -39553,7 +39921,7 @@
       ],
       "whatChanged": {
         "windowDays": 7,
-        "generatedAt": "2026-12-07T00:40:42.758Z",
+        "generatedAt": "2026-12-07T06:29:45.539Z",
         "items": [],
         "newItems": [],
         "newCount": 0,
@@ -39688,17 +40056,17 @@
         "ageDays": 1
       },
       {
-        "title": "Goldman Sachs는 Sandisk NAND를 선호하며 신규 공급은 제한적이며 DRAM 부족은 계속될 것으로 예상",
-        "summary": "골드만삭스는 2027년까지 AI 서버에 대한 수요가 계속해서 메모리 공급을 앞지를 것으로 낙관하고 있으며 마이크론 테크놀로지의 투자 등급을 상향 조정하기로 결정 · 그러나 골드만삭스는 마이크론에 비해 플래시 메모리 모듈 공급업체인 샌디스크에 대해 더 낙관적이다 · 주요 고려사항으로는 낸드플래시 메모리(NAND Flash…",
-        "url": "https://finance.technews.tw/2026/12/04/goldman-sachs-turns-bullish-on-sandisk/",
-        "source": "finance.technews.tw",
-        "publishedAt": "2026-12-04",
+        "title": "AI 스마트폰 붐과 메모리 위기의 충돌: 칩 제조사들이 교착 상태를 극복하는 방법",
+        "summary": "Surging mobile memory prices have prompted smartphone vendors to scale back entry-level and midrange launches and raise retail prices, driving projections for a 15% to 20% drop in…",
+        "url": "https://www.digitimes.com/news/a20261207PD212/mobile-chipmakers-dram-technology-npu.html",
+        "source": "digitimes.com",
+        "publishedAt": "2026-12-07",
         "sourceClass": "authoritative-media",
         "evidenceLevel": "Watch",
         "topics": [
           {
-            "id": "serving",
-            "label": "LLM SERVING"
+            "id": "rag",
+            "label": "RAG / VECTOR"
           },
           {
             "id": "accelerator",
@@ -39706,14 +40074,14 @@
           }
         ],
         "freshness": "fresh",
-        "ageDays": 3
+        "ageDays": 0
       },
       {
-        "title": "ASolid Technology eyes Macronix 96-layer 3D NAND eMMC order for 1H27",
-        "summary": "메모리는 2026년에 초성장 주기에 진입하고 있지만 NAND 플래시 컨트롤러 제조업체인 ASolid Technology의 운영은 이에 따라 성장하지 못했음 · 주로 공급망이 비AI 애플리케이션용 NAND 플래시 출하에 대해 보수적인 입장을 유지했기 때문 · 업계 소식통에 따르면 Macronix International이…",
-        "url": "https://www.digitimes.com/news/a20261204PD227/nand-3d-emmc-2026-market.html",
-        "source": "digitimes.com",
-        "publishedAt": "2026-12-06",
+        "title": "AI 메모리 연결 아키텍처의 병목 현상을 목표로 Astera Labs는 타이베이와 신주에 연구소 규모를 확장",
+        "summary": "고속 연결 솔루션의 주요 제조업체인 Astera Labs는 오늘 대만의 R&D 팀과 연구소의 규모를 크게 확장할 것이라고 발표 · 기존 타이베이 연구소의 공간 규모를 4배로 확장하고, 신주에 현재 타이베이 연구소의 10배 규모인 새로운 연구소를 건립할 계획이다 · 또한 AI 메모리 연결 아키텍처의 병목 현상을 해결하기…",
+        "url": "https://technews.tw/2026/12/07/memory-controller/",
+        "source": "technews.tw",
+        "publishedAt": "2026-12-07",
         "sourceClass": "authoritative-media",
         "evidenceLevel": "Watch",
         "topics": [
@@ -39723,14 +40091,47 @@
           }
         ],
         "freshness": "fresh",
-        "ageDays": 1
+        "ageDays": 0
       },
       {
-        "title": "메모리 가격 인상 외에도 아이폰18 양산 지연도 테르누스 결정과 관련 있는 것으로 전해진다",
-        "summary": "애플은 2027년 봄 표준형 아이폰18을 출시할 것으로 예상됐으나, 양산 일정이 늦어졌다는 소식이 자주 보도 · Weibo 내부 고발자 \"Dingjiao Digital\"의 최신 소식에 따르면, 메모리 가격의 지속적인 상승과 더불어 Apple CEO John Ternus의 전략적 결정도 iPhone 18 생산 일정에 영향…",
-        "url": "https://finance.technews.tw/2026/12/06/iphone-18-mass-production-delay/",
+        "title": "인텔, HBM 인증을 받아 9x 마스크 영역 AI 패키지 대량 생산 시작",
+        "summary": "As advanced packaging capacity at TSMC remains tight, Intel is using embedded multi-die interconnect bridge (EMIB) technology to expand its push into the AI infrastructure market.…",
+        "url": "https://www.digitimes.com/news/a20261207PD217/intel-packaging-hbm-tsmc-technology.html",
+        "source": "digitimes.com",
+        "publishedAt": "2026-12-07",
+        "sourceClass": "authoritative-media",
+        "evidenceLevel": "Watch",
+        "topics": [
+          {
+            "id": "accelerator",
+            "label": "ACCELERATOR / MEMORY"
+          }
+        ],
+        "freshness": "fresh",
+        "ageDays": 0
+      },
+      {
+        "title": "CXMT, 삼성·SKHY보다 앞서 40% 수율로 HBM3E 출시",
+        "summary": "China's biggest effort to fix its shortage of AI memory has reached a milestone. According to a Morgan Stanley report, ChangXin Memory Technologies (CXMT) began mass-producing HBM…",
+        "url": "https://www.digitimes.com/news/a20261207VL216/hbm3e-cxmt-sk-hynix-hbm-samsung.html",
+        "source": "digitimes.com",
+        "publishedAt": "2026-12-07",
+        "sourceClass": "authoritative-media",
+        "evidenceLevel": "Watch",
+        "topics": [
+          {
+            "id": "accelerator",
+            "label": "ACCELERATOR / MEMORY"
+          }
+        ],
+        "freshness": "fresh",
+        "ageDays": 0
+      },
+      {
+        "title": "Tongbao Semiconductor는 연말 이전에 혁신위원회 상장을 신청할 예정! PQC 정보 보안 및 ASIC의 이중 트랙 레이아웃 심화",
+        "url": "https://finance.technews.tw/2026/12/07/pqc-asic/",
         "source": "finance.technews.tw",
-        "publishedAt": "2026-12-06",
+        "publishedAt": "2026-12-07",
         "sourceClass": "authoritative-media",
         "evidenceLevel": "Watch",
         "topics": [
@@ -39740,41 +40141,7 @@
           }
         ],
         "freshness": "fresh",
-        "ageDays": 1
-      },
-      {
-        "title": "기술 포럼 2027: 메모리 가격 인상으로 노트북 성장이 방해를 받음 · 복구에는 5년이 걸릴 수 있음",
-        "summary": "The notebook industry may need five years to recover from the impact of soaring memory prices, according to analyst Henry Chang. Notebook shipments are expected to fall more than…",
-        "url": "https://www.digitimes.com/news/a20261202PD237/notebooks-shipments-manufacturing-memory-price-2027.html",
-        "source": "digitimes.com",
-        "publishedAt": "2026-12-05",
-        "sourceClass": "authoritative-media",
-        "evidenceLevel": "Watch",
-        "topics": [
-          {
-            "id": "accelerator",
-            "label": "ACCELERATOR / MEMORY"
-          }
-        ],
-        "freshness": "fresh",
-        "ageDays": 2
-      },
-      {
-        "title": "Kioxia CD9P-R 7.68TB SSD 리뷰: 읽기 집약적인 서버를 위한 안정적인 Gen 5 성능",
-        "summary": "사양표에서는 이 1 DWPD E3.S 드라이브가 덜 판매",
-        "url": "https://www.tomshardware.com/pc-components/ssds/kioxia-cd9p-r-7-68tb-ssd-review",
-        "source": "tomshardware.com",
-        "publishedAt": "2026-12-04",
-        "sourceClass": "authoritative-media",
-        "evidenceLevel": "Watch",
-        "topics": [
-          {
-            "id": "accelerator",
-            "label": "ACCELERATOR / MEMORY"
-          }
-        ],
-        "freshness": "fresh",
-        "ageDays": 3
+        "ageDays": 0
       }
     ],
     "reportPolicy": {
@@ -39919,12 +40286,12 @@
           "microsoft-ai-infra"
         ],
         "currentSignal": {
-          "title": "메모리 벽 확장: AI용 Sandisk의 고대역폭 플래시 뒤에 ...",
+          "title": "AWS는 CoWoS 위기 속에서도 대만 공급업체인 TSMC에 계속 투자하며 더 빠른 용량 확장을 촉구",
           "decision": "고객 인증·공급 일정·베이스 다이·패키징 병목을 함께 확인한 뒤 프리미엄 캐파를 배분",
-          "source": "sandisk.com",
-          "url": "https://www.sandisk.com/company/newsroom/blogs/2025/scaling-beyond-the-wall-inside-sandisks-high-bandwidth-flash-for-ai",
-          "publishedAt": "2026-12-06",
-          "evidenceLevel": "Confirmed"
+          "source": "digitimes.com",
+          "url": "https://www.digitimes.com/news/a20261206PD201/aws-tsmc-amazon-cowos-taiwan.html",
+          "publishedAt": "2026-12-07",
+          "evidenceLevel": "Reported"
         }
       },
       {
@@ -39966,12 +40333,12 @@
           "marvell-custom-hbm"
         ],
         "currentSignal": {
-          "title": "ASolid Technology eyes Macronix 96-layer 3D NAND eMMC order for 1H27",
+          "title": "메모리 벽 확장: AI용 Sandisk의 고대역폭 플래시 뒤에 ...",
           "decision": "NAND 계약가·웨이퍼 가격·eSSD 고객 신호를 분리해 Dalian/Solidigm의 제품 믹스와 가격 방어를 결정",
-          "source": "digitimes.com",
-          "url": "https://www.digitimes.com/news/a20261204PD227/nand-3d-emmc-2026-market.html",
+          "source": "sandisk.com",
+          "url": "https://www.sandisk.com/company/newsroom/blogs/2025/scaling-beyond-the-wall-inside-sandisks-high-bandwidth-flash-for-ai",
           "publishedAt": "2026-12-06",
-          "evidenceLevel": "Watch"
+          "evidenceLevel": "Confirmed"
         }
       },
       {
@@ -40014,12 +40381,12 @@
           "microsoft-ai-infra"
         ],
         "currentSignal": {
-          "title": "기술 포럼 2027: 엣지 AI 칩 경쟁은 누가 시스템을 소유하는지에 대한 싸움으로 변하고 있음",
-          "decision": "출하량과 대당 탑재량을 분리하고 고객 CapEx·전력·패키징 제약을 반영해 제품군 시나리오를 갱신",
-          "source": "digitimes.com",
-          "url": "https://www.digitimes.com/news/a20261202VL229/2027-industrial-processor-hardware-chipmakers.html",
-          "publishedAt": "2026-12-04",
-          "evidenceLevel": "Reported"
+          "title": "Broadcom × Meta MTIA · 공식 Baseline",
+          "decision": "GSM·HBM Business·MSR과 외부 파트너의 결정을 LTA·Qualification·Capacity·90일 실행으로 연결",
+          "source": "Broadcom × Meta MTIA",
+          "url": "https://investors.broadcom.com/node/64236/pdf",
+          "publishedAt": "2026-12-07T06:31:13.220Z",
+          "evidenceLevel": "Official baseline"
         }
       }
     ],
@@ -40061,8 +40428,8 @@
       },
       "enabled": true
     },
-    "runId": "47722302728",
-    "generatedAt": "2026-12-07T00:42:10.365Z",
+    "runId": "47762149166",
+    "generatedAt": "2026-12-07T06:31:13.220Z",
     "liveEvidenceCount": 3,
     "automation": {
       "taxonomy": "three-pillar-mece",
@@ -40400,8 +40767,8 @@
         "gate": "Thermal · Reliability · Density · Supply · Commercial Ramp"
       }
     ],
-    "runId": "47722302728",
-    "generatedAt": "2026-12-07T00:42:10.365Z",
+    "runId": "47762149166",
+    "generatedAt": "2026-12-07T06:31:13.220Z",
     "sources": [
       {
         "id": "skhynix-dtf-2026",
@@ -41187,8 +41554,8 @@
       "scheduleHours": 6,
       "failClosed": true
     },
-    "generatedAt": "2026-12-07T00:42:10.365Z",
-    "runId": "47722302728"
+    "generatedAt": "2026-12-07T06:31:13.220Z",
+    "runId": "47762149166"
   },
   "workloadOptimization": {
     "title": "Data Center Workload Optimization · Bottleneck-to-PoC",
@@ -41429,12 +41796,12 @@
         "근거 없는 답변율"
       ],
       "liveControl": {
-        "freshnessScore": 90.9,
+        "freshnessScore": 91.7,
         "freshnessStatus": "current",
         "retrievalStatus": "pass",
         "citationCoveragePct": 100,
         "trackCoveragePct": 100,
-        "indexedAt": "2026-12-06T15:30:16.888Z"
+        "indexedAt": "2026-12-07T06:29:45.096Z"
       }
     },
     "sources": [
@@ -41571,8 +41938,8 @@
       }
     ],
     "currentSignals": [],
-    "generatedAt": "2026-12-07T00:42:10.365Z",
-    "runId": "47722302728"
+    "generatedAt": "2026-12-07T06:31:13.220Z",
+    "runId": "47762149166"
   },
   "agentCouncil": {
     "title": "AI Infra Planning Agent Council",
@@ -41586,7 +41953,7 @@
         "phase": "NOW",
         "tabLabel": "Custom HBM",
         "title": "Customized Memory Consulting · Custom HBM",
-        "subtitle": "sandisk.com · 2026-12-06",
+        "subtitle": "digitimes.com · 2026-12-07",
         "answerTitle": "검증된 Ramp와 Custom Co-Design을 분리 운영",
         "recommendation": "TWO-TRACK",
         "question": "고객별 Workload 요구를 HBM·Base-Die·Package·Capacity 공동설계와 수익성으로 어떻게 연결할 것인가?",
@@ -41599,20 +41966,20 @@
         "stop": "고객별 HBM4 인증 일정, 패키징 할당 또는 양산 수율의 공식 변경",
         "latest": {
           "pending": false,
-          "title": "메모리 벽 확장: AI용 Sandisk의 고대역폭 플래시 뒤에 ...",
-          "summary": "새로운 형태의 NAND인 고대역폭 플래시(HBF)는 무제한 용량 HBM의 2.2% 이내의 성능을 제공하는 동시에 메모리 용량을 크게 늘려 기존 HBM이 지원할 수 없는 AI 서비스를 제공 · Sandisk의 CBA(CMOS direct Bonded to Array) 기술로 구동되는 HBF는 단일 아키텍처에 탁월한 속도, 밀도 및 에너지 효율성을 결합하여 고대역폭 메모리의 새로운 표준을 설정",
-          "source": "sandisk.com",
-          "url": "https://www.sandisk.com/company/newsroom/blogs/2025/scaling-beyond-the-wall-inside-sandisks-high-bandwidth-flash-for-ai",
-          "publishedAt": "2026-12-06",
-          "evidenceLevel": "Confirmed",
-          "sourceClass": "official"
+          "title": "AWS는 CoWoS 위기 속에서도 대만 공급업체인 TSMC에 계속 투자하며 더 빠른 용량 확장을 촉구",
+          "summary": "Amazon Web Services(AWS)는 AI 수요로 인해 CoWoS 첨단 패키징에 대한 용량 제약이 있는 가운데 선호 파트너가 TSMC, ASE, Unimicron과 같은 대만 공급업체로 남아 있다고 밝혔음",
+          "source": "digitimes.com",
+          "url": "https://www.digitimes.com/news/a20261206PD201/aws-tsmc-amazon-cowos-taiwan.html",
+          "publishedAt": "2026-12-07",
+          "evidenceLevel": "Reported",
+          "sourceClass": "authoritative-media"
         },
-        "evidenceCount": 1,
+        "evidenceCount": 4,
         "signals": [
           [
-            "Confirmed · OFFICIAL",
-            "메모리 벽 확장: AI용 Sandisk의 고대역폭 플래시 뒤에 ...",
-            "새로운 형태의 NAND인 고대역폭 플래시(HBF)는 무제한 용량 HBM의 2.2% 이내의 성능을 제공하는 동시에 메모리 용량을 크게 늘려 기존 HBM이 지원할 수 없는 AI 서비스를 제공 · Sandisk의 CBA(CMOS direct Bonded to Array) 기술로 구동되는 HBF는 단일 아키텍처에 탁월한 속도, 밀도 및 에너지 효율성을 결합하여 고대역폭 메모리의 새로운 표준을 설정"
+            "Reported · AUTHORITATIVE-MEDIA",
+            "AWS는 CoWoS 위기 속에서도 대만 공급업체인 TSMC에 계속 투자하며 더 빠른 용량 확장을 촉구",
+            "Amazon Web Services(AWS)는 AI 수요로 인해 CoWoS 첨단 패키징에 대한 용량 제약이 있는 가운데 선호 파트너가 TSMC, ASE, Unimicron과 같은 대만 공급업체로 남아 있다고 밝혔음"
           ],
           [
             "EXECUTIVE DECISION",
@@ -41699,9 +42066,9 @@
         "useCase": "MODELED STRATEGY CASE · AI Accelerator · Workload Trace → Base-Die 공동설계 → Qualification → Capacity Gate",
         "sources": [
           [
-            "Confirmed",
-            "sandisk.com · 2026-12-06",
-            "https://www.sandisk.com/company/newsroom/blogs/2025/scaling-beyond-the-wall-inside-sandisks-high-bandwidth-flash-for-ai"
+            "Reported",
+            "digitimes.com · 2026-12-07",
+            "https://www.digitimes.com/news/a20261206PD201/aws-tsmc-amazon-cowos-taiwan.html"
           ],
           [
             "CONTROL",
@@ -41738,9 +42105,9 @@
           "pending": true,
           "title": "Agentic Inference를 Serving SW × Data Placement로 판단",
           "summary": "Compute·Memory·Network·Serving SW 가운데 무엇이 SLO-constrained Goodput을 제한하며, 어떤 조합이 고객 경제성을 개선하는가?",
-          "publishedAt": "2026-12-07T00:42:10.365Z"
+          "publishedAt": "2026-12-07T06:31:13.220Z"
         },
-        "evidenceCount": 5,
+        "evidenceCount": 8,
         "signals": [
           [
             "EXECUTIVE DECISION",
@@ -41860,9 +42227,9 @@
           "pending": true,
           "title": "eSSD를 AI 추론의 독립 성장축으로 운영",
           "summary": "RAG의 Index·Cache·Document 경로에서 DRAM/CXL과 TLC/QLC eSSD를 어떻게 배치해야 P99 · 신뢰성·Cost/Query가 개선되는가?",
-          "publishedAt": "2026-12-07T00:42:10.365Z"
+          "publishedAt": "2026-12-07T06:31:13.220Z"
         },
-        "evidenceCount": 12,
+        "evidenceCount": 10,
         "signals": [
           [
             "EXECUTIVE DECISION",
@@ -41983,7 +42350,7 @@
           "pending": true,
           "title": "DRAM·범용 가격",
           "summary": "DDR4 16Gb (2Gx8) 3200의 누적 변동률은 관측 구간 또는 이상치 검증이 필요해 의사결정 수치로 사용하지 않음",
-          "publishedAt": "2026-12-07T00:42:10.365Z",
+          "publishedAt": "2026-12-07T06:31:13.220Z",
           "evidenceLevel": "Watch",
           "sourceClass": "unclassified"
         },
@@ -42092,7 +42459,6 @@
         "phase": "SCALE",
         "tabLabel": "AI Factory System",
         "title": "AI Factory · System Co-Optimization",
-        "subtitle": "digitimes.com · 2026-12-04",
         "answerTitle": "Useful AI Work/MW/원을 단일 North Star로 운영",
         "recommendation": "MODULAR CELL → SCALE",
         "question": "전력·냉각·Fabric·Storage·Scheduler·Serving·Memory 가운데 어느 병목을 먼저 제거해야 고객 SLO와 단위경제성이 동시에 개선되는가?",
@@ -42104,22 +42470,15 @@
         },
         "stop": "공식 출하 전망 또는 고객 CapEx가 기준 시나리오 대비 10% 이상 변경",
         "latest": {
-          "pending": false,
-          "title": "기술 포럼 2027: 엣지 AI 칩 경쟁은 누가 시스템을 소유하는지에 대한 싸움으로 변하고 있음",
-          "summary": "데이터 센터 이상의 기회를 추구하는 반도체 공급업체의 경우 더 강력한 AI 프로세서를 개발하는 것만으로는 더 이상 충분하지 않을 수 있음 · 새로운 전쟁터는 점점 더 컴퓨팅 능력이 고객에게 도달하는 시스템이 되어 칩 제조업체, 모듈 공급업체 및 산업용 컴퓨터 제조업체 간의 전통적인 경계가 모호해지고 있음",
-          "source": "digitimes.com",
-          "url": "https://www.digitimes.com/news/a20261202VL229/2027-industrial-processor-hardware-chipmakers.html",
-          "publishedAt": "2026-12-04",
-          "evidenceLevel": "Reported",
-          "sourceClass": "authoritative-media"
+          "pending": true,
+          "title": "수요·고객",
+          "summary": "DDR5 RDIMM 32GB 4800/5600은 공개 누적 49개 관측에서 +311.84% 변동(직접 가격이 아닌 proxy)",
+          "publishedAt": "2026-12-07T06:31:13.220Z",
+          "evidenceLevel": "Watch",
+          "sourceClass": "unclassified"
         },
-        "evidenceCount": 5,
+        "evidenceCount": 8,
         "signals": [
-          [
-            "Reported · AUTHORITATIVE-MEDIA",
-            "기술 포럼 2027: 엣지 AI 칩 경쟁은 누가 시스템을 소유하는지에 대한 싸움으로 변하고 있음",
-            "데이터 센터 이상의 기회를 추구하는 반도체 공급업체의 경우 더 강력한 AI 프로세서를 개발하는 것만으로는 더 이상 충분하지 않을 수 있음 · 새로운 전쟁터는 점점 더 컴퓨팅 능력이 고객에게 도달하는 시스템이 되어 칩 제조업체, 모듈 공급업체 및 산업용 컴퓨터 제조업체 간의 전통적인 경계가 모호해지고 있음"
-          ],
           [
             "EXECUTIVE DECISION",
             "Useful AI Work/MW/원을 단일 North Star로 운영",
@@ -42206,11 +42565,6 @@
         "useCase": "MODELED STRATEGY CASE · AI Factory · Physical Readiness → Workload Benchmark → Production Cell → Modular Scale-out",
         "sources": [
           [
-            "Reported",
-            "digitimes.com · 2026-12-04",
-            "https://www.digitimes.com/news/a20261202VL229/2027-industrial-processor-hardware-chipmakers.html"
-          ],
-          [
             "CONTROL",
             "고객 Trace·계약·Qualification은 내부 검증 전 공개 원문과 분리",
             ""
@@ -42245,9 +42599,9 @@
           "pending": true,
           "title": "검증 결과를 반복 가능한 공동사업 패키지로 전환",
           "summary": "AI 개발사·데이터센터·OEM·컨설팅 파트너를 어떤 RACI로 묶어 Pain 진단부터 Qualification·반복주문까지 연결할 것인가?",
-          "publishedAt": "2026-12-07T00:42:10.365Z"
+          "publishedAt": "2026-12-07T06:31:13.220Z"
         },
-        "evidenceCount": 5,
+        "evidenceCount": 8,
         "signals": [
           [
             "EXECUTIVE DECISION",
