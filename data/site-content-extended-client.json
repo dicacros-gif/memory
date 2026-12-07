@@ -1,14 +1,14 @@
 {
   "schemaVersion": "1.1",
-  "runId": "47883392036",
-  "generatedAt": "2026-12-07T18:06:46.654Z",
-  "expiresAt": "2026-12-08T20:06:44.370Z",
+  "runId": "47946322162",
+  "generatedAt": "2026-12-07T23:55:35.714Z",
+  "expiresAt": "2026-12-09T01:55:33.389Z",
   "clientArtifact": true,
   "decisionIntelligence": {
     "schemaVersion": "1.3",
     "status": "pass",
-    "generatedAt": "2026-12-07T18:05:18.235Z",
-    "runId": "47883392036",
+    "generatedAt": "2026-12-07T23:54:07.057Z",
+    "runId": "47946322162",
     "refreshTrigger": "full",
     "metrics": [
       {
@@ -122,42 +122,15 @@
     ],
     "eventTriggers": [
       {
-        "id": "52ec6577bc90bdf8d829",
-        "ruleId": "capacity-commitment",
-        "label": "CapEx·Capacity·장기 물량",
-        "priority": "quarterly",
-        "sourceId": "vllm-kv-offloading",
-        "source": "vLLM KV Offloading",
-        "sourceClass": "official",
-        "title": "KV Offloading Usage Guide - vLLM",
-        "url": "https://docs.vllm.ai/en/latest/features/kv_offloading_usage",
-        "publishedAt": "2026-01-08",
-        "changed": true
-      },
-      {
-        "id": "79bf340e5e17ac6bd11d",
-        "ruleId": "partner-codesign",
-        "label": "Customer·Foundry Co-Design",
-        "priority": "immediate",
-        "sourceId": "vllm-kv-offloading",
-        "source": "vLLM KV Offloading",
-        "sourceClass": "official",
-        "title": "KV Offloading Usage Guide - vLLM",
-        "url": "https://docs.vllm.ai/en/latest/features/kv_offloading_usage",
-        "publishedAt": "2026-01-08",
-        "changed": true
-      },
-      {
-        "id": "c39e4cc1f53218e0265b",
+        "id": "76870c54db7c1c252d43",
         "ruleId": "customer-silicon-roadmap",
         "label": "Customer Silicon · Memory Requirement",
         "priority": "immediate",
-        "sourceId": "vllm-kv-offloading",
-        "source": "vLLM KV Offloading",
+        "sourceId": "aws-trainium",
+        "source": "AWS Trainium",
         "sourceClass": "official",
-        "title": "KV Offloading Usage Guide - vLLM",
-        "url": "https://docs.vllm.ai/en/latest/features/kv_offloading_usage",
-        "publishedAt": "2026-01-08",
+        "title": "AI Accelerator - AWS Trainium - AWS",
+        "url": "https://aws.amazon.com/ai/machine-learning/trainium",
         "changed": true
       },
       {
@@ -276,13 +249,39 @@
         "url": "https://news.skhynix.com/en/q2-2026-business-results",
         "publishedAt": "2026-07-29",
         "changed": false
+      },
+      {
+        "id": "fa5f7151388fbece7d36",
+        "ruleId": "hbm4-production-stage",
+        "label": "HBM4 Sample → Qualification → Ramp",
+        "priority": "immediate",
+        "sourceId": "skhynix-newsroom",
+        "source": "SK hynix Newsroom",
+        "sourceClass": "official",
+        "title": "SK hynix Announces 2Q26 Financial Results",
+        "url": "https://news.skhynix.com/en/q2-2026-business-results",
+        "publishedAt": "2026-07-29",
+        "changed": false
+      },
+      {
+        "id": "e713dfa1c21c0922c992",
+        "ruleId": "capacity-commitment",
+        "label": "CapEx·Capacity·장기 물량",
+        "priority": "quarterly",
+        "sourceId": "skhynix-newsroom",
+        "source": "SK hynix Newsroom",
+        "sourceClass": "official",
+        "title": "SK hynix Announces 2Q26 Financial Results",
+        "url": "https://news.skhynix.com/en/q2-2026-business-results",
+        "publishedAt": "2026-07-29",
+        "changed": false
       }
     ],
     "claimEvents": {
       "schemaVersion": "1.1",
-      "generatedAt": "2026-12-07T18:05:18.235Z",
+      "generatedAt": "2026-12-07T23:54:07.057Z",
       "stats": {
-        "eligibleDocuments": 43,
+        "eligibleDocuments": 41,
         "structuredEvents": 38,
         "verifiedEvents": 33,
         "currentStages": 32,
@@ -856,8 +855,8 @@
             "refreshMode": "poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-07T18:05:13.458Z",
-            "lastUsefulObservationAt": "2026-12-07T18:05:13.458Z",
+            "lastSuccessAt": "2026-12-07T23:54:02.552Z",
+            "lastUsefulObservationAt": "2026-12-07T23:54:02.552Z",
             "usefulObservation": true,
             "eventYield": 3
           },
@@ -868,8 +867,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-07T18:05:13.458Z",
-            "lastUsefulObservationAt": "2026-12-07T18:05:13.458Z",
+            "lastSuccessAt": "2026-12-07T23:54:02.552Z",
+            "lastUsefulObservationAt": "2026-12-07T23:54:02.552Z",
             "usefulObservation": true,
             "eventYield": 0
           },
@@ -880,7 +879,7 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-07T18:05:13.458Z",
+            "lastSuccessAt": "2026-12-07T23:54:02.552Z",
             "usefulObservation": false,
             "eventYield": 0
           },
@@ -891,8 +890,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-07T18:05:13.458Z",
-            "lastUsefulObservationAt": "2026-12-07T18:05:13.458Z",
+            "lastSuccessAt": "2026-12-07T23:54:02.552Z",
+            "lastUsefulObservationAt": "2026-12-07T23:54:02.552Z",
             "usefulObservation": true,
             "eventYield": 1
           },
@@ -903,8 +902,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-07T18:05:13.458Z",
-            "lastUsefulObservationAt": "2026-12-07T18:05:13.458Z",
+            "lastSuccessAt": "2026-12-07T23:54:02.552Z",
+            "lastUsefulObservationAt": "2026-12-07T23:54:02.552Z",
             "usefulObservation": true,
             "eventYield": 2
           },
@@ -915,8 +914,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-07T18:05:13.458Z",
-            "lastUsefulObservationAt": "2026-12-07T18:05:13.458Z",
+            "lastSuccessAt": "2026-12-07T23:54:02.552Z",
+            "lastUsefulObservationAt": "2026-12-07T23:54:02.552Z",
             "usefulObservation": true,
             "eventYield": 1
           },
@@ -927,7 +926,7 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-07T18:05:13.458Z",
+            "lastSuccessAt": "2026-12-07T23:54:02.552Z",
             "usefulObservation": false,
             "eventYield": 0
           },
@@ -938,8 +937,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-07T18:05:13.458Z",
-            "lastUsefulObservationAt": "2026-12-07T18:05:13.458Z",
+            "lastSuccessAt": "2026-12-07T23:54:02.552Z",
+            "lastUsefulObservationAt": "2026-12-07T23:54:02.552Z",
             "usefulObservation": true,
             "eventYield": 3
           },
@@ -950,8 +949,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-07T18:05:13.458Z",
-            "lastUsefulObservationAt": "2026-12-07T18:05:13.458Z",
+            "lastSuccessAt": "2026-12-07T23:54:02.552Z",
+            "lastUsefulObservationAt": "2026-12-07T23:54:02.552Z",
             "usefulObservation": true,
             "eventYield": 1
           },
@@ -962,8 +961,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-07T18:05:13.458Z",
-            "lastUsefulObservationAt": "2026-12-07T18:05:13.458Z",
+            "lastSuccessAt": "2026-12-07T23:54:02.552Z",
+            "lastUsefulObservationAt": "2026-12-07T23:54:02.552Z",
             "usefulObservation": true,
             "eventYield": 1
           },
@@ -974,8 +973,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-07T18:05:13.458Z",
-            "lastUsefulObservationAt": "2026-12-07T18:05:13.458Z",
+            "lastSuccessAt": "2026-12-07T23:54:02.552Z",
+            "lastUsefulObservationAt": "2026-12-07T23:54:02.552Z",
             "usefulObservation": true,
             "eventYield": 2
           },
@@ -986,8 +985,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-07T18:05:13.458Z",
-            "lastUsefulObservationAt": "2026-12-07T18:05:13.458Z",
+            "lastSuccessAt": "2026-12-07T23:54:02.552Z",
+            "lastUsefulObservationAt": "2026-12-07T23:54:02.552Z",
             "usefulObservation": true,
             "eventYield": 2
           },
@@ -998,8 +997,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-07T18:05:13.458Z",
-            "lastUsefulObservationAt": "2026-12-07T18:05:13.458Z",
+            "lastSuccessAt": "2026-12-07T23:54:02.552Z",
+            "lastUsefulObservationAt": "2026-12-07T23:54:02.552Z",
             "usefulObservation": true,
             "eventYield": 3
           },
@@ -1010,8 +1009,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-07T18:05:13.458Z",
-            "lastUsefulObservationAt": "2026-12-07T18:05:13.458Z",
+            "lastSuccessAt": "2026-12-07T23:54:02.552Z",
+            "lastUsefulObservationAt": "2026-12-07T23:54:02.552Z",
             "usefulObservation": true,
             "eventYield": 1
           },
@@ -1022,8 +1021,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-07T18:05:13.458Z",
-            "lastUsefulObservationAt": "2026-12-07T18:05:13.458Z",
+            "lastSuccessAt": "2026-12-07T23:54:02.552Z",
+            "lastUsefulObservationAt": "2026-12-07T23:54:02.552Z",
             "usefulObservation": true,
             "eventYield": 1
           },
@@ -1034,7 +1033,7 @@
             "refreshMode": "poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-07T18:05:13.458Z",
+            "lastSuccessAt": "2026-12-07T23:54:02.552Z",
             "usefulObservation": false,
             "eventYield": 0
           },
@@ -1045,8 +1044,8 @@
             "refreshMode": "poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-07T18:05:13.458Z",
-            "lastUsefulObservationAt": "2026-12-07T18:05:13.458Z",
+            "lastSuccessAt": "2026-12-07T23:54:02.552Z",
+            "lastUsefulObservationAt": "2026-12-07T23:54:02.552Z",
             "usefulObservation": true,
             "eventYield": 2
           },
@@ -1057,8 +1056,8 @@
             "refreshMode": "poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-07T18:05:13.458Z",
-            "lastUsefulObservationAt": "2026-12-07T18:05:13.458Z",
+            "lastSuccessAt": "2026-12-07T23:54:02.552Z",
+            "lastUsefulObservationAt": "2026-12-07T23:54:02.552Z",
             "usefulObservation": true,
             "eventYield": 1
           },
@@ -1069,8 +1068,8 @@
             "refreshMode": "poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-07T18:05:13.458Z",
-            "lastUsefulObservationAt": "2026-12-07T18:05:13.458Z",
+            "lastSuccessAt": "2026-12-07T23:54:02.552Z",
+            "lastUsefulObservationAt": "2026-12-07T23:54:02.552Z",
             "usefulObservation": true,
             "eventYield": 0
           },
@@ -1081,8 +1080,8 @@
             "refreshMode": "poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-07T18:05:13.458Z",
-            "lastUsefulObservationAt": "2026-12-07T18:05:13.458Z",
+            "lastSuccessAt": "2026-12-07T23:54:02.552Z",
+            "lastUsefulObservationAt": "2026-12-07T23:54:02.552Z",
             "usefulObservation": true,
             "eventYield": 0
           },
@@ -1093,8 +1092,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-07T18:05:13.458Z",
-            "lastUsefulObservationAt": "2026-12-07T18:05:13.458Z",
+            "lastSuccessAt": "2026-12-07T23:54:02.552Z",
+            "lastUsefulObservationAt": "2026-12-07T23:54:02.552Z",
             "usefulObservation": true,
             "eventYield": 1
           },
@@ -1105,8 +1104,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-07T18:05:13.458Z",
-            "lastUsefulObservationAt": "2026-12-07T18:05:13.458Z",
+            "lastSuccessAt": "2026-12-07T23:54:02.552Z",
+            "lastUsefulObservationAt": "2026-12-07T23:54:02.552Z",
             "usefulObservation": true,
             "eventYield": 1
           },
@@ -1117,7 +1116,7 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-07T18:05:13.458Z",
+            "lastSuccessAt": "2026-12-07T23:54:02.552Z",
             "usefulObservation": false,
             "eventYield": 0
           },
@@ -1128,8 +1127,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-07T18:05:13.458Z",
-            "lastUsefulObservationAt": "2026-12-07T18:05:13.458Z",
+            "lastSuccessAt": "2026-12-07T23:54:02.552Z",
+            "lastUsefulObservationAt": "2026-12-07T23:54:02.552Z",
             "usefulObservation": true,
             "eventYield": 1
           },
@@ -1140,8 +1139,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-07T18:05:13.458Z",
-            "lastUsefulObservationAt": "2026-12-07T18:05:13.458Z",
+            "lastSuccessAt": "2026-12-07T23:54:02.552Z",
+            "lastUsefulObservationAt": "2026-12-07T23:54:02.552Z",
             "usefulObservation": true,
             "eventYield": 1
           },
@@ -1162,8 +1161,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-07T18:05:13.458Z",
-            "lastUsefulObservationAt": "2026-12-07T18:05:13.458Z",
+            "lastSuccessAt": "2026-12-07T23:54:02.552Z",
+            "lastUsefulObservationAt": "2026-12-07T23:54:02.552Z",
             "usefulObservation": true,
             "eventYield": 1
           },
@@ -1174,7 +1173,7 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched-metadata",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-07T18:05:13.458Z",
+            "lastSuccessAt": "2026-12-07T23:54:02.552Z",
             "usefulObservation": false,
             "eventYield": 0
           },
@@ -1185,8 +1184,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-07T18:05:13.458Z",
-            "lastUsefulObservationAt": "2026-12-07T18:05:13.458Z",
+            "lastSuccessAt": "2026-12-07T23:54:02.552Z",
+            "lastUsefulObservationAt": "2026-12-07T23:54:02.552Z",
             "usefulObservation": true,
             "eventYield": 1
           },
@@ -1197,7 +1196,7 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-07T18:05:13.458Z",
+            "lastSuccessAt": "2026-12-07T23:54:02.552Z",
             "usefulObservation": false,
             "eventYield": 0
           },
@@ -1208,8 +1207,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-07T18:05:13.458Z",
-            "lastUsefulObservationAt": "2026-12-07T18:05:13.458Z",
+            "lastSuccessAt": "2026-12-07T23:54:02.552Z",
+            "lastUsefulObservationAt": "2026-12-07T23:54:02.552Z",
             "usefulObservation": true,
             "eventYield": 1
           },
@@ -1220,8 +1219,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-07T18:05:13.458Z",
-            "lastUsefulObservationAt": "2026-12-07T18:05:13.458Z",
+            "lastSuccessAt": "2026-12-07T23:54:02.552Z",
+            "lastUsefulObservationAt": "2026-12-07T23:54:02.552Z",
             "usefulObservation": true,
             "eventYield": 1
           },
@@ -1232,8 +1231,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-07T18:05:13.458Z",
-            "lastUsefulObservationAt": "2026-12-07T18:05:13.458Z",
+            "lastSuccessAt": "2026-12-07T23:54:02.552Z",
+            "lastUsefulObservationAt": "2026-12-07T23:54:02.552Z",
             "usefulObservation": true,
             "eventYield": 0
           },
@@ -1244,8 +1243,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-07T18:05:13.458Z",
-            "lastUsefulObservationAt": "2026-12-07T18:05:13.458Z",
+            "lastSuccessAt": "2026-12-07T23:54:02.552Z",
+            "lastUsefulObservationAt": "2026-12-07T23:54:02.552Z",
             "usefulObservation": true,
             "eventYield": 1
           },
@@ -1256,8 +1255,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-07T18:05:13.458Z",
-            "lastUsefulObservationAt": "2026-12-07T18:05:13.458Z",
+            "lastSuccessAt": "2026-12-07T23:54:02.552Z",
+            "lastUsefulObservationAt": "2026-12-07T23:54:02.552Z",
             "usefulObservation": true,
             "eventYield": 0
           },
@@ -1268,8 +1267,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-07T18:05:13.458Z",
-            "lastUsefulObservationAt": "2026-12-07T18:05:13.458Z",
+            "lastSuccessAt": "2026-12-07T23:54:02.552Z",
+            "lastUsefulObservationAt": "2026-12-07T23:54:02.552Z",
             "usefulObservation": true,
             "eventYield": 1
           },
@@ -1280,8 +1279,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-07T18:05:13.458Z",
-            "lastUsefulObservationAt": "2026-12-07T18:05:13.458Z",
+            "lastSuccessAt": "2026-12-07T23:54:02.552Z",
+            "lastUsefulObservationAt": "2026-12-07T23:54:02.552Z",
             "usefulObservation": true,
             "eventYield": 2
           },
@@ -1292,7 +1291,7 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-07T18:05:13.458Z",
+            "lastSuccessAt": "2026-12-07T23:54:02.552Z",
             "usefulObservation": false,
             "eventYield": 0
           },
@@ -1327,7 +1326,7 @@
           "decisionStage": "CUSTOMER_QUALIFICATION",
           "deliverable": "Customer Fact Base · Pain Map · Requirement Matrix · Memory Proposal",
           "status": "DECISION_READY",
-          "updatedAt": "2026-12-07T18:05:18.235Z",
+          "updatedAt": "2026-12-07T23:54:07.057Z",
           "whatChanged": "HBM4 상업화 신호를 고객별 Custom Qualification·계약 Gate로 전환할 것인가",
           "latestSignal": "NVIDIA’s Supply Commitments Soar to $279B as Memory Costs Surge; New NVHBM Boosts Bandwidth 30%",
           "sourceStage": "COMMERCIAL_SHIPMENT",
@@ -1457,7 +1456,7 @@
           "decisionStage": "ARCHITECTURE_BENCHMARK",
           "deliverable": "Workload Trace · Bottleneck Tree · Architecture Benchmark · TCO",
           "status": "DECISION_READY",
-          "updatedAt": "2026-12-07T18:05:18.235Z",
+          "updatedAt": "2026-12-07T23:54:07.057Z",
           "whatChanged": "KV Cache 지배 병목을 HBM·Host DRAM/CXL·eSSD 계층화로 낮출 것인가",
           "latestSignal": "뉴스 아카이브 | 솔리다임 뉴스룸",
           "sourceStage": "COMMERCIAL_SHIPMENT",
@@ -1587,7 +1586,7 @@
           "decisionStage": "BUSINESS_CASE",
           "deliverable": "Tech/Market Insight · Opportunity Thesis · Partner Screen · Business Case",
           "status": "DECISION_READY",
-          "updatedAt": "2026-12-07T18:05:18.235Z",
+          "updatedAt": "2026-12-07T23:54:07.057Z",
           "whatChanged": "RAG·Agentic AI의 Memory Tier를 CXL Pool·AI-N/HBF 서비스로 확장할 것인가",
           "latestSignal": "Solidigm Announces New Co-CEOs Xin Guo and Richard Chin",
           "sourceStage": "DISCLOSED",
@@ -1640,7 +1639,7 @@
               "indexedAt": "2026-11-25T01:56:51.140Z",
               "sourceChangeDetectedAt": "2026-11-25T01:55:27.573Z",
               "freshnessDays": 180,
-              "documentStatus": "current"
+              "documentStatus": "retained-last-verified"
             },
             {
               "score": 1.75,
@@ -1714,7 +1713,7 @@
           "decisionStage": "SCALE_GATE",
           "deliverable": "Partner Model · Execution Roadmap · RACI · KPI/Trigger/Kill Dashboard",
           "status": "DECISION_READY",
-          "updatedAt": "2026-12-07T18:05:18.235Z",
+          "updatedAt": "2026-12-07T23:54:07.057Z",
           "whatChanged": "전력·냉각·Fabric·Storage Gate를 통과한 Rack Cell만 파트너와 확장할 것인가",
           "latestSignal": "OpenAI and Broadcom unveil LLM-optimized inference chip | OpenAI",
           "sourceStage": "ANNOUNCED",
@@ -1840,12 +1839,12 @@
       ],
       "catalogCoverage": {
         "configured": 147,
-        "observed": 10,
-        "fresh": 8,
-        "observationRatePct": 6.8,
+        "observed": 8,
+        "fresh": 6,
+        "observationRatePct": 5.4,
         "officialConfigured": 123,
-        "officialObserved": 2,
-        "officialFresh": 2,
+        "officialObserved": 0,
+        "officialFresh": 0,
         "targetPct": 90
       }
     },
@@ -2102,11 +2101,11 @@
       "stats": {
         "documents": 162,
         "chunks": 607,
-        "added": 1,
+        "added": 0,
         "changed": 1,
-        "unchanged": 41,
-        "retained": 119,
-        "reindexed": 2
+        "unchanged": 40,
+        "retained": 121,
+        "reindexed": 1
       },
       "packs": [
         {
@@ -2342,7 +2341,7 @@
               "publishedAt": "2026-12-06",
               "indexedAt": "2026-11-25T01:56:51.140Z",
               "sourceChangeDetectedAt": "2026-11-25T01:55:27.573Z",
-              "stale": false
+              "stale": true
             }
           ]
         },
@@ -2466,7 +2465,7 @@
     },
     "freshness": {
       "framework": "evidence-freshness-v1",
-      "score": 92.2,
+      "score": 91.6,
       "status": "current",
       "label": "최신",
       "revalidationRequired": false,
@@ -2481,13 +2480,13 @@
         "coverageDrift": 0.2
       },
       "components": {
-        "contentAge": 96.8,
+        "contentAge": 96.7,
         "embeddingLag": 100,
-        "staleRetrievalRate": 73.1,
+        "staleRetrievalRate": 71.2,
         "coverageDrift": 100
       },
       "diagnostics": {
-        "staleRetrievalRatePct": 26.9,
+        "staleRetrievalRatePct": 28.8,
         "feedCoveragePct": 87.8,
         "trackCoveragePct": 100,
         "metricCoveragePct": 100,
@@ -2502,7 +2501,7 @@
         "sourceChangeDetectedAt": "2026-12-07T18:05:13.458Z",
         "indexedAt": "2026-12-07T18:05:18.235Z"
       },
-      "generatedAt": "2026-12-07T18:05:18.235Z"
+      "generatedAt": "2026-12-07T23:54:07.057Z"
     },
     "evaluation": {
       "framework": "grounded-retrieval-quality-loop",
@@ -2521,7 +2520,7 @@
   },
   "strategyBoard": {
     "schemaVersion": "1.0",
-    "generatedAt": "2026-12-07T18:06:46.654Z",
+    "generatedAt": "2026-12-07T23:55:35.714Z",
     "status": "evidence-connected",
     "tech": {
       "eyebrow": "TECH & MARKET INSIGHTS",
@@ -3662,9 +3661,9 @@
             },
             "servesAccounts": [],
             "buyingCriteria": [],
-            "mentions": 1,
-            "sourceCount": 1,
-            "officialEvidenceCount": 1,
+            "mentions": 0,
+            "sourceCount": 0,
+            "officialEvidenceCount": 0,
             "weekly": [
               {
                 "week": "2026-10-19",
@@ -3692,7 +3691,7 @@
               },
               {
                 "week": "2026-11-30",
-                "count": 1
+                "count": 0
               },
               {
                 "week": "2026-12-07",
@@ -4129,15 +4128,7 @@
               "status": "insufficient",
               "generations": []
             },
-            "evidenceStream": [
-              {
-                "title": "일반 Hotmail.com 이메일 주소에 로그인하는 방법",
-                "source": "learn.microsoft.com",
-                "sourceClass": "official",
-                "url": "https://learn.microsoft.com/en-us/answers/questions/4498497/how-do-i-login-to-a-regular-hotmail-com-email-addr",
-                "date": "2026-12-06"
-              }
-            ],
+            "evidenceStream": [],
             "chipStage": "Region 배포",
             "stageLedger": {
               "stage": "UNVERIFIED",
@@ -12929,9 +12920,9 @@
           },
           "servesAccounts": [],
           "buyingCriteria": [],
-          "mentions": 1,
-          "sourceCount": 1,
-          "officialEvidenceCount": 1,
+          "mentions": 0,
+          "sourceCount": 0,
+          "officialEvidenceCount": 0,
           "weekly": [
             {
               "week": "2026-10-19",
@@ -12959,7 +12950,7 @@
             },
             {
               "week": "2026-11-30",
-              "count": 1
+              "count": 0
             },
             {
               "week": "2026-12-07",
@@ -13396,15 +13387,7 @@
             "status": "insufficient",
             "generations": []
           },
-          "evidenceStream": [
-            {
-              "title": "일반 Hotmail.com 이메일 주소에 로그인하는 방법",
-              "source": "learn.microsoft.com",
-              "sourceClass": "official",
-              "url": "https://learn.microsoft.com/en-us/answers/questions/4498497/how-do-i-login-to-a-regular-hotmail-com-email-addr",
-              "date": "2026-12-06"
-            }
-          ],
+          "evidenceStream": [],
           "chipStage": "Region 배포",
           "stageLedger": {
             "stage": "UNVERIFIED",
@@ -22469,7 +22452,7 @@
       "competitiveDynamics": {
         "eyebrow": "COMPETITIVE DYNAMICS · VALUE CHAIN",
         "description": "AI 수요 → 가속기 → ASIC → 파운드리·패키징 → 네트워크 → 메모리 → OEM/ODM · 공식 원문 관계만",
-        "updatedAt": "2026-12-07T18:06:46.654Z",
+        "updatedAt": "2026-12-07T23:55:35.714Z",
         "defaultView": "skhynixVerified",
         "views": {
           "skhynixVerified": {
@@ -23166,14 +23149,7 @@
                 "stage": "고객 제안 단계 검토",
                 "demandClass": "asic",
                 "servesAccounts": [],
-                "latestSignal": {
-                  "title": "일반 Hotmail.com 이메일 주소에 로그인하는 방법",
-                  "source": "learn.microsoft.com",
-                  "sourceClass": "official",
-                  "url": "https://learn.microsoft.com/en-us/answers/questions/4498497/how-do-i-login-to-a-regular-hotmail-com-email-addr",
-                  "date": "2026-12-06"
-                },
-                "evidenceCount": 1,
+                "evidenceCount": 0,
                 "accent": "#3085A5",
                 "logo": "https://www.google.com/s2/favicons?domain_url=https%3A%2F%2Fmicrosoft.com&sz=128",
                 "source": {
@@ -24645,14 +24621,7 @@
             "stage": "고객 제안 단계 검토",
             "demandClass": "asic",
             "servesAccounts": [],
-            "latestSignal": {
-              "title": "일반 Hotmail.com 이메일 주소에 로그인하는 방법",
-              "source": "learn.microsoft.com",
-              "sourceClass": "official",
-              "url": "https://learn.microsoft.com/en-us/answers/questions/4498497/how-do-i-login-to-a-regular-hotmail-com-email-addr",
-              "date": "2026-12-06"
-            },
-            "evidenceCount": 1,
+            "evidenceCount": 0,
             "accent": "#3085A5",
             "logo": "https://www.google.com/s2/favicons?domain_url=https%3A%2F%2Fmicrosoft.com&sz=128",
             "source": {
@@ -27985,15 +27954,7 @@
           "dealEvents": [],
           "supplierAlerts": [],
           "whatChanged": [],
-          "evidence": [
-            {
-              "title": "일반 Hotmail.com 이메일 주소에 로그인하는 방법",
-              "source": "learn.microsoft.com",
-              "sourceClass": "official",
-              "url": "https://learn.microsoft.com/en-us/answers/questions/4498497/how-do-i-login-to-a-regular-hotmail-com-email-addr",
-              "date": "2026-12-06"
-            }
-          ]
+          "evidence": []
         },
         {
           "accountId": "aws",
@@ -30125,9 +30086,9 @@
           },
           "servesAccounts": [],
           "buyingCriteria": [],
-          "mentions": 1,
-          "sourceCount": 1,
-          "officialEvidenceCount": 1,
+          "mentions": 0,
+          "sourceCount": 0,
+          "officialEvidenceCount": 0,
           "weekly": [
             {
               "week": "2026-10-19",
@@ -30155,7 +30116,7 @@
             },
             {
               "week": "2026-11-30",
-              "count": 1
+              "count": 0
             },
             {
               "week": "2026-12-07",
@@ -30592,15 +30553,7 @@
             "status": "insufficient",
             "generations": []
           },
-          "evidenceStream": [
-            {
-              "title": "일반 Hotmail.com 이메일 주소에 로그인하는 방법",
-              "source": "learn.microsoft.com",
-              "sourceClass": "official",
-              "url": "https://learn.microsoft.com/en-us/answers/questions/4498497/how-do-i-login-to-a-regular-hotmail-com-email-addr",
-              "date": "2026-12-06"
-            }
-          ],
+          "evidenceStream": [],
           "chipStage": "Region 배포",
           "stageLedger": {
             "stage": "UNVERIFIED",
@@ -39484,7 +39437,7 @@
       ],
       "whatChanged": {
         "windowDays": 7,
-        "generatedAt": "2026-12-07T18:05:18.646Z",
+        "generatedAt": "2026-12-07T23:54:07.468Z",
         "items": [],
         "newItems": [],
         "newCount": 0,
@@ -39602,27 +39555,6 @@
     "disclosure": "전략 플레이북 · 실제 고객 성과가 아닌 공개 근거 기반 검증 가설",
     "reports": [
       {
-        "title": "AI 스마트폰 붐과 메모리 위기의 충돌: 칩 제조사들이 교착 상태를 극복하는 방법",
-        "summary": "Surging mobile memory prices have prompted smartphone vendors to scale back entry-level and midrange launches and raise retail prices, driving projections for a 15% to 20% drop in…",
-        "url": "https://www.digitimes.com/news/a20261207PD212/mobile-chipmakers-dram-technology-npu.html",
-        "source": "digitimes.com",
-        "publishedAt": "2026-12-07",
-        "sourceClass": "authoritative-media",
-        "evidenceLevel": "Watch",
-        "topics": [
-          {
-            "id": "rag",
-            "label": "RAG / VECTOR"
-          },
-          {
-            "id": "accelerator",
-            "label": "ACCELERATOR / MEMORY"
-          }
-        ],
-        "freshness": "fresh",
-        "ageDays": 1
-      },
-      {
         "title": "중국의 수출 규정 초안은 삼성과 SKHY가 중국 최고의 플래시 팹과 특허 라이선스 계약을 맺은 것으로 보고된 것을 위협하고 있음",
         "summary": "AI 칩 설계에 따라 제출된 이 규칙은 DRAM에도 적용되지만 칩과 SSD 자체는 목록에서 제외",
         "url": "https://www.tomshardware.com/tech-industry/semiconductors/chinas-draft-export-rule-threatens-samsung-and-sk-hynixs-reported-patent-licensing-deals-with-countrys-premier-flash-fab-exporting-3d-nand-wafer-bonding-tech-would-need-beijings-approval",
@@ -39693,6 +39625,23 @@
       {
         "title": "SK Hynix to pause 24GB mobile DRAM production in 2027",
         "url": "https://www.digitimes.com/news/a20261207VL224/sk-hynix-2027-production-mobile-dram-shipments.html",
+        "source": "digitimes.com",
+        "publishedAt": "2026-12-07",
+        "sourceClass": "authoritative-media",
+        "evidenceLevel": "Watch",
+        "topics": [
+          {
+            "id": "accelerator",
+            "label": "ACCELERATOR / MEMORY"
+          }
+        ],
+        "freshness": "fresh",
+        "ageDays": 1
+      },
+      {
+        "title": "SKHY, YMTC 확장으로 NAND 입지 하락",
+        "summary": "SKHY는 미국 자회사 솔리다임(Solidigm)의 낮은 판매 가격으로 인해 2026년 NAND 플래시 가격 급등으로 인해 주요 경쟁사보다 혜택을 덜 받았음 · 삼성전자는 중국 양쯔강메모리기술(YMTC)의 생산능력 확대에 따라 장비 투자와 첨단 NAND 기술 채택에서도 경쟁사에 뒤처지고 있음",
+        "url": "https://www.digitimes.com/news/a20261207VL223/sk-hynix-nand-ymtc-solidigm-2026.html",
         "source": "digitimes.com",
         "publishedAt": "2026-12-07",
         "sourceClass": "authoritative-media",
@@ -39948,7 +39897,7 @@
           "decision": "GSM·HBM Business·MSR과 외부 파트너의 결정을 LTA·Qualification·Capacity·90일 실행으로 연결",
           "source": "Broadcom × Meta MTIA",
           "url": "https://investors.broadcom.com/node/64236/pdf",
-          "publishedAt": "2026-12-07T18:06:46.654Z",
+          "publishedAt": "2026-12-07T23:55:35.714Z",
           "evidenceLevel": "Official baseline"
         }
       }
@@ -39991,8 +39940,8 @@
       },
       "enabled": true
     },
-    "runId": "47883392036",
-    "generatedAt": "2026-12-07T18:06:46.654Z",
+    "runId": "47946322162",
+    "generatedAt": "2026-12-07T23:55:35.714Z",
     "liveEvidenceCount": 3,
     "automation": {
       "taxonomy": "three-pillar-mece",
@@ -40330,8 +40279,8 @@
         "gate": "Thermal · Reliability · Density · Supply · Commercial Ramp"
       }
     ],
-    "runId": "47883392036",
-    "generatedAt": "2026-12-07T18:06:46.654Z",
+    "runId": "47946322162",
+    "generatedAt": "2026-12-07T23:55:35.714Z",
     "sources": [
       {
         "id": "skhynix-dtf-2026",
@@ -41103,8 +41052,8 @@
       "scheduleHours": 6,
       "failClosed": true
     },
-    "generatedAt": "2026-12-07T18:06:46.654Z",
-    "runId": "47883392036"
+    "generatedAt": "2026-12-07T23:55:35.714Z",
+    "runId": "47946322162"
   },
   "workloadOptimization": {
     "title": "Data Center Workload Optimization · Bottleneck-to-PoC",
@@ -41345,7 +41294,7 @@
         "근거 없는 답변율"
       ],
       "liveControl": {
-        "freshnessScore": 92.2,
+        "freshnessScore": 91.6,
         "freshnessStatus": "current",
         "retrievalStatus": "pass",
         "citationCoveragePct": 100,
@@ -41487,8 +41436,8 @@
       }
     ],
     "currentSignals": [],
-    "generatedAt": "2026-12-07T18:06:46.654Z",
-    "runId": "47883392036"
+    "generatedAt": "2026-12-07T23:55:35.714Z",
+    "runId": "47946322162"
   },
   "agentCouncil": {
     "title": "AI Infra Planning Agent Council",
@@ -41654,7 +41603,7 @@
           "pending": true,
           "title": "Agentic Inference를 Serving SW × Data Placement로 판단",
           "summary": "Compute·Memory·Network·Serving SW 가운데 무엇이 SLO-constrained Goodput을 제한하며, 어떤 조합이 고객 경제성을 개선하는가?",
-          "publishedAt": "2026-12-07T18:06:46.654Z"
+          "publishedAt": "2026-12-07T23:55:35.714Z"
         },
         "evidenceCount": 6,
         "signals": [
@@ -41776,9 +41725,9 @@
           "pending": true,
           "title": "eSSD를 AI 추론의 독립 성장축으로 운영",
           "summary": "RAG의 Index·Cache·Document 경로에서 DRAM/CXL과 TLC/QLC eSSD를 어떻게 배치해야 P99 · 신뢰성·Cost/Query가 개선되는가?",
-          "publishedAt": "2026-12-07T18:06:46.654Z"
+          "publishedAt": "2026-12-07T23:55:35.714Z"
         },
-        "evidenceCount": 11,
+        "evidenceCount": 10,
         "signals": [
           [
             "EXECUTIVE DECISION",
@@ -41906,7 +41855,7 @@
           "evidenceLevel": "Watch",
           "sourceClass": "authoritative-media"
         },
-        "evidenceCount": 7,
+        "evidenceCount": 8,
         "signals": [
           [
             "Watch · AUTHORITATIVE-MEDIA",
@@ -42035,7 +41984,7 @@
           "pending": true,
           "title": "수요·고객",
           "summary": "DDR5 RDIMM 32GB 4800/5600은 공개 누적 49개 관측에서 +311.84% 변동(직접 가격이 아닌 proxy)",
-          "publishedAt": "2026-12-07T18:06:46.654Z",
+          "publishedAt": "2026-12-07T23:55:35.714Z",
           "evidenceLevel": "Watch",
           "sourceClass": "unclassified"
         },
@@ -42161,7 +42110,7 @@
           "pending": true,
           "title": "검증 결과를 반복 가능한 공동사업 패키지로 전환",
           "summary": "AI 개발사·데이터센터·OEM·컨설팅 파트너를 어떤 RACI로 묶어 Pain 진단부터 Qualification·반복주문까지 연결할 것인가?",
-          "publishedAt": "2026-12-07T18:06:46.654Z"
+          "publishedAt": "2026-12-07T23:55:35.714Z"
         },
         "evidenceCount": 6,
         "signals": [
