@@ -1,9 +1,9 @@
 {
   "schemaVersion": "1.1",
   "type": "executive-decision-snapshot",
-  "runId": "47994371563",
-  "generatedAt": "2026-12-08T05:44:09.049Z",
-  "expiresAt": "2026-12-09T07:44:07.027Z",
+  "runId": "48048055137",
+  "generatedAt": "2026-12-08T11:32:15.599Z",
+  "expiresAt": "2026-12-09T13:32:13.661Z",
   "state": "DECISION_READY",
   "freshness": {
     "score": 91.6,
@@ -11,8 +11,8 @@
     "label": "최신"
   },
   "funnel": {
-    "sourceDocuments": 162,
-    "structuredEvents": 39,
+    "sourceDocuments": 163,
+    "structuredEvents": 40,
     "verifiedEvents": 34,
     "decisionReadyBriefs": 4,
     "executionTrackingBriefs": 0
@@ -27,15 +27,15 @@
       "deliverable": "Customer Fact Base · Pain Map · Requirement Matrix · Memory Proposal",
       "status": "DECISION_READY",
       "whatChanged": "HBM4 상업화 신호를 고객별 Custom Qualification·계약 Gate로 전환할 것인가",
-      "latestSignal": "Memory industry · HBF · DISCLOSED",
-      "sourceStage": "DISCLOSED",
+      "latestSignal": "Memory industry · HBM4 · QUALIFICATION",
+      "sourceStage": "QUALIFICATION",
       "stage": "CUSTOMER_QUALIFICATION",
-      "confidence": "confirmed-primary",
+      "confidence": "research-observed",
       "customerPain": "HBM4 Ramp·HBM4E 준비·고객 인증·TSMC Base-Die·패키징·확정 물량을 같은 일정으로 잠금",
       "factBoundary": "공식 원문·제품 Stage·날짜가 확인된 내용만 사실로 승격 · 전망 수치는 시장 추정치로 분리",
       "hypothesisStatus": "strategy-hypothesis",
-      "officialFactCount": 6,
-      "marketEstimateCount": 2,
+      "officialFactCount": 5,
+      "marketEstimateCount": 3,
       "hypothesis": "양산 Ramp와 Custom Co-Design을 분리하고 확정 물량·NRE 회수·Qualification·Foundry Capacity를 통과한 고객에만 Custom 범위를 확대",
       "options": [
         "HBM4 Ramp & Capacity",
@@ -62,6 +62,21 @@
       "trigger": "SAMPLE 이후 고객 Qualification 또는 Commercial Shipment 단계가 공식 원문으로 확인",
       "killCriteria": "Trace 접근권·Qualification 경로·확정 물량·NRE 회수 중 2개 이상이 확인되지 않으면 Full-Custom 투자를 중단",
       "evidence": [
+        {
+          "id": "5980098cd17c119585fe",
+          "ruleId": "hbm4-production-stage",
+          "title": "Memory industry · HBM4 · QUALIFICATION",
+          "source": "Daiwa",
+          "sourceId": "daiwa",
+          "sourceClass": "research",
+          "url": "https://www.digitimes.com/news/a20261208PD220/design-hbm-taiwan-market-egis-technology.html",
+          "publishedAt": "2026-12-08",
+          "stage": "QUALIFICATION",
+          "confidence": "research-observed",
+          "claimType": "market-estimate",
+          "asOf": "2026-12-08",
+          "excerpt": "SKHY는 점유율 전망보다 고객 인증, HBM4 수율, 베이스 다이와 패키징 병목의 실제 개선 속도를 우선 확인필요"
+        },
         {
           "id": "e586cc18a3bbd75a408d",
           "ruleId": "capacity-commitment",
@@ -123,22 +138,6 @@
           "claimType": "verified-fact",
           "asOf": "2026-08-04",
           "excerpt": "(or “the company”, www.skhynix.com ) announced today in collaboration with Sandisk that it has unveiled the first standard specifications for High Bandwidth Flash (HBF), a next-generation storage technology"
-        },
-        {
-          "id": "3baccbc6165bf453265f",
-          "ruleId": "hbm4-production-stage",
-          "feedId": "skhynix-q2-2026-results",
-          "title": "SK hynix · HBM4 · COMMERCIAL_SHIPMENT",
-          "source": "SK hynix Newsroom",
-          "sourceId": "skhynix-newsroom",
-          "sourceClass": "official",
-          "url": "https://news.skhynix.com/en/q2-2026-business-results",
-          "publishedAt": "2026-07-29",
-          "stage": "COMMERCIAL_SHIPMENT",
-          "confidence": "confirmed-primary",
-          "claimType": "verified-fact",
-          "asOf": "2026-07-29",
-          "excerpt": "The company began mass shipments of HBM4 in the second quarter and will ramp up production in the second half of the year"
         }
       ]
     },
@@ -151,10 +150,10 @@
       "deliverable": "Workload Trace · Bottleneck Tree · Architecture Benchmark · TCO",
       "status": "DECISION_READY",
       "whatChanged": "KV Cache 지배 병목을 HBM·Host DRAM/CXL·eSSD 계층화로 낮출 것인가",
-      "latestSignal": "Memory industry · HBF · DISCLOSED",
-      "sourceStage": "DISCLOSED",
+      "latestSignal": "Memory industry · HBM4 · QUALIFICATION",
+      "sourceStage": "QUALIFICATION",
       "stage": "ARCHITECTURE_BENCHMARK",
-      "confidence": "confirmed-primary",
+      "confidence": "research-observed",
       "customerPain": "긴 Context·동시 실행·KV 이동으로 TTFT/TPOT와 Cost per Successful Task가 악화",
       "factBoundary": "공식 원문·제품 Stage·날짜가 확인된 내용만 사실로 승격 · 전망 수치는 시장 추정치로 분리",
       "hypothesisStatus": "strategy-hypothesis",
@@ -187,6 +186,21 @@
       "trigger": "SW-only 기준선 이후에도 Active KV 또는 KV 이동이 SLO를 제한",
       "killCriteria": "동일 품질·SLO 조건에서 $/query와 Goodput/W 두 지표 모두 SW-only가 우위이면 HW 제안을 중단(2개 지표 기준)",
       "evidence": [
+        {
+          "id": "5980098cd17c119585fe",
+          "ruleId": "hbm4-production-stage",
+          "title": "Memory industry · HBM4 · QUALIFICATION",
+          "source": "Daiwa",
+          "sourceId": "daiwa",
+          "sourceClass": "research",
+          "url": "https://www.digitimes.com/news/a20261208PD220/design-hbm-taiwan-market-egis-technology.html",
+          "publishedAt": "2026-12-08",
+          "stage": "QUALIFICATION",
+          "confidence": "research-observed",
+          "claimType": "market-estimate",
+          "asOf": "2026-12-08",
+          "excerpt": "SKHY는 점유율 전망보다 고객 인증, HBM4 수율, 베이스 다이와 패키징 병목의 실제 개선 속도를 우선 확인필요"
+        },
         {
           "id": "e586cc18a3bbd75a408d",
           "ruleId": "capacity-commitment",
@@ -247,22 +261,6 @@
           "claimType": "market-estimate",
           "asOf": "2026-08-14",
           "excerpt": "지난 8월 초 SKHY와 함께 최초의 고대역폭 플래시(HBF) 표준 사양을 공개한 지 불과 며칠 만에 샌디스크는 8월 13일 투자자의 날에서 더 자세한 내용을 공개"
-        },
-        {
-          "id": "0c47d42ca9e13478d3e9",
-          "ruleId": "capacity-commitment",
-          "feedId": "skhynix-fab-capacity-2026",
-          "title": "SK hynix · AI Memory · ROADMAP",
-          "source": "SK hynix Newsroom",
-          "sourceId": "skhynix-newsroom",
-          "sourceClass": "official",
-          "url": "https://news.skhynix.com/en/fab-facility-investment-2026",
-          "publishedAt": "2026-08-07",
-          "stage": "ROADMAP",
-          "confidence": "confirmed-primary",
-          "claimType": "verified-fact",
-          "asOf": "2026-08-07",
-          "excerpt": "SK hynix plans to proactively secure production infrastructure based on mid-to-long-term demand discussed with customers, while expanding actual production capacity in alignment with the timing of customer needs"
         }
       ]
     },
@@ -597,10 +595,10 @@
           "microsoft-ai-infra"
         ],
         "currentSignal": {
-          "title": "논평: AI 데이터센터 수요로 인해 자동차 칩이 압박을 받고 있지만 TSMC는 여전히 업계의 숨겨진 닻이다",
-          "decision": "출하량과 대당 탑재량을 분리하고 고객 CapEx·전력·패키징 제약을 반영해 제품군 시나리오를 갱신",
+          "title": "Egis, 칩 설계 계약으로 맞춤형 HBM 시장 공략",
+          "decision": "고객 인증·공급 일정·베이스 다이·패키징 병목을 함께 확인한 뒤 프리미엄 캐파를 배분",
           "source": "digitimes.com",
-          "url": "https://www.digitimes.com/news/a20261208PD221/tsmc-automotive-chips-data-center-demand.html",
+          "url": "https://www.digitimes.com/news/a20261208PD220/design-hbm-taiwan-market-egis-technology.html",
           "publishedAt": "2026-12-08",
           "evidenceLevel": "Reported"
         }
@@ -692,12 +690,12 @@
           "microsoft-ai-infra"
         ],
         "currentSignal": {
-          "title": "메모리 벽 확장: AI용 Sandisk의 고대역폭 플래시 뒤에 ...",
-          "decision": "고객 인증·공급 일정·베이스 다이·패키징 병목을 함께 확인한 뒤 프리미엄 캐파를 배분",
-          "source": "sandisk.com",
-          "url": "https://www.sandisk.com/company/newsroom/blogs/2025/scaling-beyond-the-wall-inside-sandisks-high-bandwidth-flash-for-ai",
-          "publishedAt": "2026-12-07",
-          "evidenceLevel": "Confirmed"
+          "title": "논평: AI 데이터센터 수요로 인해 자동차 칩이 압박을 받고 있지만 TSMC는 여전히 업계의 숨겨진 닻이다",
+          "decision": "출하량과 대당 탑재량을 분리하고 고객 CapEx·전력·패키징 제약을 반영해 제품군 시나리오를 갱신",
+          "source": "digitimes.com",
+          "url": "https://www.digitimes.com/news/a20261208PD221/tsmc-automotive-chips-data-center-demand.html",
+          "publishedAt": "2026-12-08",
+          "evidenceLevel": "Reported"
         }
       }
     ],
@@ -739,8 +737,8 @@
       },
       "enabled": true
     },
-    "runId": "47994371563",
-    "generatedAt": "2026-12-08T05:44:09.049Z",
+    "runId": "48048055137",
+    "generatedAt": "2026-12-08T11:32:15.599Z",
     "liveEvidenceCount": 3,
     "automation": {
       "taxonomy": "three-pillar-mece",
@@ -881,6 +879,37 @@
       "isCurrentStage": true
     },
     {
+      "id": "5980098cd17c119585fe",
+      "ruleId": "hbm4-production-stage",
+      "eventType": "product-stage",
+      "label": "HBM4 Sample → Qualification → Ramp",
+      "entity": {
+        "id": "industry",
+        "label": "Memory industry"
+      },
+      "product": {
+        "id": "hbm4",
+        "label": "HBM4"
+      },
+      "stage": {
+        "id": "QUALIFICATION",
+        "rank": 50
+      },
+      "metrics": [],
+      "evidenceSpan": "SKHY는 점유율 전망보다 고객 인증, HBM4 수율, 베이스 다이와 패키징 병목의 실제 개선 속도를 우선 확인필요",
+      "source": "Daiwa",
+      "sourceId": "daiwa",
+      "sourceClass": "research",
+      "sourceUrl": "https://www.digitimes.com/news/a20261208PD220/design-hbm-taiwan-market-egis-technology.html",
+      "publishedAt": "2026-12-08",
+      "confidence": "research-observed",
+      "claimType": "market-estimate",
+      "asOf": "2026-12-08",
+      "promotionStatus": "review",
+      "contradictionStatus": "clear",
+      "isCurrentStage": true
+    },
+    {
       "id": "b1eac868e4e44936e769",
       "ruleId": "hbm4-production-stage",
       "eventType": "product-stage",
@@ -969,37 +998,6 @@
       "confidence": "confirmed-primary",
       "claimType": "verified-fact",
       "asOf": "2026-07-25",
-      "promotionStatus": "verified-primary",
-      "contradictionStatus": "clear",
-      "isCurrentStage": true
-    },
-    {
-      "id": "bd5f84b2590468a32a79",
-      "ruleId": "partner-codesign",
-      "eventType": "partner-execution",
-      "label": "Customer·Foundry Co-Design",
-      "entity": {
-        "id": "sk-hynix",
-        "label": "SK hynix"
-      },
-      "product": {
-        "id": "hbm4",
-        "label": "HBM4"
-      },
-      "stage": {
-        "id": "ANNOUNCED",
-        "rank": 30
-      },
-      "metrics": [],
-      "evidenceSpan": "Through its collaboration with TSMC, SK hynix is applying advanced logic process technology to the base die * starting with HBM4, expanding the basis of HBM competitiveness beyond bandwidth to include logic dies, packaging, power efficiency, and customer system optimization",
-      "source": "SK hynix Newsroom",
-      "sourceId": "skhynix-newsroom",
-      "sourceClass": "official",
-      "sourceUrl": "https://news.skhynix.com/en/hbm-to-essd",
-      "publishedAt": "2026-07-08",
-      "confidence": "confirmed-primary",
-      "claimType": "verified-fact",
-      "asOf": "2026-07-08",
       "promotionStatus": "verified-primary",
       "contradictionStatus": "clear",
       "isCurrentStage": true
