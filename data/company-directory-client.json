@@ -1,8 +1,8 @@
 {
   "schemaVersion": "1.0",
   "clientArtifact": true,
-  "runId": "47946322162",
-  "generatedAt": "2026-12-07T23:55:35.714Z",
+  "runId": "47994371563",
+  "generatedAt": "2026-12-08T05:44:09.049Z",
   "automation": {
     "registry": "data/accounts.json",
     "companyFacts": "data/company-intelligence.json",
@@ -590,7 +590,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-07-31",
-        "ageDays": 129
+        "ageDays": 130
       }
     },
     {
@@ -908,7 +908,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-08-29",
-        "ageDays": 100
+        "ageDays": 101
       }
     },
     {
@@ -1663,7 +1663,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-09-02",
-        "ageDays": 96
+        "ageDays": 97
       }
     },
     {
@@ -1947,7 +1947,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-08-29",
-        "ageDays": 100
+        "ageDays": 101
       }
     },
     {
@@ -2781,7 +2781,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-08-27",
-        "ageDays": 102
+        "ageDays": 103
       }
     },
     {
@@ -2889,7 +2889,27 @@
             "sourceId": "ms-google-asic-2026-08"
           }
         ],
-        "painAxes": [],
+        "painAxes": [
+          {
+            "id": "bandwidth",
+            "label": "대역폭",
+            "mentions": 1,
+            "trend": "up",
+            "productIds": [
+              "custom-hbm",
+              "ai-n-b"
+            ]
+          },
+          {
+            "id": "package-foundry",
+            "label": "패키징·파운드리",
+            "mentions": 1,
+            "trend": "up",
+            "productIds": [
+              "custom-hbm"
+            ]
+          }
+        ],
         "supplierRelations": [],
         "decisionFocus": []
       },
@@ -2919,7 +2939,10 @@
       },
       "executiveLens": {
         "question": "HBM 구매 주체·I/O 인터페이스·최종 패키징 책임 확인 · 매출 총액보다 부가가치·수율 부담·운전자본 검토",
-        "painSignals": [],
+        "painSignals": [
+          "대역폭",
+          "패키징·파운드리"
+        ],
         "riskSignals": [],
         "recommendedProducts": [],
         "actions": [
@@ -3353,7 +3376,15 @@
         ],
         "basis": "기준선"
       },
-      "evidence": [],
+      "evidence": [
+        {
+          "title": "MediaTek 특허 출원은 AI 칩용 TSMC와 Intel 패키징을 결합",
+          "source": "digitimes.com",
+          "sourceClass": "authoritative-media",
+          "url": "https://www.digitimes.com/news/a20261207vl229/mediatek-packaging-tsmc-intel-patent.html",
+          "date": "2026-12-07"
+        }
+      ],
       "sources": [
         {
           "id": "ms-google-asic-2026-08",
@@ -3374,7 +3405,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-08-29",
-        "ageDays": 100
+        "ageDays": 101
       }
     },
     {
@@ -4475,7 +4506,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-08-27",
-        "ageDays": 102
+        "ageDays": 103
       }
     },
     {
@@ -5037,7 +5068,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-08-27",
-        "ageDays": 102
+        "ageDays": 103
       }
     },
     {
@@ -5482,7 +5513,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-07-08",
-        "ageDays": 152
+        "ageDays": 153
       }
     },
     {
@@ -5718,7 +5749,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-08-29",
-        "ageDays": 100
+        "ageDays": 101
       }
     },
     {
@@ -6801,7 +6832,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-08-27",
-        "ageDays": 102
+        "ageDays": 103
       }
     },
     {
@@ -7322,7 +7353,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-08-27",
-        "ageDays": 102
+        "ageDays": 103
       }
     },
     {
@@ -7920,7 +7951,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-08-27",
-        "ageDays": 102
+        "ageDays": 103
       }
     },
     {
@@ -8935,6 +8966,18 @@
         ],
         "stances": [
           {
+            "key": "stance:일본은 nvidia, qualcomm이 로봇 공학 추진을 확대함에 따라 물리적 ai 리더십을 목표로 삼고 있습니다.",
+            "statement": "일본은 Nvidia, Qualcomm이 로봇 공학 추진을 확대함에 따라 물리적 AI 리더십을 목표로 삼고 있습니다.",
+            "verb": "확대",
+            "headline": "일본은 Nvidia, Qualcomm이 로봇 공학 추진을 확대함에 따라 물리적 AI 리더십을 목표로 삼고 있습니다.",
+            "url": "https://www.digitimes.com/news/a20261208PD208/nvidia-qualcomm-market-manufacturing-growth.html",
+            "source": "digitimes.com",
+            "asOf": "2026-12-08",
+            "firstSeen": "2026-12-08",
+            "lastSeen": "2026-12-08",
+            "seenCount": 1
+          },
+          {
             "key": "stance:nvidia의 리더십 개편으로 ai 칩 냉각 수요가 둔화될 가능성은 낮다고 대만 공급업체가 밝혔습니다.",
             "statement": "Nvidia의 리더십 개편으로 AI 칩 냉각 수요가 둔화될 가능성은 낮다고 대만 공급업체가 밝혔습니다.",
             "verb": "밝혔",
@@ -8975,18 +9018,6 @@
             "statement": "Nvidia의 맞춤형 HBM은 삼성을 TSMC의 3nm 공정으로 끌어들인다고 보고서는 밝혔습니다.",
             "verb": "밝혔",
             "headline": "Nvidia의 맞춤형 HBM은 삼성을 TSMC의 3nm 공정으로 끌어들인다고 보고서는 밝혔습니다.",
-            "url": "https://www.digitimes.com/news/a20261019VL201/nvidia-hbm-tsmc-samsung-3nm.html",
-            "source": "digitimes.com",
-            "asOf": "2026-10-19",
-            "firstSeen": "2026-10-19",
-            "lastSeen": "2026-10-19",
-            "seenCount": 1
-          },
-          {
-            "key": "stance:nvidia's custom hbm pulls samsung onto tsmc's 3nm process, report says",
-            "statement": "Nvidia's custom HBM pulls Samsung onto TSMC's 3nm process, report says",
-            "verb": "says",
-            "headline": "Nvidia's custom HBM pulls Samsung onto TSMC's 3nm process, report says",
             "url": "https://www.digitimes.com/news/a20261019VL201/nvidia-hbm-tsmc-samsung-3nm.html",
             "source": "digitimes.com",
             "asOf": "2026-10-19",
@@ -9634,6 +9665,13 @@
           "date": "2026-07-25"
         },
         {
+          "title": "일본은 Nvidia, Qualcomm이 로봇 공학 추진을 확대함에 따라 물리적 AI 리더십을 목표로 삼고 있음",
+          "source": "digitimes.com",
+          "sourceClass": "authoritative-media",
+          "url": "https://www.digitimes.com/news/a20261208pd208/nvidia-qualcomm-market-manufacturing-growth.html",
+          "date": "2026-12-08"
+        },
+        {
           "title": "High-band memory capacity bottleneck avoidance by Kioxia and Nvidia",
           "source": "blocksandfiles.com",
           "sourceClass": "authoritative-media",
@@ -9807,7 +9845,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-10-13",
-        "ageDays": 55
+        "ageDays": 56
       }
     },
     {
@@ -10498,7 +10536,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-08-27",
-        "ageDays": 102
+        "ageDays": 103
       }
     },
     {
@@ -10776,7 +10814,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-09-10",
-        "ageDays": 88
+        "ageDays": 89
       }
     },
     {
@@ -11137,7 +11175,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-08-27",
-        "ageDays": 102
+        "ageDays": 103
       }
     },
     {
@@ -11437,7 +11475,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-08-27",
-        "ageDays": 102
+        "ageDays": 103
       }
     },
     {
@@ -11663,15 +11701,6 @@
       },
       "organization": [],
       "priorities": [],
-      "capitalPlan": {
-        "observed": {
-          "headline": "일본, 2nm를 넘어 첨단 패키징 및 광 인터커넥트로 반도체 분야 확대",
-          "url": "https://www.digitimes.com/news/a20261204PD225/japan-2nm-packaging-equipment-materials-technology.html",
-          "date": "2026-12-07",
-          "source": "digitimes.com",
-          "observedCount": 1
-        }
-      },
       "signals": {
         "capex": [],
         "quotes": [],
@@ -11886,7 +11915,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-08-29",
-        "ageDays": 100
+        "ageDays": 101
       }
     },
     {
@@ -12011,20 +12040,11 @@
           {
             "id": "bandwidth",
             "label": "대역폭",
-            "mentions": 2,
+            "mentions": 1,
             "trend": "up",
             "productIds": [
               "custom-hbm",
               "ai-n-b"
-            ]
-          },
-          {
-            "id": "package-foundry",
-            "label": "패키징·파운드리",
-            "mentions": 2,
-            "trend": "up",
-            "productIds": [
-              "custom-hbm"
             ]
           },
           {
@@ -12035,6 +12055,15 @@
             "productIds": [
               "ai-d-b",
               "ai-n-d"
+            ]
+          },
+          {
+            "id": "package-foundry",
+            "label": "패키징·파운드리",
+            "mentions": 1,
+            "trend": "up",
+            "productIds": [
+              "custom-hbm"
             ]
           }
         ],
@@ -12078,8 +12107,8 @@
         "question": "Node Slot · Yield · Package Allocation",
         "painSignals": [
           "대역폭",
-          "패키징·파운드리",
-          "용량"
+          "용량",
+          "패키징·파운드리"
         ],
         "riskSignals": [],
         "recommendedProducts": [],
@@ -12868,24 +12897,24 @@
       },
       "evidence": [
         {
+          "title": "논평: AI 데이터센터 수요로 인해 자동차 칩이 압박을 받고 있지만 TSMC는 여전히 업계의 숨겨진 닻이다",
+          "source": "digitimes.com",
+          "sourceClass": "authoritative-media",
+          "url": "https://www.digitimes.com/news/a20261208pd221/tsmc-automotive-chips-data-center-demand.html",
+          "date": "2026-12-08"
+        },
+        {
+          "title": "MediaTek 특허 출원은 AI 칩용 TSMC와 Intel 패키징을 결합",
+          "source": "digitimes.com",
+          "sourceClass": "authoritative-media",
+          "url": "https://www.digitimes.com/news/a20261207vl229/mediatek-packaging-tsmc-intel-patent.html",
+          "date": "2026-12-07"
+        },
+        {
           "title": "'그의 얼굴을 기억하세요': TSMC 리더, ASML, Lam Research 및 Applied Materials의 CEO를 글로벌 컴퓨팅 부족 현장에 배치",
           "source": "tomshardware.com",
           "sourceClass": "authoritative-media",
           "url": "https://www.tomshardware.com/tech-industry/semiconductors/remember-his-face-tsmc-leader-puts-ceos-of-asml-lam-research-and-applied-materials-on-the-spot-for-global-compute-shortage-points-out-that-fab-chipmaking-tool-shortages-are-root-cause-of-maxed-out-wafer-supply",
-          "date": "2026-12-07"
-        },
-        {
-          "title": "SKHY, 맞춤형 HBM 경쟁에서 일본 공급업체 TSMC와 손잡아",
-          "source": "digitimes.com",
-          "sourceClass": "authoritative-media",
-          "url": "https://www.digitimes.com/news/a20261207vl228/sk-hynix-hbm-tsmc-development-technology.html",
-          "date": "2026-12-07"
-        },
-        {
-          "title": "인텔, HBM 인증을 받아 9x 마스크 영역 AI 패키지 대량 생산 시작",
-          "source": "digitimes.com",
-          "sourceClass": "authoritative-media",
-          "url": "https://www.digitimes.com/news/a20261207pd217/intel-packaging-hbm-tsmc-technology.html",
           "date": "2026-12-07"
         },
         {
@@ -12932,7 +12961,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-10-13",
-        "ageDays": 55
+        "ageDays": 56
       }
     },
     {
@@ -13472,7 +13501,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-08-29",
-        "ageDays": 100
+        "ageDays": 101
       }
     },
     {
@@ -14364,7 +14393,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-10-13",
-        "ageDays": 55
+        "ageDays": 56
       }
     },
     {
@@ -15241,6 +15270,15 @@
         "people": [],
         "statements": [
           {
+            "key": "s:samsung rethinks sic, gan chip plans as key executives depart",
+            "text": "Samsung rethinks SiC, GaN chip plans as key executives depart",
+            "kind": "보도",
+            "attributionVersion": 1,
+            "date": "2026-12-08",
+            "url": "https://www.digitimes.com/news/a20261208VL210/samsung-gan-sic-power-semiconductors-business.html",
+            "source": "digitimes.com"
+          },
+          {
             "key": "s:samsung electronics plans to begin sampling its high-performance znand",
             "text": "Samsung Electronics plans to begin sampling its high-performance zNAND-O flash memory in 2028, initially targeting AI workstations.",
             "kind": "보도",
@@ -15275,15 +15313,6 @@
             "date": "2026-11-30",
             "url": "https://www.digitimes.com/news/a20261130VL205/samsung-ssd-pcie-demand-data.html",
             "source": "digitimes.com"
-          },
-          {
-            "key": "s:삼성전자가 중국 시안 공장의 첨단 낸드플래시 메모리 생산능력을 확대하고 하이엔드 스토리지 시장에서 사업 기회를 적극 포착하겠다",
-            "text": "삼성전자가 중국 시안 공장의 첨단 낸드플래시 메모리 생산능력을 확대하고 하이엔드 스토리지 시장에서 사업 기회를 적극 포착하겠다고 밝혔다.",
-            "kind": "보도",
-            "attributionVersion": 1,
-            "date": "2026-11-24",
-            "url": "https://technews.tw/2026/11/24/samsung-plans-to-expand-v9-nand-production-capacity-at-xi-an-plant/",
-            "source": "technews.tw"
           }
         ]
       },
@@ -15397,7 +15426,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-10-08",
-        "ageDays": 60
+        "ageDays": 61
       }
     },
     {
@@ -16751,7 +16780,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-10-13",
-        "ageDays": 55
+        "ageDays": 56
       }
     },
     {
@@ -17221,7 +17250,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-09-09",
-        "ageDays": 89
+        "ageDays": 90
       }
     },
     {
@@ -17517,7 +17546,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-09-02",
-        "ageDays": 96
+        "ageDays": 97
       }
     },
     {
@@ -17761,7 +17790,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-08-29",
-        "ageDays": 100
+        "ageDays": 101
       }
     },
     {
@@ -18080,7 +18109,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-08-11",
-        "ageDays": 118
+        "ageDays": 119
       }
     },
     {
@@ -18337,7 +18366,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-08-29",
-        "ageDays": 100
+        "ageDays": 101
       }
     },
     {
@@ -18565,7 +18594,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-05-26",
-        "ageDays": 195
+        "ageDays": 196
       }
     },
     {
@@ -18775,7 +18804,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-03-16",
-        "ageDays": 266
+        "ageDays": 267
       }
     },
     {
@@ -19028,7 +19057,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-08-24",
-        "ageDays": 105
+        "ageDays": 106
       }
     },
     {
@@ -19308,7 +19337,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-06-01",
-        "ageDays": 189
+        "ageDays": 190
       }
     },
     {
@@ -19531,7 +19560,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-07-31",
-        "ageDays": 129
+        "ageDays": 130
       }
     },
     {
@@ -19833,7 +19862,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-10-13",
-        "ageDays": 55
+        "ageDays": 56
       }
     },
     {
@@ -20095,7 +20124,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-07-31",
-        "ageDays": 129
+        "ageDays": 130
       }
     },
     {
@@ -20304,7 +20333,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-07-31",
-        "ageDays": 129
+        "ageDays": 130
       }
     },
     {
@@ -20555,7 +20584,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-07-31",
-        "ageDays": 129
+        "ageDays": 130
       }
     }
   ],
