@@ -1,19 +1,19 @@
 {
   "schemaVersion": "1.1",
   "type": "executive-decision-snapshot",
-  "runId": "48180686690",
-  "generatedAt": "2026-12-08T23:06:57.652Z",
-  "expiresAt": "2026-12-10T01:06:56.174Z",
+  "runId": "48230009471",
+  "generatedAt": "2026-12-09T04:56:00.722Z",
+  "expiresAt": "2026-12-10T06:55:58.395Z",
   "state": "DECISION_READY",
   "freshness": {
-    "score": 91.7,
+    "score": 92.5,
     "status": "current",
     "label": "최신"
   },
   "funnel": {
-    "sourceDocuments": 163,
-    "structuredEvents": 39,
-    "verifiedEvents": 33,
+    "sourceDocuments": 165,
+    "structuredEvents": 42,
+    "verifiedEvents": 37,
     "decisionReadyBriefs": 4,
     "executionTrackingBriefs": 0
   },
@@ -34,8 +34,8 @@
       "customerPain": "HBM4 Ramp·HBM4E 준비·고객 인증·TSMC Base-Die·패키징·확정 물량을 같은 일정으로 잠금",
       "factBoundary": "공식 원문·제품 Stage·날짜가 확인된 내용만 사실로 승격 · 전망 수치는 시장 추정치로 분리",
       "hypothesisStatus": "strategy-hypothesis",
-      "officialFactCount": 5,
-      "marketEstimateCount": 3,
+      "officialFactCount": 4,
+      "marketEstimateCount": 4,
       "hypothesis": "양산 Ramp와 Custom Co-Design을 분리하고 확정 물량·NRE 회수·Qualification·Foundry Capacity를 통과한 고객에만 Custom 범위를 확대",
       "options": [
         "HBM4 Ramp & Capacity",
@@ -63,18 +63,33 @@
       "killCriteria": "Trace 접근권·Qualification 경로·확정 물량·NRE 회수 중 2개 이상이 확인되지 않으면 Full-Custom 투자를 중단",
       "evidence": [
         {
-          "id": "5980098cd17c119585fe",
+          "id": "67b3473b9bd970c27106",
           "ruleId": "hbm4-production-stage",
           "title": "Memory industry · HBM4 · QUALIFICATION",
-          "source": "Daiwa",
-          "sourceId": "daiwa",
+          "source": "Bernstein",
+          "sourceId": "bernstein",
           "sourceClass": "research",
-          "url": "https://www.digitimes.com/news/a20261208PD220/design-hbm-taiwan-market-egis-technology.html",
-          "publishedAt": "2026-12-08",
+          "url": "https://www.digitimes.com/news/a20261208VL220/2027-price-dram-micron-nand-flash.html",
+          "publishedAt": "2026-12-09",
           "stage": "QUALIFICATION",
           "confidence": "research-observed",
           "claimType": "market-estimate",
-          "asOf": "2026-12-08",
+          "asOf": "2026-12-09",
+          "excerpt": "SKHY는 점유율 전망보다 고객 인증, HBM4 수율, 베이스 다이와 패키징 병목의 실제 개선 속도를 우선 확인필요"
+        },
+        {
+          "id": "d4991adcbac05634444f",
+          "ruleId": "hbm4-production-stage",
+          "title": "Memory industry · HBM4 · QUALIFICATION",
+          "source": "Digitimes",
+          "sourceId": "digitimes.com",
+          "sourceClass": "research",
+          "url": "https://www.digitimes.com/news/a20261208VL222/hbm-chips-2028-demand-google.html",
+          "publishedAt": "2026-12-09",
+          "stage": "QUALIFICATION",
+          "confidence": "research-observed",
+          "claimType": "market-estimate",
+          "asOf": "2026-12-09",
           "excerpt": "SKHY는 점유율 전망보다 고객 인증, HBM4 수율, 베이스 다이와 패키징 병목의 실제 개선 속도를 우선 확인필요"
         },
         {
@@ -93,6 +108,21 @@
           "excerpt": "High Bandwidth Flash (HBF)—a new form of NAND—delivers performance within 2.2% of unlimited-capacity HBM, while offering a significant increase in memory capacity—unlocking AI services that traditional HBM simply can’t support"
         },
         {
+          "id": "5980098cd17c119585fe",
+          "ruleId": "hbm4-production-stage",
+          "title": "Memory industry · HBM4 · QUALIFICATION",
+          "source": "Daiwa",
+          "sourceId": "daiwa",
+          "sourceClass": "research",
+          "url": "https://www.digitimes.com/news/a20261208PD220/design-hbm-taiwan-market-egis-technology.html",
+          "publishedAt": "2026-12-08",
+          "stage": "QUALIFICATION",
+          "confidence": "research-observed",
+          "claimType": "market-estimate",
+          "asOf": "2026-12-08",
+          "excerpt": "SKHY는 점유율 전망보다 고객 인증, HBM4 수율, 베이스 다이와 패키징 병목의 실제 개선 속도를 우선 확인필요"
+        },
+        {
           "score": 3.5,
           "chunkId": "d7f64e9d77146b39d4c7",
           "title": "NVIDIA’s Supply Commitments Soar to $279B as Memory Costs Surge; New NVHBM Boosts Bandwidth 30%",
@@ -106,38 +136,6 @@
           "sourceChangeDetectedAt": "2026-08-27T13:09:12.774Z",
           "freshnessDays": 180,
           "documentStatus": "retained-last-verified"
-        },
-        {
-          "id": "0c47d42ca9e13478d3e9",
-          "ruleId": "capacity-commitment",
-          "feedId": "skhynix-fab-capacity-2026",
-          "title": "SK hynix · AI Memory · ROADMAP",
-          "source": "SK hynix Newsroom",
-          "sourceId": "skhynix-newsroom",
-          "sourceClass": "official",
-          "url": "https://news.skhynix.com/en/fab-facility-investment-2026",
-          "publishedAt": "2026-08-07",
-          "stage": "ROADMAP",
-          "confidence": "confirmed-primary",
-          "claimType": "verified-fact",
-          "asOf": "2026-08-07",
-          "excerpt": "SK hynix plans to proactively secure production infrastructure based on mid-to-long-term demand discussed with customers, while expanding actual production capacity in alignment with the timing of customer needs"
-        },
-        {
-          "id": "23573c07e31f7af6e053",
-          "ruleId": "partner-codesign",
-          "feedId": "skhynix-hbf-open-standard",
-          "title": "SK hynix · HBF · ANNOUNCED",
-          "source": "SK hynix Newsroom",
-          "sourceId": "skhynix-newsroom",
-          "sourceClass": "official",
-          "url": "https://news.skhynix.com/en/hbf-at-fms-2026",
-          "publishedAt": "2026-08-04",
-          "stage": "ANNOUNCED",
-          "confidence": "confirmed-primary",
-          "claimType": "verified-fact",
-          "asOf": "2026-08-04",
-          "excerpt": "(or “the company”, www.skhynix.com ) announced today in collaboration with Sandisk that it has unveiled the first standard specifications for High Bandwidth Flash (HBF), a next-generation storage technology"
         }
       ]
     },
@@ -157,8 +155,8 @@
       "customerPain": "긴 Context·동시 실행·KV 이동으로 TTFT/TPOT와 Cost per Successful Task가 악화",
       "factBoundary": "공식 원문·제품 Stage·날짜가 확인된 내용만 사실로 승격 · 전망 수치는 시장 추정치로 분리",
       "hypothesisStatus": "strategy-hypothesis",
-      "officialFactCount": 6,
-      "marketEstimateCount": 2,
+      "officialFactCount": 4,
+      "marketEstimateCount": 4,
       "hypothesis": "Serving SW 최적화 후에도 KV Capacity가 지배 병목이면 HBM·AI-D·AI-N·HBF Tiering이 단일 계층 증설보다 경제적",
       "options": [
         "Scheduler / Prefix Reuse",
@@ -187,18 +185,33 @@
       "killCriteria": "동일 품질·SLO 조건에서 $/query와 Goodput/W 두 지표 모두 SW-only가 우위이면 HW 제안을 중단(2개 지표 기준)",
       "evidence": [
         {
-          "id": "5980098cd17c119585fe",
+          "id": "67b3473b9bd970c27106",
           "ruleId": "hbm4-production-stage",
           "title": "Memory industry · HBM4 · QUALIFICATION",
-          "source": "Daiwa",
-          "sourceId": "daiwa",
+          "source": "Bernstein",
+          "sourceId": "bernstein",
           "sourceClass": "research",
-          "url": "https://www.digitimes.com/news/a20261208PD220/design-hbm-taiwan-market-egis-technology.html",
-          "publishedAt": "2026-12-08",
+          "url": "https://www.digitimes.com/news/a20261208VL220/2027-price-dram-micron-nand-flash.html",
+          "publishedAt": "2026-12-09",
           "stage": "QUALIFICATION",
           "confidence": "research-observed",
           "claimType": "market-estimate",
-          "asOf": "2026-12-08",
+          "asOf": "2026-12-09",
+          "excerpt": "SKHY는 점유율 전망보다 고객 인증, HBM4 수율, 베이스 다이와 패키징 병목의 실제 개선 속도를 우선 확인필요"
+        },
+        {
+          "id": "d4991adcbac05634444f",
+          "ruleId": "hbm4-production-stage",
+          "title": "Memory industry · HBM4 · QUALIFICATION",
+          "source": "Digitimes",
+          "sourceId": "digitimes.com",
+          "sourceClass": "research",
+          "url": "https://www.digitimes.com/news/a20261208VL222/hbm-chips-2028-demand-google.html",
+          "publishedAt": "2026-12-09",
+          "stage": "QUALIFICATION",
+          "confidence": "research-observed",
+          "claimType": "market-estimate",
+          "asOf": "2026-12-09",
           "excerpt": "SKHY는 점유율 전망보다 고객 인증, HBM4 수율, 베이스 다이와 패키징 병목의 실제 개선 속도를 우선 확인필요"
         },
         {
@@ -217,6 +230,21 @@
           "excerpt": "High Bandwidth Flash (HBF)—a new form of NAND—delivers performance within 2.2% of unlimited-capacity HBM, while offering a significant increase in memory capacity—unlocking AI services that traditional HBM simply can’t support"
         },
         {
+          "id": "5980098cd17c119585fe",
+          "ruleId": "hbm4-production-stage",
+          "title": "Memory industry · HBM4 · QUALIFICATION",
+          "source": "Daiwa",
+          "sourceId": "daiwa",
+          "sourceClass": "research",
+          "url": "https://www.digitimes.com/news/a20261208PD220/design-hbm-taiwan-market-egis-technology.html",
+          "publishedAt": "2026-12-08",
+          "stage": "QUALIFICATION",
+          "confidence": "research-observed",
+          "claimType": "market-estimate",
+          "asOf": "2026-12-08",
+          "excerpt": "SKHY는 점유율 전망보다 고객 인증, HBM4 수율, 베이스 다이와 패키징 병목의 실제 개선 속도를 우선 확인필요"
+        },
+        {
           "score": 1.75,
           "chunkId": "a0e6463c36f708d6eb6e",
           "title": "뉴스 아카이브 | 솔리다임 뉴스룸",
@@ -229,38 +257,7 @@
           "indexedAt": "2026-11-16T14:52:11.037Z",
           "sourceChangeDetectedAt": "2026-11-16T14:50:11.426Z",
           "freshnessDays": 180,
-          "documentStatus": "current"
-        },
-        {
-          "score": 2.75,
-          "chunkId": "817f6e685a5df4402818",
-          "title": "Samsung Semiconductor Global Newsroom - Samsung Semiconductor Global Newsroom",
-          "excerpt": ": Next-Generation Memory for the Data Movement Era Part 1 explored how HBM has evolved to supply data to AI chips. Today, as inference, reasoning, long-context processing, and agentic AI expand, AI systems... Technology 2026.10.28 Part 1. The Evolution of AI and AI Chips - and the HBM That Powers Them As AI becomes ca…",
-          "sourceId": "samsung-semiconductor",
-          "feedId": "samsung-hbm4-stage",
-          "source": "Samsung Semiconductor",
-          "sourceClass": "official",
-          "url": "https://semiconductor.samsung.com/news-events/news/samsung-ships-industry-first-commercial-hbm4-with-ultimate-performance-for-ai-computing",
-          "publishedAt": "2026-11-20",
-          "indexedAt": "2026-11-26T12:47:52.195Z",
-          "sourceChangeDetectedAt": "2026-11-26T12:47:47.121Z",
-          "freshnessDays": 365,
-          "documentStatus": "current"
-        },
-        {
-          "id": "7196f7790653c9406e26",
-          "ruleId": "hbf-standardization-stage",
-          "title": "Sandisk · HBF · STANDARDIZATION",
-          "source": "Trendforce",
-          "sourceId": "trendforce.com",
-          "sourceClass": "research",
-          "url": "https://www.trendforce.com/news/2026/08/14/news-sandisk-reportedly-tapes-out-first-hbf-product-targets-2027-samples-and-2028-production",
-          "publishedAt": "2026-08-14",
-          "stage": "STANDARDIZATION",
-          "confidence": "research-observed",
-          "claimType": "market-estimate",
-          "asOf": "2026-08-14",
-          "excerpt": "지난 8월 초 SKHY와 함께 최초의 고대역폭 플래시(HBF) 표준 사양을 공개한 지 불과 며칠 만에 샌디스크는 8월 13일 투자자의 날에서 더 자세한 내용을 공개"
+          "documentStatus": "retained-last-verified"
         }
       ]
     },
@@ -324,21 +321,6 @@
         },
         {
           "score": 1.75,
-          "chunkId": "a0e6463c36f708d6eb6e",
-          "title": "뉴스 아카이브 | 솔리다임 뉴스룸",
-          "excerpt": "News archive | Solidigm Newsroom Co-CEO Xin Guo talks NAND supply dynamics, the rise of the KV cache, and why storage has become a day-zero design decision for AI infrastructure",
-          "sourceId": "solidigm-newsroom",
-          "source": "news.solidigm.com",
-          "sourceClass": "official",
-          "url": "https://news.solidigm.com/en-WW/releases",
-          "publishedAt": "2026-12-08",
-          "indexedAt": "2026-11-16T14:52:11.037Z",
-          "sourceChangeDetectedAt": "2026-11-16T14:50:11.426Z",
-          "freshnessDays": 180,
-          "documentStatus": "current"
-        },
-        {
-          "score": 1.75,
           "chunkId": "4f7a31caefb8e042ee1d",
           "title": "OpenAI and Broadcom unveil LLM-optimized inference chip | OpenAI",
           "excerpt": "more steps with less waiting, an API product that is cheaper to build, or more dependable access when demand is high. Democratizing AI means making advanced models available, dependable, and affordable enough for more people to use every day. Jalapeño helps OpenAI turn more of its infrastructure into useful intelligen…",
@@ -383,6 +365,22 @@
           "claimType": "market-estimate",
           "asOf": "2026-08-14",
           "excerpt": "지난 8월 초 SKHY와 함께 최초의 고대역폭 플래시(HBF) 표준 사양을 공개한 지 불과 며칠 만에 샌디스크는 8월 13일 투자자의 날에서 더 자세한 내용을 공개"
+        },
+        {
+          "id": "0c47d42ca9e13478d3e9",
+          "ruleId": "capacity-commitment",
+          "feedId": "skhynix-fab-capacity-2026",
+          "title": "SK hynix · AI Memory · ROADMAP",
+          "source": "SK hynix Newsroom",
+          "sourceId": "skhynix-newsroom",
+          "sourceClass": "official",
+          "url": "https://news.skhynix.com/en/fab-facility-investment-2026",
+          "publishedAt": "2026-08-07",
+          "stage": "ROADMAP",
+          "confidence": "confirmed-primary",
+          "claimType": "verified-fact",
+          "asOf": "2026-08-07",
+          "excerpt": "SK hynix plans to proactively secure production infrastructure based on mid-to-long-term demand discussed with customers, while expanding actual production capacity in alignment with the timing of customer needs"
         }
       ]
     },
@@ -596,11 +594,11 @@
           "microsoft-ai-infra"
         ],
         "currentSignal": {
-          "title": "Egis, 칩 설계 계약으로 맞춤형 HBM 시장 공략",
+          "title": "JCET unveils five advanced packaging technology strategies for AI, HPC, HBM",
           "decision": "고객 인증·공급 일정·베이스 다이·패키징 병목을 함께 확인한 뒤 프리미엄 캐파를 배분",
           "source": "digitimes.com",
-          "url": "https://www.digitimes.com/news/a20261208PD220/design-hbm-taiwan-market-egis-technology.html",
-          "publishedAt": "2026-12-08",
+          "url": "https://www.digitimes.com/news/a20261208PD225/packaging-jcet-hpc-demand-hbm.html",
+          "publishedAt": "2026-12-09",
           "evidenceLevel": "Reported"
         }
       },
@@ -643,12 +641,12 @@
           "marvell-custom-hbm"
         ],
         "currentSignal": {
-          "title": "Astera Labs는 DDR4 수명 연장을 위해 CXL에 투자하고 2027년까지 Leo 수익을 목표로 하고 있음",
-          "decision": "Spot 방향이 계약가로 전이되는지와 CXMT 고객·캐파 신호를 함께 확인해 범용 DRAM 가격 방어 강도 결정",
+          "title": "중국, 삼성, SKHY에 타격을 줄 수 있는 NAND 기술 수출 억제 고려",
+          "decision": "NAND 계약가·웨이퍼 가격·eSSD 고객 신호를 분리해 Dalian/Solidigm의 제품 믹스와 가격 방어를 결정",
           "source": "digitimes.com",
-          "url": "https://www.digitimes.com/news/a20261208PD222/ddr4-astera-labs-cxl-revenue-2027.html",
-          "publishedAt": "2026-12-08",
-          "evidenceLevel": "Reported"
+          "url": "https://www.digitimes.com/news/a20261209VL220/samsung-technology-nand-sk-hynix-design.html",
+          "publishedAt": "2026-12-09",
+          "evidenceLevel": "Watch"
         }
       },
       {
@@ -691,11 +689,11 @@
           "microsoft-ai-infra"
         ],
         "currentSignal": {
-          "title": "논평: AI 데이터센터 수요로 인해 자동차 칩이 압박을 받고 있지만 TSMC는 여전히 업계의 숨겨진 닻이다",
+          "title": "MiniMax는 SSD가 AI 추론에서 훨씬 적은 비용으로 HBM을 능가한다고 말함",
           "decision": "출하량과 대당 탑재량을 분리하고 고객 CapEx·전력·패키징 제약을 반영해 제품군 시나리오를 갱신",
           "source": "digitimes.com",
-          "url": "https://www.digitimes.com/news/a20261208PD221/tsmc-automotive-chips-data-center-demand.html",
-          "publishedAt": "2026-12-08",
+          "url": "https://www.digitimes.com/news/a20261209PD212/hbm-cost-minimax-ai-inference-data.html",
+          "publishedAt": "2026-12-09",
           "evidenceLevel": "Reported"
         }
       }
@@ -738,8 +736,8 @@
       },
       "enabled": true
     },
-    "runId": "48180686690",
-    "generatedAt": "2026-12-08T23:06:57.652Z",
+    "runId": "48230009471",
+    "generatedAt": "2026-12-09T04:56:00.722Z",
     "liveEvidenceCount": 3,
     "automation": {
       "taxonomy": "three-pillar-mece",
@@ -880,7 +878,7 @@
       "isCurrentStage": true
     },
     {
-      "id": "5980098cd17c119585fe",
+      "id": "67b3473b9bd970c27106",
       "ruleId": "hbm4-production-stage",
       "eventType": "product-stage",
       "label": "HBM4 Sample → Qualification → Ramp",
@@ -898,15 +896,15 @@
       },
       "metrics": [],
       "evidenceSpan": "SKHY는 점유율 전망보다 고객 인증, HBM4 수율, 베이스 다이와 패키징 병목의 실제 개선 속도를 우선 확인필요",
-      "source": "Daiwa",
-      "sourceId": "daiwa",
+      "source": "Bernstein",
+      "sourceId": "bernstein",
       "sourceClass": "research",
-      "sourceUrl": "https://www.digitimes.com/news/a20261208PD220/design-hbm-taiwan-market-egis-technology.html",
-      "publishedAt": "2026-12-08",
+      "sourceUrl": "https://www.digitimes.com/news/a20261208VL220/2027-price-dram-micron-nand-flash.html",
+      "publishedAt": "2026-12-09",
       "confidence": "research-observed",
       "claimType": "market-estimate",
-      "asOf": "2026-12-08",
-      "promotionStatus": "review",
+      "asOf": "2026-12-09",
+      "promotionStatus": "corroborated",
       "contradictionStatus": "clear",
       "isCurrentStage": true
     },

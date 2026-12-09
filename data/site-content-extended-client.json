@@ -1,14 +1,14 @@
 {
   "schemaVersion": "1.1",
-  "runId": "48180686690",
-  "generatedAt": "2026-12-08T23:06:57.652Z",
-  "expiresAt": "2026-12-10T01:06:56.174Z",
+  "runId": "48230009471",
+  "generatedAt": "2026-12-09T04:56:00.722Z",
+  "expiresAt": "2026-12-10T06:55:58.395Z",
   "clientArtifact": true,
   "decisionIntelligence": {
     "schemaVersion": "1.3",
     "status": "pass",
-    "generatedAt": "2026-12-08T23:05:33.259Z",
-    "runId": "48180686690",
+    "generatedAt": "2026-12-09T04:54:31.967Z",
+    "runId": "48230009471",
     "refreshTrigger": "full",
     "metrics": [
       {
@@ -122,51 +122,68 @@
     ],
     "eventTriggers": [
       {
-        "id": "dff57348873b43ac1df8",
+        "id": "f7e1d4839d0ee7febfb1",
+        "ruleId": "hbm4-production-stage",
+        "label": "HBM4 Sample → Qualification → Ramp",
+        "priority": "immediate",
+        "sourceId": "bernstein",
+        "source": "Bernstein",
+        "sourceClass": "research",
+        "title": "번스타인은 메모리 칩 가격이 2027년 정점에 이를 수 있다고 경고",
+        "url": "https://www.digitimes.com/news/a20261208VL220/2027-price-dram-micron-nand-flash.html",
+        "publishedAt": "2026-12-09",
+        "changed": true
+      },
+      {
+        "id": "1241c59413f0cfa31cb5",
+        "ruleId": "hbm4-production-stage",
+        "label": "HBM4 Sample → Qualification → Ramp",
+        "priority": "immediate",
+        "sourceId": "digitimes.com",
+        "source": "Digitimes",
+        "sourceClass": "research",
+        "title": "HSBC는 맞춤형 AI 칩이 2028년까지 HBM 수요의 57%를 차지할 수 있다고 밝혔음",
+        "url": "https://www.digitimes.com/news/a20261208VL222/hbm-chips-2028-demand-google.html",
+        "publishedAt": "2026-12-09",
+        "changed": true
+      },
+      {
+        "id": "58f41f8274500af1ceb2",
+        "ruleId": "capacity-commitment",
+        "label": "CapEx·Capacity·장기 물량",
+        "priority": "quarterly",
+        "sourceId": "vllm-kv-offloading",
+        "source": "vLLM KV Offloading",
+        "sourceClass": "official",
+        "title": "KV Offloading Usage Guide - vLLM",
+        "url": "https://docs.vllm.ai/en/latest/features/kv_offloading_usage",
+        "publishedAt": "2026-01-08",
+        "changed": true
+      },
+      {
+        "id": "725749a3e55b774ef39f",
         "ruleId": "partner-codesign",
         "label": "Customer·Foundry Co-Design",
         "priority": "immediate",
-        "sourceId": "llm-serving-systems-research",
-        "source": "LLM Serving Systems Research",
-        "sourceClass": "research",
-        "title": "[2309.06180] Efficient Memory Management for Large Language Model Serving with PagedAttention",
-        "url": "https://arxiv.org/abs/2309.06180",
-        "changed": true
-      },
-      {
-        "id": "eb4f168190781a3a450f",
-        "ruleId": "customer-silicon-roadmap",
-        "label": "Customer Silicon · Memory Requirement",
-        "priority": "immediate",
-        "sourceId": "llm-serving-systems-research",
-        "source": "LLM Serving Systems Research",
-        "sourceClass": "research",
-        "title": "[2309.06180] Efficient Memory Management for Large Language Model Serving with PagedAttention",
-        "url": "https://arxiv.org/abs/2309.06180",
-        "changed": true
-      },
-      {
-        "id": "4c1e178ffc12c9002686",
-        "ruleId": "customer-silicon-roadmap",
-        "label": "Customer Silicon · Memory Requirement",
-        "priority": "immediate",
-        "sourceId": "aws-trainium",
-        "source": "AWS Trainium",
+        "sourceId": "vllm-kv-offloading",
+        "source": "vLLM KV Offloading",
         "sourceClass": "official",
-        "title": "AI Accelerator - AWS Trainium - AWS",
-        "url": "https://aws.amazon.com/ai/machine-learning/trainium",
+        "title": "KV Offloading Usage Guide - vLLM",
+        "url": "https://docs.vllm.ai/en/latest/features/kv_offloading_usage",
+        "publishedAt": "2026-01-08",
         "changed": true
       },
       {
-        "id": "3318b4a6e1c812d18a40",
+        "id": "dbbb70362f89c9e4dad5",
         "ruleId": "customer-silicon-roadmap",
         "label": "Customer Silicon · Memory Requirement",
         "priority": "immediate",
-        "sourceId": "aws-inferentia",
-        "source": "AWS Inferentia",
+        "sourceId": "vllm-kv-offloading",
+        "source": "vLLM KV Offloading",
         "sourceClass": "official",
-        "title": "AI Chip - Amazon Inferentia - AWS",
-        "url": "https://aws.amazon.com/ai/machine-learning/inferentia",
+        "title": "KV Offloading Usage Guide - vLLM",
+        "url": "https://docs.vllm.ai/en/latest/features/kv_offloading_usage",
+        "publishedAt": "2026-01-08",
         "changed": true
       },
       {
@@ -259,30 +276,17 @@
         "url": "https://news.skhynix.com/en/fab-facility-investment-2026",
         "publishedAt": "2026-08-07",
         "changed": false
-      },
-      {
-        "id": "b09f11bbb8d2e4ae8fac",
-        "ruleId": "hbf-standardization-stage",
-        "label": "HBF Standard → Lighthouse PoC",
-        "priority": "immediate",
-        "sourceId": "skhynix-newsroom",
-        "source": "SK hynix Newsroom",
-        "sourceClass": "official",
-        "title": "SK hynix Unveils First HBF Standard Specifications with Sandisk, Presenting AI Memory Solutions at ‘FMS 2026’",
-        "url": "https://news.skhynix.com/en/hbf-at-fms-2026",
-        "publishedAt": "2026-08-04",
-        "changed": false
       }
     ],
     "claimEvents": {
       "schemaVersion": "1.1",
-      "generatedAt": "2026-12-08T23:05:33.259Z",
+      "generatedAt": "2026-12-09T04:54:31.967Z",
       "stats": {
-        "eligibleDocuments": 43,
-        "structuredEvents": 39,
-        "verifiedEvents": 33,
-        "currentStages": 33,
-        "newEvents": 1,
+        "eligibleDocuments": 45,
+        "structuredEvents": 42,
+        "verifiedEvents": 37,
+        "currentStages": 34,
+        "newEvents": 3,
         "contradictionReviews": 0
       },
       "events": [
@@ -416,7 +420,7 @@
           "isCurrentStage": true
         },
         {
-          "id": "5980098cd17c119585fe",
+          "id": "67b3473b9bd970c27106",
           "ruleId": "hbm4-production-stage",
           "eventType": "product-stage",
           "label": "HBM4 Sample → Qualification → Ramp",
@@ -434,15 +438,15 @@
           },
           "metrics": [],
           "evidenceSpan": "SKHY는 점유율 전망보다 고객 인증, HBM4 수율, 베이스 다이와 패키징 병목의 실제 개선 속도를 우선 확인필요",
-          "source": "Daiwa",
-          "sourceId": "daiwa",
+          "source": "Bernstein",
+          "sourceId": "bernstein",
           "sourceClass": "research",
-          "sourceUrl": "https://www.digitimes.com/news/a20261208PD220/design-hbm-taiwan-market-egis-technology.html",
-          "publishedAt": "2026-12-08",
+          "sourceUrl": "https://www.digitimes.com/news/a20261208VL220/2027-price-dram-micron-nand-flash.html",
+          "publishedAt": "2026-12-09",
           "confidence": "research-observed",
           "claimType": "market-estimate",
-          "asOf": "2026-12-08",
-          "promotionStatus": "review",
+          "asOf": "2026-12-09",
+          "promotionStatus": "corroborated",
           "contradictionStatus": "clear",
           "isCurrentStage": true
         },
@@ -728,6 +732,40 @@
           "isCurrentStage": true
         },
         {
+          "id": "01c89b9521e41dbbc40d",
+          "ruleId": "customer-silicon-roadmap",
+          "eventType": "customer-roadmap",
+          "label": "Customer Silicon · Memory Requirement",
+          "entity": {
+            "id": "sk-hynix",
+            "label": "SK hynix"
+          },
+          "product": {
+            "id": "cxl",
+            "label": "CXL"
+          },
+          "stage": {
+            "id": "DISCLOSED",
+            "rank": 25
+          },
+          "metrics": [
+            "512 GB",
+            "32 GB"
+          ],
+          "evidenceSpan": "The CMM-Ax Applied LLM inference System was tested against standard GPU and CPU-offloading baselines using the Llama3-8B-1048K model1 across 128K–1024K token sequences, with accuracy validated by the RULER benchmark.2 Reported metrics reflect a projected 512 GB per-device configuration (scaled from the 32 GB prototype), focusing on decode throughput (tokens/s) as the primary efficiency metric",
+          "source": "Marvell Custom HBM Compute",
+          "sourceId": "marvell-custom-hbm",
+          "sourceClass": "official",
+          "sourceUrl": "https://www.marvell.com/blogs/accelerating-ai-infrastructure-marvell-structera-sk-hynix-cxl-memory.html",
+          "publishedAt": "2026-08-05",
+          "confidence": "confirmed-primary",
+          "claimType": "verified-fact",
+          "asOf": "2026-08-05",
+          "promotionStatus": "verified-primary",
+          "contradictionStatus": "clear",
+          "isCurrentStage": true
+        },
+        {
           "id": "cf015c32d7166653e4c8",
           "ruleId": "customer-silicon-roadmap",
           "eventType": "customer-roadmap",
@@ -750,37 +788,6 @@
           "sourceId": "nvidia-newsroom",
           "sourceClass": "official",
           "sourceUrl": "https://nvidianews.nvidia.com/news/nvidia-vera-rubin-platform",
-          "publishedAt": "2026-05-20",
-          "confidence": "confirmed-primary",
-          "claimType": "verified-fact",
-          "asOf": "2026-05-20",
-          "promotionStatus": "verified-primary",
-          "contradictionStatus": "clear",
-          "isCurrentStage": true
-        },
-        {
-          "id": "db477cbb5d5638205591",
-          "ruleId": "customer-silicon-roadmap",
-          "eventType": "customer-roadmap",
-          "label": "Customer Silicon · Memory Requirement",
-          "entity": {
-            "id": "nvidia",
-            "label": "NVIDIA"
-          },
-          "product": {
-            "id": "trainium",
-            "label": "Trainium"
-          },
-          "stage": {
-            "id": "DISCLOSED",
-            "rank": 25
-          },
-          "metrics": [],
-          "evidenceSpan": "Combined with NVLink Fusion, Annapurna Labs can now tap NVIDIA&rsquo;s custom memory technology and scale-up architecture to enhance performance and efficiency for AI workloads while seamlessly integrating Trainium and GPUs within a common rack-scale architecture",
-          "source": "AWS × NVIDIA Trainium4 and NVHBM",
-          "sourceId": "aws-nvidia-trainium4-nvhbm-2026",
-          "sourceClass": "official",
-          "sourceUrl": "https://nvidianews.nvidia.com/news/aws-and-nvidia-to-deliver-2-million-additional-gpus-and-next-generation-infrastructure-for-agentic-and-physical-ai",
           "publishedAt": "2026-05-20",
           "confidence": "confirmed-primary",
           "claimType": "verified-fact",
@@ -821,18 +828,18 @@
       ],
       "state": "DECISION_READY",
       "funnel": {
-        "sourceDocuments": 163,
-        "structuredEvents": 39,
-        "verifiedEvents": 33,
+        "sourceDocuments": 165,
+        "structuredEvents": 42,
+        "verifiedEvents": 37,
         "decisionReadyBriefs": 4,
         "executionTrackingBriefs": 0
       },
       "sourceOperations": {
         "configured": 41,
-        "observed": 35,
+        "observed": 36,
         "useful": 30,
-        "observationRatePct": 85.4,
-        "usefulYieldPct": 85.7,
+        "observationRatePct": 87.8,
+        "usefulYieldPct": 83.3,
         "sources": [
           {
             "id": "counterpoint-hbm-quarterly-share",
@@ -851,8 +858,8 @@
             "refreshMode": "poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-08T23:04:59.336Z",
-            "lastUsefulObservationAt": "2026-12-08T23:04:59.336Z",
+            "lastSuccessAt": "2026-12-09T04:54:28.596Z",
+            "lastUsefulObservationAt": "2026-12-09T04:54:28.596Z",
             "usefulObservation": true,
             "eventYield": 3
           },
@@ -862,9 +869,9 @@
             "latencyClass": "press-release",
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
-            "attempts": 2,
-            "lastSuccessAt": "2026-12-08T23:04:59.336Z",
-            "lastUsefulObservationAt": "2026-12-08T23:04:59.336Z",
+            "attempts": 1,
+            "lastSuccessAt": "2026-12-09T04:54:28.596Z",
+            "lastUsefulObservationAt": "2026-12-09T04:54:28.596Z",
             "usefulObservation": true,
             "eventYield": 0
           },
@@ -875,7 +882,7 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-08T23:04:59.336Z",
+            "lastSuccessAt": "2026-12-09T04:54:28.596Z",
             "usefulObservation": false,
             "eventYield": 0
           },
@@ -886,8 +893,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-08T23:04:59.336Z",
-            "lastUsefulObservationAt": "2026-12-08T23:04:59.336Z",
+            "lastSuccessAt": "2026-12-09T04:54:28.596Z",
+            "lastUsefulObservationAt": "2026-12-09T04:54:28.596Z",
             "usefulObservation": true,
             "eventYield": 1
           },
@@ -898,8 +905,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-08T23:04:59.336Z",
-            "lastUsefulObservationAt": "2026-12-08T23:04:59.336Z",
+            "lastSuccessAt": "2026-12-09T04:54:28.596Z",
+            "lastUsefulObservationAt": "2026-12-09T04:54:28.596Z",
             "usefulObservation": true,
             "eventYield": 2
           },
@@ -910,8 +917,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-08T23:04:59.336Z",
-            "lastUsefulObservationAt": "2026-12-08T23:04:59.336Z",
+            "lastSuccessAt": "2026-12-09T04:54:28.596Z",
+            "lastUsefulObservationAt": "2026-12-09T04:54:28.596Z",
             "usefulObservation": true,
             "eventYield": 1
           },
@@ -922,7 +929,7 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-08T23:04:59.336Z",
+            "lastSuccessAt": "2026-12-09T04:54:28.596Z",
             "usefulObservation": false,
             "eventYield": 0
           },
@@ -933,8 +940,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-08T23:04:59.336Z",
-            "lastUsefulObservationAt": "2026-12-08T23:04:59.336Z",
+            "lastSuccessAt": "2026-12-09T04:54:28.596Z",
+            "lastUsefulObservationAt": "2026-12-09T04:54:28.596Z",
             "usefulObservation": true,
             "eventYield": 3
           },
@@ -945,8 +952,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-08T23:04:59.336Z",
-            "lastUsefulObservationAt": "2026-12-08T23:04:59.336Z",
+            "lastSuccessAt": "2026-12-09T04:54:28.596Z",
+            "lastUsefulObservationAt": "2026-12-09T04:54:28.596Z",
             "usefulObservation": true,
             "eventYield": 1
           },
@@ -957,8 +964,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-08T23:04:59.336Z",
-            "lastUsefulObservationAt": "2026-12-08T23:04:59.336Z",
+            "lastSuccessAt": "2026-12-09T04:54:28.596Z",
+            "lastUsefulObservationAt": "2026-12-09T04:54:28.596Z",
             "usefulObservation": true,
             "eventYield": 1
           },
@@ -969,8 +976,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-08T23:04:59.336Z",
-            "lastUsefulObservationAt": "2026-12-08T23:04:59.336Z",
+            "lastSuccessAt": "2026-12-09T04:54:28.596Z",
+            "lastUsefulObservationAt": "2026-12-09T04:54:28.596Z",
             "usefulObservation": true,
             "eventYield": 2
           },
@@ -981,8 +988,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-08T23:04:59.336Z",
-            "lastUsefulObservationAt": "2026-12-08T23:04:59.336Z",
+            "lastSuccessAt": "2026-12-09T04:54:28.596Z",
+            "lastUsefulObservationAt": "2026-12-09T04:54:28.596Z",
             "usefulObservation": true,
             "eventYield": 2
           },
@@ -993,8 +1000,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-08T23:04:59.336Z",
-            "lastUsefulObservationAt": "2026-12-08T23:04:59.336Z",
+            "lastSuccessAt": "2026-12-09T04:54:28.596Z",
+            "lastUsefulObservationAt": "2026-12-09T04:54:28.596Z",
             "usefulObservation": true,
             "eventYield": 3
           },
@@ -1005,8 +1012,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-08T23:04:59.336Z",
-            "lastUsefulObservationAt": "2026-12-08T23:04:59.336Z",
+            "lastSuccessAt": "2026-12-09T04:54:28.596Z",
+            "lastUsefulObservationAt": "2026-12-09T04:54:28.596Z",
             "usefulObservation": true,
             "eventYield": 1
           },
@@ -1017,8 +1024,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-08T23:04:59.336Z",
-            "lastUsefulObservationAt": "2026-12-08T23:04:59.336Z",
+            "lastSuccessAt": "2026-12-09T04:54:28.596Z",
+            "lastUsefulObservationAt": "2026-12-09T04:54:28.596Z",
             "usefulObservation": true,
             "eventYield": 1
           },
@@ -1029,7 +1036,7 @@
             "refreshMode": "poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-08T23:04:59.336Z",
+            "lastSuccessAt": "2026-12-09T04:54:28.596Z",
             "usefulObservation": false,
             "eventYield": 0
           },
@@ -1040,8 +1047,8 @@
             "refreshMode": "poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-08T23:04:59.336Z",
-            "lastUsefulObservationAt": "2026-12-08T23:04:59.336Z",
+            "lastSuccessAt": "2026-12-09T04:54:28.596Z",
+            "lastUsefulObservationAt": "2026-12-09T04:54:28.596Z",
             "usefulObservation": true,
             "eventYield": 2
           },
@@ -1052,8 +1059,8 @@
             "refreshMode": "poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-08T23:04:59.336Z",
-            "lastUsefulObservationAt": "2026-12-08T23:04:59.336Z",
+            "lastSuccessAt": "2026-12-09T04:54:28.596Z",
+            "lastUsefulObservationAt": "2026-12-09T04:54:28.596Z",
             "usefulObservation": true,
             "eventYield": 1
           },
@@ -1064,8 +1071,8 @@
             "refreshMode": "poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-08T23:04:59.336Z",
-            "lastUsefulObservationAt": "2026-12-08T23:04:59.336Z",
+            "lastSuccessAt": "2026-12-09T04:54:28.596Z",
+            "lastUsefulObservationAt": "2026-12-09T04:54:28.596Z",
             "usefulObservation": true,
             "eventYield": 0
           },
@@ -1076,8 +1083,8 @@
             "refreshMode": "poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-08T23:04:59.336Z",
-            "lastUsefulObservationAt": "2026-12-08T23:04:59.336Z",
+            "lastSuccessAt": "2026-12-09T04:54:28.596Z",
+            "lastUsefulObservationAt": "2026-12-09T04:54:28.596Z",
             "usefulObservation": true,
             "eventYield": 0
           },
@@ -1088,8 +1095,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-08T23:04:59.336Z",
-            "lastUsefulObservationAt": "2026-12-08T23:04:59.336Z",
+            "lastSuccessAt": "2026-12-09T04:54:28.596Z",
+            "lastUsefulObservationAt": "2026-12-09T04:54:28.596Z",
             "usefulObservation": true,
             "eventYield": 1
           },
@@ -1100,8 +1107,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-08T23:04:59.336Z",
-            "lastUsefulObservationAt": "2026-12-08T23:04:59.336Z",
+            "lastSuccessAt": "2026-12-09T04:54:28.596Z",
+            "lastUsefulObservationAt": "2026-12-09T04:54:28.596Z",
             "usefulObservation": true,
             "eventYield": 1
           },
@@ -1112,7 +1119,7 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-08T23:04:59.336Z",
+            "lastSuccessAt": "2026-12-09T04:54:28.596Z",
             "usefulObservation": false,
             "eventYield": 0
           },
@@ -1123,8 +1130,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-08T23:04:59.336Z",
-            "lastUsefulObservationAt": "2026-12-08T23:04:59.336Z",
+            "lastSuccessAt": "2026-12-09T04:54:28.596Z",
+            "lastUsefulObservationAt": "2026-12-09T04:54:28.596Z",
             "usefulObservation": true,
             "eventYield": 1
           },
@@ -1135,8 +1142,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-08T23:04:59.336Z",
-            "lastUsefulObservationAt": "2026-12-08T23:04:59.336Z",
+            "lastSuccessAt": "2026-12-09T04:54:28.596Z",
+            "lastUsefulObservationAt": "2026-12-09T04:54:28.596Z",
             "usefulObservation": true,
             "eventYield": 1
           },
@@ -1157,8 +1164,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-08T23:04:59.336Z",
-            "lastUsefulObservationAt": "2026-12-08T23:04:59.336Z",
+            "lastSuccessAt": "2026-12-09T04:54:28.596Z",
+            "lastUsefulObservationAt": "2026-12-09T04:54:28.596Z",
             "usefulObservation": true,
             "eventYield": 1
           },
@@ -1169,7 +1176,7 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched-metadata",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-08T23:04:59.336Z",
+            "lastSuccessAt": "2026-12-09T04:54:28.596Z",
             "usefulObservation": false,
             "eventYield": 0
           },
@@ -1180,8 +1187,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-08T23:04:59.336Z",
-            "lastUsefulObservationAt": "2026-12-08T23:04:59.336Z",
+            "lastSuccessAt": "2026-12-09T04:54:28.596Z",
+            "lastUsefulObservationAt": "2026-12-09T04:54:28.596Z",
             "usefulObservation": true,
             "eventYield": 1
           },
@@ -1192,7 +1199,7 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-08T23:04:59.336Z",
+            "lastSuccessAt": "2026-12-09T04:54:28.596Z",
             "usefulObservation": false,
             "eventYield": 0
           },
@@ -1203,8 +1210,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-08T23:04:59.336Z",
-            "lastUsefulObservationAt": "2026-12-08T23:04:59.336Z",
+            "lastSuccessAt": "2026-12-09T04:54:28.596Z",
+            "lastUsefulObservationAt": "2026-12-09T04:54:28.596Z",
             "usefulObservation": true,
             "eventYield": 1
           },
@@ -1215,8 +1222,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-08T23:04:59.336Z",
-            "lastUsefulObservationAt": "2026-12-08T23:04:59.336Z",
+            "lastSuccessAt": "2026-12-09T04:54:28.596Z",
+            "lastUsefulObservationAt": "2026-12-09T04:54:28.596Z",
             "usefulObservation": true,
             "eventYield": 1
           },
@@ -1227,8 +1234,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-08T23:04:59.336Z",
-            "lastUsefulObservationAt": "2026-12-08T23:04:59.336Z",
+            "lastSuccessAt": "2026-12-09T04:54:28.596Z",
+            "lastUsefulObservationAt": "2026-12-09T04:54:28.596Z",
             "usefulObservation": true,
             "eventYield": 0
           },
@@ -1237,11 +1244,12 @@
             "sourceId": "marvell-custom-hbm",
             "latencyClass": "technology-validation",
             "refreshMode": "event+poll",
-            "transportStatus": "unavailable",
-            "attempts": 0,
-            "lastUsefulObservationAt": "2026-12-08T23:05:33.259Z",
+            "transportStatus": "fetched",
+            "attempts": 1,
+            "lastSuccessAt": "2026-12-09T04:54:28.596Z",
+            "lastUsefulObservationAt": "2026-12-09T04:54:28.596Z",
             "usefulObservation": true,
-            "eventYield": 0
+            "eventYield": 1
           },
           {
             "id": "openai-jalapeno-2026",
@@ -1250,8 +1258,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-08T23:04:59.336Z",
-            "lastUsefulObservationAt": "2026-12-08T23:04:59.336Z",
+            "lastSuccessAt": "2026-12-09T04:54:28.596Z",
+            "lastUsefulObservationAt": "2026-12-09T04:54:28.596Z",
             "usefulObservation": true,
             "eventYield": 0
           },
@@ -1262,8 +1270,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-08T23:04:59.336Z",
-            "lastUsefulObservationAt": "2026-12-08T23:04:59.336Z",
+            "lastSuccessAt": "2026-12-09T04:54:28.596Z",
+            "lastUsefulObservationAt": "2026-12-09T04:54:28.596Z",
             "usefulObservation": true,
             "eventYield": 1
           },
@@ -1274,8 +1282,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-08T23:04:59.336Z",
-            "lastUsefulObservationAt": "2026-12-08T23:04:59.336Z",
+            "lastSuccessAt": "2026-12-09T04:54:28.596Z",
+            "lastUsefulObservationAt": "2026-12-09T04:54:28.596Z",
             "usefulObservation": true,
             "eventYield": 2
           },
@@ -1286,7 +1294,7 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-08T23:04:59.336Z",
+            "lastSuccessAt": "2026-12-09T04:54:28.596Z",
             "usefulObservation": false,
             "eventYield": 0
           },
@@ -1321,7 +1329,7 @@
           "decisionStage": "CUSTOMER_QUALIFICATION",
           "deliverable": "Customer Fact Base · Pain Map · Requirement Matrix · Memory Proposal",
           "status": "DECISION_READY",
-          "updatedAt": "2026-12-08T23:05:33.259Z",
+          "updatedAt": "2026-12-09T04:54:31.967Z",
           "whatChanged": "HBM4 상업화 신호를 고객별 Custom Qualification·계약 Gate로 전환할 것인가",
           "latestSignal": "Memory industry · HBM4 · QUALIFICATION",
           "sourceStage": "QUALIFICATION",
@@ -1356,25 +1364,40 @@
           "trigger": "SAMPLE 이후 고객 Qualification 또는 Commercial Shipment 단계가 공식 원문으로 확인",
           "killCriteria": "Trace 접근권·Qualification 경로·확정 물량·NRE 회수 중 2개 이상이 확인되지 않으면 Full-Custom 투자를 중단",
           "evidenceCount": 8,
-          "officialFactCount": 5,
-          "marketEstimateCount": 3,
-          "independentSources": 5,
-          "primaryEvidence": 5,
-          "verifiedClaims": 12,
+          "officialFactCount": 4,
+          "marketEstimateCount": 4,
+          "independentSources": 6,
+          "primaryEvidence": 4,
+          "verifiedClaims": 15,
           "evidence": [
             {
-              "id": "5980098cd17c119585fe",
+              "id": "67b3473b9bd970c27106",
               "ruleId": "hbm4-production-stage",
               "title": "Memory industry · HBM4 · QUALIFICATION",
-              "source": "Daiwa",
-              "sourceId": "daiwa",
+              "source": "Bernstein",
+              "sourceId": "bernstein",
               "sourceClass": "research",
-              "url": "https://www.digitimes.com/news/a20261208PD220/design-hbm-taiwan-market-egis-technology.html",
-              "publishedAt": "2026-12-08",
+              "url": "https://www.digitimes.com/news/a20261208VL220/2027-price-dram-micron-nand-flash.html",
+              "publishedAt": "2026-12-09",
               "stage": "QUALIFICATION",
               "confidence": "research-observed",
               "claimType": "market-estimate",
-              "asOf": "2026-12-08",
+              "asOf": "2026-12-09",
+              "excerpt": "SKHY는 점유율 전망보다 고객 인증, HBM4 수율, 베이스 다이와 패키징 병목의 실제 개선 속도를 우선 확인필요"
+            },
+            {
+              "id": "d4991adcbac05634444f",
+              "ruleId": "hbm4-production-stage",
+              "title": "Memory industry · HBM4 · QUALIFICATION",
+              "source": "Digitimes",
+              "sourceId": "digitimes.com",
+              "sourceClass": "research",
+              "url": "https://www.digitimes.com/news/a20261208VL222/hbm-chips-2028-demand-google.html",
+              "publishedAt": "2026-12-09",
+              "stage": "QUALIFICATION",
+              "confidence": "research-observed",
+              "claimType": "market-estimate",
+              "asOf": "2026-12-09",
               "excerpt": "SKHY는 점유율 전망보다 고객 인증, HBM4 수율, 베이스 다이와 패키징 병목의 실제 개선 속도를 우선 확인필요"
             },
             {
@@ -1393,6 +1416,21 @@
               "excerpt": "High Bandwidth Flash (HBF)—a new form of NAND—delivers performance within 2.2% of unlimited-capacity HBM, while offering a significant increase in memory capacity—unlocking AI services that traditional HBM simply can’t support"
             },
             {
+              "id": "5980098cd17c119585fe",
+              "ruleId": "hbm4-production-stage",
+              "title": "Memory industry · HBM4 · QUALIFICATION",
+              "source": "Daiwa",
+              "sourceId": "daiwa",
+              "sourceClass": "research",
+              "url": "https://www.digitimes.com/news/a20261208PD220/design-hbm-taiwan-market-egis-technology.html",
+              "publishedAt": "2026-12-08",
+              "stage": "QUALIFICATION",
+              "confidence": "research-observed",
+              "claimType": "market-estimate",
+              "asOf": "2026-12-08",
+              "excerpt": "SKHY는 점유율 전망보다 고객 인증, HBM4 수율, 베이스 다이와 패키징 병목의 실제 개선 속도를 우선 확인필요"
+            },
+            {
               "score": 3.5,
               "chunkId": "d7f64e9d77146b39d4c7",
               "title": "NVIDIA’s Supply Commitments Soar to $279B as Memory Costs Surge; New NVHBM Boosts Bandwidth 30%",
@@ -1406,38 +1444,6 @@
               "sourceChangeDetectedAt": "2026-08-27T13:09:12.774Z",
               "freshnessDays": 180,
               "documentStatus": "retained-last-verified"
-            },
-            {
-              "id": "0c47d42ca9e13478d3e9",
-              "ruleId": "capacity-commitment",
-              "feedId": "skhynix-fab-capacity-2026",
-              "title": "SK hynix · AI Memory · ROADMAP",
-              "source": "SK hynix Newsroom",
-              "sourceId": "skhynix-newsroom",
-              "sourceClass": "official",
-              "url": "https://news.skhynix.com/en/fab-facility-investment-2026",
-              "publishedAt": "2026-08-07",
-              "stage": "ROADMAP",
-              "confidence": "confirmed-primary",
-              "claimType": "verified-fact",
-              "asOf": "2026-08-07",
-              "excerpt": "SK hynix plans to proactively secure production infrastructure based on mid-to-long-term demand discussed with customers, while expanding actual production capacity in alignment with the timing of customer needs"
-            },
-            {
-              "id": "23573c07e31f7af6e053",
-              "ruleId": "partner-codesign",
-              "feedId": "skhynix-hbf-open-standard",
-              "title": "SK hynix · HBF · ANNOUNCED",
-              "source": "SK hynix Newsroom",
-              "sourceId": "skhynix-newsroom",
-              "sourceClass": "official",
-              "url": "https://news.skhynix.com/en/hbf-at-fms-2026",
-              "publishedAt": "2026-08-04",
-              "stage": "ANNOUNCED",
-              "confidence": "confirmed-primary",
-              "claimType": "verified-fact",
-              "asOf": "2026-08-04",
-              "excerpt": "(or “the company”, www.skhynix.com ) announced today in collaboration with Sandisk that it has unveiled the first standard specifications for High Bandwidth Flash (HBF), a next-generation storage technology"
             }
           ]
         },
@@ -1449,7 +1455,7 @@
           "decisionStage": "ARCHITECTURE_BENCHMARK",
           "deliverable": "Workload Trace · Bottleneck Tree · Architecture Benchmark · TCO",
           "status": "DECISION_READY",
-          "updatedAt": "2026-12-08T23:05:33.259Z",
+          "updatedAt": "2026-12-09T04:54:31.967Z",
           "whatChanged": "KV Cache 지배 병목을 HBM·Host DRAM/CXL·eSSD 계층화로 낮출 것인가",
           "latestSignal": "Memory industry · HBM4 · QUALIFICATION",
           "sourceStage": "QUALIFICATION",
@@ -1485,25 +1491,40 @@
           "trigger": "SW-only 기준선 이후에도 Active KV 또는 KV 이동이 SLO를 제한",
           "killCriteria": "동일 품질·SLO 조건에서 $/query와 Goodput/W 두 지표 모두 SW-only가 우위이면 HW 제안을 중단(2개 지표 기준)",
           "evidenceCount": 8,
-          "officialFactCount": 6,
-          "marketEstimateCount": 2,
-          "independentSources": 6,
-          "primaryEvidence": 6,
-          "verifiedClaims": 7,
+          "officialFactCount": 4,
+          "marketEstimateCount": 4,
+          "independentSources": 8,
+          "primaryEvidence": 4,
+          "verifiedClaims": 10,
           "evidence": [
             {
-              "id": "5980098cd17c119585fe",
+              "id": "67b3473b9bd970c27106",
               "ruleId": "hbm4-production-stage",
               "title": "Memory industry · HBM4 · QUALIFICATION",
-              "source": "Daiwa",
-              "sourceId": "daiwa",
+              "source": "Bernstein",
+              "sourceId": "bernstein",
               "sourceClass": "research",
-              "url": "https://www.digitimes.com/news/a20261208PD220/design-hbm-taiwan-market-egis-technology.html",
-              "publishedAt": "2026-12-08",
+              "url": "https://www.digitimes.com/news/a20261208VL220/2027-price-dram-micron-nand-flash.html",
+              "publishedAt": "2026-12-09",
               "stage": "QUALIFICATION",
               "confidence": "research-observed",
               "claimType": "market-estimate",
-              "asOf": "2026-12-08",
+              "asOf": "2026-12-09",
+              "excerpt": "SKHY는 점유율 전망보다 고객 인증, HBM4 수율, 베이스 다이와 패키징 병목의 실제 개선 속도를 우선 확인필요"
+            },
+            {
+              "id": "d4991adcbac05634444f",
+              "ruleId": "hbm4-production-stage",
+              "title": "Memory industry · HBM4 · QUALIFICATION",
+              "source": "Digitimes",
+              "sourceId": "digitimes.com",
+              "sourceClass": "research",
+              "url": "https://www.digitimes.com/news/a20261208VL222/hbm-chips-2028-demand-google.html",
+              "publishedAt": "2026-12-09",
+              "stage": "QUALIFICATION",
+              "confidence": "research-observed",
+              "claimType": "market-estimate",
+              "asOf": "2026-12-09",
               "excerpt": "SKHY는 점유율 전망보다 고객 인증, HBM4 수율, 베이스 다이와 패키징 병목의 실제 개선 속도를 우선 확인필요"
             },
             {
@@ -1522,6 +1543,21 @@
               "excerpt": "High Bandwidth Flash (HBF)—a new form of NAND—delivers performance within 2.2% of unlimited-capacity HBM, while offering a significant increase in memory capacity—unlocking AI services that traditional HBM simply can’t support"
             },
             {
+              "id": "5980098cd17c119585fe",
+              "ruleId": "hbm4-production-stage",
+              "title": "Memory industry · HBM4 · QUALIFICATION",
+              "source": "Daiwa",
+              "sourceId": "daiwa",
+              "sourceClass": "research",
+              "url": "https://www.digitimes.com/news/a20261208PD220/design-hbm-taiwan-market-egis-technology.html",
+              "publishedAt": "2026-12-08",
+              "stage": "QUALIFICATION",
+              "confidence": "research-observed",
+              "claimType": "market-estimate",
+              "asOf": "2026-12-08",
+              "excerpt": "SKHY는 점유율 전망보다 고객 인증, HBM4 수율, 베이스 다이와 패키징 병목의 실제 개선 속도를 우선 확인필요"
+            },
+            {
               "score": 1.75,
               "chunkId": "a0e6463c36f708d6eb6e",
               "title": "뉴스 아카이브 | 솔리다임 뉴스룸",
@@ -1534,38 +1570,7 @@
               "indexedAt": "2026-11-16T14:52:11.037Z",
               "sourceChangeDetectedAt": "2026-11-16T14:50:11.426Z",
               "freshnessDays": 180,
-              "documentStatus": "current"
-            },
-            {
-              "score": 2.75,
-              "chunkId": "817f6e685a5df4402818",
-              "title": "Samsung Semiconductor Global Newsroom - Samsung Semiconductor Global Newsroom",
-              "excerpt": ": Next-Generation Memory for the Data Movement Era Part 1 explored how HBM has evolved to supply data to AI chips. Today, as inference, reasoning, long-context processing, and agentic AI expand, AI systems... Technology 2026.10.28 Part 1. The Evolution of AI and AI Chips - and the HBM That Powers Them As AI becomes ca…",
-              "sourceId": "samsung-semiconductor",
-              "feedId": "samsung-hbm4-stage",
-              "source": "Samsung Semiconductor",
-              "sourceClass": "official",
-              "url": "https://semiconductor.samsung.com/news-events/news/samsung-ships-industry-first-commercial-hbm4-with-ultimate-performance-for-ai-computing",
-              "publishedAt": "2026-11-20",
-              "indexedAt": "2026-11-26T12:47:52.195Z",
-              "sourceChangeDetectedAt": "2026-11-26T12:47:47.121Z",
-              "freshnessDays": 365,
-              "documentStatus": "current"
-            },
-            {
-              "id": "7196f7790653c9406e26",
-              "ruleId": "hbf-standardization-stage",
-              "title": "Sandisk · HBF · STANDARDIZATION",
-              "source": "Trendforce",
-              "sourceId": "trendforce.com",
-              "sourceClass": "research",
-              "url": "https://www.trendforce.com/news/2026/08/14/news-sandisk-reportedly-tapes-out-first-hbf-product-targets-2027-samples-and-2028-production",
-              "publishedAt": "2026-08-14",
-              "stage": "STANDARDIZATION",
-              "confidence": "research-observed",
-              "claimType": "market-estimate",
-              "asOf": "2026-08-14",
-              "excerpt": "지난 8월 초 SKHY와 함께 최초의 고대역폭 플래시(HBF) 표준 사양을 공개한 지 불과 며칠 만에 샌디스크는 8월 13일 투자자의 날에서 더 자세한 내용을 공개"
+              "documentStatus": "retained-last-verified"
             }
           ]
         },
@@ -1577,7 +1582,7 @@
           "decisionStage": "BUSINESS_CASE",
           "deliverable": "Tech/Market Insight · Opportunity Thesis · Partner Screen · Business Case",
           "status": "DECISION_READY",
-          "updatedAt": "2026-12-08T23:05:33.259Z",
+          "updatedAt": "2026-12-09T04:54:31.967Z",
           "whatChanged": "RAG·Agentic AI의 Memory Tier를 CXL Pool·AI-N/HBF 서비스로 확장할 것인가",
           "latestSignal": "Memory industry · HBF · DISCLOSED",
           "sourceStage": "DISCLOSED",
@@ -1613,7 +1618,7 @@
           "evidenceCount": 8,
           "officialFactCount": 7,
           "marketEstimateCount": 1,
-          "independentSources": 6,
+          "independentSources": 5,
           "primaryEvidence": 7,
           "verifiedClaims": 10,
           "evidence": [
@@ -1631,21 +1636,6 @@
               "claimType": "verified-fact",
               "asOf": "2026-12-08",
               "excerpt": "High Bandwidth Flash (HBF)—a new form of NAND—delivers performance within 2.2% of unlimited-capacity HBM, while offering a significant increase in memory capacity—unlocking AI services that traditional HBM simply can’t support"
-            },
-            {
-              "score": 1.75,
-              "chunkId": "a0e6463c36f708d6eb6e",
-              "title": "뉴스 아카이브 | 솔리다임 뉴스룸",
-              "excerpt": "News archive | Solidigm Newsroom Co-CEO Xin Guo talks NAND supply dynamics, the rise of the KV cache, and why storage has become a day-zero design decision for AI infrastructure",
-              "sourceId": "solidigm-newsroom",
-              "source": "news.solidigm.com",
-              "sourceClass": "official",
-              "url": "https://news.solidigm.com/en-WW/releases",
-              "publishedAt": "2026-12-08",
-              "indexedAt": "2026-11-16T14:52:11.037Z",
-              "sourceChangeDetectedAt": "2026-11-16T14:50:11.426Z",
-              "freshnessDays": 180,
-              "documentStatus": "current"
             },
             {
               "score": 1.75,
@@ -1693,6 +1683,22 @@
               "claimType": "market-estimate",
               "asOf": "2026-08-14",
               "excerpt": "지난 8월 초 SKHY와 함께 최초의 고대역폭 플래시(HBF) 표준 사양을 공개한 지 불과 며칠 만에 샌디스크는 8월 13일 투자자의 날에서 더 자세한 내용을 공개"
+            },
+            {
+              "id": "0c47d42ca9e13478d3e9",
+              "ruleId": "capacity-commitment",
+              "feedId": "skhynix-fab-capacity-2026",
+              "title": "SK hynix · AI Memory · ROADMAP",
+              "source": "SK hynix Newsroom",
+              "sourceId": "skhynix-newsroom",
+              "sourceClass": "official",
+              "url": "https://news.skhynix.com/en/fab-facility-investment-2026",
+              "publishedAt": "2026-08-07",
+              "stage": "ROADMAP",
+              "confidence": "confirmed-primary",
+              "claimType": "verified-fact",
+              "asOf": "2026-08-07",
+              "excerpt": "SK hynix plans to proactively secure production infrastructure based on mid-to-long-term demand discussed with customers, while expanding actual production capacity in alignment with the timing of customer needs"
             }
           ]
         },
@@ -1704,7 +1710,7 @@
           "decisionStage": "SCALE_GATE",
           "deliverable": "Partner Model · Execution Roadmap · RACI · KPI/Trigger/Kill Dashboard",
           "status": "DECISION_READY",
-          "updatedAt": "2026-12-08T23:05:33.259Z",
+          "updatedAt": "2026-12-09T04:54:31.967Z",
           "whatChanged": "전력·냉각·Fabric·Storage Gate를 통과한 Rack Cell만 파트너와 확장할 것인가",
           "latestSignal": "Memory industry · HBF · DISCLOSED",
           "sourceStage": "DISCLOSED",
@@ -1829,12 +1835,12 @@
       ],
       "catalogCoverage": {
         "configured": 147,
-        "observed": 9,
-        "fresh": 7,
-        "observationRatePct": 6.1,
+        "observed": 8,
+        "fresh": 5,
+        "observationRatePct": 5.4,
         "officialConfigured": 123,
-        "officialObserved": 2,
-        "officialFresh": 2,
+        "officialObserved": 1,
+        "officialFresh": 1,
         "targetPct": 90
       }
     },
@@ -2047,7 +2053,7 @@
         "id": "marvell-cmm-ax-pnm-2026",
         "sourceId": "marvell-custom-hbm",
         "kind": "event",
-        "status": "unavailable"
+        "status": "fetched"
       },
       {
         "id": "openai-jalapeno-2026",
@@ -2089,11 +2095,11 @@
     "retrieval": {
       "mode": "incremental-extractive",
       "stats": {
-        "documents": 163,
-        "chunks": 608,
-        "added": 0,
-        "changed": 3,
-        "unchanged": 40,
+        "documents": 165,
+        "chunks": 610,
+        "added": 2,
+        "changed": 1,
+        "unchanged": 42,
         "retained": 120,
         "reindexed": 3
       },
@@ -2189,7 +2195,7 @@
               "publishedAt": "2026-08-05",
               "indexedAt": "2026-12-08T17:18:08.978Z",
               "sourceChangeDetectedAt": "2026-12-08T17:18:01.175Z",
-              "stale": true
+              "stale": false
             },
             {
               "title": "Accelerating AI Infrastructure with Marvell Structera A and SK hynix CXL Memory: Enabling Efficient Near-Memory Processing",
@@ -2199,7 +2205,7 @@
               "publishedAt": "2026-08-05",
               "indexedAt": "2026-12-08T17:18:08.978Z",
               "sourceChangeDetectedAt": "2026-12-08T17:18:01.175Z",
-              "stale": true
+              "stale": false
             }
           ]
         },
@@ -2310,8 +2316,8 @@
               "sourceClass": "official",
               "url": "https://docs.vllm.ai/en/latest/features/kv_offloading_usage",
               "publishedAt": "2026-01-08",
-              "indexedAt": "2026-12-07T18:05:18.235Z",
-              "sourceChangeDetectedAt": "2026-12-07T18:05:13.458Z",
+              "indexedAt": "2026-12-09T04:54:31.967Z",
+              "sourceChangeDetectedAt": "2026-12-09T04:54:28.596Z",
               "stale": false
             },
             {
@@ -2324,13 +2330,13 @@
               "stale": false
             },
             {
-              "title": "뉴스 아카이브 | 솔리다임 뉴스룸",
-              "source": "news.solidigm.com",
+              "title": "OpenAI and Broadcom unveil LLM-optimized inference chip | OpenAI",
+              "source": "OpenAI Infrastructure",
               "sourceClass": "official",
-              "url": "https://news.solidigm.com/en-WW/releases",
+              "url": "https://openai.com/index/openai-broadcom-jalapeno-inference-chip",
               "publishedAt": "2026-12-08",
-              "indexedAt": "2026-11-16T14:52:11.037Z",
-              "sourceChangeDetectedAt": "2026-11-16T14:50:11.426Z",
+              "indexedAt": "2026-12-08T17:18:08.978Z",
+              "sourceChangeDetectedAt": "2026-12-08T17:18:01.175Z",
               "stale": false
             }
           ]
@@ -2445,8 +2451,8 @@
               "sourceClass": "official",
               "url": "https://docs.vllm.ai/en/latest/features/kv_offloading_usage",
               "publishedAt": "2026-01-08",
-              "indexedAt": "2026-12-07T18:05:18.235Z",
-              "sourceChangeDetectedAt": "2026-12-07T18:05:13.458Z",
+              "indexedAt": "2026-12-09T04:54:31.967Z",
+              "sourceChangeDetectedAt": "2026-12-09T04:54:28.596Z",
               "stale": false
             }
           ]
@@ -2455,7 +2461,7 @@
     },
     "freshness": {
       "framework": "evidence-freshness-v1",
-      "score": 91.7,
+      "score": 92.5,
       "status": "current",
       "label": "최신",
       "revalidationRequired": false,
@@ -2472,26 +2478,26 @@
       "components": {
         "contentAge": 96.4,
         "embeddingLag": 100,
-        "staleRetrievalRate": 73.1,
-        "coverageDrift": 98.4
+        "staleRetrievalRate": 75,
+        "coverageDrift": 100
       },
       "diagnostics": {
-        "staleRetrievalRatePct": 26.9,
-        "feedCoveragePct": 85.4,
+        "staleRetrievalRatePct": 25,
+        "feedCoveragePct": 87.8,
         "trackCoveragePct": 100,
         "metricCoveragePct": 100,
-        "coverageDropPctPoint": 0.8,
+        "coverageDropPctPoint": 0,
         "activeDocumentCount": 23
       },
       "coverage": {
-        "currentPct": 95.1,
-        "previousPct": 95.9
+        "currentPct": 95.9,
+        "previousPct": 95.1
       },
       "timestamps": {
-        "sourceChangeDetectedAt": "2026-12-08T23:04:59.336Z",
-        "indexedAt": "2026-12-08T23:05:33.259Z"
+        "sourceChangeDetectedAt": "2026-12-09T04:54:28.596Z",
+        "indexedAt": "2026-12-09T04:54:31.967Z"
       },
-      "generatedAt": "2026-12-08T23:05:33.259Z"
+      "generatedAt": "2026-12-09T04:54:31.967Z"
     },
     "evaluation": {
       "framework": "grounded-retrieval-quality-loop",
@@ -2501,7 +2507,7 @@
       "metrics": {
         "citationCoveragePct": 100,
         "trackCoveragePct": 100,
-        "freshDocumentPct": 86.5,
+        "freshDocumentPct": 86.7,
         "primaryOrResearchPct": 100,
         "conflictDisclosurePct": 100,
         "unsupportedClaimPct": 0
@@ -2510,7 +2516,7 @@
   },
   "strategyBoard": {
     "schemaVersion": "1.0",
-    "generatedAt": "2026-12-08T23:06:57.652Z",
+    "generatedAt": "2026-12-09T04:56:00.722Z",
     "status": "evidence-connected",
     "tech": {
       "eyebrow": "TECH & MARKET INSIGHTS",
@@ -3087,8 +3093,8 @@
             },
             "servesAccounts": [],
             "buyingCriteria": [],
-            "mentions": 0,
-            "sourceCount": 0,
+            "mentions": 1,
+            "sourceCount": 1,
             "officialEvidenceCount": 0,
             "weekly": [
               {
@@ -3121,7 +3127,7 @@
               },
               {
                 "week": "2026-12-07",
-                "count": 0
+                "count": 1
               }
             ],
             "painAxes": [
@@ -3134,8 +3140,8 @@
                   "custom-hbm",
                   "ai-n-b"
                 ],
-                "mentions": 0,
-                "sourceCount": 0,
+                "mentions": 1,
+                "sourceCount": 1,
                 "weekly": [
                   {
                     "week": "2026-10-19",
@@ -3167,12 +3173,23 @@
                   },
                   {
                     "week": "2026-12-07",
-                    "count": 0
+                    "count": 1
                   }
                 ],
-                "trend": "flat",
-                "delta": 0,
-                "risingTwoWeeks": false
+                "trend": "up",
+                "delta": 1,
+                "risingTwoWeeks": false,
+                "latest": {
+                  "id": "98ceaa7fcd544a6d22e1",
+                  "title": "HSBC는 맞춤형 AI 칩이 2028년까지 HBM 수요의 57%를 차지할 수 있다고 밝혔음",
+                  "summary": "HSBC에 따르면 맞춤형 AI 칩은 2028년 전 세계 고대역폭 메모리(HBM) 수요의 57%를 차지할 수 있음 · 이는 2025년 31%, 2027년 47%로 증가할 것으로 예상 · Amazon과 Google의 새로운 가속기는 삼성전자와 SKHY가 Nvidia의 GPU 사업을 넘어 HBM 주문을 수주할 수 있는 더 많은 기회를 제공가능",
+                  "text": "digitimes.com hbm custom ai chips could account for 57% of hbm demand by 2028, hsbc says custom ai chips could account for 57% of global high-bandwidth memory (hbm) demand in 2028, up from 31% in 2025 and a projected 47% in 2027, south korea's reported, citing hsbc. new accelerators from amazon and google could give samsung electronics and sk hynix more opportunities to win hbm orders beyond nvidia's gpu business. hsbc는 맞춤형 ai 칩이 2028년까지 hbm 수요의 57%를 차지할 수 있다고 밝혔음 · hsbc에 따르면 맞춤형 ai 칩은 2028년 전 세계 고대역폭 메모리(hbm) 수요의 57%를 차지할 수 있음 · 이는 2025년 31%, 2027년 47%로 증가할 것으로 예상 · amazon과 google의 새로운 가속기는 삼성전자와 skhy가 nvidia의 gpu 사업을 넘어 hbm 주문을 수주할 수 있는 더 많은 기회를 제공가능",
+                  "source": "digitimes.com",
+                  "sourceClass": "authoritative-media",
+                  "origin": "live-crawl",
+                  "url": "https://www.digitimes.com/news/a20261208vl222/hbm-chips-2028-demand-google.html",
+                  "date": "2026-12-09"
+                }
               },
               {
                 "id": "capacity",
@@ -3581,7 +3598,15 @@
               "bandwidthMultiplier": 2.67,
               "capacityMultiplier": 2.02
             },
-            "evidenceStream": [],
+            "evidenceStream": [
+              {
+                "title": "HSBC는 맞춤형 AI 칩이 2028년까지 HBM 수요의 57%를 차지할 수 있다고 밝혔음",
+                "source": "digitimes.com",
+                "sourceClass": "authoritative-media",
+                "url": "https://www.digitimes.com/news/a20261208vl222/hbm-chips-2028-demand-google.html",
+                "date": "2026-12-09"
+              }
+            ],
             "chipStage": "TPU7x 제공 · TPU 8t/8i 발표",
             "stageLedger": {
               "stage": "UNVERIFIED",
@@ -4238,17 +4263,15 @@
               "Annapurna Labs custom memory"
             ],
             "evidence": {
-              "status": "official-fact",
-              "label": "공식 확인",
-              "stage": "공개",
+              "status": "official-monitoring",
+              "label": "OFFICIAL",
               "source": "AWS × NVIDIA Trainium4 and NVHBM",
-              "url": "https://nvidianews.nvidia.com/news/aws-and-nvidia-to-deliver-2-million-additional-gpus-and-next-generation-infrastructure-for-agentic-and-physical-ai",
-              "asOf": "2026-05-20"
+              "url": "https://nvidianews.nvidia.com/news/aws-and-nvidia-to-deliver-2-million-additional-gpus-and-next-generation-infrastructure-for-agentic-and-physical-ai"
             },
             "servesAccounts": [],
             "buyingCriteria": [],
-            "mentions": 0,
-            "sourceCount": 0,
+            "mentions": 1,
+            "sourceCount": 1,
             "officialEvidenceCount": 0,
             "weekly": [
               {
@@ -4281,7 +4304,7 @@
               },
               {
                 "week": "2026-12-07",
-                "count": 0
+                "count": 1
               }
             ],
             "painAxes": [
@@ -4294,8 +4317,8 @@
                   "custom-hbm",
                   "ai-n-b"
                 ],
-                "mentions": 0,
-                "sourceCount": 0,
+                "mentions": 1,
+                "sourceCount": 1,
                 "weekly": [
                   {
                     "week": "2026-10-19",
@@ -4327,12 +4350,23 @@
                   },
                   {
                     "week": "2026-12-07",
-                    "count": 0
+                    "count": 1
                   }
                 ],
-                "trend": "flat",
-                "delta": 0,
-                "risingTwoWeeks": false
+                "trend": "up",
+                "delta": 1,
+                "risingTwoWeeks": false,
+                "latest": {
+                  "id": "98ceaa7fcd544a6d22e1",
+                  "title": "HSBC는 맞춤형 AI 칩이 2028년까지 HBM 수요의 57%를 차지할 수 있다고 밝혔음",
+                  "summary": "HSBC에 따르면 맞춤형 AI 칩은 2028년 전 세계 고대역폭 메모리(HBM) 수요의 57%를 차지할 수 있음 · 이는 2025년 31%, 2027년 47%로 증가할 것으로 예상 · Amazon과 Google의 새로운 가속기는 삼성전자와 SKHY가 Nvidia의 GPU 사업을 넘어 HBM 주문을 수주할 수 있는 더 많은 기회를 제공가능",
+                  "text": "digitimes.com hbm custom ai chips could account for 57% of hbm demand by 2028, hsbc says custom ai chips could account for 57% of global high-bandwidth memory (hbm) demand in 2028, up from 31% in 2025 and a projected 47% in 2027, south korea's reported, citing hsbc. new accelerators from amazon and google could give samsung electronics and sk hynix more opportunities to win hbm orders beyond nvidia's gpu business. hsbc는 맞춤형 ai 칩이 2028년까지 hbm 수요의 57%를 차지할 수 있다고 밝혔음 · hsbc에 따르면 맞춤형 ai 칩은 2028년 전 세계 고대역폭 메모리(hbm) 수요의 57%를 차지할 수 있음 · 이는 2025년 31%, 2027년 47%로 증가할 것으로 예상 · amazon과 google의 새로운 가속기는 삼성전자와 skhy가 nvidia의 gpu 사업을 넘어 hbm 주문을 수주할 수 있는 더 많은 기회를 제공가능",
+                  "source": "digitimes.com",
+                  "sourceClass": "authoritative-media",
+                  "origin": "live-crawl",
+                  "url": "https://www.digitimes.com/news/a20261208vl222/hbm-chips-2028-demand-google.html",
+                  "date": "2026-12-09"
+                }
               },
               {
                 "id": "capacity",
@@ -4714,7 +4748,15 @@
               "status": "insufficient",
               "generations": []
             },
-            "evidenceStream": [],
+            "evidenceStream": [
+              {
+                "title": "HSBC는 맞춤형 AI 칩이 2028년까지 HBM 수요의 57%를 차지할 수 있다고 밝혔음",
+                "source": "digitimes.com",
+                "sourceClass": "authoritative-media",
+                "url": "https://www.digitimes.com/news/a20261208vl222/hbm-chips-2028-demand-google.html",
+                "date": "2026-12-09"
+              }
+            ],
             "chipStage": "Trainium4 · NVHBM 공동 설계",
             "stageLedger": {
               "stage": "DESIGN",
@@ -5472,6 +5514,66 @@
             ],
             "painAxes": [
               {
+                "id": "bandwidth",
+                "index": "1",
+                "label": "대역폭",
+                "accent": "#447BA6",
+                "productIds": [
+                  "custom-hbm",
+                  "ai-n-b"
+                ],
+                "mentions": 2,
+                "sourceCount": 2,
+                "weekly": [
+                  {
+                    "week": "2026-10-19",
+                    "count": 0
+                  },
+                  {
+                    "week": "2026-10-26",
+                    "count": 0
+                  },
+                  {
+                    "week": "2026-11-02",
+                    "count": 0
+                  },
+                  {
+                    "week": "2026-11-09",
+                    "count": 0
+                  },
+                  {
+                    "week": "2026-11-16",
+                    "count": 0
+                  },
+                  {
+                    "week": "2026-11-23",
+                    "count": 0
+                  },
+                  {
+                    "week": "2026-11-30",
+                    "count": 1
+                  },
+                  {
+                    "week": "2026-12-07",
+                    "count": 1
+                  }
+                ],
+                "trend": "flat",
+                "delta": 0,
+                "risingTwoWeeks": false,
+                "latest": {
+                  "id": "98ceaa7fcd544a6d22e1",
+                  "title": "HSBC는 맞춤형 AI 칩이 2028년까지 HBM 수요의 57%를 차지할 수 있다고 밝혔음",
+                  "summary": "HSBC에 따르면 맞춤형 AI 칩은 2028년 전 세계 고대역폭 메모리(HBM) 수요의 57%를 차지할 수 있음 · 이는 2025년 31%, 2027년 47%로 증가할 것으로 예상 · Amazon과 Google의 새로운 가속기는 삼성전자와 SKHY가 Nvidia의 GPU 사업을 넘어 HBM 주문을 수주할 수 있는 더 많은 기회를 제공가능",
+                  "text": "digitimes.com hbm custom ai chips could account for 57% of hbm demand by 2028, hsbc says custom ai chips could account for 57% of global high-bandwidth memory (hbm) demand in 2028, up from 31% in 2025 and a projected 47% in 2027, south korea's reported, citing hsbc. new accelerators from amazon and google could give samsung electronics and sk hynix more opportunities to win hbm orders beyond nvidia's gpu business. hsbc는 맞춤형 ai 칩이 2028년까지 hbm 수요의 57%를 차지할 수 있다고 밝혔음 · hsbc에 따르면 맞춤형 ai 칩은 2028년 전 세계 고대역폭 메모리(hbm) 수요의 57%를 차지할 수 있음 · 이는 2025년 31%, 2027년 47%로 증가할 것으로 예상 · amazon과 google의 새로운 가속기는 삼성전자와 skhy가 nvidia의 gpu 사업을 넘어 hbm 주문을 수주할 수 있는 더 많은 기회를 제공가능",
+                  "source": "digitimes.com",
+                  "sourceClass": "authoritative-media",
+                  "origin": "live-crawl",
+                  "url": "https://www.digitimes.com/news/a20261208vl222/hbm-chips-2028-demand-google.html",
+                  "date": "2026-12-09"
+                }
+              },
+              {
                 "id": "capacity",
                 "index": "2",
                 "label": "용량",
@@ -5502,65 +5604,6 @@
                   {
                     "week": "2026-11-16",
                     "count": 1
-                  },
-                  {
-                    "week": "2026-11-23",
-                    "count": 0
-                  },
-                  {
-                    "week": "2026-11-30",
-                    "count": 1
-                  },
-                  {
-                    "week": "2026-12-07",
-                    "count": 0
-                  }
-                ],
-                "trend": "down",
-                "delta": -1,
-                "risingTwoWeeks": false,
-                "latest": {
-                  "id": "911f777d1c8c5f4d11f6",
-                  "title": "High-band memory capacity bottleneck avoidance by Kioxia and Nvidia",
-                  "text": "blocksandfiles.com aidemand high-band memory capacity bottleneck avoidance by kioxia and nvidia kioxia and nvidia have demonstrated the potential for a gb200 nvl72 rack-scale gpu server system to process 2 trillion vectors by bulking out high-bandwidth memory with 1.1 pb of nvme capacity. high-band memory capacity bottleneck avoidance by kioxia and nvidia",
-                  "source": "blocksandfiles.com",
-                  "sourceClass": "authoritative-media",
-                  "origin": "live-crawl",
-                  "url": "https://www.blocksandfiles.com/flash/2026/11/30/high-band-memory-capacity-bottleneck-avoidance-by-kioxia-and-nvidia/5313350",
-                  "date": "2026-11-30"
-                }
-              },
-              {
-                "id": "bandwidth",
-                "index": "1",
-                "label": "대역폭",
-                "accent": "#447BA6",
-                "productIds": [
-                  "custom-hbm",
-                  "ai-n-b"
-                ],
-                "mentions": 1,
-                "sourceCount": 1,
-                "weekly": [
-                  {
-                    "week": "2026-10-19",
-                    "count": 0
-                  },
-                  {
-                    "week": "2026-10-26",
-                    "count": 0
-                  },
-                  {
-                    "week": "2026-11-02",
-                    "count": 0
-                  },
-                  {
-                    "week": "2026-11-09",
-                    "count": 0
-                  },
-                  {
-                    "week": "2026-11-16",
-                    "count": 0
                   },
                   {
                     "week": "2026-11-23",
@@ -5922,17 +5965,17 @@
             },
             "evidenceStream": [
               {
+                "title": "HSBC는 맞춤형 AI 칩이 2028년까지 HBM 수요의 57%를 차지할 수 있다고 밝혔음",
+                "source": "digitimes.com",
+                "sourceClass": "authoritative-media",
+                "url": "https://www.digitimes.com/news/a20261208vl222/hbm-chips-2028-demand-google.html",
+                "date": "2026-12-09"
+              },
+              {
                 "title": "Phison의 11월 매출은 사상 최고치를 기록했으며 Li Wenru는 Phison AI Solution Day에 조용히 등장",
                 "source": "finance.technews.tw",
                 "sourceClass": "authoritative-media",
                 "url": "https://finance.technews.tw/2026/12/08/phisons-november-revenue-hits-another-all-time-high",
-                "date": "2026-12-08"
-              },
-              {
-                "title": "일본은 Nvidia, Qualcomm이 로봇 공학 추진을 확대함에 따라 물리적 AI 리더십을 목표로 삼고 있음",
-                "source": "digitimes.com",
-                "sourceClass": "authoritative-media",
-                "url": "https://www.digitimes.com/news/a20261208pd208/nvidia-qualcomm-market-manufacturing-growth.html",
                 "date": "2026-12-08"
               },
               {
@@ -7423,8 +7466,8 @@
             },
             "servesAccounts": [],
             "buyingCriteria": [],
-            "mentions": 0,
-            "sourceCount": 0,
+            "mentions": 1,
+            "sourceCount": 1,
             "officialEvidenceCount": 0,
             "weekly": [
               {
@@ -7457,7 +7500,7 @@
               },
               {
                 "week": "2026-12-07",
-                "count": 0
+                "count": 1
               }
             ],
             "painAxes": [
@@ -7470,8 +7513,8 @@
                   "custom-hbm",
                   "ai-n-b"
                 ],
-                "mentions": 0,
-                "sourceCount": 0,
+                "mentions": 1,
+                "sourceCount": 1,
                 "weekly": [
                   {
                     "week": "2026-10-19",
@@ -7503,12 +7546,23 @@
                   },
                   {
                     "week": "2026-12-07",
-                    "count": 0
+                    "count": 1
                   }
                 ],
-                "trend": "flat",
-                "delta": 0,
-                "risingTwoWeeks": false
+                "trend": "up",
+                "delta": 1,
+                "risingTwoWeeks": false,
+                "latest": {
+                  "id": "98ceaa7fcd544a6d22e1",
+                  "title": "HSBC는 맞춤형 AI 칩이 2028년까지 HBM 수요의 57%를 차지할 수 있다고 밝혔음",
+                  "summary": "HSBC에 따르면 맞춤형 AI 칩은 2028년 전 세계 고대역폭 메모리(HBM) 수요의 57%를 차지할 수 있음 · 이는 2025년 31%, 2027년 47%로 증가할 것으로 예상 · Amazon과 Google의 새로운 가속기는 삼성전자와 SKHY가 Nvidia의 GPU 사업을 넘어 HBM 주문을 수주할 수 있는 더 많은 기회를 제공가능",
+                  "text": "digitimes.com hbm custom ai chips could account for 57% of hbm demand by 2028, hsbc says custom ai chips could account for 57% of global high-bandwidth memory (hbm) demand in 2028, up from 31% in 2025 and a projected 47% in 2027, south korea's reported, citing hsbc. new accelerators from amazon and google could give samsung electronics and sk hynix more opportunities to win hbm orders beyond nvidia's gpu business. hsbc는 맞춤형 ai 칩이 2028년까지 hbm 수요의 57%를 차지할 수 있다고 밝혔음 · hsbc에 따르면 맞춤형 ai 칩은 2028년 전 세계 고대역폭 메모리(hbm) 수요의 57%를 차지할 수 있음 · 이는 2025년 31%, 2027년 47%로 증가할 것으로 예상 · amazon과 google의 새로운 가속기는 삼성전자와 skhy가 nvidia의 gpu 사업을 넘어 hbm 주문을 수주할 수 있는 더 많은 기회를 제공가능",
+                  "source": "digitimes.com",
+                  "sourceClass": "authoritative-media",
+                  "origin": "live-crawl",
+                  "url": "https://www.digitimes.com/news/a20261208vl222/hbm-chips-2028-demand-google.html",
+                  "date": "2026-12-09"
+                }
               },
               {
                 "id": "capacity",
@@ -7917,7 +7971,15 @@
               "bandwidthMultiplier": 2.67,
               "capacityMultiplier": 2.02
             },
-            "evidenceStream": [],
+            "evidenceStream": [
+              {
+                "title": "HSBC는 맞춤형 AI 칩이 2028년까지 HBM 수요의 57%를 차지할 수 있다고 밝혔음",
+                "source": "digitimes.com",
+                "sourceClass": "authoritative-media",
+                "url": "https://www.digitimes.com/news/a20261208vl222/hbm-chips-2028-demand-google.html",
+                "date": "2026-12-09"
+              }
+            ],
             "chipStage": "TPU7x 제공 · TPU 8t/8i 발표",
             "stageLedger": {
               "stage": "UNVERIFIED",
@@ -9823,7 +9885,7 @@
             {
               "id": "bandwidth",
               "label": "대역폭",
-              "mentions": 0
+              "mentions": 1
             },
             {
               "id": "capacity",
@@ -9864,7 +9926,7 @@
                 {
                   "id": "bandwidth",
                   "label": "대역폭",
-                  "mentions": 0
+                  "mentions": 1
                 },
                 {
                   "id": "capacity",
@@ -9933,7 +9995,7 @@
                 {
                   "id": "bandwidth",
                   "label": "대역폭",
-                  "mentions": 0
+                  "mentions": 2
                 },
                 {
                   "id": "capacity",
@@ -10460,7 +10522,7 @@
               {
                 "id": "bandwidth",
                 "label": "대역폭",
-                "mentions": 0
+                "mentions": 1
               },
               {
                 "id": "capacity",
@@ -10493,7 +10555,7 @@
               {
                 "id": "bandwidth",
                 "label": "대역폭",
-                "mentions": 0
+                "mentions": 2
               },
               {
                 "id": "capacity",
@@ -10519,7 +10581,7 @@
               {
                 "id": "bandwidth",
                 "label": "대역폭",
-                "mentions": 0
+                "mentions": 1
               },
               {
                 "id": "capacity",
@@ -10545,7 +10607,7 @@
               {
                 "id": "bandwidth",
                 "label": "대역폭",
-                "mentions": 0
+                "mentions": 1
               },
               {
                 "id": "capacity",
@@ -10571,7 +10633,7 @@
               {
                 "id": "bandwidth",
                 "label": "대역폭",
-                "mentions": 0
+                "mentions": 1
               },
               {
                 "id": "capacity",
@@ -11076,6 +11138,66 @@
           ],
           "painAxes": [
             {
+              "id": "bandwidth",
+              "index": "1",
+              "label": "대역폭",
+              "accent": "#447BA6",
+              "productIds": [
+                "custom-hbm",
+                "ai-n-b"
+              ],
+              "mentions": 2,
+              "sourceCount": 2,
+              "weekly": [
+                {
+                  "week": "2026-10-19",
+                  "count": 0
+                },
+                {
+                  "week": "2026-10-26",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-02",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-09",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-16",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-23",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-30",
+                  "count": 1
+                },
+                {
+                  "week": "2026-12-07",
+                  "count": 1
+                }
+              ],
+              "trend": "flat",
+              "delta": 0,
+              "risingTwoWeeks": false,
+              "latest": {
+                "id": "98ceaa7fcd544a6d22e1",
+                "title": "HSBC는 맞춤형 AI 칩이 2028년까지 HBM 수요의 57%를 차지할 수 있다고 밝혔음",
+                "summary": "HSBC에 따르면 맞춤형 AI 칩은 2028년 전 세계 고대역폭 메모리(HBM) 수요의 57%를 차지할 수 있음 · 이는 2025년 31%, 2027년 47%로 증가할 것으로 예상 · Amazon과 Google의 새로운 가속기는 삼성전자와 SKHY가 Nvidia의 GPU 사업을 넘어 HBM 주문을 수주할 수 있는 더 많은 기회를 제공가능",
+                "text": "digitimes.com hbm custom ai chips could account for 57% of hbm demand by 2028, hsbc says custom ai chips could account for 57% of global high-bandwidth memory (hbm) demand in 2028, up from 31% in 2025 and a projected 47% in 2027, south korea's reported, citing hsbc. new accelerators from amazon and google could give samsung electronics and sk hynix more opportunities to win hbm orders beyond nvidia's gpu business. hsbc는 맞춤형 ai 칩이 2028년까지 hbm 수요의 57%를 차지할 수 있다고 밝혔음 · hsbc에 따르면 맞춤형 ai 칩은 2028년 전 세계 고대역폭 메모리(hbm) 수요의 57%를 차지할 수 있음 · 이는 2025년 31%, 2027년 47%로 증가할 것으로 예상 · amazon과 google의 새로운 가속기는 삼성전자와 skhy가 nvidia의 gpu 사업을 넘어 hbm 주문을 수주할 수 있는 더 많은 기회를 제공가능",
+                "source": "digitimes.com",
+                "sourceClass": "authoritative-media",
+                "origin": "live-crawl",
+                "url": "https://www.digitimes.com/news/a20261208vl222/hbm-chips-2028-demand-google.html",
+                "date": "2026-12-09"
+              }
+            },
+            {
               "id": "capacity",
               "index": "2",
               "label": "용량",
@@ -11106,65 +11228,6 @@
                 {
                   "week": "2026-11-16",
                   "count": 1
-                },
-                {
-                  "week": "2026-11-23",
-                  "count": 0
-                },
-                {
-                  "week": "2026-11-30",
-                  "count": 1
-                },
-                {
-                  "week": "2026-12-07",
-                  "count": 0
-                }
-              ],
-              "trend": "down",
-              "delta": -1,
-              "risingTwoWeeks": false,
-              "latest": {
-                "id": "911f777d1c8c5f4d11f6",
-                "title": "High-band memory capacity bottleneck avoidance by Kioxia and Nvidia",
-                "text": "blocksandfiles.com aidemand high-band memory capacity bottleneck avoidance by kioxia and nvidia kioxia and nvidia have demonstrated the potential for a gb200 nvl72 rack-scale gpu server system to process 2 trillion vectors by bulking out high-bandwidth memory with 1.1 pb of nvme capacity. high-band memory capacity bottleneck avoidance by kioxia and nvidia",
-                "source": "blocksandfiles.com",
-                "sourceClass": "authoritative-media",
-                "origin": "live-crawl",
-                "url": "https://www.blocksandfiles.com/flash/2026/11/30/high-band-memory-capacity-bottleneck-avoidance-by-kioxia-and-nvidia/5313350",
-                "date": "2026-11-30"
-              }
-            },
-            {
-              "id": "bandwidth",
-              "index": "1",
-              "label": "대역폭",
-              "accent": "#447BA6",
-              "productIds": [
-                "custom-hbm",
-                "ai-n-b"
-              ],
-              "mentions": 1,
-              "sourceCount": 1,
-              "weekly": [
-                {
-                  "week": "2026-10-19",
-                  "count": 0
-                },
-                {
-                  "week": "2026-10-26",
-                  "count": 0
-                },
-                {
-                  "week": "2026-11-02",
-                  "count": 0
-                },
-                {
-                  "week": "2026-11-09",
-                  "count": 0
-                },
-                {
-                  "week": "2026-11-16",
-                  "count": 0
                 },
                 {
                   "week": "2026-11-23",
@@ -11526,17 +11589,17 @@
           },
           "evidenceStream": [
             {
+              "title": "HSBC는 맞춤형 AI 칩이 2028년까지 HBM 수요의 57%를 차지할 수 있다고 밝혔음",
+              "source": "digitimes.com",
+              "sourceClass": "authoritative-media",
+              "url": "https://www.digitimes.com/news/a20261208vl222/hbm-chips-2028-demand-google.html",
+              "date": "2026-12-09"
+            },
+            {
               "title": "Phison의 11월 매출은 사상 최고치를 기록했으며 Li Wenru는 Phison AI Solution Day에 조용히 등장",
               "source": "finance.technews.tw",
               "sourceClass": "authoritative-media",
               "url": "https://finance.technews.tw/2026/12/08/phisons-november-revenue-hits-another-all-time-high",
-              "date": "2026-12-08"
-            },
-            {
-              "title": "일본은 Nvidia, Qualcomm이 로봇 공학 추진을 확대함에 따라 물리적 AI 리더십을 목표로 삼고 있음",
-              "source": "digitimes.com",
-              "sourceClass": "authoritative-media",
-              "url": "https://www.digitimes.com/news/a20261208pd208/nvidia-qualcomm-market-manufacturing-growth.html",
               "date": "2026-12-08"
             },
             {
@@ -12360,8 +12423,8 @@
           },
           "servesAccounts": [],
           "buyingCriteria": [],
-          "mentions": 0,
-          "sourceCount": 0,
+          "mentions": 1,
+          "sourceCount": 1,
           "officialEvidenceCount": 0,
           "weekly": [
             {
@@ -12394,7 +12457,7 @@
             },
             {
               "week": "2026-12-07",
-              "count": 0
+              "count": 1
             }
           ],
           "painAxes": [
@@ -12407,8 +12470,8 @@
                 "custom-hbm",
                 "ai-n-b"
               ],
-              "mentions": 0,
-              "sourceCount": 0,
+              "mentions": 1,
+              "sourceCount": 1,
               "weekly": [
                 {
                   "week": "2026-10-19",
@@ -12440,12 +12503,23 @@
                 },
                 {
                   "week": "2026-12-07",
-                  "count": 0
+                  "count": 1
                 }
               ],
-              "trend": "flat",
-              "delta": 0,
-              "risingTwoWeeks": false
+              "trend": "up",
+              "delta": 1,
+              "risingTwoWeeks": false,
+              "latest": {
+                "id": "98ceaa7fcd544a6d22e1",
+                "title": "HSBC는 맞춤형 AI 칩이 2028년까지 HBM 수요의 57%를 차지할 수 있다고 밝혔음",
+                "summary": "HSBC에 따르면 맞춤형 AI 칩은 2028년 전 세계 고대역폭 메모리(HBM) 수요의 57%를 차지할 수 있음 · 이는 2025년 31%, 2027년 47%로 증가할 것으로 예상 · Amazon과 Google의 새로운 가속기는 삼성전자와 SKHY가 Nvidia의 GPU 사업을 넘어 HBM 주문을 수주할 수 있는 더 많은 기회를 제공가능",
+                "text": "digitimes.com hbm custom ai chips could account for 57% of hbm demand by 2028, hsbc says custom ai chips could account for 57% of global high-bandwidth memory (hbm) demand in 2028, up from 31% in 2025 and a projected 47% in 2027, south korea's reported, citing hsbc. new accelerators from amazon and google could give samsung electronics and sk hynix more opportunities to win hbm orders beyond nvidia's gpu business. hsbc는 맞춤형 ai 칩이 2028년까지 hbm 수요의 57%를 차지할 수 있다고 밝혔음 · hsbc에 따르면 맞춤형 ai 칩은 2028년 전 세계 고대역폭 메모리(hbm) 수요의 57%를 차지할 수 있음 · 이는 2025년 31%, 2027년 47%로 증가할 것으로 예상 · amazon과 google의 새로운 가속기는 삼성전자와 skhy가 nvidia의 gpu 사업을 넘어 hbm 주문을 수주할 수 있는 더 많은 기회를 제공가능",
+                "source": "digitimes.com",
+                "sourceClass": "authoritative-media",
+                "origin": "live-crawl",
+                "url": "https://www.digitimes.com/news/a20261208vl222/hbm-chips-2028-demand-google.html",
+                "date": "2026-12-09"
+              }
             },
             {
               "id": "capacity",
@@ -12854,7 +12928,15 @@
             "bandwidthMultiplier": 2.67,
             "capacityMultiplier": 2.02
           },
-          "evidenceStream": [],
+          "evidenceStream": [
+            {
+              "title": "HSBC는 맞춤형 AI 칩이 2028년까지 HBM 수요의 57%를 차지할 수 있다고 밝혔음",
+              "source": "digitimes.com",
+              "sourceClass": "authoritative-media",
+              "url": "https://www.digitimes.com/news/a20261208vl222/hbm-chips-2028-demand-google.html",
+              "date": "2026-12-09"
+            }
+          ],
           "chipStage": "TPU7x 제공 · TPU 8t/8i 발표",
           "stageLedger": {
             "stage": "UNVERIFIED",
@@ -13511,17 +13593,15 @@
             "Annapurna Labs custom memory"
           ],
           "evidence": {
-            "status": "official-fact",
-            "label": "공식 확인",
-            "stage": "공개",
+            "status": "official-monitoring",
+            "label": "OFFICIAL",
             "source": "AWS × NVIDIA Trainium4 and NVHBM",
-            "url": "https://nvidianews.nvidia.com/news/aws-and-nvidia-to-deliver-2-million-additional-gpus-and-next-generation-infrastructure-for-agentic-and-physical-ai",
-            "asOf": "2026-05-20"
+            "url": "https://nvidianews.nvidia.com/news/aws-and-nvidia-to-deliver-2-million-additional-gpus-and-next-generation-infrastructure-for-agentic-and-physical-ai"
           },
           "servesAccounts": [],
           "buyingCriteria": [],
-          "mentions": 0,
-          "sourceCount": 0,
+          "mentions": 1,
+          "sourceCount": 1,
           "officialEvidenceCount": 0,
           "weekly": [
             {
@@ -13554,7 +13634,7 @@
             },
             {
               "week": "2026-12-07",
-              "count": 0
+              "count": 1
             }
           ],
           "painAxes": [
@@ -13567,8 +13647,8 @@
                 "custom-hbm",
                 "ai-n-b"
               ],
-              "mentions": 0,
-              "sourceCount": 0,
+              "mentions": 1,
+              "sourceCount": 1,
               "weekly": [
                 {
                   "week": "2026-10-19",
@@ -13600,12 +13680,23 @@
                 },
                 {
                   "week": "2026-12-07",
-                  "count": 0
+                  "count": 1
                 }
               ],
-              "trend": "flat",
-              "delta": 0,
-              "risingTwoWeeks": false
+              "trend": "up",
+              "delta": 1,
+              "risingTwoWeeks": false,
+              "latest": {
+                "id": "98ceaa7fcd544a6d22e1",
+                "title": "HSBC는 맞춤형 AI 칩이 2028년까지 HBM 수요의 57%를 차지할 수 있다고 밝혔음",
+                "summary": "HSBC에 따르면 맞춤형 AI 칩은 2028년 전 세계 고대역폭 메모리(HBM) 수요의 57%를 차지할 수 있음 · 이는 2025년 31%, 2027년 47%로 증가할 것으로 예상 · Amazon과 Google의 새로운 가속기는 삼성전자와 SKHY가 Nvidia의 GPU 사업을 넘어 HBM 주문을 수주할 수 있는 더 많은 기회를 제공가능",
+                "text": "digitimes.com hbm custom ai chips could account for 57% of hbm demand by 2028, hsbc says custom ai chips could account for 57% of global high-bandwidth memory (hbm) demand in 2028, up from 31% in 2025 and a projected 47% in 2027, south korea's reported, citing hsbc. new accelerators from amazon and google could give samsung electronics and sk hynix more opportunities to win hbm orders beyond nvidia's gpu business. hsbc는 맞춤형 ai 칩이 2028년까지 hbm 수요의 57%를 차지할 수 있다고 밝혔음 · hsbc에 따르면 맞춤형 ai 칩은 2028년 전 세계 고대역폭 메모리(hbm) 수요의 57%를 차지할 수 있음 · 이는 2025년 31%, 2027년 47%로 증가할 것으로 예상 · amazon과 google의 새로운 가속기는 삼성전자와 skhy가 nvidia의 gpu 사업을 넘어 hbm 주문을 수주할 수 있는 더 많은 기회를 제공가능",
+                "source": "digitimes.com",
+                "sourceClass": "authoritative-media",
+                "origin": "live-crawl",
+                "url": "https://www.digitimes.com/news/a20261208vl222/hbm-chips-2028-demand-google.html",
+                "date": "2026-12-09"
+              }
             },
             {
               "id": "capacity",
@@ -13987,7 +14078,15 @@
             "status": "insufficient",
             "generations": []
           },
-          "evidenceStream": [],
+          "evidenceStream": [
+            {
+              "title": "HSBC는 맞춤형 AI 칩이 2028년까지 HBM 수요의 57%를 차지할 수 있다고 밝혔음",
+              "source": "digitimes.com",
+              "sourceClass": "authoritative-media",
+              "url": "https://www.digitimes.com/news/a20261208vl222/hbm-chips-2028-demand-google.html",
+              "date": "2026-12-09"
+            }
+          ],
           "chipStage": "Trainium4 · NVHBM 공동 설계",
           "stageLedger": {
             "stage": "DESIGN",
@@ -20345,8 +20444,8 @@
             "source": "TSMC 3DFabric",
             "url": "https://3dfabric.tsmc.com/english/dedicatedFoundry/technology/3DFabric.htm"
           },
-          "mentions": 3,
-          "sourceCount": 3,
+          "mentions": 2,
+          "sourceCount": 2,
           "officialEvidenceCount": 0,
           "weekly": [
             {
@@ -20379,21 +20478,21 @@
             },
             {
               "week": "2026-12-07",
-              "count": 2
+              "count": 1
             }
           ],
           "painAxes": [
             {
-              "id": "capacity",
-              "index": "2",
-              "label": "용량",
-              "accent": "#3E7198",
+              "id": "bandwidth",
+              "index": "1",
+              "label": "대역폭",
+              "accent": "#447BA6",
               "productIds": [
-                "ai-d-b",
-                "ai-n-d"
+                "custom-hbm",
+                "ai-n-b"
               ],
-              "mentions": 1,
-              "sourceCount": 1,
+              "mentions": 0,
+              "sourceCount": 0,
               "weekly": [
                 {
                   "week": "2026-10-19",
@@ -20425,32 +20524,21 @@
                 },
                 {
                   "week": "2026-12-07",
-                  "count": 1
+                  "count": 0
                 }
               ],
-              "trend": "up",
-              "delta": 1,
-              "risingTwoWeeks": false,
-              "latest": {
-                "id": "d6810dbf155605b56603",
-                "title": "논평: AI 데이터센터 수요로 인해 자동차 칩이 압박을 받고 있지만 TSMC는 여전히 업계의 숨겨진 닻이다",
-                "summary": "AI 데이터 센터의 글로벌 구축으로 자동차 반도체 공급망 중단에 대한 새로운 경고가 촉발되면서 TSMC는 업계의 보이지 않는 닻으로 떠올랐음 · 자동차 산업이 칩 용량에 대한 새로운 압박을 받고 있는 가운데 회사가 첨단 공정 기술을 추구함으로써 좋은 위치를 점하게 되었음",
-                "text": "digitimes.com aidemand commentary: ai data center demand squeezes automotive chips, but tsmc remains industry's hidden anchor as the global build-out of ai data centers triggers a new warning of automotive semiconductor supply-chain disruptions, tsmc has emerged as an unseen anchor for the industry. the company's pursuit of advanced process technologies has positioned it well as the auto industry faces renewed pressure on chip capacity. 논평: ai 데이터센터 수요로 인해 자동차 칩이 압박을 받고 있지만 tsmc는 여전히 업계의 숨겨진 닻이다 ai 데이터 센터의 글로벌 구축으로 자동차 반도체 공급망 중단에 대한 새로운 경고가 촉발되면서 tsmc는 업계의 보이지 않는 닻으로 떠올랐음 · 자동차 산업이 칩 용량에 대한 새로운 압박을 받고 있는 가운데 회사가 첨단 공정 기술을 추구함으로써 좋은 위치를 점하게 되었음",
-                "source": "digitimes.com",
-                "sourceClass": "authoritative-media",
-                "origin": "live-crawl",
-                "url": "https://www.digitimes.com/news/a20261208pd221/tsmc-automotive-chips-data-center-demand.html",
-                "date": "2026-12-08"
-              }
+              "trend": "flat",
+              "delta": 0,
+              "risingTwoWeeks": false
             },
             {
-              "id": "bandwidth",
-              "index": "1",
-              "label": "대역폭",
-              "accent": "#447BA6",
+              "id": "capacity",
+              "index": "2",
+              "label": "용량",
+              "accent": "#3E7198",
               "productIds": [
-                "custom-hbm",
-                "ai-n-b"
+                "ai-d-b",
+                "ai-n-d"
               ],
               "mentions": 0,
               "sourceCount": 0,
@@ -20825,14 +20913,7 @@
           },
           "evidenceStream": [
             {
-              "title": "논평: AI 데이터센터 수요로 인해 자동차 칩이 압박을 받고 있지만 TSMC는 여전히 업계의 숨겨진 닻이다",
-              "source": "digitimes.com",
-              "sourceClass": "authoritative-media",
-              "url": "https://www.digitimes.com/news/a20261208pd221/tsmc-automotive-chips-data-center-demand.html",
-              "date": "2026-12-08"
-            },
-            {
-              "title": "'그의 얼굴을 기억하세요': TSMC 리더, ASML, Lam Research 및 Applied Materials의 CEO를 글로벌 컴퓨팅 부족 현장에 배치",
+              "title": "'Remember his face': TSMC leader puts CEOs of ASML, Lam Research, and Applied Materials on the spot for global compute shortage",
               "source": "tomshardware.com",
               "sourceClass": "authoritative-media",
               "url": "https://www.tomshardware.com/tech-industry/semiconductors/remember-his-face-tsmc-leader-puts-ceos-of-asml-lam-research-and-applied-materials-on-the-spot-for-global-compute-shortage-points-out-that-fab-chipmaking-tool-shortages-are-root-cause-of-maxed-out-wafer-supply",
@@ -22427,7 +22508,7 @@
       "competitiveDynamics": {
         "eyebrow": "COMPETITIVE DYNAMICS · VALUE CHAIN",
         "description": "AI 수요 → 가속기 → ASIC → 파운드리·패키징 → 네트워크 → 메모리 → OEM/ODM · 공식 원문 관계만",
-        "updatedAt": "2026-12-08T23:06:57.652Z",
+        "updatedAt": "2026-12-09T04:56:00.722Z",
         "defaultView": "skhynixVerified",
         "views": {
           "skhynixVerified": {
@@ -23089,7 +23170,14 @@
                 "stage": "고객 제안 단계 검토",
                 "demandClass": "asic",
                 "servesAccounts": [],
-                "evidenceCount": 0,
+                "latestSignal": {
+                  "title": "HSBC는 맞춤형 AI 칩이 2028년까지 HBM 수요의 57%를 차지할 수 있다고 밝혔음",
+                  "source": "digitimes.com",
+                  "sourceClass": "authoritative-media",
+                  "url": "https://www.digitimes.com/news/a20261208vl222/hbm-chips-2028-demand-google.html",
+                  "date": "2026-12-09"
+                },
+                "evidenceCount": 1,
                 "accent": "#30A59D",
                 "logo": "https://www.google.com/s2/favicons?domain_url=https%3A%2F%2Fgoogle.com&sz=128",
                 "source": {
@@ -23189,7 +23277,14 @@
                 "stage": "Custom HBM 공동설계 근거",
                 "demandClass": "asic",
                 "servesAccounts": [],
-                "evidenceCount": 0,
+                "latestSignal": {
+                  "title": "HSBC는 맞춤형 AI 칩이 2028년까지 HBM 수요의 57%를 차지할 수 있다고 밝혔음",
+                  "source": "digitimes.com",
+                  "sourceClass": "authoritative-media",
+                  "url": "https://www.digitimes.com/news/a20261208vl222/hbm-chips-2028-demand-google.html",
+                  "date": "2026-12-09"
+                },
+                "evidenceCount": 1,
                 "accent": "#B48E46",
                 "logo": "https://www.google.com/s2/favicons?domain_url=https%3A%2F%2Faws.amazon.com&sz=128",
                 "source": {
@@ -23563,11 +23658,11 @@
                 "demandClass": "gpu",
                 "servesAccounts": [],
                 "latestSignal": {
-                  "title": "Phison의 11월 매출은 사상 최고치를 기록했으며 Li Wenru는 Phison AI Solution Day에 조용히 등장",
-                  "source": "finance.technews.tw",
+                  "title": "HSBC는 맞춤형 AI 칩이 2028년까지 HBM 수요의 57%를 차지할 수 있다고 밝혔음",
+                  "source": "digitimes.com",
                   "sourceClass": "authoritative-media",
-                  "url": "https://finance.technews.tw/2026/12/08/phisons-november-revenue-hits-another-all-time-high",
-                  "date": "2026-12-08"
+                  "url": "https://www.digitimes.com/news/a20261208vl222/hbm-chips-2028-demand-google.html",
+                  "date": "2026-12-09"
                 },
                 "evidenceCount": 4,
                 "accent": "#447BA6",
@@ -23842,13 +23937,13 @@
                   "Marvell"
                 ],
                 "latestSignal": {
-                  "title": "논평: AI 데이터센터 수요로 인해 자동차 칩이 압박을 받고 있지만 TSMC는 여전히 업계의 숨겨진 닻이다",
-                  "source": "digitimes.com",
+                  "title": "'Remember his face': TSMC leader puts CEOs of ASML, Lam Research, and Applied Materials on the spot for global compute shortage",
+                  "source": "tomshardware.com",
                   "sourceClass": "authoritative-media",
-                  "url": "https://www.digitimes.com/news/a20261208pd221/tsmc-automotive-chips-data-center-demand.html",
-                  "date": "2026-12-08"
+                  "url": "https://www.tomshardware.com/tech-industry/semiconductors/remember-his-face-tsmc-leader-puts-ceos-of-asml-lam-research-and-applied-materials-on-the-spot-for-global-compute-shortage-points-out-that-fab-chipmaking-tool-shortages-are-root-cause-of-maxed-out-wafer-supply",
+                  "date": "2026-12-07"
                 },
-                "evidenceCount": 3,
+                "evidenceCount": 2,
                 "accent": "#647785",
                 "logo": "https://www.google.com/s2/favicons?domain_url=https%3A%2F%2Ftsmc.com&sz=128",
                 "source": {
@@ -24452,11 +24547,11 @@
             "demandClass": "gpu",
             "servesAccounts": [],
             "latestSignal": {
-              "title": "Phison의 11월 매출은 사상 최고치를 기록했으며 Li Wenru는 Phison AI Solution Day에 조용히 등장",
-              "source": "finance.technews.tw",
+              "title": "HSBC는 맞춤형 AI 칩이 2028년까지 HBM 수요의 57%를 차지할 수 있다고 밝혔음",
+              "source": "digitimes.com",
               "sourceClass": "authoritative-media",
-              "url": "https://finance.technews.tw/2026/12/08/phisons-november-revenue-hits-another-all-time-high",
-              "date": "2026-12-08"
+              "url": "https://www.digitimes.com/news/a20261208vl222/hbm-chips-2028-demand-google.html",
+              "date": "2026-12-09"
             },
             "evidenceCount": 4,
             "accent": "#447BA6",
@@ -24561,7 +24656,14 @@
             "stage": "고객 제안 단계 검토",
             "demandClass": "asic",
             "servesAccounts": [],
-            "evidenceCount": 0,
+            "latestSignal": {
+              "title": "HSBC는 맞춤형 AI 칩이 2028년까지 HBM 수요의 57%를 차지할 수 있다고 밝혔음",
+              "source": "digitimes.com",
+              "sourceClass": "authoritative-media",
+              "url": "https://www.digitimes.com/news/a20261208vl222/hbm-chips-2028-demand-google.html",
+              "date": "2026-12-09"
+            },
+            "evidenceCount": 1,
             "accent": "#30A59D",
             "logo": "https://www.google.com/s2/favicons?domain_url=https%3A%2F%2Fgoogle.com&sz=128",
             "source": {
@@ -24661,7 +24763,14 @@
             "stage": "Custom HBM 공동설계 근거",
             "demandClass": "asic",
             "servesAccounts": [],
-            "evidenceCount": 0,
+            "latestSignal": {
+              "title": "HSBC는 맞춤형 AI 칩이 2028년까지 HBM 수요의 57%를 차지할 수 있다고 밝혔음",
+              "source": "digitimes.com",
+              "sourceClass": "authoritative-media",
+              "url": "https://www.digitimes.com/news/a20261208vl222/hbm-chips-2028-demand-google.html",
+              "date": "2026-12-09"
+            },
+            "evidenceCount": 1,
             "accent": "#B48E46",
             "logo": "https://www.google.com/s2/favicons?domain_url=https%3A%2F%2Faws.amazon.com&sz=128",
             "source": {
@@ -25164,13 +25273,13 @@
               "Marvell"
             ],
             "latestSignal": {
-              "title": "논평: AI 데이터센터 수요로 인해 자동차 칩이 압박을 받고 있지만 TSMC는 여전히 업계의 숨겨진 닻이다",
-              "source": "digitimes.com",
+              "title": "'Remember his face': TSMC leader puts CEOs of ASML, Lam Research, and Applied Materials on the spot for global compute shortage",
+              "source": "tomshardware.com",
               "sourceClass": "authoritative-media",
-              "url": "https://www.digitimes.com/news/a20261208pd221/tsmc-automotive-chips-data-center-demand.html",
-              "date": "2026-12-08"
+              "url": "https://www.tomshardware.com/tech-industry/semiconductors/remember-his-face-tsmc-leader-puts-ceos-of-asml-lam-research-and-applied-materials-on-the-spot-for-global-compute-shortage-points-out-that-fab-chipmaking-tool-shortages-are-root-cause-of-maxed-out-wafer-supply",
+              "date": "2026-12-07"
             },
-            "evidenceCount": 3,
+            "evidenceCount": 2,
             "accent": "#647785",
             "logo": "https://www.google.com/s2/favicons?domain_url=https%3A%2F%2Ftsmc.com&sz=128",
             "source": {
@@ -27697,6 +27806,66 @@
           "decisionQuestion": "Qualification · Ramp · Package Capacity",
           "topPainAxes": [
             {
+              "id": "bandwidth",
+              "index": "1",
+              "label": "대역폭",
+              "accent": "#447BA6",
+              "productIds": [
+                "custom-hbm",
+                "ai-n-b"
+              ],
+              "mentions": 2,
+              "sourceCount": 2,
+              "weekly": [
+                {
+                  "week": "2026-10-19",
+                  "count": 0
+                },
+                {
+                  "week": "2026-10-26",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-02",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-09",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-16",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-23",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-30",
+                  "count": 1
+                },
+                {
+                  "week": "2026-12-07",
+                  "count": 1
+                }
+              ],
+              "trend": "flat",
+              "delta": 0,
+              "risingTwoWeeks": false,
+              "latest": {
+                "id": "98ceaa7fcd544a6d22e1",
+                "title": "HSBC는 맞춤형 AI 칩이 2028년까지 HBM 수요의 57%를 차지할 수 있다고 밝혔음",
+                "summary": "HSBC에 따르면 맞춤형 AI 칩은 2028년 전 세계 고대역폭 메모리(HBM) 수요의 57%를 차지할 수 있음 · 이는 2025년 31%, 2027년 47%로 증가할 것으로 예상 · Amazon과 Google의 새로운 가속기는 삼성전자와 SKHY가 Nvidia의 GPU 사업을 넘어 HBM 주문을 수주할 수 있는 더 많은 기회를 제공가능",
+                "text": "digitimes.com hbm custom ai chips could account for 57% of hbm demand by 2028, hsbc says custom ai chips could account for 57% of global high-bandwidth memory (hbm) demand in 2028, up from 31% in 2025 and a projected 47% in 2027, south korea's reported, citing hsbc. new accelerators from amazon and google could give samsung electronics and sk hynix more opportunities to win hbm orders beyond nvidia's gpu business. hsbc는 맞춤형 ai 칩이 2028년까지 hbm 수요의 57%를 차지할 수 있다고 밝혔음 · hsbc에 따르면 맞춤형 ai 칩은 2028년 전 세계 고대역폭 메모리(hbm) 수요의 57%를 차지할 수 있음 · 이는 2025년 31%, 2027년 47%로 증가할 것으로 예상 · amazon과 google의 새로운 가속기는 삼성전자와 skhy가 nvidia의 gpu 사업을 넘어 hbm 주문을 수주할 수 있는 더 많은 기회를 제공가능",
+                "source": "digitimes.com",
+                "sourceClass": "authoritative-media",
+                "origin": "live-crawl",
+                "url": "https://www.digitimes.com/news/a20261208vl222/hbm-chips-2028-demand-google.html",
+                "date": "2026-12-09"
+              }
+            },
+            {
               "id": "capacity",
               "index": "2",
               "label": "용량",
@@ -27754,65 +27923,6 @@
                 "url": "https://www.blocksandfiles.com/flash/2026/11/30/high-band-memory-capacity-bottleneck-avoidance-by-kioxia-and-nvidia/5313350",
                 "date": "2026-11-30"
               }
-            },
-            {
-              "id": "bandwidth",
-              "index": "1",
-              "label": "대역폭",
-              "accent": "#447BA6",
-              "productIds": [
-                "custom-hbm",
-                "ai-n-b"
-              ],
-              "mentions": 1,
-              "sourceCount": 1,
-              "weekly": [
-                {
-                  "week": "2026-10-19",
-                  "count": 0
-                },
-                {
-                  "week": "2026-10-26",
-                  "count": 0
-                },
-                {
-                  "week": "2026-11-02",
-                  "count": 0
-                },
-                {
-                  "week": "2026-11-09",
-                  "count": 0
-                },
-                {
-                  "week": "2026-11-16",
-                  "count": 0
-                },
-                {
-                  "week": "2026-11-23",
-                  "count": 0
-                },
-                {
-                  "week": "2026-11-30",
-                  "count": 1
-                },
-                {
-                  "week": "2026-12-07",
-                  "count": 0
-                }
-              ],
-              "trend": "down",
-              "delta": -1,
-              "risingTwoWeeks": false,
-              "latest": {
-                "id": "911f777d1c8c5f4d11f6",
-                "title": "High-band memory capacity bottleneck avoidance by Kioxia and Nvidia",
-                "text": "blocksandfiles.com aidemand high-band memory capacity bottleneck avoidance by kioxia and nvidia kioxia and nvidia have demonstrated the potential for a gb200 nvl72 rack-scale gpu server system to process 2 trillion vectors by bulking out high-bandwidth memory with 1.1 pb of nvme capacity. high-band memory capacity bottleneck avoidance by kioxia and nvidia",
-                "source": "blocksandfiles.com",
-                "sourceClass": "authoritative-media",
-                "origin": "live-crawl",
-                "url": "https://www.blocksandfiles.com/flash/2026/11/30/high-band-memory-capacity-bottleneck-avoidance-by-kioxia-and-nvidia/5313350",
-                "date": "2026-11-30"
-              }
             }
           ],
           "whyLost": [],
@@ -27821,27 +27931,27 @@
             "generations": []
           },
           "recommendedProductIds": [
-            "ai-d-b",
-            "ai-n-d",
             "custom-hbm",
-            "ai-n-b"
+            "ai-n-b",
+            "ai-d-b",
+            "ai-n-d"
           ],
           "dealEvents": [],
           "supplierAlerts": [],
           "whatChanged": [],
           "evidence": [
             {
+              "title": "HSBC는 맞춤형 AI 칩이 2028년까지 HBM 수요의 57%를 차지할 수 있다고 밝혔음",
+              "source": "digitimes.com",
+              "sourceClass": "authoritative-media",
+              "url": "https://www.digitimes.com/news/a20261208vl222/hbm-chips-2028-demand-google.html",
+              "date": "2026-12-09"
+            },
+            {
               "title": "Phison의 11월 매출은 사상 최고치를 기록했으며 Li Wenru는 Phison AI Solution Day에 조용히 등장",
               "source": "finance.technews.tw",
               "sourceClass": "authoritative-media",
               "url": "https://finance.technews.tw/2026/12/08/phisons-november-revenue-hits-another-all-time-high",
-              "date": "2026-12-08"
-            },
-            {
-              "title": "일본은 Nvidia, Qualcomm이 로봇 공학 추진을 확대함에 따라 물리적 AI 리더십을 목표로 삼고 있음",
-              "source": "digitimes.com",
-              "sourceClass": "authoritative-media",
-              "url": "https://www.digitimes.com/news/a20261208pd208/nvidia-qualcomm-market-manufacturing-growth.html",
               "date": "2026-12-08"
             },
             {
@@ -27882,7 +27992,68 @@
           "headline": "Google · 7세대 Ironwood · 8세대 TPU 8t(학습)·8i(추론)",
           "layer": "end-customer",
           "decisionQuestion": "칩당 HBM × 인증 물량 × 공급 배분으로 기회 산정 · v10 Compute KGD·I/O·HBM·패키징의 책임과 수율 확정",
-          "topPainAxes": [],
+          "topPainAxes": [
+            {
+              "id": "bandwidth",
+              "index": "1",
+              "label": "대역폭",
+              "accent": "#447BA6",
+              "productIds": [
+                "custom-hbm",
+                "ai-n-b"
+              ],
+              "mentions": 1,
+              "sourceCount": 1,
+              "weekly": [
+                {
+                  "week": "2026-10-19",
+                  "count": 0
+                },
+                {
+                  "week": "2026-10-26",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-02",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-09",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-16",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-23",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-30",
+                  "count": 0
+                },
+                {
+                  "week": "2026-12-07",
+                  "count": 1
+                }
+              ],
+              "trend": "up",
+              "delta": 1,
+              "risingTwoWeeks": false,
+              "latest": {
+                "id": "98ceaa7fcd544a6d22e1",
+                "title": "HSBC는 맞춤형 AI 칩이 2028년까지 HBM 수요의 57%를 차지할 수 있다고 밝혔음",
+                "summary": "HSBC에 따르면 맞춤형 AI 칩은 2028년 전 세계 고대역폭 메모리(HBM) 수요의 57%를 차지할 수 있음 · 이는 2025년 31%, 2027년 47%로 증가할 것으로 예상 · Amazon과 Google의 새로운 가속기는 삼성전자와 SKHY가 Nvidia의 GPU 사업을 넘어 HBM 주문을 수주할 수 있는 더 많은 기회를 제공가능",
+                "text": "digitimes.com hbm custom ai chips could account for 57% of hbm demand by 2028, hsbc says custom ai chips could account for 57% of global high-bandwidth memory (hbm) demand in 2028, up from 31% in 2025 and a projected 47% in 2027, south korea's reported, citing hsbc. new accelerators from amazon and google could give samsung electronics and sk hynix more opportunities to win hbm orders beyond nvidia's gpu business. hsbc는 맞춤형 ai 칩이 2028년까지 hbm 수요의 57%를 차지할 수 있다고 밝혔음 · hsbc에 따르면 맞춤형 ai 칩은 2028년 전 세계 고대역폭 메모리(hbm) 수요의 57%를 차지할 수 있음 · 이는 2025년 31%, 2027년 47%로 증가할 것으로 예상 · amazon과 google의 새로운 가속기는 삼성전자와 skhy가 nvidia의 gpu 사업을 넘어 hbm 주문을 수주할 수 있는 더 많은 기회를 제공가능",
+                "source": "digitimes.com",
+                "sourceClass": "authoritative-media",
+                "origin": "live-crawl",
+                "url": "https://www.digitimes.com/news/a20261208vl222/hbm-chips-2028-demand-google.html",
+                "date": "2026-12-09"
+              }
+            }
+          ],
           "whyLost": [],
           "generationProgression": {
             "status": "measured",
@@ -27915,11 +28086,22 @@
             "bandwidthMultiplier": 2.67,
             "capacityMultiplier": 2.02
           },
-          "recommendedProductIds": [],
+          "recommendedProductIds": [
+            "custom-hbm",
+            "ai-n-b"
+          ],
           "dealEvents": [],
           "supplierAlerts": [],
           "whatChanged": [],
-          "evidence": []
+          "evidence": [
+            {
+              "title": "HSBC는 맞춤형 AI 칩이 2028년까지 HBM 수요의 57%를 차지할 수 있다고 밝혔음",
+              "source": "digitimes.com",
+              "sourceClass": "authoritative-media",
+              "url": "https://www.digitimes.com/news/a20261208vl222/hbm-chips-2028-demand-google.html",
+              "date": "2026-12-09"
+            }
+          ]
         },
         {
           "accountId": "microsoft",
@@ -27943,17 +28125,89 @@
           "headline": "Amazon AWS · Trainium4 · Inferentia2 · Bedrock",
           "layer": "end-customer",
           "decisionQuestion": "NVHBM Qualification · NVLink/MGX Interop · Rack Power/TCO",
-          "topPainAxes": [],
+          "topPainAxes": [
+            {
+              "id": "bandwidth",
+              "index": "1",
+              "label": "대역폭",
+              "accent": "#447BA6",
+              "productIds": [
+                "custom-hbm",
+                "ai-n-b"
+              ],
+              "mentions": 1,
+              "sourceCount": 1,
+              "weekly": [
+                {
+                  "week": "2026-10-19",
+                  "count": 0
+                },
+                {
+                  "week": "2026-10-26",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-02",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-09",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-16",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-23",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-30",
+                  "count": 0
+                },
+                {
+                  "week": "2026-12-07",
+                  "count": 1
+                }
+              ],
+              "trend": "up",
+              "delta": 1,
+              "risingTwoWeeks": false,
+              "latest": {
+                "id": "98ceaa7fcd544a6d22e1",
+                "title": "HSBC는 맞춤형 AI 칩이 2028년까지 HBM 수요의 57%를 차지할 수 있다고 밝혔음",
+                "summary": "HSBC에 따르면 맞춤형 AI 칩은 2028년 전 세계 고대역폭 메모리(HBM) 수요의 57%를 차지할 수 있음 · 이는 2025년 31%, 2027년 47%로 증가할 것으로 예상 · Amazon과 Google의 새로운 가속기는 삼성전자와 SKHY가 Nvidia의 GPU 사업을 넘어 HBM 주문을 수주할 수 있는 더 많은 기회를 제공가능",
+                "text": "digitimes.com hbm custom ai chips could account for 57% of hbm demand by 2028, hsbc says custom ai chips could account for 57% of global high-bandwidth memory (hbm) demand in 2028, up from 31% in 2025 and a projected 47% in 2027, south korea's reported, citing hsbc. new accelerators from amazon and google could give samsung electronics and sk hynix more opportunities to win hbm orders beyond nvidia's gpu business. hsbc는 맞춤형 ai 칩이 2028년까지 hbm 수요의 57%를 차지할 수 있다고 밝혔음 · hsbc에 따르면 맞춤형 ai 칩은 2028년 전 세계 고대역폭 메모리(hbm) 수요의 57%를 차지할 수 있음 · 이는 2025년 31%, 2027년 47%로 증가할 것으로 예상 · amazon과 google의 새로운 가속기는 삼성전자와 skhy가 nvidia의 gpu 사업을 넘어 hbm 주문을 수주할 수 있는 더 많은 기회를 제공가능",
+                "source": "digitimes.com",
+                "sourceClass": "authoritative-media",
+                "origin": "live-crawl",
+                "url": "https://www.digitimes.com/news/a20261208vl222/hbm-chips-2028-demand-google.html",
+                "date": "2026-12-09"
+              }
+            }
+          ],
           "whyLost": [],
           "generationProgression": {
             "status": "insufficient",
             "generations": []
           },
-          "recommendedProductIds": [],
+          "recommendedProductIds": [
+            "custom-hbm",
+            "ai-n-b"
+          ],
           "dealEvents": [],
           "supplierAlerts": [],
           "whatChanged": [],
-          "evidence": []
+          "evidence": [
+            {
+              "title": "HSBC는 맞춤형 AI 칩이 2028년까지 HBM 수요의 57%를 차지할 수 있다고 밝혔음",
+              "source": "digitimes.com",
+              "sourceClass": "authoritative-media",
+              "url": "https://www.digitimes.com/news/a20261208vl222/hbm-chips-2028-demand-google.html",
+              "date": "2026-12-09"
+            }
+          ]
         },
         {
           "accountId": "oracle",
@@ -28109,7 +28363,7 @@
           "evidence": []
         }
       ],
-      "verifiedAccounts": 4,
+      "verifiedAccounts": 3,
       "monitoredAccounts": 20,
       "focusAccounts": [
         {
@@ -28227,6 +28481,66 @@
           ],
           "painAxes": [
             {
+              "id": "bandwidth",
+              "index": "1",
+              "label": "대역폭",
+              "accent": "#447BA6",
+              "productIds": [
+                "custom-hbm",
+                "ai-n-b"
+              ],
+              "mentions": 2,
+              "sourceCount": 2,
+              "weekly": [
+                {
+                  "week": "2026-10-19",
+                  "count": 0
+                },
+                {
+                  "week": "2026-10-26",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-02",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-09",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-16",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-23",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-30",
+                  "count": 1
+                },
+                {
+                  "week": "2026-12-07",
+                  "count": 1
+                }
+              ],
+              "trend": "flat",
+              "delta": 0,
+              "risingTwoWeeks": false,
+              "latest": {
+                "id": "98ceaa7fcd544a6d22e1",
+                "title": "HSBC는 맞춤형 AI 칩이 2028년까지 HBM 수요의 57%를 차지할 수 있다고 밝혔음",
+                "summary": "HSBC에 따르면 맞춤형 AI 칩은 2028년 전 세계 고대역폭 메모리(HBM) 수요의 57%를 차지할 수 있음 · 이는 2025년 31%, 2027년 47%로 증가할 것으로 예상 · Amazon과 Google의 새로운 가속기는 삼성전자와 SKHY가 Nvidia의 GPU 사업을 넘어 HBM 주문을 수주할 수 있는 더 많은 기회를 제공가능",
+                "text": "digitimes.com hbm custom ai chips could account for 57% of hbm demand by 2028, hsbc says custom ai chips could account for 57% of global high-bandwidth memory (hbm) demand in 2028, up from 31% in 2025 and a projected 47% in 2027, south korea's reported, citing hsbc. new accelerators from amazon and google could give samsung electronics and sk hynix more opportunities to win hbm orders beyond nvidia's gpu business. hsbc는 맞춤형 ai 칩이 2028년까지 hbm 수요의 57%를 차지할 수 있다고 밝혔음 · hsbc에 따르면 맞춤형 ai 칩은 2028년 전 세계 고대역폭 메모리(hbm) 수요의 57%를 차지할 수 있음 · 이는 2025년 31%, 2027년 47%로 증가할 것으로 예상 · amazon과 google의 새로운 가속기는 삼성전자와 skhy가 nvidia의 gpu 사업을 넘어 hbm 주문을 수주할 수 있는 더 많은 기회를 제공가능",
+                "source": "digitimes.com",
+                "sourceClass": "authoritative-media",
+                "origin": "live-crawl",
+                "url": "https://www.digitimes.com/news/a20261208vl222/hbm-chips-2028-demand-google.html",
+                "date": "2026-12-09"
+              }
+            },
+            {
               "id": "capacity",
               "index": "2",
               "label": "용량",
@@ -28257,65 +28571,6 @@
                 {
                   "week": "2026-11-16",
                   "count": 1
-                },
-                {
-                  "week": "2026-11-23",
-                  "count": 0
-                },
-                {
-                  "week": "2026-11-30",
-                  "count": 1
-                },
-                {
-                  "week": "2026-12-07",
-                  "count": 0
-                }
-              ],
-              "trend": "down",
-              "delta": -1,
-              "risingTwoWeeks": false,
-              "latest": {
-                "id": "911f777d1c8c5f4d11f6",
-                "title": "High-band memory capacity bottleneck avoidance by Kioxia and Nvidia",
-                "text": "blocksandfiles.com aidemand high-band memory capacity bottleneck avoidance by kioxia and nvidia kioxia and nvidia have demonstrated the potential for a gb200 nvl72 rack-scale gpu server system to process 2 trillion vectors by bulking out high-bandwidth memory with 1.1 pb of nvme capacity. high-band memory capacity bottleneck avoidance by kioxia and nvidia",
-                "source": "blocksandfiles.com",
-                "sourceClass": "authoritative-media",
-                "origin": "live-crawl",
-                "url": "https://www.blocksandfiles.com/flash/2026/11/30/high-band-memory-capacity-bottleneck-avoidance-by-kioxia-and-nvidia/5313350",
-                "date": "2026-11-30"
-              }
-            },
-            {
-              "id": "bandwidth",
-              "index": "1",
-              "label": "대역폭",
-              "accent": "#447BA6",
-              "productIds": [
-                "custom-hbm",
-                "ai-n-b"
-              ],
-              "mentions": 1,
-              "sourceCount": 1,
-              "weekly": [
-                {
-                  "week": "2026-10-19",
-                  "count": 0
-                },
-                {
-                  "week": "2026-10-26",
-                  "count": 0
-                },
-                {
-                  "week": "2026-11-02",
-                  "count": 0
-                },
-                {
-                  "week": "2026-11-09",
-                  "count": 0
-                },
-                {
-                  "week": "2026-11-16",
-                  "count": 0
                 },
                 {
                   "week": "2026-11-23",
@@ -28677,17 +28932,17 @@
           },
           "evidenceStream": [
             {
+              "title": "HSBC는 맞춤형 AI 칩이 2028년까지 HBM 수요의 57%를 차지할 수 있다고 밝혔음",
+              "source": "digitimes.com",
+              "sourceClass": "authoritative-media",
+              "url": "https://www.digitimes.com/news/a20261208vl222/hbm-chips-2028-demand-google.html",
+              "date": "2026-12-09"
+            },
+            {
               "title": "Phison의 11월 매출은 사상 최고치를 기록했으며 Li Wenru는 Phison AI Solution Day에 조용히 등장",
               "source": "finance.technews.tw",
               "sourceClass": "authoritative-media",
               "url": "https://finance.technews.tw/2026/12/08/phisons-november-revenue-hits-another-all-time-high",
-              "date": "2026-12-08"
-            },
-            {
-              "title": "일본은 Nvidia, Qualcomm이 로봇 공학 추진을 확대함에 따라 물리적 AI 리더십을 목표로 삼고 있음",
-              "source": "digitimes.com",
-              "sourceClass": "authoritative-media",
-              "url": "https://www.digitimes.com/news/a20261208pd208/nvidia-qualcomm-market-manufacturing-growth.html",
               "date": "2026-12-08"
             },
             {
@@ -29511,8 +29766,8 @@
           },
           "servesAccounts": [],
           "buyingCriteria": [],
-          "mentions": 0,
-          "sourceCount": 0,
+          "mentions": 1,
+          "sourceCount": 1,
           "officialEvidenceCount": 0,
           "weekly": [
             {
@@ -29545,7 +29800,7 @@
             },
             {
               "week": "2026-12-07",
-              "count": 0
+              "count": 1
             }
           ],
           "painAxes": [
@@ -29558,8 +29813,8 @@
                 "custom-hbm",
                 "ai-n-b"
               ],
-              "mentions": 0,
-              "sourceCount": 0,
+              "mentions": 1,
+              "sourceCount": 1,
               "weekly": [
                 {
                   "week": "2026-10-19",
@@ -29591,12 +29846,23 @@
                 },
                 {
                   "week": "2026-12-07",
-                  "count": 0
+                  "count": 1
                 }
               ],
-              "trend": "flat",
-              "delta": 0,
-              "risingTwoWeeks": false
+              "trend": "up",
+              "delta": 1,
+              "risingTwoWeeks": false,
+              "latest": {
+                "id": "98ceaa7fcd544a6d22e1",
+                "title": "HSBC는 맞춤형 AI 칩이 2028년까지 HBM 수요의 57%를 차지할 수 있다고 밝혔음",
+                "summary": "HSBC에 따르면 맞춤형 AI 칩은 2028년 전 세계 고대역폭 메모리(HBM) 수요의 57%를 차지할 수 있음 · 이는 2025년 31%, 2027년 47%로 증가할 것으로 예상 · Amazon과 Google의 새로운 가속기는 삼성전자와 SKHY가 Nvidia의 GPU 사업을 넘어 HBM 주문을 수주할 수 있는 더 많은 기회를 제공가능",
+                "text": "digitimes.com hbm custom ai chips could account for 57% of hbm demand by 2028, hsbc says custom ai chips could account for 57% of global high-bandwidth memory (hbm) demand in 2028, up from 31% in 2025 and a projected 47% in 2027, south korea's reported, citing hsbc. new accelerators from amazon and google could give samsung electronics and sk hynix more opportunities to win hbm orders beyond nvidia's gpu business. hsbc는 맞춤형 ai 칩이 2028년까지 hbm 수요의 57%를 차지할 수 있다고 밝혔음 · hsbc에 따르면 맞춤형 ai 칩은 2028년 전 세계 고대역폭 메모리(hbm) 수요의 57%를 차지할 수 있음 · 이는 2025년 31%, 2027년 47%로 증가할 것으로 예상 · amazon과 google의 새로운 가속기는 삼성전자와 skhy가 nvidia의 gpu 사업을 넘어 hbm 주문을 수주할 수 있는 더 많은 기회를 제공가능",
+                "source": "digitimes.com",
+                "sourceClass": "authoritative-media",
+                "origin": "live-crawl",
+                "url": "https://www.digitimes.com/news/a20261208vl222/hbm-chips-2028-demand-google.html",
+                "date": "2026-12-09"
+              }
             },
             {
               "id": "capacity",
@@ -30005,7 +30271,15 @@
             "bandwidthMultiplier": 2.67,
             "capacityMultiplier": 2.02
           },
-          "evidenceStream": [],
+          "evidenceStream": [
+            {
+              "title": "HSBC는 맞춤형 AI 칩이 2028년까지 HBM 수요의 57%를 차지할 수 있다고 밝혔음",
+              "source": "digitimes.com",
+              "sourceClass": "authoritative-media",
+              "url": "https://www.digitimes.com/news/a20261208vl222/hbm-chips-2028-demand-google.html",
+              "date": "2026-12-09"
+            }
+          ],
           "chipStage": "TPU7x 제공 · TPU 8t/8i 발표",
           "stageLedger": {
             "stage": "UNVERIFIED",
@@ -30662,17 +30936,15 @@
             "Annapurna Labs custom memory"
           ],
           "evidence": {
-            "status": "official-fact",
-            "label": "공식 확인",
-            "stage": "공개",
+            "status": "official-monitoring",
+            "label": "OFFICIAL",
             "source": "AWS × NVIDIA Trainium4 and NVHBM",
-            "url": "https://nvidianews.nvidia.com/news/aws-and-nvidia-to-deliver-2-million-additional-gpus-and-next-generation-infrastructure-for-agentic-and-physical-ai",
-            "asOf": "2026-05-20"
+            "url": "https://nvidianews.nvidia.com/news/aws-and-nvidia-to-deliver-2-million-additional-gpus-and-next-generation-infrastructure-for-agentic-and-physical-ai"
           },
           "servesAccounts": [],
           "buyingCriteria": [],
-          "mentions": 0,
-          "sourceCount": 0,
+          "mentions": 1,
+          "sourceCount": 1,
           "officialEvidenceCount": 0,
           "weekly": [
             {
@@ -30705,7 +30977,7 @@
             },
             {
               "week": "2026-12-07",
-              "count": 0
+              "count": 1
             }
           ],
           "painAxes": [
@@ -30718,8 +30990,8 @@
                 "custom-hbm",
                 "ai-n-b"
               ],
-              "mentions": 0,
-              "sourceCount": 0,
+              "mentions": 1,
+              "sourceCount": 1,
               "weekly": [
                 {
                   "week": "2026-10-19",
@@ -30751,12 +31023,23 @@
                 },
                 {
                   "week": "2026-12-07",
-                  "count": 0
+                  "count": 1
                 }
               ],
-              "trend": "flat",
-              "delta": 0,
-              "risingTwoWeeks": false
+              "trend": "up",
+              "delta": 1,
+              "risingTwoWeeks": false,
+              "latest": {
+                "id": "98ceaa7fcd544a6d22e1",
+                "title": "HSBC는 맞춤형 AI 칩이 2028년까지 HBM 수요의 57%를 차지할 수 있다고 밝혔음",
+                "summary": "HSBC에 따르면 맞춤형 AI 칩은 2028년 전 세계 고대역폭 메모리(HBM) 수요의 57%를 차지할 수 있음 · 이는 2025년 31%, 2027년 47%로 증가할 것으로 예상 · Amazon과 Google의 새로운 가속기는 삼성전자와 SKHY가 Nvidia의 GPU 사업을 넘어 HBM 주문을 수주할 수 있는 더 많은 기회를 제공가능",
+                "text": "digitimes.com hbm custom ai chips could account for 57% of hbm demand by 2028, hsbc says custom ai chips could account for 57% of global high-bandwidth memory (hbm) demand in 2028, up from 31% in 2025 and a projected 47% in 2027, south korea's reported, citing hsbc. new accelerators from amazon and google could give samsung electronics and sk hynix more opportunities to win hbm orders beyond nvidia's gpu business. hsbc는 맞춤형 ai 칩이 2028년까지 hbm 수요의 57%를 차지할 수 있다고 밝혔음 · hsbc에 따르면 맞춤형 ai 칩은 2028년 전 세계 고대역폭 메모리(hbm) 수요의 57%를 차지할 수 있음 · 이는 2025년 31%, 2027년 47%로 증가할 것으로 예상 · amazon과 google의 새로운 가속기는 삼성전자와 skhy가 nvidia의 gpu 사업을 넘어 hbm 주문을 수주할 수 있는 더 많은 기회를 제공가능",
+                "source": "digitimes.com",
+                "sourceClass": "authoritative-media",
+                "origin": "live-crawl",
+                "url": "https://www.digitimes.com/news/a20261208vl222/hbm-chips-2028-demand-google.html",
+                "date": "2026-12-09"
+              }
             },
             {
               "id": "capacity",
@@ -31138,7 +31421,15 @@
             "status": "insufficient",
             "generations": []
           },
-          "evidenceStream": [],
+          "evidenceStream": [
+            {
+              "title": "HSBC는 맞춤형 AI 칩이 2028년까지 HBM 수요의 57%를 차지할 수 있다고 밝혔음",
+              "source": "digitimes.com",
+              "sourceClass": "authoritative-media",
+              "url": "https://www.digitimes.com/news/a20261208vl222/hbm-chips-2028-demand-google.html",
+              "date": "2026-12-09"
+            }
+          ],
           "chipStage": "Trainium4 · NVHBM 공동 설계",
           "stageLedger": {
             "stage": "DESIGN",
@@ -38164,11 +38455,9 @@
             "minMentions": 2,
             "minSources": 2
           },
-          "mentions": 1,
-          "sourceCount": 1,
-          "accountIds": [
-            "nvidia"
-          ],
+          "mentions": 0,
+          "sourceCount": 0,
+          "accountIds": [],
           "weekly": [
             {
               "week": "2026-10-19",
@@ -38200,20 +38489,9 @@
             },
             {
               "week": "2026-12-07",
-              "count": 1
+              "count": 0
             }
           ],
-          "latest": {
-            "id": "7e00d257d5425c07c7c2",
-            "title": "일본은 Nvidia, Qualcomm이 로봇 공학 추진을 확대함에 따라 물리적 AI 리더십을 목표로 삼고 있음",
-            "summary": "일본은 물리적 AI를 17개 국가 성장 전략 중 하나로 삼아 2040년까지 AI 로봇 1천만 대를 배치하고 세계 시장의 30% 이상을 차지하는 것을 목표로 삼았음 · 이 계획의 목표는 일본의 제조 기반을 활용하고 인구 감소 및 고령화로 인한 노동력 부족을 해결하는 동시에 AI 로봇 분야에서 미국과 중국에 대한 국가의 입지를 강화하는 것",
-            "text": "digitimes.com aidemand japan targets physical ai leadership as nvidia, qualcomm expand robotics push japan has made physical ai one of 17 national growth strategies, targeting the deployment of 10 million ai robots and more than 30% of the global market by 2040. the initiative aims to use japan's manufacturing base and address labor shortages caused by a shrinking, aging population, while strengthening the country's position against the us and china in ai robotics. 일본은 nvidia, qualcomm이 로봇 공학 추진을 확대함에 따라 물리적 ai 리더십을 목표로 삼고 있음 · 일본은 물리적 ai를 17개 국가 성장 전략 중 하나로 삼아 2040년까지 ai 로봇 1천만 대를 배치하고 세계 시장의 30% 이상을 차지하는 것을 목표로 삼았음 · 이 계획의 목표는 일본의 제조 기반을 활용하고 인구 감소 및 고령화로 인한 노동력 부족을 해결하는 동시에 ai 로봇 분야에서 미국과 중국에 대한 국가의 입지를 강화하는 것",
-            "source": "digitimes.com",
-            "sourceClass": "authoritative-media",
-            "origin": "live-crawl",
-            "url": "https://www.digitimes.com/news/a20261208pd208/nvidia-qualcomm-market-manufacturing-growth.html",
-            "date": "2026-12-08"
-          },
           "promotionStatus": "monitoring"
         },
         {
@@ -38439,7 +38717,7 @@
             "minMentions": 2,
             "minSources": 2
           },
-          "mentions": 2,
+          "mentions": 1,
           "sourceCount": 1,
           "weekly": [
             {
@@ -38472,18 +38750,18 @@
             },
             {
               "week": "2026-12-07",
-              "count": 2
+              "count": 1
             }
           ],
           "latest": {
-            "id": "73dbeb642e530235da7c",
+            "id": "broker-daiwa-egis-칩-설계-계약으로-맞춤형-hbm-시장-공략",
             "title": "Egis, 칩 설계 계약으로 맞춤형 HBM 시장 공략",
             "summary": "대만의 Egis Technology는 Astro Circuit Design 인수를 통해 고대역폭 메모리(HBM)용 맞춤형 베이스 다이와 메모리 로직 다이를 개발하고 기존 UCIe 지적재산권(IP) 및 CPU 기술에 메모리 컨트롤러 및 고속 인터페이스 설계 기능을 추가할 계획",
-            "text": "digitimes.com hbm egis targets custom hbm market with chip design deal taiwan's egis technology plans to develop custom base dies for high-bandwidth memory (hbm), as well as memory logic dies, through its acquisition of astro circuit design, adding memory controller and high-speed interface design capabilities to its existing ucie intellectual property (ip) and cpu technologies. egis, 칩 설계 계약으로 맞춤형 hbm 시장 공략 대만의 egis technology는 astro circuit design 인수를 통해 고대역폭 메모리(hbm)용 맞춤형 베이스 다이와 메모리 로직 다이를 개발하고 기존 ucie 지적재산권(ip) 및 cpu 기술에 메모리 컨트롤러 및 고속 인터페이스 설계 기능을 추가할 계획",
+            "text": "digitimes.com egis, 칩 설계 계약으로 맞춤형 hbm 시장 공략 egis, 칩 설계 계약으로 맞춤형 hbm 시장 공략 대만의 egis technology는 astro circuit design 인수를 통해 고대역폭 메모리(hbm)용 맞춤형 베이스 다이와 메모리 로직 다이를 개발하고 기존 ucie 지적재산권(ip) 및 cpu 기술에 메모리 컨트롤러 및 고속 인터페이스 설계 기능을 추가할 계획",
             "source": "digitimes.com",
-            "sourceClass": "authoritative-media",
+            "sourceClass": "news",
             "origin": "live-crawl",
-            "url": "https://www.digitimes.com/news/a20261208pd220/design-hbm-taiwan-market-egis-technology.html",
+            "url": "https://www.digitimes.com/news/a20261208PD220/design-hbm-taiwan-market-egis-technology.html",
             "date": "2026-12-08"
           },
           "status": "monitoring",
@@ -39104,15 +39382,15 @@
             }
           ],
           "latest": {
-            "id": "0be479eea81fd3413d97",
-            "title": "뉴스 아카이브 | 솔리다임 뉴스룸",
-            "summary": "공동 CEO인 Xin Guo는 NAND 공급 역학, KV 캐시의 증가, 스토리지가 AI 인프라에 대한 첫 번째 설계 결정이 된 이유에 대해 설명",
-            "text": "news.solidigm.com nand news archive | solidigm newsroom co-ceo xin guo talks nand supply dynamics, the rise of the kv cache, and why storage has become a day-zero design decision for ai infrastructure. 뉴스 아카이브 | 솔리다임 뉴스룸 공동 ceo인 xin guo는 nand 공급 역학, kv 캐시의 증가, 스토리지가 ai 인프라에 대한 첫 번째 설계 결정이 된 이유에 대해 설명",
-            "source": "news.solidigm.com",
-            "sourceClass": "official",
+            "id": "5a17459775cc448a8bd7",
+            "title": "MiniMax는 SSD가 AI 추론에서 훨씬 적은 비용으로 HBM을 능가한다고 말함",
+            "summary": "중국 모델 개발자는 KV 캐시를 중국산 NVMe 드라이브로 옮기면 기가바이트당 메모리 비용이 99.4% 절감되고 전체 HBM 설정보다 처리량이 증가한다고 말함",
+            "text": "digitimes.com hbm minimax says ssds beat hbm for ai inference, at a fraction of the cost the chinese model developer says moving the kv cache onto china-made nvme drives cuts memory cost per gigabyte by 99.4% and raises throughput above an all-hbm setup. minimax는 ssd가 ai 추론에서 훨씬 적은 비용으로 hbm을 능가한다고 말함 · 중국 모델 개발자는 kv 캐시를 중국산 nvme 드라이브로 옮기면 기가바이트당 메모리 비용이 99.4% 절감되고 전체 hbm 설정보다 처리량이 증가한다고 말함",
+            "source": "digitimes.com",
+            "sourceClass": "authoritative-media",
             "origin": "live-crawl",
-            "url": "https://news.solidigm.com/en-ww/releases",
-            "date": "2026-12-08"
+            "url": "https://www.digitimes.com/news/a20261209pd212/hbm-cost-minimax-ai-inference-data.html",
+            "date": "2026-12-09"
           },
           "status": "monitoring",
           "evidenceStatus": "insufficient",
@@ -39451,7 +39729,7 @@
       ],
       "whatChanged": {
         "windowDays": 7,
-        "generatedAt": "2026-12-08T23:05:33.584Z",
+        "generatedAt": "2026-12-09T04:54:32.388Z",
         "items": [],
         "newItems": [],
         "newCount": 0,
@@ -39569,23 +39847,6 @@
     "disclosure": "전략 플레이북 · 실제 고객 성과가 아닌 공개 근거 기반 검증 가설",
     "reports": [
       {
-        "title": "뉴스 아카이브 | 솔리다임 뉴스룸",
-        "summary": "공동 CEO인 Xin Guo는 NAND 공급 역학, KV 캐시의 증가, 스토리지가 AI 인프라에 대한 첫 번째 설계 결정이 된 이유에 대해 설명",
-        "url": "https://news.solidigm.com/en-WW/releases/",
-        "source": "news.solidigm.com",
-        "publishedAt": "2026-12-08",
-        "sourceClass": "official",
-        "evidenceLevel": "Watch",
-        "topics": [
-          {
-            "id": "accelerator",
-            "label": "ACCELERATOR / MEMORY"
-          }
-        ],
-        "freshness": "fresh",
-        "ageDays": 1
-      },
-      {
         "title": "메모리 벽 확장: AI용 Sandisk의 고대역폭 플래시 뒤에 ...",
         "summary": "새로운 형태의 NAND인 고대역폭 플래시(HBF)는 무제한 용량 HBM의 2.2% 이내의 성능을 제공하는 동시에 메모리 용량을 크게 늘려 기존 HBM이 지원할 수 없는 AI 서비스를 제공 · Sandisk의 CBA(CMOS direct Bonded to Array) 기술로 구동되는 HBF는 단일 아키텍처에 탁월한 속도,…",
         "url": "https://www.sandisk.com/company/newsroom/blogs/2025/scaling-beyond-the-wall-inside-sandisks-high-bandwidth-flash-for-ai",
@@ -39603,28 +39864,53 @@
         "ageDays": 1
       },
       {
-        "title": "AI 서버 수요가 소매 SSD 부진을 능가함에 따라 Phison은 2027년에 재고를 확보",
-        "summary": "Phison Electronics, the NAND flash controller maker, reported consolidated revenue of NT$30.216 billion (about US$915 million) for November 2026. That was down 4.17% from October…",
-        "url": "https://www.digitimes.com/news/a20261208PD233/phison-demand-2027-retail-ssd.html",
+        "title": "SKHY는 차세대 HBM 아키텍처를 재편하고 AI 컴퓨팅을 베이스 다이에 삽입할 계획이라는 소문이 돌았음",
+        "summary": "국내 주요 메모리 제조사 SKHY가 차세대 고대역폭 메모리(HBM) 아키텍처를 재검토하고 있는 것으로 전해졌다 · 일부 간단한 컴퓨팅 기능을 DRAM 스택 하단의 기본 다이에 직접 배치하여 메모리가 더 이상 수동적인 데이터 전송 채널이 아니라 패키지 내부에서 일부 AI 추론 계산을 완료할 수 있도록 하는 것을 고려하고…",
+        "url": "https://technews.tw/2026/12/09/sk-hynix-ai-memory/",
+        "source": "technews.tw",
+        "publishedAt": "2026-12-09",
+        "sourceClass": "authoritative-media",
+        "evidenceLevel": "Watch",
+        "topics": [
+          {
+            "id": "serving",
+            "label": "LLM SERVING"
+          },
+          {
+            "id": "accelerator",
+            "label": "ACCELERATOR / MEMORY"
+          }
+        ],
+        "freshness": "fresh",
+        "ageDays": 0
+      },
+      {
+        "title": "MiniMax는 SSD가 AI 추론에서 훨씬 적은 비용으로 HBM을 능가한다고 말함",
+        "summary": "중국 모델 개발자는 KV 캐시를 중국산 NVMe 드라이브로 옮기면 기가바이트당 메모리 비용이 99.4% 절감되고 전체 HBM 설정보다 처리량이 증가한다고 말함",
+        "url": "https://www.digitimes.com/news/a20261209PD212/hbm-cost-minimax-ai-inference-data.html",
         "source": "digitimes.com",
-        "publishedAt": "2026-12-08",
+        "publishedAt": "2026-12-09",
         "sourceClass": "authoritative-media",
         "evidenceLevel": "Watch",
         "topics": [
+          {
+            "id": "serving",
+            "label": "LLM SERVING"
+          },
           {
             "id": "accelerator",
             "label": "ACCELERATOR / MEMORY"
           }
         ],
         "freshness": "fresh",
-        "ageDays": 1
+        "ageDays": 0
       },
       {
-        "title": "Alibaba의 최신 Qwen 4 모델은 200억 개의 매개변수를 SSD 또는 RAM으로 오프로드하여 로컬 AI에 대한 장벽을 낮춥니다",
-        "summary": "SSD의 조회 테이블을 사용하면 4비트 버전에는 21~25GB의 RAM과 VRAM을 합쳐야 합니다",
-        "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/alibabas-latest-qwen-4-model-lowers-the-barrier-for-local-ai-by-offloading-20-billion-parameters-to-an-ssd-or-ram-n-gram-lookup-table-allows-57-billion-parameter-model-to-fit-on-modest-hardware",
-        "source": "tomshardware.com",
-        "publishedAt": "2026-12-08",
+        "title": "중국, 삼성, SKHY에 타격을 줄 수 있는 NAND 기술 수출 억제 고려",
+        "summary": "중국은 삼성전자와 SKHY에 영향을 미칠 수 있는 낸드플래시 설계 기술 수출 제한을 검토하고 있음 · 두 회사 모두 중국 경쟁사인 양쯔메모리테크놀로지스(YMTC)로부터 특허를 라이선스한 것으로 알려졌다 · 이 제안에는 삼성이 차세대 NAND 플래시 메모리에 채택한 기술인 웨이퍼 본딩이 포함",
+        "url": "https://www.digitimes.com/news/a20261209VL220/samsung-technology-nand-sk-hynix-design.html",
+        "source": "digitimes.com",
+        "publishedAt": "2026-12-09",
         "sourceClass": "authoritative-media",
         "evidenceLevel": "Watch",
         "topics": [
@@ -39634,14 +39920,14 @@
           }
         ],
         "freshness": "fresh",
-        "ageDays": 1
+        "ageDays": 0
       },
       {
-        "title": "OpenSSL 버전 4.1.1 출시, 16개 취약점 수정",
-        "summary": "OpenSSL 라이브러리 패치를 사용하면 원격 공격자가 서버 메모리를 고갈시키고 서버를 가장하여 TLS 클라이언트를 스푸핑가능",
-        "url": "https://www.ithome.com.tw/news/181106",
-        "source": "ithome.com.tw",
-        "publishedAt": "2026-12-08",
+        "title": "BIS 제어는 Phison이 2Q27 주문을 준비함에 따라 온프레미스 AI 성장을 가속화",
+        "summary": "미국 상무부 산업안보국(BIS)은 최근 AI 서버 공급망에 대한 조사에 착수해 동남아시아와 중국을 더욱 엄격하게 조사하고 NAND 플래시 가격에 대한 우려를 불러일으켰음",
+        "url": "https://www.digitimes.com/news/a20261209PD213/phison-growth-inventory-supply-chain-market.html",
+        "source": "digitimes.com",
+        "publishedAt": "2026-12-09",
         "sourceClass": "authoritative-media",
         "evidenceLevel": "Watch",
         "topics": [
@@ -39651,14 +39937,13 @@
           }
         ],
         "freshness": "fresh",
-        "ageDays": 1
+        "ageDays": 0
       },
       {
-        "title": "몇 달 만에 최저 가격으로 32GB DDR5를 구매하고 $160를 절약하세요 · 이제 $419입니다",
-        "summary": "단돈 419달러에 32GB V-Color Manta XSky RAM을 구입하세요 · 이는 현재 최고의 메모리 거래 중 하나",
-        "url": "https://www.tomshardware.com/pc-components/ddr5/score-32gb-ddr5-at-its-lowest-price-in-months-and-save-usd160-now-usd419-price-cut-on-fast-v-color-ram-with-customizable-rgb-and-speeds-of-6-400-mt-s",
-        "source": "tomshardware.com",
-        "publishedAt": "2026-12-08",
+        "title": "SMIC 공동 창업자: 메모리는 슈퍼 사이클에 있으며, 중국 반도체 산업은 2032년에 미국을 따라잡을 것으로 예상",
+        "url": "https://technews.tw/2026/12/09/china-and-us-chip-industries-will-be-neck-and-neck-by-2032/",
+        "source": "technews.tw",
+        "publishedAt": "2026-12-09",
         "sourceClass": "authoritative-media",
         "evidenceLevel": "Watch",
         "topics": [
@@ -39668,7 +39953,7 @@
           }
         ],
         "freshness": "fresh",
-        "ageDays": 1
+        "ageDays": 0
       }
     ],
     "reportPolicy": {
@@ -39813,11 +40098,11 @@
           "microsoft-ai-infra"
         ],
         "currentSignal": {
-          "title": "Egis, 칩 설계 계약으로 맞춤형 HBM 시장 공략",
+          "title": "JCET unveils five advanced packaging technology strategies for AI, HPC, HBM",
           "decision": "고객 인증·공급 일정·베이스 다이·패키징 병목을 함께 확인한 뒤 프리미엄 캐파를 배분",
           "source": "digitimes.com",
-          "url": "https://www.digitimes.com/news/a20261208PD220/design-hbm-taiwan-market-egis-technology.html",
-          "publishedAt": "2026-12-08",
+          "url": "https://www.digitimes.com/news/a20261208PD225/packaging-jcet-hpc-demand-hbm.html",
+          "publishedAt": "2026-12-09",
           "evidenceLevel": "Reported"
         }
       },
@@ -39860,12 +40145,12 @@
           "marvell-custom-hbm"
         ],
         "currentSignal": {
-          "title": "Astera Labs는 DDR4 수명 연장을 위해 CXL에 투자하고 2027년까지 Leo 수익을 목표로 하고 있음",
-          "decision": "Spot 방향이 계약가로 전이되는지와 CXMT 고객·캐파 신호를 함께 확인해 범용 DRAM 가격 방어 강도 결정",
+          "title": "중국, 삼성, SKHY에 타격을 줄 수 있는 NAND 기술 수출 억제 고려",
+          "decision": "NAND 계약가·웨이퍼 가격·eSSD 고객 신호를 분리해 Dalian/Solidigm의 제품 믹스와 가격 방어를 결정",
           "source": "digitimes.com",
-          "url": "https://www.digitimes.com/news/a20261208PD222/ddr4-astera-labs-cxl-revenue-2027.html",
-          "publishedAt": "2026-12-08",
-          "evidenceLevel": "Reported"
+          "url": "https://www.digitimes.com/news/a20261209VL220/samsung-technology-nand-sk-hynix-design.html",
+          "publishedAt": "2026-12-09",
+          "evidenceLevel": "Watch"
         }
       },
       {
@@ -39908,11 +40193,11 @@
           "microsoft-ai-infra"
         ],
         "currentSignal": {
-          "title": "논평: AI 데이터센터 수요로 인해 자동차 칩이 압박을 받고 있지만 TSMC는 여전히 업계의 숨겨진 닻이다",
+          "title": "MiniMax는 SSD가 AI 추론에서 훨씬 적은 비용으로 HBM을 능가한다고 말함",
           "decision": "출하량과 대당 탑재량을 분리하고 고객 CapEx·전력·패키징 제약을 반영해 제품군 시나리오를 갱신",
           "source": "digitimes.com",
-          "url": "https://www.digitimes.com/news/a20261208PD221/tsmc-automotive-chips-data-center-demand.html",
-          "publishedAt": "2026-12-08",
+          "url": "https://www.digitimes.com/news/a20261209PD212/hbm-cost-minimax-ai-inference-data.html",
+          "publishedAt": "2026-12-09",
           "evidenceLevel": "Reported"
         }
       }
@@ -39955,8 +40240,8 @@
       },
       "enabled": true
     },
-    "runId": "48180686690",
-    "generatedAt": "2026-12-08T23:06:57.652Z",
+    "runId": "48230009471",
+    "generatedAt": "2026-12-09T04:56:00.722Z",
     "liveEvidenceCount": 3,
     "automation": {
       "taxonomy": "three-pillar-mece",
@@ -40294,8 +40579,8 @@
         "gate": "Thermal · Reliability · Density · Supply · Commercial Ramp"
       }
     ],
-    "runId": "48180686690",
-    "generatedAt": "2026-12-08T23:06:57.652Z",
+    "runId": "48230009471",
+    "generatedAt": "2026-12-09T04:56:00.722Z",
     "sources": [
       {
         "id": "skhynix-dtf-2026",
@@ -41081,8 +41366,8 @@
       "scheduleHours": 6,
       "failClosed": true
     },
-    "generatedAt": "2026-12-08T23:06:57.652Z",
-    "runId": "48180686690"
+    "generatedAt": "2026-12-09T04:56:00.722Z",
+    "runId": "48230009471"
   },
   "workloadOptimization": {
     "title": "Data Center Workload Optimization · Bottleneck-to-PoC",
@@ -41323,12 +41608,12 @@
         "근거 없는 답변율"
       ],
       "liveControl": {
-        "freshnessScore": 91.7,
+        "freshnessScore": 92.5,
         "freshnessStatus": "current",
         "retrievalStatus": "pass",
         "citationCoveragePct": 100,
         "trackCoveragePct": 100,
-        "indexedAt": "2026-12-08T23:05:33.259Z"
+        "indexedAt": "2026-12-09T04:54:31.967Z"
       }
     },
     "sources": [
@@ -41465,8 +41750,8 @@
       }
     ],
     "currentSignals": [],
-    "generatedAt": "2026-12-08T23:06:57.652Z",
-    "runId": "48180686690"
+    "generatedAt": "2026-12-09T04:56:00.722Z",
+    "runId": "48230009471"
   },
   "agentCouncil": {
     "title": "AI Infra Planning Agent Council",
@@ -41480,7 +41765,7 @@
         "phase": "NOW",
         "tabLabel": "Custom HBM",
         "title": "Customized Memory Consulting · Custom HBM",
-        "subtitle": "digitimes.com · 2026-12-08",
+        "subtitle": "digitimes.com · 2026-12-09",
         "answerTitle": "검증된 Ramp와 Custom Co-Design을 분리 운영",
         "recommendation": "TWO-TRACK",
         "question": "고객별 Workload 요구를 HBM·Base-Die·Package·Capacity 공동설계와 수익성으로 어떻게 연결할 것인가?",
@@ -41493,20 +41778,20 @@
         "stop": "고객별 HBM4 인증 일정, 패키징 할당 또는 양산 수율의 공식 변경",
         "latest": {
           "pending": false,
-          "title": "Egis, 칩 설계 계약으로 맞춤형 HBM 시장 공략",
-          "summary": "대만의 Egis Technology는 Astro Circuit Design 인수를 통해 고대역폭 메모리(HBM)용 맞춤형 베이스 다이와 메모리 로직 다이를 개발하고 기존 UCIe 지적재산권(IP) 및 CPU 기술에 메모리 컨트롤러 및 고속 인터페이스 설계 기능을 추가할 계획",
+          "title": "JCET unveils five advanced packaging technology strategies for AI, HPC, HBM",
+          "summary": "일부 가입자는 사이트를 방문할 때마다 사용자 ID와 비밀번호를 입력할 필요가 없도록 로그인 정보를 저장하는 것을 선호 · 이 기능을 활성화하려면 로그인 섹션에서 '로그인 유지' 확인란을 선택하세요 · 그러면 사이트에 액세스하는 데 사용하는 컴퓨터에 비밀번호가 저장",
           "source": "digitimes.com",
-          "url": "https://www.digitimes.com/news/a20261208PD220/design-hbm-taiwan-market-egis-technology.html",
-          "publishedAt": "2026-12-08",
+          "url": "https://www.digitimes.com/news/a20261208PD225/packaging-jcet-hpc-demand-hbm.html",
+          "publishedAt": "2026-12-09",
           "evidenceLevel": "Reported",
           "sourceClass": "authoritative-media"
         },
-        "evidenceCount": 2,
+        "evidenceCount": 7,
         "signals": [
           [
             "Reported · AUTHORITATIVE-MEDIA",
-            "Egis, 칩 설계 계약으로 맞춤형 HBM 시장 공략",
-            "대만의 Egis Technology는 Astro Circuit Design 인수를 통해 고대역폭 메모리(HBM)용 맞춤형 베이스 다이와 메모리 로직 다이를 개발하고 기존 UCIe 지적재산권(IP) 및 CPU 기술에 메모리 컨트롤러 및 고속 인터페이스 설계 기능을 추가할 계획"
+            "JCET unveils five advanced packaging technology strategies for AI, HPC, HBM",
+            "일부 가입자는 사이트를 방문할 때마다 사용자 ID와 비밀번호를 입력할 필요가 없도록 로그인 정보를 저장하는 것을 선호 · 이 기능을 활성화하려면 로그인 섹션에서 '로그인 유지' 확인란을 선택하세요 · 그러면 사이트에 액세스하는 데 사용하는 컴퓨터에 비밀번호가 저장"
           ],
           [
             "EXECUTIVE DECISION",
@@ -41594,8 +41879,8 @@
         "sources": [
           [
             "Reported",
-            "digitimes.com · 2026-12-08",
-            "https://www.digitimes.com/news/a20261208PD220/design-hbm-taiwan-market-egis-technology.html"
+            "digitimes.com · 2026-12-09",
+            "https://www.digitimes.com/news/a20261208PD225/packaging-jcet-hpc-demand-hbm.html"
           ],
           [
             "CONTROL",
@@ -41618,6 +41903,7 @@
         "phase": "NEXT",
         "tabLabel": "Agentic Inference",
         "title": "Data Center Workload Optimization · Agentic AI",
+        "subtitle": "digitimes.com · 2026-12-09",
         "answerTitle": "Agentic Inference를 Serving SW × Data Placement로 판단",
         "recommendation": "BOTTLENECK-FIRST PoC",
         "question": "Compute·Memory·Network·Serving SW 가운데 무엇이 SLO-constrained Goodput을 제한하며, 어떤 조합이 고객 경제성을 개선하는가?",
@@ -41629,13 +41915,22 @@
         },
         "stop": "공식 출하 전망 또는 고객 CapEx가 기준 시나리오 대비 10% 이상 변경",
         "latest": {
-          "pending": true,
-          "title": "Agentic Inference를 Serving SW × Data Placement로 판단",
-          "summary": "Compute·Memory·Network·Serving SW 가운데 무엇이 SLO-constrained Goodput을 제한하며, 어떤 조합이 고객 경제성을 개선하는가?",
-          "publishedAt": "2026-12-08T23:06:57.652Z"
+          "pending": false,
+          "title": "MiniMax는 SSD가 AI 추론에서 훨씬 적은 비용으로 HBM을 능가한다고 말함",
+          "summary": "중국 모델 개발자는 KV 캐시를 중국산 NVMe 드라이브로 옮기면 기가바이트당 메모리 비용이 99.4% 절감되고 전체 HBM 설정보다 처리량이 증가한다고 말함",
+          "source": "digitimes.com",
+          "url": "https://www.digitimes.com/news/a20261209PD212/hbm-cost-minimax-ai-inference-data.html",
+          "publishedAt": "2026-12-09",
+          "evidenceLevel": "Reported",
+          "sourceClass": "authoritative-media"
         },
         "evidenceCount": 6,
         "signals": [
+          [
+            "Reported · AUTHORITATIVE-MEDIA",
+            "MiniMax는 SSD가 AI 추론에서 훨씬 적은 비용으로 HBM을 능가한다고 말함",
+            "중국 모델 개발자는 KV 캐시를 중국산 NVMe 드라이브로 옮기면 기가바이트당 메모리 비용이 99.4% 절감되고 전체 HBM 설정보다 처리량이 증가한다고 말함"
+          ],
           [
             "EXECUTIVE DECISION",
             "Agentic Inference를 Serving SW × Data Placement로 판단",
@@ -41720,6 +42015,11 @@
         "useCase": "MODELED STRATEGY CASE · Agentic AI Serving · Bottleneck Trace → SW/Placement PoC → Qualification Gate",
         "sources": [
           [
+            "Reported",
+            "digitimes.com · 2026-12-09",
+            "https://www.digitimes.com/news/a20261209PD212/hbm-cost-minimax-ai-inference-data.html"
+          ],
+          [
             "CONTROL",
             "고객 Trace·계약·Qualification은 내부 검증 전 공개 원문과 분리",
             ""
@@ -41754,9 +42054,9 @@
           "pending": true,
           "title": "eSSD를 AI 추론의 독립 성장축으로 운영",
           "summary": "RAG의 Index·Cache·Document 경로에서 DRAM/CXL과 TLC/QLC eSSD를 어떻게 배치해야 P99 · 신뢰성·Cost/Query가 개선되는가?",
-          "publishedAt": "2026-12-08T23:06:57.652Z"
+          "publishedAt": "2026-12-09T04:56:00.722Z"
         },
-        "evidenceCount": 8,
+        "evidenceCount": 11,
         "signals": [
           [
             "EXECUTIVE DECISION",
@@ -41863,7 +42163,7 @@
         "phase": "OPTION",
         "tabLabel": "On-device Memory",
         "title": "AI Application & HW/SW · On-device",
-        "subtitle": "digitimes.com · 2026-12-08",
+        "subtitle": "tomshardware.com · 2026-12-08",
         "answerTitle": "AI 경험·Memory Footprint·BOM을 SKU별로 재설계",
         "recommendation": "PORTFOLIO GATE",
         "question": "AI 서버 수요와 공급 제약이 모바일·PC 메모리 원가로 전이될 때 어떤 고객·SKU·용량 구간을 우선 방어할 것인가?",
@@ -41876,20 +42176,20 @@
         "stop": "DDR5 Spot 누적 하락 뒤 계약가 하락이 확인되거나 CXMT 매출 점유율이 2%p 이상 변동",
         "latest": {
           "pending": false,
-          "title": "Astera Labs는 DDR4 수명 연장을 위해 CXL에 투자하고 2027년까지 Leo 수익을 목표로 하고 있음",
-          "summary": "메모리 가격이 급등하고 공급이 부족한 상황에서 Astera Labs는 클라우드 제공업체가 폐기되는 DDR4 메모리를 CXL을 통해 차세대 서버에 다시 연결하여 곧 폐기될 모듈을 비용 절감 도구로 전환할 수 있도록 Leo 메모리 컨트롤러 칩 라인을 추진하고 있음 · 회사는 전체 Leo 제품 라인의 매출이 이르면 2027년 하반기부터 증가하기 시작할 것으로 예상하고 있음",
-          "source": "digitimes.com",
-          "url": "https://www.digitimes.com/news/a20261208PD222/ddr4-astera-labs-cxl-revenue-2027.html",
+          "title": "몇 달 만에 최저 가격으로 32GB DDR5를 구매하고 $160를 절약하세요 · 이제 $419입니다",
+          "summary": "단돈 419달러에 32GB V-Color Manta XSky RAM을 구입하세요 · 이는 현재 최고의 메모리 거래 중 하나",
+          "source": "tomshardware.com",
+          "url": "https://www.tomshardware.com/pc-components/ddr5/score-32gb-ddr5-at-its-lowest-price-in-months-and-save-usd160-now-usd419-price-cut-on-fast-v-color-ram-with-customizable-rgb-and-speeds-of-6-400-mt-s",
           "publishedAt": "2026-12-08",
-          "evidenceLevel": "Reported",
+          "evidenceLevel": "Watch",
           "sourceClass": "authoritative-media"
         },
-        "evidenceCount": 6,
+        "evidenceCount": 7,
         "signals": [
           [
-            "Reported · AUTHORITATIVE-MEDIA",
-            "Astera Labs는 DDR4 수명 연장을 위해 CXL에 투자하고 2027년까지 Leo 수익을 목표로 하고 있음",
-            "메모리 가격이 급등하고 공급이 부족한 상황에서 Astera Labs는 클라우드 제공업체가 폐기되는 DDR4 메모리를 CXL을 통해 차세대 서버에 다시 연결하여 곧 폐기될 모듈을 비용 절감 도구로 전환할 수 있도록 Leo 메모리 컨트롤러 칩 라인을 추진하고 있음 · 회사는 전체 Leo 제품 라인의 매출이 이르면 2027년 하반기부터 증가하기 시작할 것으로 예상하고 있음"
+            "Watch · AUTHORITATIVE-MEDIA",
+            "몇 달 만에 최저 가격으로 32GB DDR5를 구매하고 $160를 절약하세요 · 이제 $419입니다",
+            "단돈 419달러에 32GB V-Color Manta XSky RAM을 구입하세요 · 이는 현재 최고의 메모리 거래 중 하나"
           ],
           [
             "EXECUTIVE DECISION",
@@ -41974,9 +42274,9 @@
         "useCase": "MODELED STRATEGY CASE · Device OEM · AI Feature Footprint → SKU 재설계 → 가격·Allocation 실행",
         "sources": [
           [
-            "Reported",
-            "digitimes.com · 2026-12-08",
-            "https://www.digitimes.com/news/a20261208PD222/ddr4-astera-labs-cxl-revenue-2027.html"
+            "Watch",
+            "tomshardware.com · 2026-12-08",
+            "https://www.tomshardware.com/pc-components/ddr5/score-32gb-ddr5-at-its-lowest-price-in-months-and-save-usd160-now-usd419-price-cut-on-fast-v-color-ram-with-customizable-rgb-and-speeds-of-6-400-mt-s"
           ],
           [
             "CONTROL",
@@ -41999,7 +42299,7 @@
         "phase": "SCALE",
         "tabLabel": "AI Factory System",
         "title": "AI Factory · System Co-Optimization",
-        "subtitle": "digitimes.com · 2026-12-08",
+        "subtitle": "digitimes.com · 2026-12-09",
         "answerTitle": "Useful AI Work/MW/원을 단일 North Star로 운영",
         "recommendation": "MODULAR CELL → SCALE",
         "question": "전력·냉각·Fabric·Storage·Scheduler·Serving·Memory 가운데 어느 병목을 먼저 제거해야 고객 SLO와 단위경제성이 동시에 개선되는가?",
@@ -42012,11 +42312,11 @@
         "stop": "공식 출하 전망 또는 고객 CapEx가 기준 시나리오 대비 10% 이상 변경",
         "latest": {
           "pending": false,
-          "title": "논평: AI 데이터센터 수요로 인해 자동차 칩이 압박을 받고 있지만 TSMC는 여전히 업계의 숨겨진 닻이다",
-          "summary": "AI 데이터 센터의 글로벌 구축으로 자동차 반도체 공급망 중단에 대한 새로운 경고가 촉발되면서 TSMC는 업계의 보이지 않는 닻으로 떠올랐음 · 자동차 산업이 칩 용량에 대한 새로운 압박을 받고 있는 가운데 회사가 첨단 공정 기술을 추구함으로써 좋은 위치를 점하게 되었음",
+          "title": "MiniMax는 SSD가 AI 추론에서 훨씬 적은 비용으로 HBM을 능가한다고 말함",
+          "summary": "중국 모델 개발자는 KV 캐시를 중국산 NVMe 드라이브로 옮기면 기가바이트당 메모리 비용이 99.4% 절감되고 전체 HBM 설정보다 처리량이 증가한다고 말함",
           "source": "digitimes.com",
-          "url": "https://www.digitimes.com/news/a20261208PD221/tsmc-automotive-chips-data-center-demand.html",
-          "publishedAt": "2026-12-08",
+          "url": "https://www.digitimes.com/news/a20261209PD212/hbm-cost-minimax-ai-inference-data.html",
+          "publishedAt": "2026-12-09",
           "evidenceLevel": "Reported",
           "sourceClass": "authoritative-media"
         },
@@ -42024,8 +42324,8 @@
         "signals": [
           [
             "Reported · AUTHORITATIVE-MEDIA",
-            "논평: AI 데이터센터 수요로 인해 자동차 칩이 압박을 받고 있지만 TSMC는 여전히 업계의 숨겨진 닻이다",
-            "AI 데이터 센터의 글로벌 구축으로 자동차 반도체 공급망 중단에 대한 새로운 경고가 촉발되면서 TSMC는 업계의 보이지 않는 닻으로 떠올랐음 · 자동차 산업이 칩 용량에 대한 새로운 압박을 받고 있는 가운데 회사가 첨단 공정 기술을 추구함으로써 좋은 위치를 점하게 되었음"
+            "MiniMax는 SSD가 AI 추론에서 훨씬 적은 비용으로 HBM을 능가한다고 말함",
+            "중국 모델 개발자는 KV 캐시를 중국산 NVMe 드라이브로 옮기면 기가바이트당 메모리 비용이 99.4% 절감되고 전체 HBM 설정보다 처리량이 증가한다고 말함"
           ],
           [
             "EXECUTIVE DECISION",
@@ -42114,8 +42414,8 @@
         "sources": [
           [
             "Reported",
-            "digitimes.com · 2026-12-08",
-            "https://www.digitimes.com/news/a20261208PD221/tsmc-automotive-chips-data-center-demand.html"
+            "digitimes.com · 2026-12-09",
+            "https://www.digitimes.com/news/a20261209PD212/hbm-cost-minimax-ai-inference-data.html"
           ],
           [
             "CONTROL",
@@ -42152,7 +42452,7 @@
           "pending": true,
           "title": "검증 결과를 반복 가능한 공동사업 패키지로 전환",
           "summary": "AI 개발사·데이터센터·OEM·컨설팅 파트너를 어떤 RACI로 묶어 Pain 진단부터 Qualification·반복주문까지 연결할 것인가?",
-          "publishedAt": "2026-12-08T23:06:57.652Z"
+          "publishedAt": "2026-12-09T04:56:00.722Z"
         },
         "evidenceCount": 6,
         "signals": [
