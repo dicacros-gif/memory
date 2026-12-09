@@ -1,19 +1,19 @@
 {
   "schemaVersion": "1.1",
   "type": "executive-decision-snapshot",
-  "runId": "48281305941",
-  "generatedAt": "2026-12-09T10:42:31.240Z",
-  "expiresAt": "2026-12-10T12:42:29.530Z",
+  "runId": "48346443787",
+  "generatedAt": "2026-12-09T16:30:18.669Z",
+  "expiresAt": "2026-12-10T18:30:17.084Z",
   "state": "DECISION_READY",
   "freshness": {
-    "score": 93,
+    "score": 91.2,
     "status": "current",
     "label": "최신"
   },
   "funnel": {
     "sourceDocuments": 165,
-    "structuredEvents": 41,
-    "verifiedEvents": 36,
+    "structuredEvents": 42,
+    "verifiedEvents": 35,
     "decisionReadyBriefs": 4,
     "executionTrackingBriefs": 0
   },
@@ -34,8 +34,8 @@
       "customerPain": "HBM4 Ramp·HBM4E 준비·고객 인증·TSMC Base-Die·패키징·확정 물량을 같은 일정으로 잠금",
       "factBoundary": "공식 원문·제품 Stage·날짜가 확인된 내용만 사실로 승격 · 전망 수치는 시장 추정치로 분리",
       "hypothesisStatus": "strategy-hypothesis",
-      "officialFactCount": 4,
-      "marketEstimateCount": 4,
+      "officialFactCount": 3,
+      "marketEstimateCount": 5,
       "hypothesis": "양산 Ramp와 Custom Co-Design을 분리하고 확정 물량·NRE 회수·Qualification·Foundry Capacity를 통과한 고객에만 Custom 범위를 확대",
       "options": [
         "HBM4 Ramp & Capacity",
@@ -108,6 +108,21 @@
           "excerpt": "SKHY는 점유율 전망보다 고객 인증, HBM4 수율, 베이스 다이와 패키징 병목의 실제 개선 속도를 우선 확인필요"
         },
         {
+          "id": "6a8edda1fc2e102a49b3",
+          "ruleId": "competitor-ramp",
+          "title": "Samsung · HBM4 · QUALIFICATION",
+          "source": "newsletter.semianalysis.com",
+          "sourceId": "semi-analysis",
+          "sourceClass": "research",
+          "url": "https://newsletter.semianalysis.com/p/scaling-the-memory-wall-the-rise-and-roadmap-of-hbm",
+          "publishedAt": "2026-11-30",
+          "stage": "QUALIFICATION",
+          "confidence": "research-observed",
+          "claimType": "market-estimate",
+          "asOf": "2026-11-30",
+          "excerpt": "HBM4, Custom Base Die, Shoreline Expansion, Process Flow, China Domestic Production, Samsung Qualification"
+        },
+        {
           "score": 3.5,
           "chunkId": "d7f64e9d77146b39d4c7",
           "title": "NVIDIA’s Supply Commitments Soar to $279B as Memory Costs Surge; New NVHBM Boosts Bandwidth 30%",
@@ -121,22 +136,6 @@
           "sourceChangeDetectedAt": "2026-08-27T13:09:12.774Z",
           "freshnessDays": 180,
           "documentStatus": "retained-last-verified"
-        },
-        {
-          "id": "0c47d42ca9e13478d3e9",
-          "ruleId": "capacity-commitment",
-          "feedId": "skhynix-fab-capacity-2026",
-          "title": "SK hynix · AI Memory · ROADMAP",
-          "source": "SK hynix Newsroom",
-          "sourceId": "skhynix-newsroom",
-          "sourceClass": "official",
-          "url": "https://news.skhynix.com/en/fab-facility-investment-2026",
-          "publishedAt": "2026-08-07",
-          "stage": "ROADMAP",
-          "confidence": "confirmed-primary",
-          "claimType": "verified-fact",
-          "asOf": "2026-08-07",
-          "excerpt": "SK hynix plans to proactively secure production infrastructure based on mid-to-long-term demand discussed with customers, while expanding actual production capacity in alignment with the timing of customer needs"
         }
       ]
     },
@@ -156,8 +155,8 @@
       "customerPain": "긴 Context·동시 실행·KV 이동으로 TTFT/TPOT와 Cost per Successful Task가 악화",
       "factBoundary": "공식 원문·제품 Stage·날짜가 확인된 내용만 사실로 승격 · 전망 수치는 시장 추정치로 분리",
       "hypothesisStatus": "strategy-hypothesis",
-      "officialFactCount": 4,
-      "marketEstimateCount": 4,
+      "officialFactCount": 3,
+      "marketEstimateCount": 5,
       "hypothesis": "Serving SW 최적화 후에도 KV Capacity가 지배 병목이면 HBM·AI-D·AI-N·HBF Tiering이 단일 계층 증설보다 경제적",
       "options": [
         "Scheduler / Prefix Reuse",
@@ -243,23 +242,22 @@
           "indexedAt": "2026-11-16T14:52:11.037Z",
           "sourceChangeDetectedAt": "2026-11-16T14:50:11.426Z",
           "freshnessDays": 180,
-          "documentStatus": "current"
+          "documentStatus": "retained-last-verified"
         },
         {
-          "score": 2.75,
-          "chunkId": "817f6e685a5df4402818",
-          "title": "Samsung Semiconductor Global Newsroom - Samsung Semiconductor Global Newsroom",
-          "excerpt": ": Next-Generation Memory for the Data Movement Era Part 1 explored how HBM has evolved to supply data to AI chips. Today, as inference, reasoning, long-context processing, and agentic AI expand, AI systems... Technology 2026.10.28 Part 1. The Evolution of AI and AI Chips - and the HBM That Powers Them As AI becomes ca…",
-          "sourceId": "samsung-semiconductor",
-          "feedId": "samsung-hbm4-stage",
-          "source": "Samsung Semiconductor",
-          "sourceClass": "official",
-          "url": "https://semiconductor.samsung.com/news-events/news/samsung-ships-industry-first-commercial-hbm4-with-ultimate-performance-for-ai-computing",
-          "publishedAt": "2026-11-20",
-          "indexedAt": "2026-11-26T12:47:52.195Z",
-          "sourceChangeDetectedAt": "2026-11-26T12:47:47.121Z",
-          "freshnessDays": 365,
-          "documentStatus": "current"
+          "id": "dd56d76fae4744534c82",
+          "ruleId": "hbm4-production-stage",
+          "title": "Samsung · HBM4 · QUALIFICATION",
+          "source": "newsletter.semianalysis.com",
+          "sourceId": "semi-analysis",
+          "sourceClass": "research",
+          "url": "https://newsletter.semianalysis.com/p/scaling-the-memory-wall-the-rise-and-roadmap-of-hbm",
+          "publishedAt": "2026-11-30",
+          "stage": "QUALIFICATION",
+          "confidence": "research-observed",
+          "claimType": "market-estimate",
+          "asOf": "2026-11-30",
+          "excerpt": "HBM4, Custom Base Die, Shoreline Expansion, Process Flow, China Domestic Production, Samsung Qualification"
         }
       ]
     },
@@ -272,15 +270,15 @@
       "deliverable": "Tech/Market Insight · Opportunity Thesis · Partner Screen · Business Case",
       "status": "DECISION_READY",
       "whatChanged": "RAG·Agentic AI의 Memory Tier를 CXL Pool·AI-N/HBF 서비스로 확장할 것인가",
-      "latestSignal": "뉴스 아카이브 | 솔리다임 뉴스룸",
+      "latestSignal": "OpenAI and Broadcom unveil LLM-optimized inference chip | OpenAI",
       "sourceStage": "DISCLOSED",
       "stage": "BUSINESS_CASE",
       "confidence": "verified-primary",
       "customerPain": "검색 품질·P99를 유지하면서 서버별 유휴 Memory와 Peak 증설 비용을 함께 통제",
       "factBoundary": "공식 근거는 CXL 용량 확장·Memory Pooling·MaaS 기술 방향까지 · 구독 과금·SLA는 미검증",
       "hypothesisStatus": "strategy-hypothesis",
-      "officialFactCount": 7,
-      "marketEstimateCount": 1,
+      "officialFactCount": 6,
+      "marketEstimateCount": 2,
       "hypothesis": "품질 Gate 통과 후 AI-D·AI-N/HBF와 CXL Pool을 계층화하고 사용량 계측형 서비스 모델을 검증",
       "options": [
         "AI-D Active Index",
@@ -306,21 +304,6 @@
       "trigger": "품질 Gate 통과 후 Memory Capacity 또는 Storage I/O가 지배 병목으로 확인",
       "killCriteria": "Recall·권한·P99 · 상호운용성·계측 정확도 중 하나라도 Baseline 미달이면 서비스 승격을 중단",
       "evidence": [
-        {
-          "score": 1.75,
-          "chunkId": "a0e6463c36f708d6eb6e",
-          "title": "뉴스 아카이브 | 솔리다임 뉴스룸",
-          "excerpt": "News archive | Solidigm Newsroom Co-CEO Xin Guo talks NAND supply dynamics, the rise of the KV cache, and why storage has become a day-zero design decision for AI infrastructure",
-          "sourceId": "solidigm-newsroom",
-          "source": "news.solidigm.com",
-          "sourceClass": "official",
-          "url": "https://news.solidigm.com/en-WW/releases",
-          "publishedAt": "2026-12-08",
-          "indexedAt": "2026-11-16T14:52:11.037Z",
-          "sourceChangeDetectedAt": "2026-11-16T14:50:11.426Z",
-          "freshnessDays": 180,
-          "documentStatus": "current"
-        },
         {
           "score": 1.75,
           "chunkId": "4f7a31caefb8e042ee1d",
@@ -383,6 +366,22 @@
           "claimType": "verified-fact",
           "asOf": "2026-08-07",
           "excerpt": "SK hynix plans to proactively secure production infrastructure based on mid-to-long-term demand discussed with customers, while expanding actual production capacity in alignment with the timing of customer needs"
+        },
+        {
+          "score": 2.75,
+          "chunkId": "27d3c7f5846627b3d3f6",
+          "title": "Accelerating AI Infrastructure with Marvell Structera A and SK hynix CXL Memory: Enabling Efficient Near-Memory Processing",
+          "excerpt": "ale, excessive data movement creates performance bottlenecks, increases latency, and drives higher power consumption. To address these challenges, the industry is moving toward memory-centric computing architectures enabled by Compute Express Link® (CXL®). CXL enables flexible memory expansion, memory pooling, and new…",
+          "sourceId": "marvell-custom-hbm",
+          "feedId": "marvell-cmm-ax-pnm-2026",
+          "source": "Marvell Custom HBM Compute",
+          "sourceClass": "official",
+          "url": "https://www.marvell.com/blogs/accelerating-ai-infrastructure-marvell-structera-sk-hynix-cxl-memory.html",
+          "publishedAt": "2026-08-05",
+          "indexedAt": "2026-12-08T17:18:08.978Z",
+          "sourceChangeDetectedAt": "2026-12-08T17:18:01.175Z",
+          "freshnessDays": 365,
+          "documentStatus": "retained-last-verified"
         }
       ]
     },
@@ -739,8 +738,8 @@
       },
       "enabled": true
     },
-    "runId": "48281305941",
-    "generatedAt": "2026-12-09T10:42:31.240Z",
+    "runId": "48346443787",
+    "generatedAt": "2026-12-09T16:30:18.669Z",
     "liveEvidenceCount": 3,
     "automation": {
       "taxonomy": "three-pillar-mece",
@@ -912,6 +911,37 @@
       "isCurrentStage": true
     },
     {
+      "id": "6a8edda1fc2e102a49b3",
+      "ruleId": "competitor-ramp",
+      "eventType": "competitive-stage",
+      "label": "경쟁사 Ramp·고객 공급",
+      "entity": {
+        "id": "samsung",
+        "label": "Samsung"
+      },
+      "product": {
+        "id": "hbm4",
+        "label": "HBM4"
+      },
+      "stage": {
+        "id": "QUALIFICATION",
+        "rank": 50
+      },
+      "metrics": [],
+      "evidenceSpan": "HBM4, Custom Base Die, Shoreline Expansion, Process Flow, China Domestic Production, Samsung Qualification",
+      "source": "newsletter.semianalysis.com",
+      "sourceId": "semi-analysis",
+      "sourceClass": "research",
+      "sourceUrl": "https://newsletter.semianalysis.com/p/scaling-the-memory-wall-the-rise-and-roadmap-of-hbm",
+      "publishedAt": "2026-11-30",
+      "confidence": "research-observed",
+      "claimType": "market-estimate",
+      "asOf": "2026-11-30",
+      "promotionStatus": "review",
+      "contradictionStatus": "clear",
+      "isCurrentStage": true
+    },
+    {
       "id": "b1eac868e4e44936e769",
       "ruleId": "hbm4-production-stage",
       "eventType": "product-stage",
@@ -969,37 +999,6 @@
       "confidence": "confirmed-primary",
       "claimType": "verified-fact",
       "asOf": "2026-08-04",
-      "promotionStatus": "verified-primary",
-      "contradictionStatus": "clear",
-      "isCurrentStage": true
-    },
-    {
-      "id": "9d6f0424120480932e3c",
-      "ruleId": "partner-codesign",
-      "eventType": "partner-execution",
-      "label": "Customer·Foundry Co-Design",
-      "entity": {
-        "id": "sk-hynix",
-        "label": "SK hynix"
-      },
-      "product": {
-        "id": "ai-memory",
-        "label": "AI Memory"
-      },
-      "stage": {
-        "id": "ANNOUNCED",
-        "rank": 30
-      },
-      "metrics": [],
-      "evidenceSpan": "Certain statements in this press release including, but not limited to, statements as to: together with SK Telecom and SK hynix, NVIDIA helping accelerate Korea’s AI infrastructure — building world-class AI factories that turn compute into intelligence, productivity and growth; expectations with respect to growth, performance, availability, and benefits of NVIDIA’s products, services and technologies, and related tr…",
-      "source": "SK hynix Newsroom",
-      "sourceId": "skhynix-newsroom",
-      "sourceClass": "official",
-      "sourceUrl": "https://news.skhynix.com/en/skhynix-nvidia-partnership-2026",
-      "publishedAt": "2026-07-25",
-      "confidence": "confirmed-primary",
-      "claimType": "verified-fact",
-      "asOf": "2026-07-25",
       "promotionStatus": "verified-primary",
       "contradictionStatus": "clear",
       "isCurrentStage": true

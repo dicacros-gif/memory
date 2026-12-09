@@ -1,64 +1,63 @@
 {
   "schemaVersion": "1.0",
-  "runId": "48281305941",
-  "generatedAt": "2026-12-09T10:42:31.240Z",
+  "runId": "48346443787",
+  "generatedAt": "2026-12-09T16:30:18.669Z",
   "status": "verified",
   "methodologyVersion": "4.0-source-provenance",
   "promoted": {
-    "news": 49,
+    "news": 53,
     "priceRows": 41,
-    "communitySignals": 6,
-    "benchmarkSignals": 7,
+    "communitySignals": 8,
+    "benchmarkSignals": 11,
     "intelligenceBriefs": 5,
     "factEvents": 0,
     "sourceChannels": 9
   },
   "referenceOnly": {
-    "news": 2659,
+    "news": 2666,
     "communitySignals": 65,
     "benchmarkSignals": 8,
-    "benchmarkDiscoveries": 0
+    "benchmarkDiscoveries": 6
   },
   "quarantined": {
-    "news": 10,
+    "news": 13,
     "reasonCounts": {
-      "source_summary_missing": 8,
-      "source_not_observed_this_run": 6,
-      "non_article_page": 1,
-      "retail_deal": 1
+      "source_summary_missing": 11,
+      "source_not_observed_this_run": 8,
+      "retail_deal": 2
     }
   },
   "sourceClasses": {
-    "authoritative-media": 45,
-    "general-media": 3,
-    "official": 1
+    "authoritative-media": 48,
+    "general-media": 4,
+    "research": 1
   },
   "origins": {
-    "live-crawl": 49
+    "live-crawl": 53
   },
   "translation": {
-    "verified": 46,
-    "unverified": 14,
+    "verified": 45,
+    "unverified": 15,
     "attempted": 60,
-    "sourceOriginal": 14,
+    "sourceOriginal": 15,
     "selfHealing": {
       "retryPolicy": "unverified rows are not cached and are retried first on the next run",
-      "requests": 15,
+      "requests": 16,
       "retries": 0,
-      "cacheHits": 56,
+      "cacheHits": 62,
       "translated": 12,
-      "qualityRejected": 73,
+      "qualityRejected": 72,
       "markerFallbacks": 0,
-      "batches": 15,
+      "batches": 16,
       "singleFallbackRequests": 0,
       "rateLimited": 0,
       "transientFailures": 0,
       "networkErrors": 0,
       "nonRetryableFailures": 0,
       "deadlineSkipped": 0,
-      "pending": 73
+      "pending": 72
     },
-    "averageTokenMatchPct": 88.3
+    "averageTokenMatchPct": 85
   },
   "priceVerification": {
     "sourceCount": 0,
@@ -73,27 +72,26 @@
     "configuredSources": 147,
     "discoveryQueries": 117,
     "healthChecks": 94,
-    "connectedHealthChecks": 78,
+    "connectedHealthChecks": 73,
     "observedSources": 8,
-    "freshObservedSources": 4,
-    "staleObservedSources": 4,
+    "freshObservedSources": 5,
+    "staleObservedSources": 3,
     "staleSourceIds": [
       "blocksandfiles-feed",
-      "servethehome-feed",
-      "technews-tw-finance-feed",
-      "tomshardware-feed"
+      "semi-analysis",
+      "servethehome-feed"
     ],
     "observationCoveragePct": 5.4,
     "officialConfigured": 123,
-    "officialObserved": 1,
-    "officialFreshObserved": 1,
+    "officialObserved": 0,
+    "officialFreshObserved": 0,
     "observedSourceIds": [
       "blocksandfiles-feed",
       "digitimes-en-feed",
       "eetimes-japan-feed",
       "ithome-tw-feed",
+      "semi-analysis",
       "servethehome-feed",
-      "solidigm-newsroom",
       "technews-tw-finance-feed",
       "tomshardware-feed"
     ],
@@ -101,7 +99,8 @@
       "digitimes-en-feed",
       "eetimes-japan-feed",
       "ithome-tw-feed",
-      "solidigm-newsroom"
+      "technews-tw-finance-feed",
+      "tomshardware-feed"
     ],
     "byTier": {
       "primary-company": 61,
@@ -113,7 +112,7 @@
       "industry-research": 11
     },
     "observedByTier": {
-      "primary-company": 1,
+      "industry-research": 1,
       "authoritative-media": 7
     },
     "roleCoverage": {
@@ -441,11 +440,11 @@
     }
   },
   "channelAsOf": {
-    "prices": "2026-12-09T10:34:26.976Z",
-    "news": "2026-12-09T10:42:31.240Z",
-    "community": "2026-12-09T10:34:40.005Z",
-    "brokerResearch": "2026-12-09T10:39:56.618Z",
-    "markets": "2026-12-09T10:39:02.139Z"
+    "prices": "2026-12-09T16:21:15.927Z",
+    "news": "2026-12-09T16:30:18.669Z",
+    "community": "2026-12-09T16:21:27.526Z",
+    "brokerResearch": "2026-12-09T16:27:21.919Z",
+    "markets": "2026-12-09T16:26:22.035Z"
   },
   "checks": [
     {
@@ -459,21 +458,21 @@
       "id": "news_total",
       "critical": true,
       "passed": true,
-      "observed": 49,
+      "observed": 53,
       "threshold": 24
     },
     {
       "id": "news_english",
       "critical": true,
       "passed": true,
-      "observed": 32,
+      "observed": 34,
       "threshold": 6
     },
     {
       "id": "news_chinese",
       "critical": false,
       "passed": true,
-      "observed": 7,
+      "observed": 9,
       "threshold": 4
     },
     {
@@ -501,35 +500,35 @@
       "id": "news_live_only",
       "critical": true,
       "passed": true,
-      "observed": 49,
-      "threshold": 49
+      "observed": 53,
+      "threshold": 53
     },
     {
       "id": "news_current",
       "critical": true,
       "passed": true,
-      "observed": 49,
+      "observed": 53,
       "threshold": 12
     },
     {
       "id": "news_observed_this_run",
       "critical": true,
       "passed": true,
-      "observed": 49,
+      "observed": 53,
       "threshold": 12
     },
     {
       "id": "news_observed_english",
       "critical": true,
       "passed": true,
-      "observed": 32,
+      "observed": 34,
       "threshold": 6
     },
     {
       "id": "news_observed_chinese",
       "critical": false,
       "passed": true,
-      "observed": 7,
+      "observed": 9,
       "threshold": 2
     },
     {
@@ -543,22 +542,22 @@
       "id": "community_signals",
       "critical": true,
       "passed": true,
-      "observed": 6,
+      "observed": 8,
       "threshold": 5
     },
     {
       "id": "community_live_only",
       "critical": true,
       "passed": true,
-      "observed": 6,
-      "threshold": 6
+      "observed": 8,
+      "threshold": 8
     },
     {
       "id": "benchmark_live_only",
       "critical": true,
       "passed": true,
-      "observed": 7,
-      "threshold": 7
+      "observed": 11,
+      "threshold": 11
     },
     {
       "id": "decision_briefs",
