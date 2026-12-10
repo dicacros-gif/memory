@@ -1,8 +1,8 @@
 {
   "schemaVersion": "1.0",
   "clientArtifact": true,
-  "runId": "48580363299",
-  "generatedAt": "2026-12-10T15:41:02.099Z",
+  "runId": "48648691751",
+  "generatedAt": "2026-12-10T21:29:35.604Z",
   "automation": {
     "registry": "data/accounts.json",
     "companyFacts": "data/company-intelligence.json",
@@ -1055,17 +1055,7 @@
             "sourceId": "broadcom-ai"
           }
         ],
-        "painAxes": [
-          {
-            "id": "package-foundry",
-            "label": "패키징·파운드리",
-            "mentions": 1,
-            "trend": "up",
-            "productIds": [
-              "custom-hbm"
-            ]
-          }
-        ],
+        "painAxes": [],
         "supplierRelations": [
           {
             "supplierId": "samsung",
@@ -1143,9 +1133,7 @@
       },
       "executiveLens": {
         "question": "3자 Co-Design · Package Yield · NRE",
-        "painSignals": [
-          "패키징·파운드리"
-        ],
+        "painSignals": [],
         "riskSignals": [],
         "recommendedProducts": [],
         "actions": [
@@ -1659,29 +1647,7 @@
           }
         ]
       },
-      "evidence": [
-        {
-          "title": "Broadcom, 2028년까지 웨이퍼 및 메모리 공급업체에 선불 지급 예정",
-          "source": "digitimes.com",
-          "sourceClass": "authoritative-media",
-          "url": "https://www.digitimes.com/news/a20261210vl211/broadcom-2028-2027-demand-chips.html",
-          "date": "2026-12-10"
-        },
-        {
-          "title": "Broadcom은 고객 AI 사이트 10곳 중 4곳이 2028년에도 준비되지 않을 것이라고 가정",
-          "source": "digitimes.com",
-          "sourceClass": "authoritative-media",
-          "url": "https://www.digitimes.com/news/a20261210vl209/broadcom-data-center-outlook-revenue-2028.html",
-          "date": "2026-12-10"
-        },
-        {
-          "title": "Broadcom은 또 다른 분기의 급속한 성장을 예측하면서 AI 칩에 더욱 의존",
-          "source": "digitimes.com",
-          "sourceClass": "authoritative-media",
-          "url": "https://www.digitimes.com/news/a20261210vl200/broadcom-revenue-sales-chips-growth.html",
-          "date": "2026-12-10"
-        }
-      ],
+      "evidence": [],
       "sources": [
         {
           "id": "broadcom-ai",
@@ -4522,11 +4488,11 @@
       },
       "evidence": [
         {
-          "title": "Solidigm",
-          "source": "amazon.com",
-          "sourceClass": "general-media",
-          "url": "https://www.amazon.com/stores/solidigm/page/fa106b42-cf81-45d7-93e4-cbf31a482ad5",
-          "date": "2026-11-24"
+          "title": "공개 근거",
+          "source": "AWS × NVIDIA Trainium4 and NVHBM",
+          "sourceClass": "public",
+          "url": "https://nvidianews.nvidia.com/news/aws-and-nvidia-to-deliver-2-million-additional-gpus-and-next-generation-infrastructure-for-agentic-and-physical-ai",
+          "date": "2026-05-20"
         }
       ],
       "sources": [
@@ -8168,10 +8134,20 @@
         ],
         "painAxes": [
           {
+            "id": "bandwidth",
+            "label": "대역폭",
+            "mentions": 1,
+            "trend": "down",
+            "productIds": [
+              "custom-hbm",
+              "ai-n-b"
+            ]
+          },
+          {
             "id": "capacity",
             "label": "용량",
             "mentions": 1,
-            "trend": "flat",
+            "trend": "down",
             "productIds": [
               "ai-d-b",
               "ai-n-d"
@@ -8287,14 +8263,16 @@
       "executiveLens": {
         "question": "Qualification · Ramp · Package Capacity",
         "painSignals": [
+          "대역폭",
           "용량",
           "패키징·파운드리"
         ],
         "riskSignals": [],
         "recommendedProducts": [
+          "custom-hbm",
+          "ai-n-b",
           "ai-d-b",
-          "ai-n-d",
-          "custom-hbm"
+          "ai-n-d"
         ],
         "actions": [
           {
@@ -8898,14 +8876,7 @@
           }
         ],
         "capexBasis": "기준선",
-        "commentBasis": "기준선",
-        "observed": {
-          "headline": "Phison CEO says AI giants won't slow despite Nvidia turmoil, scraps Taoyuan plans over Micron labor dispute",
-          "url": "https://www.digitimes.com/news/a20261120PD201/phison-ceo-nvidia-micron-investment.html",
-          "date": "2026-11-20",
-          "source": "digitimes",
-          "observedCount": 1
-        }
+        "commentBasis": "기준선"
       },
       "signals": {
         "capex": [
@@ -9766,11 +9737,11 @@
           "date": "2026-12-10"
         },
         {
-          "title": "Phison CEO says AI giants won't slow despite Nvidia turmoil, scraps Taoyuan plans over Micron labor dispute",
-          "source": "digitimes",
+          "title": "High-band memory capacity bottleneck avoidance by Kioxia and Nvidia",
+          "source": "blocksandfiles.com",
           "sourceClass": "authoritative-media",
-          "url": "https://www.digitimes.com/news/a20261120pd201/phison-ceo-nvidia-micron-investment.html",
-          "date": "2026-11-20"
+          "url": "https://www.blocksandfiles.com/flash/2026/11/30/high-band-memory-capacity-bottleneck-avoidance-by-kioxia-and-nvidia/5313350",
+          "date": "2026-11-30"
         },
         {
           "title": "\"DRAM 대부\" Kau, TSMC DRAM 소문을 거부하고 2년 내 CXMT의 10Fab 램프로 인한 과잉 위험 경고",
