@@ -1,8 +1,8 @@
 {
   "schemaVersion": "1.0",
   "clientArtifact": true,
-  "runId": "48415754904",
-  "generatedAt": "2026-12-09T22:20:24.584Z",
+  "runId": "48467582898",
+  "generatedAt": "2026-12-10T04:09:39.984Z",
   "automation": {
     "registry": "data/accounts.json",
     "companyFacts": "data/company-intelligence.json",
@@ -590,7 +590,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-07-31",
-        "ageDays": 131
+        "ageDays": 132
       }
     },
     {
@@ -908,7 +908,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-08-29",
-        "ageDays": 102
+        "ageDays": 103
       }
     },
     {
@@ -1026,7 +1026,17 @@
             "sourceId": "broadcom-ai"
           }
         ],
-        "painAxes": [],
+        "painAxes": [
+          {
+            "id": "package-foundry",
+            "label": "패키징·파운드리",
+            "mentions": 1,
+            "trend": "up",
+            "productIds": [
+              "custom-hbm"
+            ]
+          }
+        ],
         "supplierRelations": [
           {
             "supplierId": "samsung",
@@ -1104,7 +1114,9 @@
       },
       "executiveLens": {
         "question": "3자 Co-Design · Package Yield · NRE",
-        "painSignals": [],
+        "painSignals": [
+          "패키징·파운드리"
+        ],
         "riskSignals": [],
         "recommendedProducts": [],
         "actions": [
@@ -1539,6 +1551,29 @@
           }
         }
       ],
+      "org": {
+        "people": [],
+        "statements": [
+          {
+            "key": "s:broadcom plans to pay suppliers in advance to lock in wafers and memor",
+            "text": "Broadcom plans to pay suppliers in advance to lock in wafers and memory for 2027 and 2028, CFO Amie Thuener said, as demand for its custom AI chips continues to outrun supply.",
+            "kind": "보도",
+            "attributionVersion": 1,
+            "date": "2026-12-10",
+            "url": "https://www.digitimes.com/news/a20261210VL211/broadcom-2028-2027-demand-chips.html",
+            "source": "digitimes.com"
+          },
+          {
+            "key": "s:브로드컴의 cfo 에이미 투너(amie thuener)는 맞춤형 ai 칩에 대한 수요가 계속해서 공급을 초과함에 따라 2027",
+            "text": "브로드컴의 CFO 에이미 투너(Amie Thuener)는 맞춤형 AI 칩에 대한 수요가 계속해서 공급을 초과함에 따라 2027년과 2028년에 웨이퍼와 메모리를 고정하기 위해 공급업체에 미리 비용을 지불할 계획이라고 말했습니다.",
+            "kind": "보도",
+            "attributionVersion": 1,
+            "date": "2026-12-10",
+            "url": "https://www.digitimes.com/news/a20261210VL211/broadcom-2028-2027-demand-chips.html",
+            "source": "digitimes.com"
+          }
+        ]
+      },
       "baseline": {
         "chipStrategy": "공식 확인 고객: Google(TPU 설계 파트너) · Meta(MTIA 멀티 GW 파트너십 — 초기 1GW+, 3년 다세대 공동개발, 업계 최초 2nm AI 가속기 포함, 2026-04-14 공식) · OpenAI(Jalapeño, 2026-06-24 공식) · Anthropic(AI XPV 20GW+ 프로그램, 2026-06-09 공식) · Apple은 보도 기반 미확인으로 분리 · 3.5D XDSiP F2F Compute SoC — 업계 최초 2nm 커스텀 컴퓨트 SoC 출하(2026-02-26 공식), 최대 6,000mm² 실리콘·HBM 12모듈, 첫 적용 Fujitsu MONAKA, 고객 XPU 확산은 2026 하반기",
         "constraint": "FQ3 FY26(~8/2) AI 반도체 매출 167억$(+221% YoY) · FQ4 AI 반도체 매출 217억$(+236% YoY)·총매출 약 348억$ 가이던스 (9/2 8-K 공식) · 수주잔고 730억$(2025-12 FY25 Q4 콜 시점) · Apollo·Blackstone과 AI XPV 플랫폼 — 2028년까지 20GW+ XPU 컴퓨트, 초기 트란셰 350억$ · 모든 커스텀 ASIC이 CoWoS 계열 패키징과 HBM 통합에 의존",
@@ -1586,7 +1621,15 @@
           }
         ]
       },
-      "evidence": [],
+      "evidence": [
+        {
+          "title": "Broadcom, 2028년까지 웨이퍼 및 메모리 공급업체에 선불 지급 예정",
+          "source": "digitimes.com",
+          "sourceClass": "authoritative-media",
+          "url": "https://www.digitimes.com/news/a20261210vl211/broadcom-2028-2027-demand-chips.html",
+          "date": "2026-12-10"
+        }
+      ],
       "sources": [
         {
           "id": "broadcom-ai",
@@ -1663,7 +1706,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-09-02",
-        "ageDays": 98
+        "ageDays": 99
       }
     },
     {
@@ -1947,7 +1990,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-08-29",
-        "ageDays": 102
+        "ageDays": 103
       }
     },
     {
@@ -2781,7 +2824,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-08-27",
-        "ageDays": 104
+        "ageDays": 105
       }
     },
     {
@@ -3374,7 +3417,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-08-29",
-        "ageDays": 102
+        "ageDays": 103
       }
     },
     {
@@ -3510,18 +3553,7 @@
             "sourceId": "nvidia-nvhbm-2026"
           }
         ],
-        "painAxes": [
-          {
-            "id": "bandwidth",
-            "label": "대역폭",
-            "mentions": 1,
-            "trend": "up",
-            "productIds": [
-              "custom-hbm",
-              "ai-n-b"
-            ]
-          }
-        ],
+        "painAxes": [],
         "supplierRelations": [
           {
             "supplierId": "skhynix",
@@ -3625,14 +3657,9 @@
       },
       "executiveLens": {
         "question": "NVHBM Qualification · NVLink/MGX Interop · Rack Power/TCO",
-        "painSignals": [
-          "대역폭"
-        ],
+        "painSignals": [],
         "riskSignals": [],
-        "recommendedProducts": [
-          "custom-hbm",
-          "ai-n-b"
-        ],
+        "recommendedProducts": [],
         "actions": [
           {
             "phase": "DIAGNOSE",
@@ -4409,22 +4436,7 @@
           }
         ]
       },
-      "evidence": [
-        {
-          "title": "공개 근거",
-          "source": "AWS × NVIDIA Trainium4 and NVHBM",
-          "sourceClass": "public",
-          "url": "https://nvidianews.nvidia.com/news/aws-and-nvidia-to-deliver-2-million-additional-gpus-and-next-generation-infrastructure-for-agentic-and-physical-ai",
-          "date": "2026-05-20"
-        },
-        {
-          "title": "HSBC는 맞춤형 AI 칩이 2028년까지 HBM 수요의 57%를 차지할 수 있다고 밝혔음",
-          "source": "digitimes.com",
-          "sourceClass": "authoritative-media",
-          "url": "https://www.digitimes.com/news/a20261208vl222/hbm-chips-2028-demand-google.html",
-          "date": "2026-12-09"
-        }
-      ],
+      "evidence": [],
       "sources": [
         {
           "id": "aws-nvidia-trainium4-nvhbm-2026",
@@ -4498,7 +4510,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-08-27",
-        "ageDays": 104
+        "ageDays": 105
       }
     },
     {
@@ -5060,7 +5072,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-08-27",
-        "ageDays": 104
+        "ageDays": 105
       }
     },
     {
@@ -5505,7 +5517,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-07-08",
-        "ageDays": 154
+        "ageDays": 155
       }
     },
     {
@@ -5741,7 +5753,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-08-29",
-        "ageDays": 102
+        "ageDays": 103
       }
     },
     {
@@ -5859,18 +5871,7 @@
             "sourceId": "google-cloud-next26-tpu8"
           }
         ],
-        "painAxes": [
-          {
-            "id": "bandwidth",
-            "label": "대역폭",
-            "mentions": 1,
-            "trend": "up",
-            "productIds": [
-              "custom-hbm",
-              "ai-n-b"
-            ]
-          }
-        ],
+        "painAxes": [],
         "supplierRelations": [
           {
             "supplierId": "samsung",
@@ -6020,14 +6021,9 @@
       },
       "executiveLens": {
         "question": "칩당 HBM × 인증 물량 × 공급 배분으로 기회 산정 · v10 Compute KGD·I/O·HBM·패키징의 책임과 수율 확정",
-        "painSignals": [
-          "대역폭"
-        ],
+        "painSignals": [],
         "riskSignals": [],
-        "recommendedProducts": [
-          "custom-hbm",
-          "ai-n-b"
-        ],
+        "recommendedProducts": [],
         "actions": [
           {
             "phase": "DIAGNOSE",
@@ -6761,15 +6757,7 @@
           }
         ]
       },
-      "evidence": [
-        {
-          "title": "HSBC는 맞춤형 AI 칩이 2028년까지 HBM 수요의 57%를 차지할 수 있다고 밝혔음",
-          "source": "digitimes.com",
-          "sourceClass": "authoritative-media",
-          "url": "https://www.digitimes.com/news/a20261208vl222/hbm-chips-2028-demand-google.html",
-          "date": "2026-12-09"
-        }
-      ],
+      "evidence": [],
       "sources": [
         {
           "id": "google-cloud-tpu",
@@ -6848,7 +6836,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-08-27",
-        "ageDays": 104
+        "ageDays": 105
       }
     },
     {
@@ -7369,7 +7357,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-08-27",
-        "ageDays": 104
+        "ageDays": 105
       }
     },
     {
@@ -7930,15 +7918,7 @@
           }
         ]
       },
-      "evidence": [
-        {
-          "title": "Outlook 주소록에서 연락처 가져오기 또는 연결",
-          "source": "support.microsoft.com",
-          "sourceClass": "news",
-          "url": "https://support.microsoft.com/en-us/access/import-or-link-to-contacts-from-an-outlook-address-book",
-          "date": "2026-12-09"
-        }
-      ],
+      "evidence": [],
       "sources": [
         {
           "id": "microsoft-ai-infra",
@@ -7975,7 +7955,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-08-27",
-        "ageDays": 104
+        "ageDays": 105
       }
     },
     {
@@ -8098,8 +8078,8 @@
           {
             "id": "bandwidth",
             "label": "대역폭",
-            "mentions": 2,
-            "trend": "flat",
+            "mentions": 1,
+            "trend": "down",
             "productIds": [
               "custom-hbm",
               "ai-n-b"
@@ -8108,7 +8088,7 @@
           {
             "id": "capacity",
             "label": "용량",
-            "mentions": 2,
+            "mentions": 1,
             "trend": "down",
             "productIds": [
               "ai-d-b",
@@ -8828,14 +8808,7 @@
           }
         ],
         "capexBasis": "기준선",
-        "commentBasis": "기준선",
-        "observed": {
-          "headline": "Phison CEO says AI giants won't slow despite Nvidia turmoil, scraps Taoyuan plans over Micron labor dispute",
-          "url": "https://www.digitimes.com/news/a20261120PD201/phison-ceo-nvidia-micron-investment.html",
-          "date": "2026-11-20",
-          "source": "digitimes",
-          "observedCount": 1
-        }
+        "commentBasis": "기준선"
       },
       "signals": {
         "capex": [
@@ -9689,25 +9662,11 @@
           "date": "2026-07-25"
         },
         {
-          "title": "HSBC는 맞춤형 AI 칩이 2028년까지 HBM 수요의 57%를 차지할 수 있다고 밝혔음",
-          "source": "digitimes.com",
-          "sourceClass": "authoritative-media",
-          "url": "https://www.digitimes.com/news/a20261208vl222/hbm-chips-2028-demand-google.html",
-          "date": "2026-12-09"
-        },
-        {
           "title": "High-band memory capacity bottleneck avoidance by Kioxia and Nvidia",
           "source": "blocksandfiles.com",
           "sourceClass": "authoritative-media",
           "url": "https://www.blocksandfiles.com/flash/2026/11/30/high-band-memory-capacity-bottleneck-avoidance-by-kioxia-and-nvidia/5313350",
           "date": "2026-11-30"
-        },
-        {
-          "title": "Phison CEO says AI giants won't slow despite Nvidia turmoil, scraps Taoyuan plans over Micron labor dispute",
-          "source": "digitimes",
-          "sourceClass": "authoritative-media",
-          "url": "https://www.digitimes.com/news/a20261120pd201/phison-ceo-nvidia-micron-investment.html",
-          "date": "2026-11-20"
         },
         {
           "title": "\"DRAM 대부\" Kau, TSMC DRAM 소문을 거부하고 2년 내 CXMT의 10Fab 램프로 인한 과잉 위험 경고",
@@ -9869,7 +9828,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-10-13",
-        "ageDays": 57
+        "ageDays": 58
       }
     },
     {
@@ -10560,7 +10519,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-08-27",
-        "ageDays": 104
+        "ageDays": 105
       }
     },
     {
@@ -10838,7 +10797,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-09-10",
-        "ageDays": 90
+        "ageDays": 91
       }
     },
     {
@@ -11199,7 +11158,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-08-27",
-        "ageDays": 104
+        "ageDays": 105
       }
     },
     {
@@ -11499,7 +11458,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-08-27",
-        "ageDays": 104
+        "ageDays": 105
       }
     },
     {
@@ -11939,7 +11898,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-08-29",
-        "ageDays": 102
+        "ageDays": 103
       }
     },
     {
@@ -12930,7 +12889,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-10-13",
-        "ageDays": 57
+        "ageDays": 58
       }
     },
     {
@@ -13470,7 +13429,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-08-29",
-        "ageDays": 102
+        "ageDays": 103
       }
     },
     {
@@ -14362,7 +14321,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-10-13",
-        "ageDays": 57
+        "ageDays": 58
       }
     },
     {
@@ -15396,7 +15355,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-10-08",
-        "ageDays": 62
+        "ageDays": 63
       }
     },
     {
@@ -16750,7 +16709,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-10-13",
-        "ageDays": 57
+        "ageDays": 58
       }
     },
     {
@@ -17220,7 +17179,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-09-09",
-        "ageDays": 91
+        "ageDays": 92
       }
     },
     {
@@ -17516,7 +17475,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-09-02",
-        "ageDays": 98
+        "ageDays": 99
       }
     },
     {
@@ -17760,7 +17719,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-08-29",
-        "ageDays": 102
+        "ageDays": 103
       }
     },
     {
@@ -18079,7 +18038,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-08-11",
-        "ageDays": 120
+        "ageDays": 121
       }
     },
     {
@@ -18336,7 +18295,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-08-29",
-        "ageDays": 102
+        "ageDays": 103
       }
     },
     {
@@ -18564,7 +18523,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-05-26",
-        "ageDays": 197
+        "ageDays": 198
       }
     },
     {
@@ -18774,7 +18733,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-03-16",
-        "ageDays": 268
+        "ageDays": 269
       }
     },
     {
@@ -19027,7 +18986,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-08-24",
-        "ageDays": 107
+        "ageDays": 108
       }
     },
     {
@@ -19350,7 +19309,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-06-01",
-        "ageDays": 191
+        "ageDays": 192
       }
     },
     {
@@ -19573,7 +19532,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-07-31",
-        "ageDays": 131
+        "ageDays": 132
       }
     },
     {
@@ -19875,7 +19834,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-10-13",
-        "ageDays": 57
+        "ageDays": 58
       }
     },
     {
@@ -20150,7 +20109,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-07-31",
-        "ageDays": 131
+        "ageDays": 132
       }
     },
     {
@@ -20359,7 +20318,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-07-31",
-        "ageDays": 131
+        "ageDays": 132
       }
     },
     {
@@ -20622,7 +20581,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-07-31",
-        "ageDays": 131
+        "ageDays": 132
       }
     }
   ],
