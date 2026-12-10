@@ -1,8 +1,8 @@
 {
   "schemaVersion": "1.0",
   "clientArtifact": true,
-  "runId": "48467582898",
-  "generatedAt": "2026-12-10T04:09:39.984Z",
+  "runId": "48517022243",
+  "generatedAt": "2026-12-10T09:55:29.174Z",
   "automation": {
     "registry": "data/accounts.json",
     "companyFacts": "data/company-intelligence.json",
@@ -298,6 +298,17 @@
         "quotes": [],
         "tech": [
           {
+            "key": "tech:Chiplet",
+            "label": "Chiplet",
+            "headline": "AMD는 AI 고객이 맞춤형 실리콘을 추구함에 따라 칩렛 유연성에 베팅합니다.",
+            "url": "https://www.digitimes.com/news/a20261210VL203/amd-data-center-chips-packaging-2027.html",
+            "source": "digitimes.com",
+            "asOf": "2026-12-10",
+            "firstSeen": "2026-12-10",
+            "lastSeen": "2026-12-10",
+            "seenCount": 1
+          },
+          {
             "key": "tech:CXL",
             "label": "CXL",
             "headline": "AMD가 6세대 EPYC 서버 프로세서를 공식 출시했습니다. 출시될 첫 번째 제품은 AI 데이터 센터와 엔터프라이즈 컴퓨팅 시장에 초점을 맞춘 SP7 플랫폼입니다.",
@@ -392,6 +403,24 @@
         ]
       },
       "derivedDemand": [
+        {
+          "technology": "Chiplet",
+          "systemShift": "다이 분할로 메모리 인터페이스 위치가 유연해짐",
+          "memoryNeed": "인터페이스 배치에 맞춘 커스텀 구성",
+          "productAxis": "Custom HBM",
+          "stage": "QUALIFY",
+          "gate": "PPA 공동 최적화",
+          "hold": "관측",
+          "firstSeen": "2026-12-10",
+          "lastSeen": "2026-12-10",
+          "evidenceCount": 1,
+          "evidenceIds": [
+            "0m0fs2x"
+          ],
+          "evidence": "AMD는 AI 고객이 맞춤형 실리콘을 추구함에 따라 칩렛 유연성에 베팅합니다.",
+          "source": "digitimes.com",
+          "url": "https://www.digitimes.com/news/a20261210VL203/amd-data-center-chips-packaging-2027.html"
+        },
         {
           "technology": "CXL",
           "systemShift": "가속기가 데이터 전송 지연으로 대기하는 유휴시간이 발생",
@@ -1571,6 +1600,15 @@
             "date": "2026-12-10",
             "url": "https://www.digitimes.com/news/a20261210VL211/broadcom-2028-2027-demand-chips.html",
             "source": "digitimes.com"
+          },
+          {
+            "key": "s:broadcom expects ai semiconductors to drive its revenue higher again i",
+            "text": "Broadcom expects AI semiconductors to drive its revenue higher again in the January quarter after demand for the chips helped nearly double sales in its fiscal fourth quarter.",
+            "kind": "보도",
+            "attributionVersion": 1,
+            "date": "2026-12-10",
+            "url": "https://www.digitimes.com/news/a20261210VL200/broadcom-revenue-sales-chips-growth.html",
+            "source": "digitimes.com"
           }
         ]
       },
@@ -1627,6 +1665,20 @@
           "source": "digitimes.com",
           "sourceClass": "authoritative-media",
           "url": "https://www.digitimes.com/news/a20261210vl211/broadcom-2028-2027-demand-chips.html",
+          "date": "2026-12-10"
+        },
+        {
+          "title": "Broadcom은 고객 AI 사이트 10곳 중 4곳이 2028년에도 준비되지 않을 것이라고 가정",
+          "source": "digitimes.com",
+          "sourceClass": "authoritative-media",
+          "url": "https://www.digitimes.com/news/a20261210vl209/broadcom-data-center-outlook-revenue-2028.html",
+          "date": "2026-12-10"
+        },
+        {
+          "title": "Broadcom은 또 다른 분기의 급속한 성장을 예측하면서 AI 칩에 더욱 의존",
+          "source": "digitimes.com",
+          "sourceClass": "authoritative-media",
+          "url": "https://www.digitimes.com/news/a20261210vl200/broadcom-revenue-sales-chips-growth.html",
           "date": "2026-12-10"
         }
       ],
@@ -2932,7 +2984,27 @@
             "sourceId": "ms-google-asic-2026-08"
           }
         ],
-        "painAxes": [],
+        "painAxes": [
+          {
+            "id": "capacity",
+            "label": "용량",
+            "mentions": 1,
+            "trend": "up",
+            "productIds": [
+              "ai-d-b",
+              "ai-n-d"
+            ]
+          },
+          {
+            "id": "package-foundry",
+            "label": "패키징·파운드리",
+            "mentions": 1,
+            "trend": "up",
+            "productIds": [
+              "custom-hbm"
+            ]
+          }
+        ],
         "supplierRelations": [],
         "decisionFocus": []
       },
@@ -2962,7 +3034,10 @@
       },
       "executiveLens": {
         "question": "HBM 구매 주체·I/O 인터페이스·최종 패키징 책임 확인 · 매출 총액보다 부가가치·수율 부담·운전자본 검토",
-        "painSignals": [],
+        "painSignals": [
+          "용량",
+          "패키징·파운드리"
+        ],
         "riskSignals": [],
         "recommendedProducts": [],
         "actions": [
@@ -3078,6 +3153,17 @@
             "seenCount": 3
           },
           {
+            "key": "tech:CoWoS",
+            "label": "CoWoS",
+            "headline": "MediaTek은 TSMC CoWoS-L과 Intel EMIB 기술을 통합하고 AI 칩 패키징으로 비용 및 수율 경쟁에 뛰어들었습니다.",
+            "url": "https://technews.tw/2026/12/10/mediatek-integrates-tsmcs-cowos-l-and-intels-emib-technologies/",
+            "source": "technews.tw",
+            "asOf": "2026-12-10",
+            "firstSeen": "2026-11-09",
+            "lastSeen": "2026-12-10",
+            "seenCount": 2
+          },
+          {
             "key": "tech:Custom HBM",
             "label": "Custom HBM",
             "headline": "맞춤형 HBM 베이스 다이 — MediaTek, Marvell 및 Broadcom이 삼성, SKHY로부터 메모리 설계를 가져오려는 노력",
@@ -3087,17 +3173,6 @@
             "firstSeen": "2026-11-30",
             "lastSeen": "2026-12-01",
             "seenCount": 2
-          },
-          {
-            "key": "tech:CoWoS",
-            "label": "CoWoS",
-            "headline": "급증하는 AI 수요로 인해 CoWoS는 골칫거리가 됩니다. MediaTek 부사장은 패키징 용량 확보가 최우선 과제라고 밝혔습니다.",
-            "url": "https://www.digitimes.com/news/a20261108PD200/mediatek-cowos-packaging-demand-capacity.html",
-            "source": "digitimes.com",
-            "asOf": "2026-11-09",
-            "firstSeen": "2026-11-09",
-            "lastSeen": "2026-11-09",
-            "seenCount": 1
           },
           {
             "key": "tech:2nm",
@@ -3150,6 +3225,25 @@
           "url": "https://www.digitimes.com/news/a20261130VL209/google-design-mediatek-hbm-accelerator.html"
         },
         {
+          "technology": "CoWoS",
+          "systemShift": "패키징 용량이 가속기 출하 상한을 결정",
+          "memoryNeed": "HBM 매칭 스택을 패키지 일정과 하나로 묶어 확보",
+          "productAxis": "HBM · Package",
+          "stage": "SCALE",
+          "gate": "Package Capacity · Ramp 일정",
+          "hold": "반복",
+          "firstSeen": "2026-11-09",
+          "lastSeen": "2026-12-10",
+          "evidenceCount": 2,
+          "evidenceIds": [
+            "0l4tclt",
+            "0zay88s"
+          ],
+          "evidence": "MediaTek은 TSMC CoWoS-L과 Intel EMIB 기술을 통합하고 AI 칩 패키징으로 비용 및 수율 경쟁에 뛰어들었습니다.",
+          "source": "technews.tw",
+          "url": "https://technews.tw/2026/12/10/mediatek-integrates-tsmcs-cowos-l-and-intels-emib-technologies/"
+        },
+        {
           "technology": "Custom HBM",
           "systemShift": "XPU별 PPA 목표가 표준 스택으로 충족되지 않음",
           "memoryNeed": "Base Die 단계부터 고객 사양에 맞춘 공동 설계",
@@ -3189,24 +3283,6 @@
           "url": "https://www.digitimes.com/news/a20261130VL209/google-design-mediatek-hbm-accelerator.html"
         },
         {
-          "technology": "CoWoS",
-          "systemShift": "패키징 용량이 가속기 출하 상한을 결정",
-          "memoryNeed": "HBM 매칭 스택을 패키지 일정과 하나로 묶어 확보",
-          "productAxis": "HBM · Package",
-          "stage": "SCALE",
-          "gate": "Package Capacity · Ramp 일정",
-          "hold": "관측",
-          "firstSeen": "2026-11-09",
-          "lastSeen": "2026-11-09",
-          "evidenceCount": 1,
-          "evidenceIds": [
-            "0l4tclt"
-          ],
-          "evidence": "급증하는 AI 수요로 인해 CoWoS는 골칫거리가 됩니다. MediaTek 부사장은 패키징 용량 확보가 최우선 과제라고 밝혔습니다.",
-          "source": "digitimes.com",
-          "url": "https://www.digitimes.com/news/a20261108PD200/mediatek-cowos-packaging-demand-capacity.html"
-        },
-        {
           "technology": "2nm",
           "systemShift": "선단 공정 전환으로 로직 측 전력·면적 예산이 변화",
           "memoryNeed": "Base Die 공정 선택과 메모리 인터페이스 전력의 재조정",
@@ -3233,6 +3309,34 @@
         }
       ],
       "strategyOpportunities": [
+        {
+          "id": "mediatek:cowos:asic-partner",
+          "accountId": "mediatek",
+          "account": "MediaTek",
+          "layer": "asic-partner",
+          "status": "watch",
+          "statusLabel": "추가 검증",
+          "signal": "CoWoS · 반복",
+          "systemShift": "패키징 용량이 가속기 출하 상한을 결정",
+          "painPoint": "패키징 용량이 가속기 출하 상한을 결정에 맞춰 XPU·Base Die·PHY와 메모리 사양을 동시에 확정해야 함",
+          "memoryRequirement": "HBM 매칭 스택을 패키지 일정과 하나로 묶어 확보",
+          "productAxis": "HBM · Package",
+          "solution": "HBM · Package 공동설계 · 인터페이스·전력·열 Requirement Lock",
+          "products": [
+            "HBM · Package"
+          ],
+          "newBiz": "Custom Silicon·Memory 공동설계 Design Win",
+          "economics": "NRE 회수 · Qualification Lead Time · Design Win",
+          "executionGate": "Package Capacity · Ramp 일정",
+          "stage": "SCALE",
+          "evidence": {
+            "title": "MediaTek은 TSMC CoWoS-L과 Intel EMIB 기술을 통합하고 AI 칩 패키징으로 비용 및 수율 경쟁에 뛰어들었습니다.",
+            "source": "technews.tw",
+            "url": "https://technews.tw/2026/12/10/mediatek-integrates-tsmcs-cowos-l-and-intels-emib-technologies/",
+            "asOf": "2026-12-10",
+            "count": 2
+          }
+        },
         {
           "id": "mediatek:custom-hbm:asic-partner",
           "accountId": "mediatek",
@@ -3316,34 +3420,6 @@
             "asOf": "2026-11-30",
             "count": 3
           }
-        },
-        {
-          "id": "mediatek:cowos:asic-partner",
-          "accountId": "mediatek",
-          "account": "MediaTek",
-          "layer": "asic-partner",
-          "status": "watch",
-          "statusLabel": "추가 검증",
-          "signal": "CoWoS · 관측",
-          "systemShift": "패키징 용량이 가속기 출하 상한을 결정",
-          "painPoint": "패키징 용량이 가속기 출하 상한을 결정에 맞춰 XPU·Base Die·PHY와 메모리 사양을 동시에 확정해야 함",
-          "memoryRequirement": "HBM 매칭 스택을 패키지 일정과 하나로 묶어 확보",
-          "productAxis": "HBM · Package",
-          "solution": "HBM · Package 공동설계 · 인터페이스·전력·열 Requirement Lock",
-          "products": [
-            "HBM · Package"
-          ],
-          "newBiz": "Custom Silicon·Memory 공동설계 Design Win",
-          "economics": "NRE 회수 · Qualification Lead Time · Design Win",
-          "executionGate": "Package Capacity · Ramp 일정",
-          "stage": "SCALE",
-          "evidence": {
-            "title": "급증하는 AI 수요로 인해 CoWoS는 골칫거리가 됩니다. MediaTek 부사장은 패키징 용량 확보가 최우선 과제라고 밝혔습니다.",
-            "source": "digitimes.com",
-            "url": "https://www.digitimes.com/news/a20261108PD200/mediatek-cowos-packaging-demand-capacity.html",
-            "asOf": "2026-11-09",
-            "count": 1
-          }
         }
       ],
       "org": {
@@ -3396,7 +3472,15 @@
         ],
         "basis": "기준선"
       },
-      "evidence": [],
+      "evidence": [
+        {
+          "title": "MediaTek은 TSMC CoWoS-L과 Intel EMIB 기술을 통합하고 AI 칩 패키징으로 비용 및 수율 경쟁에 뛰어들었음",
+          "source": "technews.tw",
+          "sourceClass": "authoritative-media",
+          "url": "https://technews.tw/2026/12/10/mediatek-integrates-tsmcs-cowos-l-and-intels-emib-technologies",
+          "date": "2026-12-10"
+        }
+      ],
       "sources": [
         {
           "id": "ms-google-asic-2026-08",
@@ -4436,7 +4520,15 @@
           }
         ]
       },
-      "evidence": [],
+      "evidence": [
+        {
+          "title": "공개 근거",
+          "source": "AWS × NVIDIA Trainium4 and NVHBM",
+          "sourceClass": "public",
+          "url": "https://nvidianews.nvidia.com/news/aws-and-nvidia-to-deliver-2-million-additional-gpus-and-next-generation-infrastructure-for-agentic-and-physical-ai",
+          "date": "2026-05-20"
+        }
+      ],
       "sources": [
         {
           "id": "aws-nvidia-trainium4-nvhbm-2026",
@@ -8076,23 +8168,22 @@
         ],
         "painAxes": [
           {
-            "id": "bandwidth",
-            "label": "대역폭",
-            "mentions": 1,
-            "trend": "down",
-            "productIds": [
-              "custom-hbm",
-              "ai-n-b"
-            ]
-          },
-          {
             "id": "capacity",
             "label": "용량",
             "mentions": 1,
-            "trend": "down",
+            "trend": "flat",
             "productIds": [
               "ai-d-b",
               "ai-n-d"
+            ]
+          },
+          {
+            "id": "package-foundry",
+            "label": "패키징·파운드리",
+            "mentions": 1,
+            "trend": "up",
+            "productIds": [
+              "custom-hbm"
             ]
           }
         ],
@@ -8196,15 +8287,14 @@
       "executiveLens": {
         "question": "Qualification · Ramp · Package Capacity",
         "painSignals": [
-          "대역폭",
-          "용량"
+          "용량",
+          "패키징·파운드리"
         ],
         "riskSignals": [],
         "recommendedProducts": [
-          "custom-hbm",
-          "ai-n-b",
           "ai-d-b",
-          "ai-n-d"
+          "ai-n-d",
+          "custom-hbm"
         ],
         "actions": [
           {
@@ -8808,7 +8898,14 @@
           }
         ],
         "capexBasis": "기준선",
-        "commentBasis": "기준선"
+        "commentBasis": "기준선",
+        "observed": {
+          "headline": "Phison CEO says AI giants won't slow despite Nvidia turmoil, scraps Taoyuan plans over Micron labor dispute",
+          "url": "https://www.digitimes.com/news/a20261120PD201/phison-ceo-nvidia-micron-investment.html",
+          "date": "2026-11-20",
+          "source": "digitimes",
+          "observedCount": 1
+        }
       },
       "signals": {
         "capex": [
@@ -8963,6 +9060,18 @@
         ],
         "stances": [
           {
+            "key": "stance:nvidia는 rapidus, advantest, tel을 통해 칩 제조 분야의 ai 추진을 확장합니다.",
+            "statement": "Nvidia는 Rapidus, Advantest, TEL을 통해 칩 제조 분야의 AI 추진을 확장합니다.",
+            "verb": "추진",
+            "headline": "Nvidia는 Rapidus, Advantest, TEL을 통해 칩 제조 분야의 AI 추진을 확장합니다.",
+            "url": "https://www.digitimes.com/news/a20261210VL224/nvidia-advantest-rapidus-manufacturing-testing.html",
+            "source": "digitimes.com",
+            "asOf": "2026-12-10",
+            "firstSeen": "2026-12-10",
+            "lastSeen": "2026-12-10",
+            "seenCount": 1
+          },
+          {
             "key": "stance:일본은 nvidia, qualcomm이 로봇 공학 추진을 확대함에 따라 물리적 ai 리더십을 목표로 삼고 있습니다.",
             "statement": "일본은 Nvidia, Qualcomm이 로봇 공학 추진을 확대함에 따라 물리적 AI 리더십을 목표로 삼고 있습니다.",
             "verb": "확대",
@@ -9008,18 +9117,6 @@
             "asOf": "2026-11-12",
             "firstSeen": "2026-11-12",
             "lastSeen": "2026-11-12",
-            "seenCount": 1
-          },
-          {
-            "key": "stance:nvidia의 맞춤형 hbm은 삼성을 tsmc의 3nm 공정으로 끌어들인다고 보고서는 밝혔습니다.",
-            "statement": "Nvidia의 맞춤형 HBM은 삼성을 TSMC의 3nm 공정으로 끌어들인다고 보고서는 밝혔습니다.",
-            "verb": "밝혔",
-            "headline": "Nvidia의 맞춤형 HBM은 삼성을 TSMC의 3nm 공정으로 끌어들인다고 보고서는 밝혔습니다.",
-            "url": "https://www.digitimes.com/news/a20261019VL201/nvidia-hbm-tsmc-samsung-3nm.html",
-            "source": "digitimes.com",
-            "asOf": "2026-10-19",
-            "firstSeen": "2026-10-19",
-            "lastSeen": "2026-10-19",
             "seenCount": 1
           }
         ]
@@ -9662,11 +9759,18 @@
           "date": "2026-07-25"
         },
         {
-          "title": "High-band memory capacity bottleneck avoidance by Kioxia and Nvidia",
-          "source": "blocksandfiles.com",
+          "title": "Nvidia는 Rapidus, Advantest, TEL을 통해 칩 제조 분야의 AI 추진을 확장",
+          "source": "digitimes.com",
           "sourceClass": "authoritative-media",
-          "url": "https://www.blocksandfiles.com/flash/2026/11/30/high-band-memory-capacity-bottleneck-avoidance-by-kioxia-and-nvidia/5313350",
-          "date": "2026-11-30"
+          "url": "https://www.digitimes.com/news/a20261210vl224/nvidia-advantest-rapidus-manufacturing-testing.html",
+          "date": "2026-12-10"
+        },
+        {
+          "title": "Phison CEO says AI giants won't slow despite Nvidia turmoil, scraps Taoyuan plans over Micron labor dispute",
+          "source": "digitimes",
+          "sourceClass": "authoritative-media",
+          "url": "https://www.digitimes.com/news/a20261120pd201/phison-ceo-nvidia-micron-investment.html",
+          "date": "2026-11-20"
         },
         {
           "title": "\"DRAM 대부\" Kau, TSMC DRAM 소문을 거부하고 2년 내 CXMT의 10Fab 램프로 인한 과잉 위험 경고",
@@ -12019,7 +12123,27 @@
             "sourceId": "tsmc-3dfabric"
           }
         ],
-        "painAxes": [],
+        "painAxes": [
+          {
+            "id": "capacity",
+            "label": "용량",
+            "mentions": 1,
+            "trend": "up",
+            "productIds": [
+              "ai-d-b",
+              "ai-n-d"
+            ]
+          },
+          {
+            "id": "package-foundry",
+            "label": "패키징·파운드리",
+            "mentions": 1,
+            "trend": "up",
+            "productIds": [
+              "custom-hbm"
+            ]
+          }
+        ],
         "supplierRelations": [],
         "decisionFocus": [
           "선단 노드 양산 램프와 고객 제품 전환",
@@ -12058,7 +12182,10 @@
       },
       "executiveLens": {
         "question": "Node Slot · Yield · Package Allocation",
-        "painSignals": [],
+        "painSignals": [
+          "용량",
+          "패키징·파운드리"
+        ],
         "riskSignals": [],
         "recommendedProducts": [],
         "actions": [
@@ -12266,13 +12393,13 @@
           {
             "key": "tech:CoWoS",
             "label": "CoWoS",
-            "headline": "AWS는 CoWoS 위기 속에서도 대만 공급업체인 TSMC에 계속 투자하며 더 빠른 용량 확장을 촉구합니다.",
-            "url": "https://www.digitimes.com/news/a20261206PD201/aws-tsmc-amazon-cowos-taiwan.html",
-            "source": "digitimes.com",
-            "asOf": "2026-12-07",
+            "headline": "MediaTek은 TSMC CoWoS-L과 Intel EMIB 기술을 통합하고 AI 칩 패키징으로 비용 및 수율 경쟁에 뛰어들었습니다.",
+            "url": "https://technews.tw/2026/12/10/mediatek-integrates-tsmcs-cowos-l-and-intels-emib-technologies/",
+            "source": "technews.tw",
+            "asOf": "2026-12-10",
             "firstSeen": "2026-11-18",
-            "lastSeen": "2026-12-07",
-            "seenCount": 11
+            "lastSeen": "2026-12-10",
+            "seenCount": 12
           },
           {
             "key": "tech:2nm",
@@ -12425,8 +12552,8 @@
           "gate": "Package Capacity · Ramp 일정",
           "hold": "지속",
           "firstSeen": "2026-11-18",
-          "lastSeen": "2026-12-07",
-          "evidenceCount": 11,
+          "lastSeen": "2026-12-10",
+          "evidenceCount": 12,
           "evidenceIds": [
             "14nkqu2",
             "1tz1p8c",
@@ -12438,11 +12565,12 @@
             "1fj0x2z",
             "0g5qgeb",
             "1rm95db",
-            "0pe89qg"
+            "0pe89qg",
+            "0zay88s"
           ],
-          "evidence": "AWS는 CoWoS 위기 속에서도 대만 공급업체인 TSMC에 계속 투자하며 더 빠른 용량 확장을 촉구합니다.",
-          "source": "digitimes.com",
-          "url": "https://www.digitimes.com/news/a20261206PD201/aws-tsmc-amazon-cowos-taiwan.html"
+          "evidence": "MediaTek은 TSMC CoWoS-L과 Intel EMIB 기술을 통합하고 AI 칩 패키징으로 비용 및 수율 경쟁에 뛰어들었습니다.",
+          "source": "technews.tw",
+          "url": "https://technews.tw/2026/12/10/mediatek-integrates-tsmcs-cowos-l-and-intels-emib-technologies/"
         },
         {
           "technology": "Custom HBM",
@@ -12642,11 +12770,11 @@
           "executionGate": "Package Capacity · Ramp 일정",
           "stage": "SCALE",
           "evidence": {
-            "title": "AWS는 CoWoS 위기 속에서도 대만 공급업체인 TSMC에 계속 투자하며 더 빠른 용량 확장을 촉구합니다.",
-            "source": "digitimes.com",
-            "url": "https://www.digitimes.com/news/a20261206PD201/aws-tsmc-amazon-cowos-taiwan.html",
-            "asOf": "2026-12-07",
-            "count": 11
+            "title": "MediaTek은 TSMC CoWoS-L과 Intel EMIB 기술을 통합하고 AI 칩 패키징으로 비용 및 수율 경쟁에 뛰어들었습니다.",
+            "source": "technews.tw",
+            "url": "https://technews.tw/2026/12/10/mediatek-integrates-tsmcs-cowos-l-and-intels-emib-technologies/",
+            "asOf": "2026-12-10",
+            "count": 12
           }
         },
         {
@@ -12845,6 +12973,13 @@
         "basis": "기준선"
       },
       "evidence": [
+        {
+          "title": "MediaTek은 TSMC CoWoS-L과 Intel EMIB 기술을 통합하고 AI 칩 패키징으로 비용 및 수율 경쟁에 뛰어들었음",
+          "source": "technews.tw",
+          "sourceClass": "authoritative-media",
+          "url": "https://technews.tw/2026/12/10/mediatek-integrates-tsmcs-cowos-l-and-intels-emib-technologies",
+          "date": "2026-12-10"
+        },
         {
           "title": "\"DRAM 대부\" Kau, TSMC DRAM 소문을 거부하고 2년 내 CXMT의 10Fab 램프로 인한 과잉 위험 경고",
           "source": "TrendForce",
