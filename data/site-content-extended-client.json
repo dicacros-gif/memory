@@ -1,14 +1,14 @@
 {
   "schemaVersion": "1.1",
-  "runId": "48951513794",
-  "generatedAt": "2026-12-12T08:33:26.854Z",
-  "expiresAt": "2026-12-13T10:33:25.425Z",
+  "runId": "48983288592",
+  "generatedAt": "2026-12-12T14:21:09.082Z",
+  "expiresAt": "2026-12-13T16:21:07.382Z",
   "clientArtifact": true,
   "decisionIntelligence": {
     "schemaVersion": "1.3",
     "status": "pass",
-    "generatedAt": "2026-12-12T08:32:02.870Z",
-    "runId": "48951513794",
+    "generatedAt": "2026-12-12T14:19:44.232Z",
+    "runId": "48983288592",
     "refreshTrigger": "full",
     "metrics": [
       {
@@ -121,45 +121,6 @@
       }
     ],
     "eventTriggers": [
-      {
-        "id": "d39c238d46e1de311921",
-        "ruleId": "capacity-commitment",
-        "label": "CapEx·Capacity·장기 물량",
-        "priority": "quarterly",
-        "sourceId": "vllm-kv-offloading",
-        "source": "vLLM KV Offloading",
-        "sourceClass": "official",
-        "title": "KV Offloading Usage Guide - vLLM",
-        "url": "https://docs.vllm.ai/en/latest/features/kv_offloading_usage",
-        "publishedAt": "2026-01-08",
-        "changed": true
-      },
-      {
-        "id": "36701ad286e6144c1818",
-        "ruleId": "partner-codesign",
-        "label": "Customer·Foundry Co-Design",
-        "priority": "immediate",
-        "sourceId": "vllm-kv-offloading",
-        "source": "vLLM KV Offloading",
-        "sourceClass": "official",
-        "title": "KV Offloading Usage Guide - vLLM",
-        "url": "https://docs.vllm.ai/en/latest/features/kv_offloading_usage",
-        "publishedAt": "2026-01-08",
-        "changed": true
-      },
-      {
-        "id": "9e9ed51e3bb56c11c8dc",
-        "ruleId": "customer-silicon-roadmap",
-        "label": "Customer Silicon · Memory Requirement",
-        "priority": "immediate",
-        "sourceId": "vllm-kv-offloading",
-        "source": "vLLM KV Offloading",
-        "sourceClass": "official",
-        "title": "KV Offloading Usage Guide - vLLM",
-        "url": "https://docs.vllm.ai/en/latest/features/kv_offloading_usage",
-        "publishedAt": "2026-01-08",
-        "changed": true
-      },
       {
         "id": "385b5b41ab6e4924c46c",
         "ruleId": "capacity-commitment",
@@ -276,17 +237,56 @@
         "url": "https://www.trendforce.com/news/2026/08/14/news-sandisk-reportedly-tapes-out-first-hbf-product-targets-2027-samples-and-2028-production",
         "publishedAt": "2026-08-14",
         "changed": false
+      },
+      {
+        "id": "595c699f2458ada3e5c6",
+        "ruleId": "capacity-commitment",
+        "label": "CapEx·Capacity·장기 물량",
+        "priority": "quarterly",
+        "sourceId": "skhynix-newsroom",
+        "source": "SK hynix Newsroom",
+        "sourceClass": "official",
+        "title": "SK hynix Invests 54 Trillion Won in Yongin Y2 and Cheongju M17 to Secure Mid-to-Long-Term Production Base for AI Memory Demand",
+        "url": "https://news.skhynix.com/en/fab-facility-investment-2026",
+        "publishedAt": "2026-08-07",
+        "changed": false
+      },
+      {
+        "id": "0b3bb5c557df92f72dea",
+        "ruleId": "customer-silicon-roadmap",
+        "label": "Customer Silicon · Memory Requirement",
+        "priority": "immediate",
+        "sourceId": "marvell-custom-hbm",
+        "source": "Marvell Custom HBM Compute",
+        "sourceClass": "official",
+        "title": "Accelerating AI Infrastructure with Marvell Structera A and SK hynix CXL Memory: Enabling Efficient Near-Memory Processing",
+        "url": "https://www.marvell.com/blogs/accelerating-ai-infrastructure-marvell-structera-sk-hynix-cxl-memory.html",
+        "publishedAt": "2026-08-05",
+        "changed": false
+      },
+      {
+        "id": "3f3afd7a9eb03a08f68e",
+        "ruleId": "hbf-standardization-stage",
+        "label": "HBF Standard → Lighthouse PoC",
+        "priority": "immediate",
+        "sourceId": "skhynix-newsroom",
+        "source": "SK hynix Newsroom",
+        "sourceClass": "official",
+        "title": "SK hynix Unveils First HBF Standard Specifications with Sandisk, Presenting AI Memory Solutions at ‘FMS 2026’",
+        "url": "https://news.skhynix.com/en/hbf-at-fms-2026",
+        "publishedAt": "2026-08-04",
+        "changed": false
       }
     ],
     "claimEvents": {
       "schemaVersion": "1.1",
-      "generatedAt": "2026-12-12T08:32:02.870Z",
+      "generatedAt": "2026-12-12T14:19:44.232Z",
       "stats": {
         "eligibleDocuments": 47,
         "structuredEvents": 44,
         "verifiedEvents": 39,
         "currentStages": 34,
-        "newEvents": 1,
+        "newEvents": 0,
         "contradictionReviews": 0
       },
       "events": [
@@ -858,8 +858,8 @@
             "refreshMode": "poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-12T08:31:56.632Z",
-            "lastUsefulObservationAt": "2026-12-12T08:31:56.632Z",
+            "lastSuccessAt": "2026-12-12T14:19:38.326Z",
+            "lastUsefulObservationAt": "2026-12-12T14:19:38.326Z",
             "usefulObservation": true,
             "eventYield": 4
           },
@@ -870,8 +870,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-12T08:31:56.632Z",
-            "lastUsefulObservationAt": "2026-12-12T08:31:56.632Z",
+            "lastSuccessAt": "2026-12-12T14:19:38.326Z",
+            "lastUsefulObservationAt": "2026-12-12T14:19:38.326Z",
             "usefulObservation": true,
             "eventYield": 0
           },
@@ -882,7 +882,7 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-12T08:31:56.632Z",
+            "lastSuccessAt": "2026-12-12T14:19:38.326Z",
             "usefulObservation": false,
             "eventYield": 0
           },
@@ -893,8 +893,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-12T08:31:56.632Z",
-            "lastUsefulObservationAt": "2026-12-12T08:31:56.632Z",
+            "lastSuccessAt": "2026-12-12T14:19:38.326Z",
+            "lastUsefulObservationAt": "2026-12-12T14:19:38.326Z",
             "usefulObservation": true,
             "eventYield": 1
           },
@@ -905,8 +905,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-12T08:31:56.632Z",
-            "lastUsefulObservationAt": "2026-12-12T08:31:56.632Z",
+            "lastSuccessAt": "2026-12-12T14:19:38.326Z",
+            "lastUsefulObservationAt": "2026-12-12T14:19:38.326Z",
             "usefulObservation": true,
             "eventYield": 2
           },
@@ -917,8 +917,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-12T08:31:56.632Z",
-            "lastUsefulObservationAt": "2026-12-12T08:31:56.632Z",
+            "lastSuccessAt": "2026-12-12T14:19:38.326Z",
+            "lastUsefulObservationAt": "2026-12-12T14:19:38.326Z",
             "usefulObservation": true,
             "eventYield": 1
           },
@@ -929,7 +929,7 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-12T08:31:56.632Z",
+            "lastSuccessAt": "2026-12-12T14:19:38.326Z",
             "usefulObservation": false,
             "eventYield": 0
           },
@@ -940,8 +940,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-12T08:31:56.632Z",
-            "lastUsefulObservationAt": "2026-12-12T08:31:56.632Z",
+            "lastSuccessAt": "2026-12-12T14:19:38.326Z",
+            "lastUsefulObservationAt": "2026-12-12T14:19:38.326Z",
             "usefulObservation": true,
             "eventYield": 3
           },
@@ -952,8 +952,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-12T08:31:56.632Z",
-            "lastUsefulObservationAt": "2026-12-12T08:31:56.632Z",
+            "lastSuccessAt": "2026-12-12T14:19:38.326Z",
+            "lastUsefulObservationAt": "2026-12-12T14:19:38.326Z",
             "usefulObservation": true,
             "eventYield": 1
           },
@@ -964,8 +964,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-12T08:31:56.632Z",
-            "lastUsefulObservationAt": "2026-12-12T08:31:56.632Z",
+            "lastSuccessAt": "2026-12-12T14:19:38.326Z",
+            "lastUsefulObservationAt": "2026-12-12T14:19:38.326Z",
             "usefulObservation": true,
             "eventYield": 1
           },
@@ -976,8 +976,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-12T08:31:56.632Z",
-            "lastUsefulObservationAt": "2026-12-12T08:31:56.632Z",
+            "lastSuccessAt": "2026-12-12T14:19:38.326Z",
+            "lastUsefulObservationAt": "2026-12-12T14:19:38.326Z",
             "usefulObservation": true,
             "eventYield": 2
           },
@@ -988,8 +988,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-12T08:31:56.632Z",
-            "lastUsefulObservationAt": "2026-12-12T08:31:56.632Z",
+            "lastSuccessAt": "2026-12-12T14:19:38.326Z",
+            "lastUsefulObservationAt": "2026-12-12T14:19:38.326Z",
             "usefulObservation": true,
             "eventYield": 2
           },
@@ -1000,8 +1000,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-12T08:31:56.632Z",
-            "lastUsefulObservationAt": "2026-12-12T08:31:56.632Z",
+            "lastSuccessAt": "2026-12-12T14:19:38.326Z",
+            "lastUsefulObservationAt": "2026-12-12T14:19:38.326Z",
             "usefulObservation": true,
             "eventYield": 3
           },
@@ -1012,8 +1012,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-12T08:31:56.632Z",
-            "lastUsefulObservationAt": "2026-12-12T08:31:56.632Z",
+            "lastSuccessAt": "2026-12-12T14:19:38.326Z",
+            "lastUsefulObservationAt": "2026-12-12T14:19:38.326Z",
             "usefulObservation": true,
             "eventYield": 1
           },
@@ -1024,8 +1024,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-12T08:31:56.632Z",
-            "lastUsefulObservationAt": "2026-12-12T08:31:56.632Z",
+            "lastSuccessAt": "2026-12-12T14:19:38.326Z",
+            "lastUsefulObservationAt": "2026-12-12T14:19:38.326Z",
             "usefulObservation": true,
             "eventYield": 1
           },
@@ -1036,7 +1036,7 @@
             "refreshMode": "poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-12T08:31:56.632Z",
+            "lastSuccessAt": "2026-12-12T14:19:38.326Z",
             "usefulObservation": false,
             "eventYield": 0
           },
@@ -1047,8 +1047,8 @@
             "refreshMode": "poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-12T08:31:56.632Z",
-            "lastUsefulObservationAt": "2026-12-12T08:31:56.632Z",
+            "lastSuccessAt": "2026-12-12T14:19:38.326Z",
+            "lastUsefulObservationAt": "2026-12-12T14:19:38.326Z",
             "usefulObservation": true,
             "eventYield": 2
           },
@@ -1059,8 +1059,8 @@
             "refreshMode": "poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-12T08:31:56.632Z",
-            "lastUsefulObservationAt": "2026-12-12T08:31:56.632Z",
+            "lastSuccessAt": "2026-12-12T14:19:38.326Z",
+            "lastUsefulObservationAt": "2026-12-12T14:19:38.326Z",
             "usefulObservation": true,
             "eventYield": 1
           },
@@ -1071,8 +1071,8 @@
             "refreshMode": "poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-12T08:31:56.632Z",
-            "lastUsefulObservationAt": "2026-12-12T08:31:56.632Z",
+            "lastSuccessAt": "2026-12-12T14:19:38.326Z",
+            "lastUsefulObservationAt": "2026-12-12T14:19:38.326Z",
             "usefulObservation": true,
             "eventYield": 0
           },
@@ -1083,8 +1083,8 @@
             "refreshMode": "poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-12T08:31:56.632Z",
-            "lastUsefulObservationAt": "2026-12-12T08:31:56.632Z",
+            "lastSuccessAt": "2026-12-12T14:19:38.326Z",
+            "lastUsefulObservationAt": "2026-12-12T14:19:38.326Z",
             "usefulObservation": true,
             "eventYield": 0
           },
@@ -1095,8 +1095,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-12T08:31:56.632Z",
-            "lastUsefulObservationAt": "2026-12-12T08:31:56.632Z",
+            "lastSuccessAt": "2026-12-12T14:19:38.326Z",
+            "lastUsefulObservationAt": "2026-12-12T14:19:38.326Z",
             "usefulObservation": true,
             "eventYield": 1
           },
@@ -1107,8 +1107,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-12T08:31:56.632Z",
-            "lastUsefulObservationAt": "2026-12-12T08:31:56.632Z",
+            "lastSuccessAt": "2026-12-12T14:19:38.326Z",
+            "lastUsefulObservationAt": "2026-12-12T14:19:38.326Z",
             "usefulObservation": true,
             "eventYield": 1
           },
@@ -1119,7 +1119,7 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-12T08:31:56.632Z",
+            "lastSuccessAt": "2026-12-12T14:19:38.326Z",
             "usefulObservation": false,
             "eventYield": 0
           },
@@ -1130,8 +1130,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-12T08:31:56.632Z",
-            "lastUsefulObservationAt": "2026-12-12T08:31:56.632Z",
+            "lastSuccessAt": "2026-12-12T14:19:38.326Z",
+            "lastUsefulObservationAt": "2026-12-12T14:19:38.326Z",
             "usefulObservation": true,
             "eventYield": 1
           },
@@ -1142,8 +1142,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-12T08:31:56.632Z",
-            "lastUsefulObservationAt": "2026-12-12T08:31:56.632Z",
+            "lastSuccessAt": "2026-12-12T14:19:38.326Z",
+            "lastUsefulObservationAt": "2026-12-12T14:19:38.326Z",
             "usefulObservation": true,
             "eventYield": 1
           },
@@ -1164,8 +1164,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-12T08:31:56.632Z",
-            "lastUsefulObservationAt": "2026-12-12T08:31:56.632Z",
+            "lastSuccessAt": "2026-12-12T14:19:38.326Z",
+            "lastUsefulObservationAt": "2026-12-12T14:19:38.326Z",
             "usefulObservation": true,
             "eventYield": 1
           },
@@ -1176,7 +1176,7 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched-metadata",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-12T08:31:56.632Z",
+            "lastSuccessAt": "2026-12-12T14:19:38.326Z",
             "usefulObservation": false,
             "eventYield": 0
           },
@@ -1187,8 +1187,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-12T08:31:56.632Z",
-            "lastUsefulObservationAt": "2026-12-12T08:31:56.632Z",
+            "lastSuccessAt": "2026-12-12T14:19:38.326Z",
+            "lastUsefulObservationAt": "2026-12-12T14:19:38.326Z",
             "usefulObservation": true,
             "eventYield": 1
           },
@@ -1199,7 +1199,7 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-12T08:31:56.632Z",
+            "lastSuccessAt": "2026-12-12T14:19:38.326Z",
             "usefulObservation": false,
             "eventYield": 0
           },
@@ -1210,8 +1210,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-12T08:31:56.632Z",
-            "lastUsefulObservationAt": "2026-12-12T08:31:56.632Z",
+            "lastSuccessAt": "2026-12-12T14:19:38.326Z",
+            "lastUsefulObservationAt": "2026-12-12T14:19:38.326Z",
             "usefulObservation": true,
             "eventYield": 1
           },
@@ -1222,8 +1222,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-12T08:31:56.632Z",
-            "lastUsefulObservationAt": "2026-12-12T08:31:56.632Z",
+            "lastSuccessAt": "2026-12-12T14:19:38.326Z",
+            "lastUsefulObservationAt": "2026-12-12T14:19:38.326Z",
             "usefulObservation": true,
             "eventYield": 1
           },
@@ -1234,8 +1234,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-12T08:31:56.632Z",
-            "lastUsefulObservationAt": "2026-12-12T08:31:56.632Z",
+            "lastSuccessAt": "2026-12-12T14:19:38.326Z",
+            "lastUsefulObservationAt": "2026-12-12T14:19:38.326Z",
             "usefulObservation": true,
             "eventYield": 0
           },
@@ -1246,8 +1246,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-12T08:31:56.632Z",
-            "lastUsefulObservationAt": "2026-12-12T08:31:56.632Z",
+            "lastSuccessAt": "2026-12-12T14:19:38.326Z",
+            "lastUsefulObservationAt": "2026-12-12T14:19:38.326Z",
             "usefulObservation": true,
             "eventYield": 1
           },
@@ -1258,8 +1258,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-12T08:31:56.632Z",
-            "lastUsefulObservationAt": "2026-12-12T08:31:56.632Z",
+            "lastSuccessAt": "2026-12-12T14:19:38.326Z",
+            "lastUsefulObservationAt": "2026-12-12T14:19:38.326Z",
             "usefulObservation": true,
             "eventYield": 0
           },
@@ -1270,8 +1270,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-12T08:31:56.632Z",
-            "lastUsefulObservationAt": "2026-12-12T08:31:56.632Z",
+            "lastSuccessAt": "2026-12-12T14:19:38.326Z",
+            "lastUsefulObservationAt": "2026-12-12T14:19:38.326Z",
             "usefulObservation": true,
             "eventYield": 1
           },
@@ -1282,8 +1282,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-12T08:31:56.632Z",
-            "lastUsefulObservationAt": "2026-12-12T08:31:56.632Z",
+            "lastSuccessAt": "2026-12-12T14:19:38.326Z",
+            "lastUsefulObservationAt": "2026-12-12T14:19:38.326Z",
             "usefulObservation": true,
             "eventYield": 2
           },
@@ -1294,7 +1294,7 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-12T08:31:56.632Z",
+            "lastSuccessAt": "2026-12-12T14:19:38.326Z",
             "usefulObservation": false,
             "eventYield": 0
           },
@@ -1329,7 +1329,7 @@
           "decisionStage": "CUSTOMER_QUALIFICATION",
           "deliverable": "Customer Fact Base · Pain Map · Requirement Matrix · Memory Proposal",
           "status": "DECISION_READY",
-          "updatedAt": "2026-12-12T08:32:02.870Z",
+          "updatedAt": "2026-12-12T14:19:44.232Z",
           "whatChanged": "HBM4 상업화 신호를 고객별 Custom Qualification·계약 Gate로 전환할 것인가",
           "latestSignal": "Memory industry · HBF · DISCLOSED",
           "sourceStage": "DISCLOSED",
@@ -1455,7 +1455,7 @@
           "decisionStage": "ARCHITECTURE_BENCHMARK",
           "deliverable": "Workload Trace · Bottleneck Tree · Architecture Benchmark · TCO",
           "status": "DECISION_READY",
-          "updatedAt": "2026-12-12T08:32:02.870Z",
+          "updatedAt": "2026-12-12T14:19:44.232Z",
           "whatChanged": "KV Cache 지배 병목을 HBM·Host DRAM/CXL·eSSD 계층화로 낮출 것인가",
           "latestSignal": "Memory industry · HBF · DISCLOSED",
           "sourceStage": "DISCLOSED",
@@ -1582,7 +1582,7 @@
           "decisionStage": "BUSINESS_CASE",
           "deliverable": "Tech/Market Insight · Opportunity Thesis · Partner Screen · Business Case",
           "status": "DECISION_READY",
-          "updatedAt": "2026-12-12T08:32:02.870Z",
+          "updatedAt": "2026-12-12T14:19:44.232Z",
           "whatChanged": "RAG·Agentic AI의 Memory Tier를 CXL Pool·AI-N/HBF 서비스로 확장할 것인가",
           "latestSignal": "Memory industry · HBF · DISCLOSED",
           "sourceStage": "DISCLOSED",
@@ -1709,7 +1709,7 @@
           "decisionStage": "SCALE_GATE",
           "deliverable": "Partner Model · Execution Roadmap · RACI · KPI/Trigger/Kill Dashboard",
           "status": "DECISION_READY",
-          "updatedAt": "2026-12-12T08:32:02.870Z",
+          "updatedAt": "2026-12-12T14:19:44.232Z",
           "whatChanged": "전력·냉각·Fabric·Storage Gate를 통과한 Rack Cell만 파트너와 확장할 것인가",
           "latestSignal": "Memory industry · HBF · DISCLOSED",
           "sourceStage": "DISCLOSED",
@@ -1834,7 +1834,7 @@
       "catalogCoverage": {
         "configured": 147,
         "observed": 9,
-        "fresh": 5,
+        "fresh": 6,
         "observationRatePct": 6.1,
         "officialConfigured": 123,
         "officialObserved": 2,
@@ -2096,10 +2096,10 @@
         "documents": 167,
         "chunks": 612,
         "added": 0,
-        "changed": 1,
-        "unchanged": 46,
+        "changed": 0,
+        "unchanged": 47,
         "retained": 120,
-        "reindexed": 1
+        "reindexed": 0
       },
       "packs": [
         {
@@ -2489,13 +2489,13 @@
       },
       "coverage": {
         "currentPct": 95.9,
-        "previousPct": 95.1
+        "previousPct": 95.9
       },
       "timestamps": {
         "sourceChangeDetectedAt": "2026-12-12T08:31:56.632Z",
         "indexedAt": "2026-12-12T08:32:02.870Z"
       },
-      "generatedAt": "2026-12-12T08:32:02.870Z"
+      "generatedAt": "2026-12-12T14:19:44.232Z"
     },
     "evaluation": {
       "framework": "grounded-retrieval-quality-loop",
@@ -2514,7 +2514,7 @@
   },
   "strategyBoard": {
     "schemaVersion": "1.0",
-    "generatedAt": "2026-12-12T08:33:26.854Z",
+    "generatedAt": "2026-12-12T14:21:09.082Z",
     "status": "evidence-connected",
     "tech": {
       "eyebrow": "TECH & MARKET INSIGHTS",
@@ -22384,7 +22384,7 @@
       "competitiveDynamics": {
         "eyebrow": "COMPETITIVE DYNAMICS · VALUE CHAIN",
         "description": "AI 수요 → 가속기 → ASIC → 파운드리·패키징 → 네트워크 → 메모리 → OEM/ODM · 공식 원문 관계만",
-        "updatedAt": "2026-12-12T08:33:26.854Z",
+        "updatedAt": "2026-12-12T14:21:09.082Z",
         "defaultView": "skhynixVerified",
         "views": {
           "skhynixVerified": {
@@ -39408,7 +39408,7 @@
       ],
       "whatChanged": {
         "windowDays": 7,
-        "generatedAt": "2026-12-12T08:32:03.203Z",
+        "generatedAt": "2026-12-12T14:19:44.562Z",
         "items": [],
         "newItems": [],
         "newCount": 0,
@@ -39540,7 +39540,7 @@
           }
         ],
         "freshness": "fresh",
-        "ageDays": 1
+        "ageDays": 2
       },
       {
         "title": "AI 부족에서 과잉까지: 2030년까지 NAND의 고위험 여정",
@@ -39561,7 +39561,7 @@
           }
         ],
         "freshness": "fresh",
-        "ageDays": 1
+        "ageDays": 2
       },
       {
         "title": "Kioxia는 에이전트 AI 및 SSD 수요를 위해 2026년 R&D 지출을 60% 늘림",
@@ -39582,7 +39582,7 @@
           }
         ],
         "freshness": "fresh",
-        "ageDays": 1
+        "ageDays": 2
       },
       {
         "title": "AWS는 AI 에이전트가 여러 도구에서 장기 메모리를 공유할 수 있도록 NeptuneMemory를 오픈 소스로 제공",
@@ -39603,13 +39603,13 @@
           }
         ],
         "freshness": "fresh",
-        "ageDays": 1
+        "ageDays": 2
       },
       {
-        "title": "Micron, 자동차 LPDDR6 샘플 출하로 물리적 AI 발전",
-        "summary": "마이크론은 자격을 갖춘 자동차 등급 LPDDR6 메모리 샘플을 최초로 출하해 차세대 소프트웨어 정의 차량(SDV) 개발을 가속화하는 동시에 범용 로봇과 휴머노이드 로봇을 포함한 광범위한 물리적 AI 시스템의 기반을 마련했다고 밝혔음",
-        "url": "https://www.digitimes.com/news/a20261211PD236/micron-automotive-lpddr-bandwidth-data-development.html",
-        "source": "digitimes.com",
+        "title": "Corsair는 구겨진 종이에 1,000달러짜리 64GB 메모리 키트를 포장하여 우편함에 보관",
+        "summary": "Reddit 사용자는 직접 주문한 Corsair Vengeance DDR5-6000 64GB 메모리 키트가 구겨진 종이와 함께 판지 상자 안에 들어 있는 우편함에 남겨졌다고 말함",
+        "url": "https://www.tomshardware.com/pc-components/ram/corsair-packs-usd1-000-64gb-memory-kit-in-crumpled-paper-and-leaves-it-in-mailbox-carrier-drops-ddr5-in-mailbox-despite-absolutely-required-mandatory-in-person-signature",
+        "source": "tomshardware.com",
         "publishedAt": "2026-12-12",
         "sourceClass": "authoritative-media",
         "evidenceLevel": "Watch",
@@ -39620,14 +39620,14 @@
           }
         ],
         "freshness": "fresh",
-        "ageDays": 0
+        "ageDays": 1
       },
       {
-        "title": "플래시 가격이 떨어지면서 SSD는 더 저렴해질 준비가 되어 있음 · 현물 가격의 급격한 하락은 온라인에서 더 많은 용량을 제공하는 것과 충돌할 것",
-        "summary": "2028년은 더 많은 플래시와 (희망적으로) 더 저렴한 SSD를 볼 수 있는 시기인 것 같음",
-        "url": "https://www.tomshardware.com/pc-components/ssds/with-flash-prices-dropping-ssds-are-primed-to-get-cheaper-steep-declines-in-spot-pricing-are-set-to-collide-with-more-capacity-coming-online",
-        "source": "tomshardware.com",
-        "publishedAt": "2026-12-11",
+        "title": "Micron, 자동차 LPDDR6 샘플 출하로 물리적 AI 발전",
+        "summary": "마이크론은 자격을 갖춘 자동차 등급 LPDDR6 메모리 샘플을 최초로 출하해 차세대 소프트웨어 정의 차량(SDV) 개발을 가속화하는 동시에 범용 로봇과 휴머노이드 로봇을 포함한 광범위한 물리적 AI 시스템의 기반을 마련했다고 밝혔음",
+        "url": "https://www.digitimes.com/news/a20261211PD236/micron-automotive-lpddr-bandwidth-data-development.html",
+        "source": "digitimes.com",
+        "publishedAt": "2026-12-12",
         "sourceClass": "authoritative-media",
         "evidenceLevel": "Watch",
         "topics": [
@@ -39924,8 +39924,8 @@
       },
       "enabled": true
     },
-    "runId": "48951513794",
-    "generatedAt": "2026-12-12T08:33:26.854Z",
+    "runId": "48983288592",
+    "generatedAt": "2026-12-12T14:21:09.082Z",
     "liveEvidenceCount": 3,
     "automation": {
       "taxonomy": "three-pillar-mece",
@@ -40263,8 +40263,8 @@
         "gate": "Thermal · Reliability · Density · Supply · Commercial Ramp"
       }
     ],
-    "runId": "48951513794",
-    "generatedAt": "2026-12-12T08:33:26.854Z",
+    "runId": "48983288592",
+    "generatedAt": "2026-12-12T14:21:09.082Z",
     "sources": [
       {
         "id": "skhynix-dtf-2026",
@@ -41050,8 +41050,8 @@
       "scheduleHours": 6,
       "failClosed": true
     },
-    "generatedAt": "2026-12-12T08:33:26.854Z",
-    "runId": "48951513794"
+    "generatedAt": "2026-12-12T14:21:09.082Z",
+    "runId": "48983288592"
   },
   "workloadOptimization": {
     "title": "Data Center Workload Optimization · Bottleneck-to-PoC",
@@ -41434,8 +41434,8 @@
       }
     ],
     "currentSignals": [],
-    "generatedAt": "2026-12-12T08:33:26.854Z",
-    "runId": "48951513794"
+    "generatedAt": "2026-12-12T14:21:09.082Z",
+    "runId": "48983288592"
   },
   "agentCouncil": {
     "title": "AI Infra Planning Agent Council",
@@ -41738,7 +41738,7 @@
           "pending": true,
           "title": "eSSD를 AI 추론의 독립 성장축으로 운영",
           "summary": "RAG의 Index·Cache·Document 경로에서 DRAM/CXL과 TLC/QLC eSSD를 어떻게 배치해야 P99 · 신뢰성·Cost/Query가 개선되는가?",
-          "publishedAt": "2026-12-12T08:33:26.854Z"
+          "publishedAt": "2026-12-12T14:21:09.082Z"
         },
         "evidenceCount": 14,
         "signals": [
@@ -41868,7 +41868,7 @@
           "evidenceLevel": "Reported",
           "sourceClass": "authoritative-media"
         },
-        "evidenceCount": 2,
+        "evidenceCount": 3,
         "signals": [
           [
             "Reported · AUTHORITATIVE-MEDIA",
@@ -42136,7 +42136,7 @@
           "pending": true,
           "title": "검증 결과를 반복 가능한 공동사업 패키지로 전환",
           "summary": "AI 개발사·데이터센터·OEM·컨설팅 파트너를 어떤 RACI로 묶어 Pain 진단부터 Qualification·반복주문까지 연결할 것인가?",
-          "publishedAt": "2026-12-12T08:33:26.854Z"
+          "publishedAt": "2026-12-12T14:21:09.082Z"
         },
         "evidenceCount": 6,
         "signals": [
