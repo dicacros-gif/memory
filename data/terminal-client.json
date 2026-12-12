@@ -1,9 +1,9 @@
 {
   "schemaVersion": "1.0",
   "clientArtifact": true,
-  "runId": "48983288592",
-  "generatedAt": "2026-12-12T14:21:09.082Z",
-  "expiresAt": "2026-12-13T16:21:07.382Z",
+  "runId": "49020853374",
+  "generatedAt": "2026-12-12T20:31:08.989Z",
+  "expiresAt": "2026-12-13T22:31:06.671Z",
   "collectedAt": "2026-12-02T02:45:24Z",
   "providers": {
     "openbb": {
@@ -75,14 +75,14 @@
         "label": "비중축소",
         "labelEn": "Underweight"
       },
-      "composite": -0.05,
+      "composite": 0.05,
       "conviction": {
         "id": "low",
         "label": "낮음"
       },
       "coverage": 100,
       "headline": "글로벌 메모리 업종 비중축소",
-      "summary": "우호 이익 모멘텀, AI 수요 / 부담 메모리 가격 사이클, 주가 위치·기대 반영 / 점검 지표 경고 2개 · 폐기 조건 2개",
+      "summary": "우호 이익 모멘텀, AI 수요, 중국·환율 위험 / 부담 메모리 가격 사이클, 주가 위치·기대 반영 / 점검 지표 경고 2개 · 폐기 조건 2개",
       "tactic": "비중 축소 · 재고와 가격 반등 확인 전 신규 매수 자제",
       "override": "논지 폐기 조건 2개 충족 → 중립에서 한 단계 하향",
       "keyMessages": [
@@ -109,7 +109,7 @@
         }
       ],
       "change": {
-        "direction": "flat",
+        "direction": "up",
         "prior": {
           "asOf": "2026-12-11",
           "composite": -0.05,
@@ -118,7 +118,10 @@
           "kills": 2,
           "warns": 2
         },
-        "items": []
+        "items": [
+          "종합 점수 −0.05 → +0.05",
+          "중국·환율 위험 0 → +1"
+        ]
       }
     },
     "factors": [
@@ -172,9 +175,9 @@
         "id": "risk",
         "label": "중국·환율 위험",
         "weight": 0.1,
-        "score": 0,
-        "weighted": 0,
-        "verdict": "중국 신호 17 · 환율 위험 제한적",
+        "score": 1,
+        "weighted": 0.1,
+        "verdict": "중국 신호 13 · 환율 위험 제한적",
         "soWhat": "외생 위험이 판단을 바꿀 수준 아님"
       }
     ],
@@ -307,7 +310,7 @@
         "id": "bull",
         "label": "Bull",
         "title": "공급 제약이 이익으로 추가 전이",
-        "probability": 10,
+        "probability": 12,
         "reference": "바스켓 52주 고점 대비 −59.3% · 1년 +187%",
         "watch": [
           {
@@ -374,7 +377,7 @@
         "id": "bear",
         "label": "Bear",
         "title": "재고 증가와 가격 하락이 동시 진행",
-        "probability": 40,
+        "probability": 38,
         "reference": "바스켓 가용 이력 최대 낙폭 중앙값 −64.7% · 하방 크기 참고",
         "watch": [
           {
@@ -904,7 +907,7 @@
       },
       {
         "asOf": "2026-12-12",
-        "composite": -0.05,
+        "composite": 0.05,
         "stance": "underweight",
         "conviction": "low",
         "kills": 2,
@@ -40101,7 +40104,7 @@
       "kind": "계약",
       "last": 310,
       "asOf": "2026-10-30",
-      "ageDays": 43,
+      "ageDays": 44,
       "chg30": 14.81,
       "chg90": 16.98,
       "chg365": 507.84,
@@ -40135,7 +40138,7 @@
       "kind": "계약",
       "last": 165,
       "asOf": "2026-10-30",
-      "ageDays": 43,
+      "ageDays": 44,
       "chg30": 24.06,
       "chg90": 26.92,
       "chg365": 516.82,
@@ -40169,7 +40172,7 @@
       "kind": "현물",
       "last": 1565,
       "asOf": "2026-11-30",
-      "ageDays": 12,
+      "ageDays": 13,
       "chg30": -27.71,
       "chg90": -13.06,
       "chg365": 311.84,
@@ -40233,7 +40236,7 @@
       "kind": "현물",
       "last": 12.562,
       "asOf": "2026-11-30",
-      "ageDays": 12,
+      "ageDays": 13,
       "chg30": 0.71,
       "chg90": 6.58,
       "chg365": 238.78,
@@ -40308,7 +40311,7 @@
       "kind": "현물",
       "last": 12.659,
       "asOf": "2026-11-30",
-      "ageDays": 12,
+      "ageDays": 13,
       "chg30": -25.02,
       "chg90": -38.87,
       "chg365": 70.58,
@@ -40383,7 +40386,7 @@
       "kind": "현물",
       "last": 16.646,
       "asOf": "2026-11-30",
-      "ageDays": 12,
+      "ageDays": 13,
       "chg30": -9.36,
       "chg90": -0.96,
       "chg365": 298.23,
@@ -40489,12 +40492,12 @@
       "label": "PC SSD 1TB 계약",
       "group": "NAND",
       "kind": "계약",
-      "last": 321,
-      "asOf": "2026-08-05",
-      "ageDays": 129,
-      "chg30": 18.84,
-      "chg90": 18.84,
-      "chg365": 351.48,
+      "last": 335.13,
+      "asOf": "2026-10-29",
+      "ageDays": 45,
+      "chg30": 4.4,
+      "chg90": 24.08,
+      "chg365": 357.83,
       "spark": [
         60.9,
         64.6,
@@ -40502,7 +40505,8 @@
         73.2,
         153.9,
         270.1,
-        321
+        321,
+        335.13
       ],
       "sourceUrl": "https://www.trendforce.com/price/flash/flash_spot"
     }
@@ -48024,14 +48028,6 @@
       },
       {
         "date": "2026-12-11",
-        "title": "CXMT DDR5 RAM: 가격, 전체 라인업, 내역 및 구매처",
-        "source": "originalpricing.com",
-        "url": "https://originalpricing.com/cxmt-ddr5-ram-price/",
-        "category": "dram",
-        "lang": "ko"
-      },
-      {
-        "date": "2026-12-11",
         "title": "메모리 벽 확장: AI용 Sandisk의 고대역폭 플래시 뒤에 ..",
         "source": "sandisk.com",
         "url": "https://www.sandisk.com/company/newsroom/blogs/2025/scaling-beyond-the-wall-inside-sandisks-high-bandwidth-flash-for-ai",
@@ -48068,14 +48064,6 @@
         "source": "digitimes.com",
         "url": "https://www.digitimes.com/news/a20261211VL222/demand-chairman-sk-group-sk-hynix-chips.html",
         "category": "aidemand",
-        "lang": "ko"
-      },
-      {
-        "date": "2026-12-11",
-        "title": "Solidigm, 새로운 공동 CEO Xin Guo와 Richard Chin 발표",
-        "source": "news.solidigm.com",
-        "url": "https://news.solidigm.com/en-WW/266116-solidigm-announces-new-co-ceos-xin-guo-and-richard-chin/",
-        "category": "nand",
         "lang": "ko"
       },
       {
@@ -48127,35 +48115,19 @@
         "lang": "ko"
       },
       {
-        "date": "2026-12-09",
-        "title": "Global retail SSD shipments fell 19% in 2025 amid sky-high NAND prices",
-        "source": "tomshardware.com",
-        "url": "https://www.tomshardware.com/pc-components/ssds/global-retail-ssd-shipments-fell-19-percent-in-2025-amid-sky-high-nand-prices-seven-of-the-top-10-brands-are-now-chinese-as-smaller-firms-get-pushed-out",
+        "date": "2026-12-10",
+        "title": "뉴스 아카이브 | 솔리다임 뉴스룸",
+        "source": "news.solidigm.com",
+        "url": "https://news.solidigm.com/en-WW/releases/",
         "category": "nand",
         "lang": "ko"
       },
       {
         "date": "2026-12-09",
-        "title": "SSD pricing relief could be coming as flash pricing plummets more than 20% in spot market as demand weakens",
+        "title": "NAND 가격이 치솟으면서 2025년 글로벌 소매 SSD 출하량이 19% 감소했음",
         "source": "tomshardware.com",
-        "url": "https://www.tomshardware.com/pc-components/ssds/ssd-pricing-relief-could-be-coming-as-flash-pricing-plummets-more-than-20-percent-in-spot-market-as-demand-weakens-ddr5-memory-spot-prices-also-slip-by-just-over-4-percent",
-        "category": "aidemand",
-        "lang": "ko"
-      },
-      {
-        "date": "2026-12-09",
-        "title": "Inventive PC owner stacks 14 thermal pads to successfully solve SSD overheating, drops temps by 36 degrees",
-        "source": "tomshardware.com",
-        "url": "https://www.tomshardware.com/pc-components/thermal-paste/inventive-pc-owner-stacks-14-thermal-pads-to-successfully-solve-ssd-overheating-drops-temps-by-36-degrees-21mm-of-pads-provide-contact-to-cases-metal-chassis-dissipating-heat",
-        "category": "aidemand",
-        "lang": "ko"
-      },
-      {
-        "date": "2026-12-09",
-        "title": "MiniMax open-sources MFlashKV, software that lets AI chips read SSDs directly",
-        "source": "tomshardware.com",
-        "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/chinese-ai-lab-open-sources-method-to-offload-ai-memory-bottleneck-from-hbm-to-ssds-minimaxs-mflashkv-allows-company-to-retain-performance-similar-to-hbm-at-176x-lower-cost",
-        "category": "aidemand",
+        "url": "https://www.tomshardware.com/pc-components/ssds/global-retail-ssd-shipments-fell-19-percent-in-2025-amid-sky-high-nand-prices-seven-of-the-top-10-brands-are-now-chinese-as-smaller-firms-get-pushed-out",
+        "category": "nand",
         "lang": "ko"
       },
       {

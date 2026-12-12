@@ -1,8 +1,8 @@
 {
   "schemaVersion": "1.0",
   "clientArtifact": true,
-  "runId": "48983288592",
-  "generatedAt": "2026-12-12T14:21:09.082Z",
+  "runId": "49020853374",
+  "generatedAt": "2026-12-12T20:31:08.989Z",
   "market": {
     "markets": {
       "us": {
@@ -156,7 +156,7 @@
     "asOf": "2026-12-11"
   },
   "evidence": {
-    "newsPromoted": 42,
+    "newsPromoted": 37,
     "sourceDocuments": 167,
     "verifiedEvents": 39,
     "decisionReadyBriefs": 4,
@@ -173,7 +173,7 @@
       "asOf": "2026-12-11"
     }
   },
-  "expiresAt": "2026-12-13T16:21:07.382Z",
+  "expiresAt": "2026-12-13T22:31:06.671Z",
   "asOf": "2026-12-12",
   "modelVersion": "1.0",
   "verdict": {
@@ -183,14 +183,14 @@
       "label": "비중축소",
       "labelEn": "Underweight"
     },
-    "composite": -0.05,
+    "composite": 0.05,
     "conviction": {
       "id": "low",
       "label": "낮음"
     },
     "coverage": 100,
     "headline": "글로벌 메모리 업종 비중축소",
-    "summary": "우호 이익 모멘텀, AI 수요 / 부담 메모리 가격 사이클, 주가 위치·기대 반영 / 점검 지표 경고 2개 · 폐기 조건 2개",
+    "summary": "우호 이익 모멘텀, AI 수요, 중국·환율 위험 / 부담 메모리 가격 사이클, 주가 위치·기대 반영 / 점검 지표 경고 2개 · 폐기 조건 2개",
     "tactic": "비중 축소 · 재고와 가격 반등 확인 전 신규 매수 자제",
     "override": "논지 폐기 조건 2개 충족 → 중립에서 한 단계 하향",
     "keyMessages": [
@@ -217,7 +217,7 @@
       }
     ],
     "change": {
-      "direction": "flat",
+      "direction": "up",
       "prior": {
         "asOf": "2026-12-11",
         "composite": -0.05,
@@ -226,7 +226,10 @@
         "kills": 2,
         "warns": 2
       },
-      "items": []
+      "items": [
+        "종합 점수 −0.05 → +0.05",
+        "중국·환율 위험 0 → +1"
+      ]
     }
   },
   "factors": [
@@ -449,16 +452,16 @@
       "id": "risk",
       "label": "중국·환율 위험",
       "weight": 0.1,
-      "score": 0,
-      "weighted": 0,
-      "verdict": "중국 신호 17 · 환율 위험 제한적",
+      "score": 1,
+      "weighted": 0.1,
+      "verdict": "중국 신호 13 · 환율 위험 제한적",
       "soWhat": "외생 위험이 판단을 바꿀 수준 아님",
       "stale": false,
       "evidence": [
         {
           "label": "중국 관련 검증 신호",
-          "value": "17",
-          "detail": "이번 실행 근거 12건 · 0~100",
+          "value": "13",
+          "detail": "이번 실행 근거 9건 · 0~100",
           "asOf": "2026-12-12",
           "source": "검증 뉴스·현장 신호",
           "tone": "neutral"
@@ -511,7 +514,7 @@
           "status": "ok",
           "close": 9167.84,
           "asOf": "2026-12-11",
-          "lagDays": 0.8,
+          "lagDays": 1,
           "points": 1361,
           "ret1m": -13.2,
           "ret3m": -18,
@@ -534,7 +537,7 @@
           "status": "ok",
           "close": 127.53,
           "asOf": "2026-12-11",
-          "lagDays": 1,
+          "lagDays": 1.3,
           "points": 1351,
           "ret1m": -26.5,
           "ret3m": -39.5,
@@ -557,7 +560,7 @@
           "status": "ok",
           "close": 330.97,
           "asOf": "2026-12-11",
-          "lagDays": 1,
+          "lagDays": 1.3,
           "points": 1351,
           "ret1m": -19.7,
           "ret3m": -20.4,
@@ -588,7 +591,7 @@
           "status": "ok",
           "close": 1165000,
           "asOf": "2026-12-11",
-          "lagDays": 1.6,
+          "lagDays": 1.9,
           "points": 1321,
           "ret1m": -5.3,
           "ret3m": -36,
@@ -624,7 +627,7 @@
           "status": "ok",
           "close": 175900,
           "asOf": "2026-12-11",
-          "lagDays": 1.6,
+          "lagDays": 1.9,
           "points": 1321,
           "ret1m": -15.4,
           "ret3m": -33.6,
@@ -660,7 +663,7 @@
           "status": "ok",
           "close": 756.75,
           "asOf": "2026-12-11",
-          "lagDays": 1,
+          "lagDays": 1.3,
           "points": 1360,
           "ret1m": -6.7,
           "ret3m": -18.1,
@@ -696,7 +699,7 @@
           "status": "ok",
           "close": 85.59,
           "asOf": "2026-12-11",
-          "lagDays": 1,
+          "lagDays": 1.3,
           "points": 460,
           "ret1m": -30,
           "ret3m": -55.9,
@@ -732,7 +735,7 @@
           "status": "ok",
           "close": 8750,
           "asOf": "2026-12-11",
-          "lagDays": 1.6,
+          "lagDays": 1.9,
           "points": 481,
           "ret1m": -8.6,
           "ret3m": -55.8,
@@ -768,7 +771,7 @@
           "status": "ok",
           "close": 303.89,
           "asOf": "2026-12-11",
-          "lagDays": 1,
+          "lagDays": 1.3,
           "points": 1358,
           "ret1m": -3,
           "ret3m": -28.8,
@@ -804,7 +807,7 @@
           "status": "ok",
           "close": 509.54,
           "asOf": "2026-12-11",
-          "lagDays": 1,
+          "lagDays": 1.3,
           "points": 1351,
           "ret1m": -7.6,
           "ret3m": -36.7,
@@ -840,7 +843,7 @@
           "status": "short-history",
           "close": 39.77,
           "asOf": "2026-12-11",
-          "lagDays": 1.5,
+          "lagDays": 1.8,
           "points": 94,
           "ret1m": -2.9,
           "ret3m": -32,
@@ -988,7 +991,7 @@
       "id": "bull",
       "label": "Bull",
       "title": "공급 제약이 이익으로 추가 전이",
-      "probability": 10,
+      "probability": 12,
       "reference": "바스켓 52주 고점 대비 −59.3% · 1년 +187%",
       "watch": [
         {
@@ -1055,7 +1058,7 @@
       "id": "bear",
       "label": "Bear",
       "title": "재고 증가와 가격 하락이 동시 진행",
-      "probability": 40,
+      "probability": 38,
       "reference": "바스켓 가용 이력 최대 낙폭 중앙값 −64.7% · 하방 크기 참고",
       "watch": [
         {
@@ -1478,8 +1481,8 @@
         "rows": [
           {
             "label": "중국 관련 검증 신호",
-            "value": "17",
-            "detail": "이번 실행 근거 12건 · 0~100",
+            "value": "13",
+            "detail": "이번 실행 근거 9건 · 0~100",
             "asOf": "2026-12-12",
             "source": "검증 뉴스·현장 신호",
             "tone": "neutral"
@@ -1970,7 +1973,7 @@
     },
     {
       "asOf": "2026-12-12",
-      "composite": -0.05,
+      "composite": 0.05,
       "stance": "underweight",
       "conviction": "low",
       "kills": 2,
