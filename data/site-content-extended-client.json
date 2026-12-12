@@ -1,14 +1,14 @@
 {
   "schemaVersion": "1.1",
-  "runId": "48917602341",
-  "generatedAt": "2026-12-12T02:26:51.936Z",
-  "expiresAt": "2026-12-13T04:26:50.245Z",
+  "runId": "48951513794",
+  "generatedAt": "2026-12-12T08:33:26.854Z",
+  "expiresAt": "2026-12-13T10:33:25.425Z",
   "clientArtifact": true,
   "decisionIntelligence": {
     "schemaVersion": "1.3",
     "status": "pass",
-    "generatedAt": "2026-12-12T02:25:27.290Z",
-    "runId": "48917602341",
+    "generatedAt": "2026-12-12T08:32:02.870Z",
+    "runId": "48951513794",
     "refreshTrigger": "full",
     "metrics": [
       {
@@ -121,6 +121,45 @@
       }
     ],
     "eventTriggers": [
+      {
+        "id": "d39c238d46e1de311921",
+        "ruleId": "capacity-commitment",
+        "label": "CapEx·Capacity·장기 물량",
+        "priority": "quarterly",
+        "sourceId": "vllm-kv-offloading",
+        "source": "vLLM KV Offloading",
+        "sourceClass": "official",
+        "title": "KV Offloading Usage Guide - vLLM",
+        "url": "https://docs.vllm.ai/en/latest/features/kv_offloading_usage",
+        "publishedAt": "2026-01-08",
+        "changed": true
+      },
+      {
+        "id": "36701ad286e6144c1818",
+        "ruleId": "partner-codesign",
+        "label": "Customer·Foundry Co-Design",
+        "priority": "immediate",
+        "sourceId": "vllm-kv-offloading",
+        "source": "vLLM KV Offloading",
+        "sourceClass": "official",
+        "title": "KV Offloading Usage Guide - vLLM",
+        "url": "https://docs.vllm.ai/en/latest/features/kv_offloading_usage",
+        "publishedAt": "2026-01-08",
+        "changed": true
+      },
+      {
+        "id": "9e9ed51e3bb56c11c8dc",
+        "ruleId": "customer-silicon-roadmap",
+        "label": "Customer Silicon · Memory Requirement",
+        "priority": "immediate",
+        "sourceId": "vllm-kv-offloading",
+        "source": "vLLM KV Offloading",
+        "sourceClass": "official",
+        "title": "KV Offloading Usage Guide - vLLM",
+        "url": "https://docs.vllm.ai/en/latest/features/kv_offloading_usage",
+        "publishedAt": "2026-01-08",
+        "changed": true
+      },
       {
         "id": "385b5b41ab6e4924c46c",
         "ruleId": "capacity-commitment",
@@ -237,55 +276,16 @@
         "url": "https://www.trendforce.com/news/2026/08/14/news-sandisk-reportedly-tapes-out-first-hbf-product-targets-2027-samples-and-2028-production",
         "publishedAt": "2026-08-14",
         "changed": false
-      },
-      {
-        "id": "595c699f2458ada3e5c6",
-        "ruleId": "capacity-commitment",
-        "label": "CapEx·Capacity·장기 물량",
-        "priority": "quarterly",
-        "sourceId": "skhynix-newsroom",
-        "source": "SK hynix Newsroom",
-        "sourceClass": "official",
-        "title": "SK hynix Invests 54 Trillion Won in Yongin Y2 and Cheongju M17 to Secure Mid-to-Long-Term Production Base for AI Memory Demand",
-        "url": "https://news.skhynix.com/en/fab-facility-investment-2026",
-        "publishedAt": "2026-08-07",
-        "changed": false
-      },
-      {
-        "id": "0b3bb5c557df92f72dea",
-        "ruleId": "customer-silicon-roadmap",
-        "label": "Customer Silicon · Memory Requirement",
-        "priority": "immediate",
-        "sourceId": "marvell-custom-hbm",
-        "source": "Marvell Custom HBM Compute",
-        "sourceClass": "official",
-        "title": "Accelerating AI Infrastructure with Marvell Structera A and SK hynix CXL Memory: Enabling Efficient Near-Memory Processing",
-        "url": "https://www.marvell.com/blogs/accelerating-ai-infrastructure-marvell-structera-sk-hynix-cxl-memory.html",
-        "publishedAt": "2026-08-05",
-        "changed": false
-      },
-      {
-        "id": "3f3afd7a9eb03a08f68e",
-        "ruleId": "hbf-standardization-stage",
-        "label": "HBF Standard → Lighthouse PoC",
-        "priority": "immediate",
-        "sourceId": "skhynix-newsroom",
-        "source": "SK hynix Newsroom",
-        "sourceClass": "official",
-        "title": "SK hynix Unveils First HBF Standard Specifications with Sandisk, Presenting AI Memory Solutions at ‘FMS 2026’",
-        "url": "https://news.skhynix.com/en/hbf-at-fms-2026",
-        "publishedAt": "2026-08-04",
-        "changed": false
       }
     ],
     "claimEvents": {
       "schemaVersion": "1.1",
-      "generatedAt": "2026-12-12T02:25:27.290Z",
+      "generatedAt": "2026-12-12T08:32:02.870Z",
       "stats": {
-        "eligibleDocuments": 46,
-        "structuredEvents": 43,
-        "verifiedEvents": 38,
-        "currentStages": 33,
+        "eligibleDocuments": 47,
+        "structuredEvents": 44,
+        "verifiedEvents": 39,
+        "currentStages": 34,
         "newEvents": 1,
         "contradictionReviews": 0
       },
@@ -829,17 +829,17 @@
       "state": "DECISION_READY",
       "funnel": {
         "sourceDocuments": 167,
-        "structuredEvents": 43,
-        "verifiedEvents": 38,
+        "structuredEvents": 44,
+        "verifiedEvents": 39,
         "decisionReadyBriefs": 4,
         "executionTrackingBriefs": 0
       },
       "sourceOperations": {
         "configured": 41,
-        "observed": 35,
+        "observed": 36,
         "useful": 30,
-        "observationRatePct": 85.4,
-        "usefulYieldPct": 85.7,
+        "observationRatePct": 87.8,
+        "usefulYieldPct": 83.3,
         "sources": [
           {
             "id": "counterpoint-hbm-quarterly-share",
@@ -858,8 +858,8 @@
             "refreshMode": "poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-12T02:25:18.439Z",
-            "lastUsefulObservationAt": "2026-12-12T02:25:18.439Z",
+            "lastSuccessAt": "2026-12-12T08:31:56.632Z",
+            "lastUsefulObservationAt": "2026-12-12T08:31:56.632Z",
             "usefulObservation": true,
             "eventYield": 4
           },
@@ -870,8 +870,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-12T02:25:18.439Z",
-            "lastUsefulObservationAt": "2026-12-12T02:25:18.439Z",
+            "lastSuccessAt": "2026-12-12T08:31:56.632Z",
+            "lastUsefulObservationAt": "2026-12-12T08:31:56.632Z",
             "usefulObservation": true,
             "eventYield": 0
           },
@@ -882,7 +882,7 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-12T02:25:18.439Z",
+            "lastSuccessAt": "2026-12-12T08:31:56.632Z",
             "usefulObservation": false,
             "eventYield": 0
           },
@@ -893,8 +893,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-12T02:25:18.439Z",
-            "lastUsefulObservationAt": "2026-12-12T02:25:18.439Z",
+            "lastSuccessAt": "2026-12-12T08:31:56.632Z",
+            "lastUsefulObservationAt": "2026-12-12T08:31:56.632Z",
             "usefulObservation": true,
             "eventYield": 1
           },
@@ -905,8 +905,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-12T02:25:18.439Z",
-            "lastUsefulObservationAt": "2026-12-12T02:25:18.439Z",
+            "lastSuccessAt": "2026-12-12T08:31:56.632Z",
+            "lastUsefulObservationAt": "2026-12-12T08:31:56.632Z",
             "usefulObservation": true,
             "eventYield": 2
           },
@@ -917,8 +917,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-12T02:25:18.439Z",
-            "lastUsefulObservationAt": "2026-12-12T02:25:18.439Z",
+            "lastSuccessAt": "2026-12-12T08:31:56.632Z",
+            "lastUsefulObservationAt": "2026-12-12T08:31:56.632Z",
             "usefulObservation": true,
             "eventYield": 1
           },
@@ -929,7 +929,7 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-12T02:25:18.439Z",
+            "lastSuccessAt": "2026-12-12T08:31:56.632Z",
             "usefulObservation": false,
             "eventYield": 0
           },
@@ -940,8 +940,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-12T02:25:18.439Z",
-            "lastUsefulObservationAt": "2026-12-12T02:25:18.439Z",
+            "lastSuccessAt": "2026-12-12T08:31:56.632Z",
+            "lastUsefulObservationAt": "2026-12-12T08:31:56.632Z",
             "usefulObservation": true,
             "eventYield": 3
           },
@@ -952,8 +952,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-12T02:25:18.439Z",
-            "lastUsefulObservationAt": "2026-12-12T02:25:18.439Z",
+            "lastSuccessAt": "2026-12-12T08:31:56.632Z",
+            "lastUsefulObservationAt": "2026-12-12T08:31:56.632Z",
             "usefulObservation": true,
             "eventYield": 1
           },
@@ -964,8 +964,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-12T02:25:18.439Z",
-            "lastUsefulObservationAt": "2026-12-12T02:25:18.439Z",
+            "lastSuccessAt": "2026-12-12T08:31:56.632Z",
+            "lastUsefulObservationAt": "2026-12-12T08:31:56.632Z",
             "usefulObservation": true,
             "eventYield": 1
           },
@@ -976,8 +976,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-12T02:25:18.439Z",
-            "lastUsefulObservationAt": "2026-12-12T02:25:18.439Z",
+            "lastSuccessAt": "2026-12-12T08:31:56.632Z",
+            "lastUsefulObservationAt": "2026-12-12T08:31:56.632Z",
             "usefulObservation": true,
             "eventYield": 2
           },
@@ -988,8 +988,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-12T02:25:18.439Z",
-            "lastUsefulObservationAt": "2026-12-12T02:25:18.439Z",
+            "lastSuccessAt": "2026-12-12T08:31:56.632Z",
+            "lastUsefulObservationAt": "2026-12-12T08:31:56.632Z",
             "usefulObservation": true,
             "eventYield": 2
           },
@@ -1000,8 +1000,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-12T02:25:18.439Z",
-            "lastUsefulObservationAt": "2026-12-12T02:25:18.439Z",
+            "lastSuccessAt": "2026-12-12T08:31:56.632Z",
+            "lastUsefulObservationAt": "2026-12-12T08:31:56.632Z",
             "usefulObservation": true,
             "eventYield": 3
           },
@@ -1012,8 +1012,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-12T02:25:18.439Z",
-            "lastUsefulObservationAt": "2026-12-12T02:25:18.439Z",
+            "lastSuccessAt": "2026-12-12T08:31:56.632Z",
+            "lastUsefulObservationAt": "2026-12-12T08:31:56.632Z",
             "usefulObservation": true,
             "eventYield": 1
           },
@@ -1024,8 +1024,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-12T02:25:18.439Z",
-            "lastUsefulObservationAt": "2026-12-12T02:25:18.439Z",
+            "lastSuccessAt": "2026-12-12T08:31:56.632Z",
+            "lastUsefulObservationAt": "2026-12-12T08:31:56.632Z",
             "usefulObservation": true,
             "eventYield": 1
           },
@@ -1036,7 +1036,7 @@
             "refreshMode": "poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-12T02:25:18.439Z",
+            "lastSuccessAt": "2026-12-12T08:31:56.632Z",
             "usefulObservation": false,
             "eventYield": 0
           },
@@ -1047,8 +1047,8 @@
             "refreshMode": "poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-12T02:25:18.439Z",
-            "lastUsefulObservationAt": "2026-12-12T02:25:18.439Z",
+            "lastSuccessAt": "2026-12-12T08:31:56.632Z",
+            "lastUsefulObservationAt": "2026-12-12T08:31:56.632Z",
             "usefulObservation": true,
             "eventYield": 2
           },
@@ -1057,11 +1057,12 @@
             "sourceId": "vllm-kv-offloading",
             "latencyClass": "knowledge",
             "refreshMode": "poll",
-            "transportStatus": "unavailable",
-            "attempts": 0,
-            "lastUsefulObservationAt": "2026-12-12T02:25:27.290Z",
+            "transportStatus": "fetched",
+            "attempts": 1,
+            "lastSuccessAt": "2026-12-12T08:31:56.632Z",
+            "lastUsefulObservationAt": "2026-12-12T08:31:56.632Z",
             "usefulObservation": true,
-            "eventYield": 0
+            "eventYield": 1
           },
           {
             "id": "llm-serving-systems-research",
@@ -1070,8 +1071,8 @@
             "refreshMode": "poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-12T02:25:18.439Z",
-            "lastUsefulObservationAt": "2026-12-12T02:25:18.439Z",
+            "lastSuccessAt": "2026-12-12T08:31:56.632Z",
+            "lastUsefulObservationAt": "2026-12-12T08:31:56.632Z",
             "usefulObservation": true,
             "eventYield": 0
           },
@@ -1082,8 +1083,8 @@
             "refreshMode": "poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-12T02:25:18.439Z",
-            "lastUsefulObservationAt": "2026-12-12T02:25:18.439Z",
+            "lastSuccessAt": "2026-12-12T08:31:56.632Z",
+            "lastUsefulObservationAt": "2026-12-12T08:31:56.632Z",
             "usefulObservation": true,
             "eventYield": 0
           },
@@ -1094,8 +1095,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-12T02:25:18.439Z",
-            "lastUsefulObservationAt": "2026-12-12T02:25:18.439Z",
+            "lastSuccessAt": "2026-12-12T08:31:56.632Z",
+            "lastUsefulObservationAt": "2026-12-12T08:31:56.632Z",
             "usefulObservation": true,
             "eventYield": 1
           },
@@ -1106,8 +1107,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-12T02:25:18.439Z",
-            "lastUsefulObservationAt": "2026-12-12T02:25:18.439Z",
+            "lastSuccessAt": "2026-12-12T08:31:56.632Z",
+            "lastUsefulObservationAt": "2026-12-12T08:31:56.632Z",
             "usefulObservation": true,
             "eventYield": 1
           },
@@ -1118,7 +1119,7 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-12T02:25:18.439Z",
+            "lastSuccessAt": "2026-12-12T08:31:56.632Z",
             "usefulObservation": false,
             "eventYield": 0
           },
@@ -1129,8 +1130,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-12T02:25:18.439Z",
-            "lastUsefulObservationAt": "2026-12-12T02:25:18.439Z",
+            "lastSuccessAt": "2026-12-12T08:31:56.632Z",
+            "lastUsefulObservationAt": "2026-12-12T08:31:56.632Z",
             "usefulObservation": true,
             "eventYield": 1
           },
@@ -1141,8 +1142,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-12T02:25:18.439Z",
-            "lastUsefulObservationAt": "2026-12-12T02:25:18.439Z",
+            "lastSuccessAt": "2026-12-12T08:31:56.632Z",
+            "lastUsefulObservationAt": "2026-12-12T08:31:56.632Z",
             "usefulObservation": true,
             "eventYield": 1
           },
@@ -1163,8 +1164,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-12T02:25:18.439Z",
-            "lastUsefulObservationAt": "2026-12-12T02:25:18.439Z",
+            "lastSuccessAt": "2026-12-12T08:31:56.632Z",
+            "lastUsefulObservationAt": "2026-12-12T08:31:56.632Z",
             "usefulObservation": true,
             "eventYield": 1
           },
@@ -1175,7 +1176,7 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched-metadata",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-12T02:25:18.439Z",
+            "lastSuccessAt": "2026-12-12T08:31:56.632Z",
             "usefulObservation": false,
             "eventYield": 0
           },
@@ -1186,8 +1187,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-12T02:25:18.439Z",
-            "lastUsefulObservationAt": "2026-12-12T02:25:18.439Z",
+            "lastSuccessAt": "2026-12-12T08:31:56.632Z",
+            "lastUsefulObservationAt": "2026-12-12T08:31:56.632Z",
             "usefulObservation": true,
             "eventYield": 1
           },
@@ -1198,7 +1199,7 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-12T02:25:18.439Z",
+            "lastSuccessAt": "2026-12-12T08:31:56.632Z",
             "usefulObservation": false,
             "eventYield": 0
           },
@@ -1209,8 +1210,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-12T02:25:18.439Z",
-            "lastUsefulObservationAt": "2026-12-12T02:25:18.439Z",
+            "lastSuccessAt": "2026-12-12T08:31:56.632Z",
+            "lastUsefulObservationAt": "2026-12-12T08:31:56.632Z",
             "usefulObservation": true,
             "eventYield": 1
           },
@@ -1221,8 +1222,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-12T02:25:18.439Z",
-            "lastUsefulObservationAt": "2026-12-12T02:25:18.439Z",
+            "lastSuccessAt": "2026-12-12T08:31:56.632Z",
+            "lastUsefulObservationAt": "2026-12-12T08:31:56.632Z",
             "usefulObservation": true,
             "eventYield": 1
           },
@@ -1233,8 +1234,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-12T02:25:18.439Z",
-            "lastUsefulObservationAt": "2026-12-12T02:25:18.439Z",
+            "lastSuccessAt": "2026-12-12T08:31:56.632Z",
+            "lastUsefulObservationAt": "2026-12-12T08:31:56.632Z",
             "usefulObservation": true,
             "eventYield": 0
           },
@@ -1245,8 +1246,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-12T02:25:18.439Z",
-            "lastUsefulObservationAt": "2026-12-12T02:25:18.439Z",
+            "lastSuccessAt": "2026-12-12T08:31:56.632Z",
+            "lastUsefulObservationAt": "2026-12-12T08:31:56.632Z",
             "usefulObservation": true,
             "eventYield": 1
           },
@@ -1257,8 +1258,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-12T02:25:18.439Z",
-            "lastUsefulObservationAt": "2026-12-12T02:25:18.439Z",
+            "lastSuccessAt": "2026-12-12T08:31:56.632Z",
+            "lastUsefulObservationAt": "2026-12-12T08:31:56.632Z",
             "usefulObservation": true,
             "eventYield": 0
           },
@@ -1269,8 +1270,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-12T02:25:18.439Z",
-            "lastUsefulObservationAt": "2026-12-12T02:25:18.439Z",
+            "lastSuccessAt": "2026-12-12T08:31:56.632Z",
+            "lastUsefulObservationAt": "2026-12-12T08:31:56.632Z",
             "usefulObservation": true,
             "eventYield": 1
           },
@@ -1281,8 +1282,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-12T02:25:18.439Z",
-            "lastUsefulObservationAt": "2026-12-12T02:25:18.439Z",
+            "lastSuccessAt": "2026-12-12T08:31:56.632Z",
+            "lastUsefulObservationAt": "2026-12-12T08:31:56.632Z",
             "usefulObservation": true,
             "eventYield": 2
           },
@@ -1293,7 +1294,7 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-12T02:25:18.439Z",
+            "lastSuccessAt": "2026-12-12T08:31:56.632Z",
             "usefulObservation": false,
             "eventYield": 0
           },
@@ -1328,7 +1329,7 @@
           "decisionStage": "CUSTOMER_QUALIFICATION",
           "deliverable": "Customer Fact Base · Pain Map · Requirement Matrix · Memory Proposal",
           "status": "DECISION_READY",
-          "updatedAt": "2026-12-12T02:25:27.290Z",
+          "updatedAt": "2026-12-12T08:32:02.870Z",
           "whatChanged": "HBM4 상업화 신호를 고객별 Custom Qualification·계약 Gate로 전환할 것인가",
           "latestSignal": "Memory industry · HBF · DISCLOSED",
           "sourceStage": "DISCLOSED",
@@ -1454,7 +1455,7 @@
           "decisionStage": "ARCHITECTURE_BENCHMARK",
           "deliverable": "Workload Trace · Bottleneck Tree · Architecture Benchmark · TCO",
           "status": "DECISION_READY",
-          "updatedAt": "2026-12-12T02:25:27.290Z",
+          "updatedAt": "2026-12-12T08:32:02.870Z",
           "whatChanged": "KV Cache 지배 병목을 HBM·Host DRAM/CXL·eSSD 계층화로 낮출 것인가",
           "latestSignal": "Memory industry · HBF · DISCLOSED",
           "sourceStage": "DISCLOSED",
@@ -1581,7 +1582,7 @@
           "decisionStage": "BUSINESS_CASE",
           "deliverable": "Tech/Market Insight · Opportunity Thesis · Partner Screen · Business Case",
           "status": "DECISION_READY",
-          "updatedAt": "2026-12-12T02:25:27.290Z",
+          "updatedAt": "2026-12-12T08:32:02.870Z",
           "whatChanged": "RAG·Agentic AI의 Memory Tier를 CXL Pool·AI-N/HBF 서비스로 확장할 것인가",
           "latestSignal": "Memory industry · HBF · DISCLOSED",
           "sourceStage": "DISCLOSED",
@@ -1649,7 +1650,7 @@
               "indexedAt": "2026-11-25T01:56:51.140Z",
               "sourceChangeDetectedAt": "2026-11-25T01:55:27.573Z",
               "freshnessDays": 180,
-              "documentStatus": "retained-last-verified"
+              "documentStatus": "current"
             },
             {
               "id": "667d89c1d134b15d8557",
@@ -1708,7 +1709,7 @@
           "decisionStage": "SCALE_GATE",
           "deliverable": "Partner Model · Execution Roadmap · RACI · KPI/Trigger/Kill Dashboard",
           "status": "DECISION_READY",
-          "updatedAt": "2026-12-12T02:25:27.290Z",
+          "updatedAt": "2026-12-12T08:32:02.870Z",
           "whatChanged": "전력·냉각·Fabric·Storage Gate를 통과한 Rack Cell만 파트너와 확장할 것인가",
           "latestSignal": "Memory industry · HBF · DISCLOSED",
           "sourceStage": "DISCLOSED",
@@ -1833,7 +1834,7 @@
       "catalogCoverage": {
         "configured": 147,
         "observed": 9,
-        "fresh": 3,
+        "fresh": 5,
         "observationRatePct": 6.1,
         "officialConfigured": 123,
         "officialObserved": 2,
@@ -1954,7 +1955,7 @@
         "id": "vllm-kv-offloading",
         "sourceId": "vllm-kv-offloading",
         "kind": "knowledge",
-        "status": "unavailable"
+        "status": "fetched"
       },
       {
         "id": "llm-serving-systems-research",
@@ -2095,10 +2096,10 @@
         "documents": 167,
         "chunks": 612,
         "added": 0,
-        "changed": 0,
+        "changed": 1,
         "unchanged": 46,
-        "retained": 121,
-        "reindexed": 0
+        "retained": 120,
+        "reindexed": 1
       },
       "packs": [
         {
@@ -2313,9 +2314,9 @@
               "sourceClass": "official",
               "url": "https://docs.vllm.ai/en/latest/features/kv_offloading_usage",
               "publishedAt": "2026-01-08",
-              "indexedAt": "2026-12-09T22:18:56.179Z",
-              "sourceChangeDetectedAt": "2026-12-09T22:18:50.305Z",
-              "stale": true
+              "indexedAt": "2026-12-12T08:32:02.870Z",
+              "sourceChangeDetectedAt": "2026-12-12T08:31:56.632Z",
+              "stale": false
             },
             {
               "title": "Overview | NVIDIA Reference Architectures",
@@ -2334,7 +2335,7 @@
               "publishedAt": "2026-12-11",
               "indexedAt": "2026-11-25T01:56:51.140Z",
               "sourceChangeDetectedAt": "2026-11-25T01:55:27.573Z",
-              "stale": true
+              "stale": false
             }
           ]
         },
@@ -2448,9 +2449,9 @@
               "sourceClass": "official",
               "url": "https://docs.vllm.ai/en/latest/features/kv_offloading_usage",
               "publishedAt": "2026-01-08",
-              "indexedAt": "2026-12-09T22:18:56.179Z",
-              "sourceChangeDetectedAt": "2026-12-09T22:18:50.305Z",
-              "stale": true
+              "indexedAt": "2026-12-12T08:32:02.870Z",
+              "sourceChangeDetectedAt": "2026-12-12T08:31:56.632Z",
+              "stale": false
             }
           ]
         }
@@ -2458,7 +2459,7 @@
     },
     "freshness": {
       "framework": "evidence-freshness-v1",
-      "score": 90.8,
+      "score": 92.5,
       "status": "current",
       "label": "최신",
       "revalidationRequired": false,
@@ -2475,26 +2476,26 @@
       "components": {
         "contentAge": 96.5,
         "embeddingLag": 100,
-        "staleRetrievalRate": 69.2,
-        "coverageDrift": 98.4
+        "staleRetrievalRate": 75,
+        "coverageDrift": 100
       },
       "diagnostics": {
-        "staleRetrievalRatePct": 30.8,
-        "feedCoveragePct": 85.4,
+        "staleRetrievalRatePct": 25,
+        "feedCoveragePct": 87.8,
         "trackCoveragePct": 100,
         "metricCoveragePct": 100,
-        "coverageDropPctPoint": 0.8,
+        "coverageDropPctPoint": 0,
         "activeDocumentCount": 24
       },
       "coverage": {
-        "currentPct": 95.1,
-        "previousPct": 95.9
+        "currentPct": 95.9,
+        "previousPct": 95.1
       },
       "timestamps": {
-        "sourceChangeDetectedAt": "2026-12-11T20:38:22.614Z",
-        "indexedAt": "2026-12-11T20:38:32.662Z"
+        "sourceChangeDetectedAt": "2026-12-12T08:31:56.632Z",
+        "indexedAt": "2026-12-12T08:32:02.870Z"
       },
-      "generatedAt": "2026-12-12T02:25:27.290Z"
+      "generatedAt": "2026-12-12T08:32:02.870Z"
     },
     "evaluation": {
       "framework": "grounded-retrieval-quality-loop",
@@ -2513,7 +2514,7 @@
   },
   "strategyBoard": {
     "schemaVersion": "1.0",
-    "generatedAt": "2026-12-12T02:26:51.936Z",
+    "generatedAt": "2026-12-12T08:33:26.854Z",
     "status": "evidence-connected",
     "tech": {
       "eyebrow": "TECH & MARKET INSIGHTS",
@@ -6695,8 +6696,8 @@
             },
             "servesAccounts": [],
             "buyingCriteria": [],
-            "mentions": 0,
-            "sourceCount": 0,
+            "mentions": 1,
+            "sourceCount": 1,
             "officialEvidenceCount": 0,
             "weekly": [
               {
@@ -6729,7 +6730,7 @@
               },
               {
                 "week": "2026-12-07",
-                "count": 0
+                "count": 1
               }
             ],
             "painAxes": [
@@ -7162,7 +7163,15 @@
               "status": "insufficient",
               "generations": []
             },
-            "evidenceStream": [],
+            "evidenceStream": [
+              {
+                "title": "삼성, TSMC, 테슬라, 텍사스에서 엔지니어 경쟁",
+                "source": "digitimes.com",
+                "sourceClass": "authoritative-media",
+                "url": "https://www.digitimes.com/news/a20261211vl214/texas-samsung-tsmc-tesla-production.html",
+                "date": "2026-12-12"
+              }
+            ],
             "chipStage": "공식 Roadmap 모니터",
             "stageLedger": {
               "stage": "UNVERIFIED",
@@ -15247,8 +15256,8 @@
           },
           "servesAccounts": [],
           "buyingCriteria": [],
-          "mentions": 0,
-          "sourceCount": 0,
+          "mentions": 1,
+          "sourceCount": 1,
           "officialEvidenceCount": 0,
           "weekly": [
             {
@@ -15281,7 +15290,7 @@
             },
             {
               "week": "2026-12-07",
-              "count": 0
+              "count": 1
             }
           ],
           "painAxes": [
@@ -15714,7 +15723,15 @@
             "status": "insufficient",
             "generations": []
           },
-          "evidenceStream": [],
+          "evidenceStream": [
+            {
+              "title": "삼성, TSMC, 테슬라, 텍사스에서 엔지니어 경쟁",
+              "source": "digitimes.com",
+              "sourceClass": "authoritative-media",
+              "url": "https://www.digitimes.com/news/a20261211vl214/texas-samsung-tsmc-tesla-production.html",
+              "date": "2026-12-12"
+            }
+          ],
           "chipStage": "공식 Roadmap 모니터",
           "stageLedger": {
             "stage": "UNVERIFIED",
@@ -15823,8 +15840,8 @@
           },
           "servesAccounts": [],
           "buyingCriteria": [],
-          "mentions": 0,
-          "sourceCount": 0,
+          "mentions": 1,
+          "sourceCount": 1,
           "officialEvidenceCount": 0,
           "weekly": [
             {
@@ -15857,7 +15874,7 @@
             },
             {
               "week": "2026-12-07",
-              "count": 0
+              "count": 1
             }
           ],
           "painAxes": [
@@ -16290,7 +16307,15 @@
             "status": "insufficient",
             "generations": []
           },
-          "evidenceStream": [],
+          "evidenceStream": [
+            {
+              "title": "삼성, TSMC, 테슬라, 텍사스에서 엔지니어 경쟁",
+              "source": "digitimes.com",
+              "sourceClass": "authoritative-media",
+              "url": "https://www.digitimes.com/news/a20261211vl214/texas-samsung-tsmc-tesla-production.html",
+              "date": "2026-12-12"
+            }
+          ],
           "chipStage": "AI Segment · Colossus 운영",
           "stageLedger": {
             "stage": "UNVERIFIED",
@@ -20302,8 +20327,8 @@
             "source": "TSMC 3DFabric",
             "url": "https://3dfabric.tsmc.com/english/dedicatedFoundry/technology/3DFabric.htm"
           },
-          "mentions": 0,
-          "sourceCount": 0,
+          "mentions": 1,
+          "sourceCount": 1,
           "officialEvidenceCount": 0,
           "weekly": [
             {
@@ -20336,7 +20361,7 @@
             },
             {
               "week": "2026-12-07",
-              "count": 0
+              "count": 1
             }
           ],
           "painAxes": [
@@ -20769,7 +20794,15 @@
             "status": "insufficient",
             "generations": []
           },
-          "evidenceStream": [],
+          "evidenceStream": [
+            {
+              "title": "삼성, TSMC, 테슬라, 텍사스에서 엔지니어 경쟁",
+              "source": "digitimes.com",
+              "sourceClass": "authoritative-media",
+              "url": "https://www.digitimes.com/news/a20261211vl214/texas-samsung-tsmc-tesla-production.html",
+              "date": "2026-12-12"
+            }
+          ],
           "chipStage": "공식 플랫폼",
           "chipPortfolio": [],
           "stageLedger": {
@@ -22351,7 +22384,7 @@
       "competitiveDynamics": {
         "eyebrow": "COMPETITIVE DYNAMICS · VALUE CHAIN",
         "description": "AI 수요 → 가속기 → ASIC → 파운드리·패키징 → 네트워크 → 메모리 → OEM/ODM · 공식 원문 관계만",
-        "updatedAt": "2026-12-12T02:26:51.936Z",
+        "updatedAt": "2026-12-12T08:33:26.854Z",
         "defaultView": "skhynixVerified",
         "views": {
           "skhynixVerified": {
@@ -23248,7 +23281,14 @@
                 "stage": "고객 제안 단계 검토",
                 "demandClass": "multi-platform-ai-lab",
                 "servesAccounts": [],
-                "evidenceCount": 0,
+                "latestSignal": {
+                  "title": "삼성, TSMC, 테슬라, 텍사스에서 엔지니어 경쟁",
+                  "source": "digitimes.com",
+                  "sourceClass": "authoritative-media",
+                  "url": "https://www.digitimes.com/news/a20261211vl214/texas-samsung-tsmc-tesla-production.html",
+                  "date": "2026-12-12"
+                },
+                "evidenceCount": 1,
                 "accent": "#9FCECA",
                 "logo": "https://www.google.com/s2/favicons?domain_url=https%3A%2F%2Fspacex.com&sz=128",
                 "source": {
@@ -23765,7 +23805,14 @@
                   "Broadcom",
                   "Marvell"
                 ],
-                "evidenceCount": 0,
+                "latestSignal": {
+                  "title": "삼성, TSMC, 테슬라, 텍사스에서 엔지니어 경쟁",
+                  "source": "digitimes.com",
+                  "sourceClass": "authoritative-media",
+                  "url": "https://www.digitimes.com/news/a20261211vl214/texas-samsung-tsmc-tesla-production.html",
+                  "date": "2026-12-12"
+                },
+                "evidenceCount": 1,
                 "accent": "#647785",
                 "logo": "https://www.google.com/s2/favicons?domain_url=https%3A%2F%2Ftsmc.com&sz=128",
                 "source": {
@@ -24713,7 +24760,14 @@
             "stage": "고객 제안 단계 검토",
             "demandClass": "multi-platform-ai-lab",
             "servesAccounts": [],
-            "evidenceCount": 0,
+            "latestSignal": {
+              "title": "삼성, TSMC, 테슬라, 텍사스에서 엔지니어 경쟁",
+              "source": "digitimes.com",
+              "sourceClass": "authoritative-media",
+              "url": "https://www.digitimes.com/news/a20261211vl214/texas-samsung-tsmc-tesla-production.html",
+              "date": "2026-12-12"
+            },
+            "evidenceCount": 1,
             "accent": "#9FCECA",
             "logo": "https://www.google.com/s2/favicons?domain_url=https%3A%2F%2Fspacex.com&sz=128",
             "source": {
@@ -25080,7 +25134,14 @@
               "Broadcom",
               "Marvell"
             ],
-            "evidenceCount": 0,
+            "latestSignal": {
+              "title": "삼성, TSMC, 테슬라, 텍사스에서 엔지니어 경쟁",
+              "source": "digitimes.com",
+              "sourceClass": "authoritative-media",
+              "url": "https://www.digitimes.com/news/a20261211vl214/texas-samsung-tsmc-tesla-production.html",
+              "date": "2026-12-12"
+            },
+            "evidenceCount": 1,
             "accent": "#647785",
             "logo": "https://www.google.com/s2/favicons?domain_url=https%3A%2F%2Ftsmc.com&sz=128",
             "source": {
@@ -27893,7 +27954,15 @@
           "dealEvents": [],
           "supplierAlerts": [],
           "whatChanged": [],
-          "evidence": []
+          "evidence": [
+            {
+              "title": "삼성, TSMC, 테슬라, 텍사스에서 엔지니어 경쟁",
+              "source": "digitimes.com",
+              "sourceClass": "authoritative-media",
+              "url": "https://www.digitimes.com/news/a20261211vl214/texas-samsung-tsmc-tesla-production.html",
+              "date": "2026-12-12"
+            }
+          ]
         },
         {
           "accountId": "spacexai",
@@ -27910,7 +27979,15 @@
           "dealEvents": [],
           "supplierAlerts": [],
           "whatChanged": [],
-          "evidence": []
+          "evidence": [
+            {
+              "title": "삼성, TSMC, 테슬라, 텍사스에서 엔지니어 경쟁",
+              "source": "digitimes.com",
+              "sourceClass": "authoritative-media",
+              "url": "https://www.digitimes.com/news/a20261211vl214/texas-samsung-tsmc-tesla-production.html",
+              "date": "2026-12-12"
+            }
+          ]
         },
         {
           "accountId": "apple",
@@ -32307,8 +32384,8 @@
           },
           "servesAccounts": [],
           "buyingCriteria": [],
-          "mentions": 0,
-          "sourceCount": 0,
+          "mentions": 1,
+          "sourceCount": 1,
           "officialEvidenceCount": 0,
           "weekly": [
             {
@@ -32341,7 +32418,7 @@
             },
             {
               "week": "2026-12-07",
-              "count": 0
+              "count": 1
             }
           ],
           "painAxes": [
@@ -32774,7 +32851,15 @@
             "status": "insufficient",
             "generations": []
           },
-          "evidenceStream": [],
+          "evidenceStream": [
+            {
+              "title": "삼성, TSMC, 테슬라, 텍사스에서 엔지니어 경쟁",
+              "source": "digitimes.com",
+              "sourceClass": "authoritative-media",
+              "url": "https://www.digitimes.com/news/a20261211vl214/texas-samsung-tsmc-tesla-production.html",
+              "date": "2026-12-12"
+            }
+          ],
           "chipStage": "공식 Roadmap 모니터",
           "stageLedger": {
             "stage": "UNVERIFIED",
@@ -32883,8 +32968,8 @@
           },
           "servesAccounts": [],
           "buyingCriteria": [],
-          "mentions": 0,
-          "sourceCount": 0,
+          "mentions": 1,
+          "sourceCount": 1,
           "officialEvidenceCount": 0,
           "weekly": [
             {
@@ -32917,7 +33002,7 @@
             },
             {
               "week": "2026-12-07",
-              "count": 0
+              "count": 1
             }
           ],
           "painAxes": [
@@ -33350,7 +33435,15 @@
             "status": "insufficient",
             "generations": []
           },
-          "evidenceStream": [],
+          "evidenceStream": [
+            {
+              "title": "삼성, TSMC, 테슬라, 텍사스에서 엔지니어 경쟁",
+              "source": "digitimes.com",
+              "sourceClass": "authoritative-media",
+              "url": "https://www.digitimes.com/news/a20261211vl214/texas-samsung-tsmc-tesla-production.html",
+              "date": "2026-12-12"
+            }
+          ],
           "chipStage": "AI Segment · Colossus 운영",
           "stageLedger": {
             "stage": "UNVERIFIED",
@@ -38030,8 +38123,8 @@
             "minMentions": 2,
             "minSources": 2
           },
-          "mentions": 0,
-          "sourceCount": 0,
+          "mentions": 1,
+          "sourceCount": 1,
           "accountIds": [],
           "weekly": [
             {
@@ -38064,9 +38157,20 @@
             },
             {
               "week": "2026-12-07",
-              "count": 0
+              "count": 1
             }
           ],
+          "latest": {
+            "id": "15852dec5e34bf2ba6f6",
+            "title": "Micron, 자동차 LPDDR6 샘플 출하로 물리적 AI 발전",
+            "summary": "마이크론은 자격을 갖춘 자동차 등급 LPDDR6 메모리 샘플을 최초로 출하해 차세대 소프트웨어 정의 차량(SDV) 개발을 가속화하는 동시에 범용 로봇과 휴머노이드 로봇을 포함한 광범위한 물리적 AI 시스템의 기반을 마련했다고 밝혔음",
+            "text": "digitimes.com dram micron ships automotive lpddr6 samples, advancing physical ai micron said it has become the first to ship qualified automotive-grade lpddr6 memory samples, helping accelerate development of next-generation software-defined vehicles (sdvs) while laying the foundation for broader physical ai systems, including general-purpose and humanoid robots. micron, 자동차 lpddr6 샘플 출하로 물리적 ai 발전 마이크론은 자격을 갖춘 자동차 등급 lpddr6 메모리 샘플을 최초로 출하해 차세대 소프트웨어 정의 차량(sdv) 개발을 가속화하는 동시에 범용 로봇과 휴머노이드 로봇을 포함한 광범위한 물리적 ai 시스템의 기반을 마련했다고 밝혔음",
+            "source": "digitimes.com",
+            "sourceClass": "authoritative-media",
+            "origin": "live-crawl",
+            "url": "https://www.digitimes.com/news/a20261211pd236/micron-automotive-lpddr-bandwidth-data-development.html",
+            "date": "2026-12-12"
+          },
           "promotionStatus": "monitoring"
         },
         {
@@ -38292,7 +38396,7 @@
             "minMentions": 2,
             "minSources": 2
           },
-          "mentions": 3,
+          "mentions": 2,
           "sourceCount": 1,
           "weekly": [
             {
@@ -38325,19 +38429,19 @@
             },
             {
               "week": "2026-12-07",
-              "count": 3
+              "count": 2
             }
           ],
           "latest": {
-            "id": "b5a021b5b15eea4c9e45",
-            "title": "HBM 하이브리드 본딩은 HBM5로 넘어갈 수 있음",
-            "summary": "웨이퍼 다이싱 중 입자 오염으로 인해 고대역폭 메모리(HBM)의 하이브리드 본딩 채택이 HBM5까지 지연되어 삼성전자와 SKHY에서 기존 칩 적층 기술의 사용이 연장될 수 있음",
-            "text": "digitimes.com hbm hbm hybrid bonding could slip to hbm5 particle contamination during wafer dicing could delay widespread adoption of hybrid bonding in high-bandwidth memory (hbm) until hbm5, prolonging the use of conventional chip-stacking technologies at samsung electronics and sk hynix. hbm 하이브리드 본딩은 hbm5로 넘어갈 수 있습니다 웨이퍼 다이싱 중 입자 오염으로 인해 고대역폭 메모리(hbm)의 하이브리드 본딩 채택이 hbm5까지 지연되어 삼성전자와 skhy에서 기존 칩 적층 기술의 사용이 연장될 수 있음",
+            "id": "broker-barclays-amd는-ai-고객이-맞춤형-실리콘을-추구함에-따라-칩렛-유연성에-베팅",
+            "title": "AMD는 AI 고객이 맞춤형 실리콘을 추구함에 따라 칩렛 유연성에 베팅",
+            "summary": "Demand for AMD's data center chips and racks exceeds what the company can currently build, and its executives say growth in 2027 will be limited by how much wafer, memory, and packaging capacity the company can secure. Speaking at the Barclays 24th Annual G",
+            "text": "digitimes.com amd는 ai 고객이 맞춤형 실리콘을 추구함에 따라 칩렛 유연성에 베팅 · amd는 ai 고객이 맞춤형 실리콘을 추구함에 따라 칩렛 유연성에 베팅 · demand for amd's data center chips and racks exceeds what the company can currently build, and its executives say growth in 2027 will be limited by how much wafer, memory, and packaging capacity the company can secure. speaking at the barclays 24th annual g",
             "source": "digitimes.com",
-            "sourceClass": "authoritative-media",
+            "sourceClass": "news",
             "origin": "live-crawl",
-            "url": "https://www.digitimes.com/news/a20261210vl233/hbm-wafer-adoption-equipment-production.html",
-            "date": "2026-12-11"
+            "url": "https://www.digitimes.com/news/a20261210VL203/amd-data-center-chips-packaging-2027.html",
+            "date": "2026-12-10"
           },
           "status": "monitoring",
           "evidenceStatus": "insufficient",
@@ -39304,7 +39408,7 @@
       ],
       "whatChanged": {
         "windowDays": 7,
-        "generatedAt": "2026-12-12T02:25:27.588Z",
+        "generatedAt": "2026-12-12T08:32:03.203Z",
         "items": [],
         "newItems": [],
         "newCount": 0,
@@ -39439,48 +39543,10 @@
         "ageDays": 1
       },
       {
-        "title": "Introducing Solidigm - A Market Leader in NAND Flash Technology",
-        "summary": "캘리포니아주 새너제이 – Solidigm은 오늘 한국 반도체 공급업체 SK hynix Inc.의 독립 미국 자회사로 출범",
-        "url": "https://news.solidigm.com/en-WW/212941-introducing-solidigm-a-market-leader-in-nand-flash-technology/",
-        "source": "news.solidigm.com",
-        "publishedAt": "2026-12-08",
-        "sourceClass": "official",
-        "evidenceLevel": "Watch",
-        "topics": [
-          {
-            "id": "accelerator",
-            "label": "ACCELERATOR / MEMORY"
-          }
-        ],
-        "freshness": "fresh",
-        "ageDays": 4
-      },
-      {
         "title": "AI 부족에서 과잉까지: 2030년까지 NAND의 고위험 여정",
         "summary": "차트 3: 추론 캐시 SSD는 2030년까지 데이터 센터 NAND 수요의 1%에서 19%로 급증할 것",
         "url": "https://www.digitimes.com/reports/item.php?id=20261208RS400",
         "source": "digitimes.com",
-        "publishedAt": "2026-12-11",
-        "sourceClass": "authoritative-media",
-        "evidenceLevel": "Watch",
-        "topics": [
-          {
-            "id": "serving",
-            "label": "LLM SERVING"
-          },
-          {
-            "id": "accelerator",
-            "label": "ACCELERATOR / MEMORY"
-          }
-        ],
-        "freshness": "fresh",
-        "ageDays": 1
-      },
-      {
-        "title": "HBM이 너무 비싸서 중국 AI 기업들이 메모리 병목 현상을 극복하기 위해 SSD를 사용하려고 합니다",
-        "summary": "대규모 언어 모델의 규모가 계속 확장되면서 고대역폭 메모리(HBM)는 AI 컴퓨팅 인프라의 중요한 리소스가 되었음 · 그러나 높은 비용과 제한된 공급으로 인해 AI 업계 관계자들은 메모리 아키텍처를 재고하게 되었음 · 중국 AI 기업 미니맥스(MiniMax)는 최근 자사의 MFlashKV 기술을 오픈소스화하겠다고 발표…",
-        "url": "https://technews.tw/2026/12/11/china-ai-ssds-replace-hbm/",
-        "source": "technews.tw",
         "publishedAt": "2026-12-11",
         "sourceClass": "authoritative-media",
         "evidenceLevel": "Watch",
@@ -39531,6 +39597,40 @@
             "id": "rag",
             "label": "RAG / VECTOR"
           },
+          {
+            "id": "accelerator",
+            "label": "ACCELERATOR / MEMORY"
+          }
+        ],
+        "freshness": "fresh",
+        "ageDays": 1
+      },
+      {
+        "title": "Micron, 자동차 LPDDR6 샘플 출하로 물리적 AI 발전",
+        "summary": "마이크론은 자격을 갖춘 자동차 등급 LPDDR6 메모리 샘플을 최초로 출하해 차세대 소프트웨어 정의 차량(SDV) 개발을 가속화하는 동시에 범용 로봇과 휴머노이드 로봇을 포함한 광범위한 물리적 AI 시스템의 기반을 마련했다고 밝혔음",
+        "url": "https://www.digitimes.com/news/a20261211PD236/micron-automotive-lpddr-bandwidth-data-development.html",
+        "source": "digitimes.com",
+        "publishedAt": "2026-12-12",
+        "sourceClass": "authoritative-media",
+        "evidenceLevel": "Watch",
+        "topics": [
+          {
+            "id": "accelerator",
+            "label": "ACCELERATOR / MEMORY"
+          }
+        ],
+        "freshness": "fresh",
+        "ageDays": 0
+      },
+      {
+        "title": "플래시 가격이 떨어지면서 SSD는 더 저렴해질 준비가 되어 있음 · 현물 가격의 급격한 하락은 온라인에서 더 많은 용량을 제공하는 것과 충돌할 것",
+        "summary": "2028년은 더 많은 플래시와 (희망적으로) 더 저렴한 SSD를 볼 수 있는 시기인 것 같음",
+        "url": "https://www.tomshardware.com/pc-components/ssds/with-flash-prices-dropping-ssds-are-primed-to-get-cheaper-steep-declines-in-spot-pricing-are-set-to-collide-with-more-capacity-coming-online",
+        "source": "tomshardware.com",
+        "publishedAt": "2026-12-11",
+        "sourceClass": "authoritative-media",
+        "evidenceLevel": "Watch",
+        "topics": [
           {
             "id": "accelerator",
             "label": "ACCELERATOR / MEMORY"
@@ -39682,12 +39782,12 @@
           "microsoft-ai-infra"
         ],
         "currentSignal": {
-          "title": "HBM 하이브리드 본딩은 HBM5로 넘어갈 수 있음",
+          "title": "메모리 벽 확장: AI용 Sandisk의 고대역폭 플래시 뒤에 ...",
           "decision": "고객 인증·공급 일정·베이스 다이·패키징 병목을 함께 확인한 뒤 프리미엄 캐파를 배분",
-          "source": "digitimes.com",
-          "url": "https://www.digitimes.com/news/a20261210VL233/hbm-wafer-adoption-equipment-production.html",
+          "source": "sandisk.com",
+          "url": "https://www.sandisk.com/company/newsroom/blogs/2025/scaling-beyond-the-wall-inside-sandisks-high-bandwidth-flash-for-ai",
           "publishedAt": "2026-12-11",
-          "evidenceLevel": "Watch"
+          "evidenceLevel": "Confirmed"
         }
       },
       {
@@ -39729,12 +39829,12 @@
           "marvell-custom-hbm"
         ],
         "currentSignal": {
-          "title": "Introducing Solidigm - A Market Leader in NAND Flash Technology",
-          "decision": "NAND 계약가·웨이퍼 가격·eSSD 고객 신호를 분리해 Dalian/Solidigm의 제품 믹스와 가격 방어를 결정",
-          "source": "news.solidigm.com",
-          "url": "https://news.solidigm.com/en-WW/212941-introducing-solidigm-a-market-leader-in-nand-flash-technology/",
-          "publishedAt": "2026-12-08",
-          "evidenceLevel": "Watch"
+          "title": "Micron, 자동차 LPDDR6 샘플 출하로 물리적 AI 발전",
+          "decision": "Spot 방향이 계약가로 전이되는지와 CXMT 고객·캐파 신호를 함께 확인해 범용 DRAM 가격 방어 강도 결정",
+          "source": "digitimes.com",
+          "url": "https://www.digitimes.com/news/a20261211PD236/micron-automotive-lpddr-bandwidth-data-development.html",
+          "publishedAt": "2026-12-12",
+          "evidenceLevel": "Reported"
         }
       },
       {
@@ -39824,8 +39924,8 @@
       },
       "enabled": true
     },
-    "runId": "48917602341",
-    "generatedAt": "2026-12-12T02:26:51.936Z",
+    "runId": "48951513794",
+    "generatedAt": "2026-12-12T08:33:26.854Z",
     "liveEvidenceCount": 3,
     "automation": {
       "taxonomy": "three-pillar-mece",
@@ -40163,8 +40263,8 @@
         "gate": "Thermal · Reliability · Density · Supply · Commercial Ramp"
       }
     ],
-    "runId": "48917602341",
-    "generatedAt": "2026-12-12T02:26:51.936Z",
+    "runId": "48951513794",
+    "generatedAt": "2026-12-12T08:33:26.854Z",
     "sources": [
       {
         "id": "skhynix-dtf-2026",
@@ -40950,8 +41050,8 @@
       "scheduleHours": 6,
       "failClosed": true
     },
-    "generatedAt": "2026-12-12T02:26:51.936Z",
-    "runId": "48917602341"
+    "generatedAt": "2026-12-12T08:33:26.854Z",
+    "runId": "48951513794"
   },
   "workloadOptimization": {
     "title": "Data Center Workload Optimization · Bottleneck-to-PoC",
@@ -41192,12 +41292,12 @@
         "근거 없는 답변율"
       ],
       "liveControl": {
-        "freshnessScore": 90.8,
+        "freshnessScore": 92.5,
         "freshnessStatus": "current",
         "retrievalStatus": "pass",
         "citationCoveragePct": 100,
         "trackCoveragePct": 100,
-        "indexedAt": "2026-12-11T20:38:32.662Z"
+        "indexedAt": "2026-12-12T08:32:02.870Z"
       }
     },
     "sources": [
@@ -41334,8 +41434,8 @@
       }
     ],
     "currentSignals": [],
-    "generatedAt": "2026-12-12T02:26:51.936Z",
-    "runId": "48917602341"
+    "generatedAt": "2026-12-12T08:33:26.854Z",
+    "runId": "48951513794"
   },
   "agentCouncil": {
     "title": "AI Infra Planning Agent Council",
@@ -41349,7 +41449,7 @@
         "phase": "NOW",
         "tabLabel": "Custom HBM",
         "title": "Customized Memory Consulting · Custom HBM",
-        "subtitle": "digitimes.com · 2026-12-11",
+        "subtitle": "sandisk.com · 2026-12-11",
         "answerTitle": "검증된 Ramp와 Custom Co-Design을 분리 운영",
         "recommendation": "TWO-TRACK",
         "question": "고객별 Workload 요구를 HBM·Base-Die·Package·Capacity 공동설계와 수익성으로 어떻게 연결할 것인가?",
@@ -41362,20 +41462,20 @@
         "stop": "고객별 HBM4 인증 일정, 패키징 할당 또는 양산 수율의 공식 변경",
         "latest": {
           "pending": false,
-          "title": "HBM 하이브리드 본딩은 HBM5로 넘어갈 수 있음",
-          "summary": "웨이퍼 다이싱 중 입자 오염으로 인해 고대역폭 메모리(HBM)의 하이브리드 본딩 채택이 HBM5까지 지연되어 삼성전자와 SKHY에서 기존 칩 적층 기술의 사용이 연장될 수 있음",
-          "source": "digitimes.com",
-          "url": "https://www.digitimes.com/news/a20261210VL233/hbm-wafer-adoption-equipment-production.html",
+          "title": "메모리 벽 확장: AI용 Sandisk의 고대역폭 플래시 뒤에 ...",
+          "summary": "새로운 형태의 NAND인 고대역폭 플래시(HBF)는 무제한 용량 HBM의 2.2% 이내의 성능을 제공하는 동시에 메모리 용량을 크게 늘려 기존 HBM이 지원할 수 없는 AI 서비스를 제공 · Sandisk의 CBA(CMOS direct Bonded to Array) 기술로 구동되는 HBF는 단일 아키텍처에 탁월한 속도, 밀도 및 에너지 효율성을 결합하여 고대역폭 메모리의 새로운 표준을 설정",
+          "source": "sandisk.com",
+          "url": "https://www.sandisk.com/company/newsroom/blogs/2025/scaling-beyond-the-wall-inside-sandisks-high-bandwidth-flash-for-ai",
           "publishedAt": "2026-12-11",
-          "evidenceLevel": "Watch",
-          "sourceClass": "authoritative-media"
+          "evidenceLevel": "Confirmed",
+          "sourceClass": "official"
         },
-        "evidenceCount": 3,
+        "evidenceCount": 1,
         "signals": [
           [
-            "Watch · AUTHORITATIVE-MEDIA",
-            "HBM 하이브리드 본딩은 HBM5로 넘어갈 수 있음",
-            "웨이퍼 다이싱 중 입자 오염으로 인해 고대역폭 메모리(HBM)의 하이브리드 본딩 채택이 HBM5까지 지연되어 삼성전자와 SKHY에서 기존 칩 적층 기술의 사용이 연장될 수 있음"
+            "Confirmed · OFFICIAL",
+            "메모리 벽 확장: AI용 Sandisk의 고대역폭 플래시 뒤에 ...",
+            "새로운 형태의 NAND인 고대역폭 플래시(HBF)는 무제한 용량 HBM의 2.2% 이내의 성능을 제공하는 동시에 메모리 용량을 크게 늘려 기존 HBM이 지원할 수 없는 AI 서비스를 제공 · Sandisk의 CBA(CMOS direct Bonded to Array) 기술로 구동되는 HBF는 단일 아키텍처에 탁월한 속도, 밀도 및 에너지 효율성을 결합하여 고대역폭 메모리의 새로운 표준을 설정"
           ],
           [
             "EXECUTIVE DECISION",
@@ -41462,9 +41562,9 @@
         "useCase": "MODELED STRATEGY CASE · AI Accelerator · Workload Trace → Base-Die 공동설계 → Qualification → Capacity Gate",
         "sources": [
           [
-            "Watch",
-            "digitimes.com · 2026-12-11",
-            "https://www.digitimes.com/news/a20261210VL233/hbm-wafer-adoption-equipment-production.html"
+            "Confirmed",
+            "sandisk.com · 2026-12-11",
+            "https://www.sandisk.com/company/newsroom/blogs/2025/scaling-beyond-the-wall-inside-sandisks-high-bandwidth-flash-for-ai"
           ],
           [
             "CONTROL",
@@ -41508,7 +41608,7 @@
           "evidenceLevel": "Reported",
           "sourceClass": "authoritative-media"
         },
-        "evidenceCount": 7,
+        "evidenceCount": 6,
         "signals": [
           [
             "Reported · AUTHORITATIVE-MEDIA",
@@ -41638,9 +41738,9 @@
           "pending": true,
           "title": "eSSD를 AI 추론의 독립 성장축으로 운영",
           "summary": "RAG의 Index·Cache·Document 경로에서 DRAM/CXL과 TLC/QLC eSSD를 어떻게 배치해야 P99 · 신뢰성·Cost/Query가 개선되는가?",
-          "publishedAt": "2026-12-12T02:26:51.936Z"
+          "publishedAt": "2026-12-12T08:33:26.854Z"
         },
-        "evidenceCount": 15,
+        "evidenceCount": 14,
         "signals": [
           [
             "EXECUTIVE DECISION",
@@ -41747,35 +41847,43 @@
         "phase": "OPTION",
         "tabLabel": "On-device Memory",
         "title": "AI Application & HW/SW · On-device",
+        "subtitle": "digitimes.com · 2026-12-12",
         "answerTitle": "AI 경험·Memory Footprint·BOM을 SKU별로 재설계",
         "recommendation": "PORTFOLIO GATE",
         "question": "AI 서버 수요와 공급 제약이 모바일·PC 메모리 원가로 전이될 때 어떤 고객·SKU·용량 구간을 우선 방어할 것인가?",
-        "decision": "Premium–Mainstream–Entry별 AI 기능 가치, Memory Footprint, BOM 탄력성, Sell-through를 함께 비교해 제품 믹스와 Allocation을 조정",
+        "decision": "Spot 방향이 계약가로 전이되는지와 CXMT 고객·캐파 신호를 함께 확인해 범용 DRAM 가격 방어 강도 결정",
         "hypothesis": {
           "status": "unverified",
           "label": "검증 전",
           "scope": "전략 가설 · 고객 내부 Trace와 계약 조건 확인 전"
         },
-        "stop": "BOM/ASP, Sell-through, AI 기능 가치 가운데 핵심 지표가 악화되면 용량·가격·Allocation을 재설계",
+        "stop": "DDR5 Spot 누적 하락 뒤 계약가 하락이 확인되거나 CXMT 매출 점유율이 2%p 이상 변동",
         "latest": {
-          "pending": true,
-          "title": "AI 경험·Memory Footprint·BOM을 SKU별로 재설계",
-          "summary": "AI 서버 수요와 공급 제약이 모바일·PC 메모리 원가로 전이될 때 어떤 고객·SKU·용량 구간을 우선 방어할 것인가?",
-          "publishedAt": "2026-12-12T02:26:51.936Z",
-          "evidenceLevel": "Watch",
-          "sourceClass": "unclassified"
+          "pending": false,
+          "title": "Micron, 자동차 LPDDR6 샘플 출하로 물리적 AI 발전",
+          "summary": "마이크론은 자격을 갖춘 자동차 등급 LPDDR6 메모리 샘플을 최초로 출하해 차세대 소프트웨어 정의 차량(SDV) 개발을 가속화하는 동시에 범용 로봇과 휴머노이드 로봇을 포함한 광범위한 물리적 AI 시스템의 기반을 마련했다고 밝혔음",
+          "source": "digitimes.com",
+          "url": "https://www.digitimes.com/news/a20261211PD236/micron-automotive-lpddr-bandwidth-data-development.html",
+          "publishedAt": "2026-12-12",
+          "evidenceLevel": "Reported",
+          "sourceClass": "authoritative-media"
         },
-        "evidenceCount": 0,
+        "evidenceCount": 2,
         "signals": [
+          [
+            "Reported · AUTHORITATIVE-MEDIA",
+            "Micron, 자동차 LPDDR6 샘플 출하로 물리적 AI 발전",
+            "마이크론은 자격을 갖춘 자동차 등급 LPDDR6 메모리 샘플을 최초로 출하해 차세대 소프트웨어 정의 차량(SDV) 개발을 가속화하는 동시에 범용 로봇과 휴머노이드 로봇을 포함한 광범위한 물리적 AI 시스템의 기반을 마련했다고 밝혔음"
+          ],
           [
             "EXECUTIVE DECISION",
             "AI 경험·Memory Footprint·BOM을 SKU별로 재설계",
-            "Premium–Mainstream–Entry별 AI 기능 가치, Memory Footprint, BOM 탄력성, Sell-through를 함께 비교해 제품 믹스와 Allocation을 조정"
+            "Spot 방향이 계약가로 전이되는지와 CXMT 고객·캐파 신호를 함께 확인해 범용 DRAM 가격 방어 강도 결정"
           ],
           [
             "REVERSAL KPI",
             "판단 변경 조건",
-            "BOM/ASP, Sell-through, AI 기능 가치 가운데 핵심 지표가 악화되면 용량·가격·Allocation을 재설계"
+            "DDR5 Spot 누적 하락 뒤 계약가 하락이 확인되거나 CXMT 매출 점유율이 2%p 이상 변동"
           ]
         ],
         "lenses": [
@@ -41850,6 +41958,11 @@
         "useCase": "MODELED STRATEGY CASE · Device OEM · AI Feature Footprint → SKU 재설계 → 가격·Allocation 실행",
         "sources": [
           [
+            "Reported",
+            "digitimes.com · 2026-12-12",
+            "https://www.digitimes.com/news/a20261211PD236/micron-automotive-lpddr-bandwidth-data-development.html"
+          ],
+          [
             "CONTROL",
             "고객 Trace·계약·Qualification은 내부 검증 전 공개 원문과 분리",
             ""
@@ -41891,7 +42004,7 @@
           "evidenceLevel": "Reported",
           "sourceClass": "authoritative-media"
         },
-        "evidenceCount": 7,
+        "evidenceCount": 6,
         "signals": [
           [
             "Reported · AUTHORITATIVE-MEDIA",
@@ -42023,9 +42136,9 @@
           "pending": true,
           "title": "검증 결과를 반복 가능한 공동사업 패키지로 전환",
           "summary": "AI 개발사·데이터센터·OEM·컨설팅 파트너를 어떤 RACI로 묶어 Pain 진단부터 Qualification·반복주문까지 연결할 것인가?",
-          "publishedAt": "2026-12-12T02:26:51.936Z"
+          "publishedAt": "2026-12-12T08:33:26.854Z"
         },
-        "evidenceCount": 7,
+        "evidenceCount": 6,
         "signals": [
           [
             "EXECUTIVE DECISION",

@@ -1,8 +1,8 @@
 {
   "schemaVersion": "4.0",
-  "runId": "48917602341",
-  "updatedAt": "2026-12-12T02:26:51.936Z",
-  "expiresAt": "2026-12-13T04:26:50.245Z",
+  "runId": "48951513794",
+  "updatedAt": "2026-12-12T08:33:26.854Z",
+  "expiresAt": "2026-12-13T10:33:25.425Z",
   "timezone": "Asia/Seoul",
   "stocks": {
     "samsung": {
@@ -40,8 +40,8 @@
       "priceType": "completed-close",
       "sourceStatus": "current",
       "stale": false,
-      "ageDays": 1.1,
-      "quoteSource": "https://query2.finance.yahoo.com/v8/finance/chart/005930.KS?period1=1793585535&period2=1797214335&interval=1d&includePrePost=false&events=div%2Csplits&_=1797041535904",
+      "ageDays": 1.35,
+      "quoteSource": "https://query2.finance.yahoo.com/v8/finance/chart/005930.KS?period1=1793607569&period2=1797236369&interval=1d&includePrePost=false&events=div%2Csplits&_=1797063569699",
       "quoteCandidates": 2,
       "label": "삼성전자"
     },
@@ -80,18 +80,17 @@
       "priceType": "completed-close",
       "sourceStatus": "current",
       "stale": false,
-      "ageDays": 1.1,
-      "quoteSource": "https://query2.finance.yahoo.com/v8/finance/chart/000660.KS?period1=1793585913&period2=1797214713&interval=1d&includePrePost=false&events=div%2Csplits&_=1797041913779",
+      "ageDays": 1.35,
+      "quoteSource": "https://query2.finance.yahoo.com/v8/finance/chart/000660.KS?period1=1793607917&period2=1797236717&interval=1d&includePrePost=false&events=div%2Csplits&_=1797063917642",
       "quoteCandidates": 2,
       "label": "SKHY"
     },
     "micron": {
       "symbol": "MU",
-      "latestClose": 709.77,
-      "prevClose": 739.08,
-      "changePct": -3.97,
+      "latestClose": 756.75,
+      "prevClose": 709.77,
+      "changePct": 6.62,
       "points": [
-        725.11,
         811.3,
         798.44,
         778.31,
@@ -112,24 +111,25 @@
         678.12,
         665.15,
         739.08,
-        709.77
+        709.77,
+        756.75
       ],
       "currency": "USD",
-      "asOf": "2026-12-10T14:30:00.000Z",
+      "asOf": "2026-12-11T14:30:00.000Z",
       "exchangeTimezoneName": "America/New_York",
       "priceType": "completed-close",
       "sourceStatus": "current",
       "stale": false,
-      "ageDays": 1.49,
-      "quoteSource": "https://query2.finance.yahoo.com/v8/finance/chart/MU?period1=1793585914&period2=1797214714&interval=1d&includePrePost=false&events=div%2Csplits&_=1797041914208",
+      "ageDays": 0.75,
+      "quoteSource": "https://query2.finance.yahoo.com/v8/finance/chart/MU?period1=1793607918&period2=1797236718&interval=1d&includePrePost=false&events=div%2Csplits&_=1797063918061",
       "quoteCandidates": 2,
       "label": "Micron"
     }
   },
   "quantBacktest": {
     "schemaVersion": "1.0",
-    "generatedAt": "2026-12-12T02:24:04.631Z",
-    "runId": "48917602341",
+    "generatedAt": "2026-12-12T08:30:50.818Z",
+    "runId": "48951513794",
     "coverage": {
       "1y": {
         "totalSeries": 170,
@@ -285,11 +285,11 @@
         }
       }
     },
-    "validatedAt": "2026-12-12T02:26:51.936Z",
-    "expiresAt": "2026-12-13T04:26:50.245Z"
+    "validatedAt": "2026-12-12T08:33:26.854Z",
+    "expiresAt": "2026-12-13T10:33:25.425Z"
   },
   "prices": {
-    "updatedAt": "2026-12-12T02:18:35.805Z",
+    "updatedAt": "2026-12-12T08:25:19.860Z",
     "source": "TrendForce Price Trends / DRAMeXchange public tables",
     "sections": [
       {
@@ -4034,7 +4034,7 @@
     ]
   },
   "startups": {
-    "updatedAt": "2026-12-12T02:18:58.598Z",
+    "updatedAt": "2026-12-12T08:25:42.474Z",
     "candidates": [
       {
         "id": "celestial-ai",
@@ -4077,13 +4077,31 @@
   "benchmarkSignals": {
     "schemaVersion": "2.0-live-observed-only",
     "mode": "live-observed-only",
-    "updatedAt": "2026-12-12T02:19:25.201Z",
+    "updatedAt": "2026-12-12T08:26:09.848Z",
     "themes": [
       {
         "id": "capacity",
         "label": "China Capacity",
-        "count": 6,
+        "count": 7,
         "items": [
+          {
+            "title": "Products - CXMT",
+            "sourceUrl": "https://www.cxmt.com/en/product.html",
+            "source": "cxmt.com",
+            "date": "2026-12-12",
+            "language": "english",
+            "streamLanguage": "english",
+            "languageVerified": true,
+            "discoveryProvider": "bing-rss",
+            "summaryOriginal": "Our sales team always communicates with customers to understand and satisfy their needs. We strive to provide the best quality products. Please contact our sales team if you are interested in CXMT's products and services.",
+            "summarySource": "source-meta",
+            "origin": "live-crawl",
+            "observedThisRun": true,
+            "dataStatus": "live-observed",
+            "preservedSeed": false,
+            "crawledAt": "2026-12-12T08:25:42.912Z",
+            "summary": "Our sales team always communicates with customers to understand and satisfy their needs. We strive to provide the best quality products. Please contact our sales team if you are interested in CXMT's products and services."
+          },
           {
             "title": "CXMT DDR5 RAM: Price, Full Lineup, History & Where to Buy",
             "sourceUrl": "https://originalpricing.com/cxmt-ddr5-ram-price/",
@@ -4099,26 +4117,8 @@
             "observedThisRun": true,
             "dataStatus": "live-observed",
             "preservedSeed": false,
-            "crawledAt": "2026-12-12T02:18:58.698Z",
+            "crawledAt": "2026-12-12T08:25:42.912Z",
             "summary": "CXMT DDR5 guide: 32 GB kit prices, why they track Samsung and SK hynix, the July 2026 Shanghai listing ($8.6 billion) and capacity plans."
-          },
-          {
-            "title": "Products - CXMT",
-            "sourceUrl": "https://www.cxmt.com/en/product.html",
-            "source": "cxmt.com",
-            "date": "2026-12-10",
-            "language": "english",
-            "streamLanguage": "english",
-            "languageVerified": true,
-            "discoveryProvider": "bing-rss",
-            "summaryOriginal": "Our sales team always communicates with customers to understand and satisfy their needs. We strive to provide the best quality products. Please contact our sales team if you are interested in CXMT's products and services.",
-            "summarySource": "source-meta",
-            "origin": "live-crawl",
-            "observedThisRun": true,
-            "dataStatus": "live-observed",
-            "preservedSeed": false,
-            "crawledAt": "2026-12-12T02:18:58.699Z",
-            "summary": "Our sales team always communicates with customers to understand and satisfy their needs. We strive to provide the best quality products. Please contact our sales team if you are interested in CXMT's products and services."
           },
           {
             "title": "China's memory giants have a record year as Huawei ships HBM without a named source",
@@ -4135,7 +4135,7 @@
             "observedThisRun": true,
             "dataStatus": "live-observed",
             "preservedSeed": false,
-            "crawledAt": "2026-12-12T02:18:58.699Z",
+            "crawledAt": "2026-12-12T08:25:42.912Z",
             "summary": "A record year for Chinese memory, while Huawei ships its own HBM without a named source."
           },
           {
@@ -4153,8 +4153,26 @@
             "observedThisRun": true,
             "dataStatus": "live-observed",
             "preservedSeed": false,
-            "crawledAt": "2026-12-12T02:18:58.699Z",
+            "crawledAt": "2026-12-12T08:25:42.912Z",
             "summary": "TAIPEI/PALO ALTO/SEOUL -- The world's top memory chipmakers, South Korea's Samsung Electronics and SK Hynix, are adopting chip-stacking technology fir"
+          },
+          {
+            "title": "How to Invest in CXMT, the Chinese DRAM Company - The Motley Fool",
+            "sourceUrl": "https://www.fool.com/investing/2026/11/09/how-to-invest-in-cxmt-the-chinese-dram-company/",
+            "source": "fool.com",
+            "date": "2026-11-09",
+            "language": "english",
+            "streamLanguage": "english",
+            "languageVerified": true,
+            "discoveryProvider": "bing-rss",
+            "summaryOriginal": "CXMT sounds like it should be the ticker for a Chinese Nasdaq memory stock, but it's not. Why is it so hard to invest in this company?",
+            "summarySource": "source-meta",
+            "origin": "live-crawl",
+            "observedThisRun": true,
+            "dataStatus": "live-observed",
+            "preservedSeed": false,
+            "crawledAt": "2026-12-12T08:25:42.912Z",
+            "summary": "CXMT sounds like it should be the ticker for a Chinese Nasdaq memory stock, but it's not. Why is it so hard to invest in this company?"
           },
           {
             "title": "ChangXin Memory Technologies Futures Price | CXMT Perpetual Price, OI ...",
@@ -4165,25 +4183,69 @@
             "streamLanguage": "english",
             "languageVerified": true,
             "discoveryProvider": "bing-rss",
-            "summaryOriginal": "ChangXin Memory Technologies is $5.978 today, −0.48% in 24h, market cap $421.59B, ATH $6.649. Plus a live CXMT chart, candlesticks and a currency converter.",
+            "summaryOriginal": "ChangXin Memory Technologies is $5.983 today, +2.01% in 24h, market cap $421.59B, ATH $6.649. Plus a live CXMT chart, candlesticks and a currency converter.",
             "summarySource": "source-meta",
             "origin": "live-crawl",
             "observedThisRun": true,
             "dataStatus": "live-observed",
             "preservedSeed": false,
-            "crawledAt": "2026-12-12T02:18:58.699Z",
-            "summary": "ChangXin Memory Technologies is $5.978 today, −0.48% in 24h, market cap $421.59B, ATH $6.649. Plus a live CXMT chart, candlesticks and a currency converter."
+            "crawledAt": "2026-12-12T08:25:42.912Z",
+            "summary": "ChangXin Memory Technologies is $5.983 today, +2.01% in 24h, market cap $421.59B, ATH $6.649. Plus a live CXMT chart, candlesticks and a currency converter."
           }
         ]
       },
       {
         "id": "packaging",
         "label": "Advanced Packaging",
-        "count": 1,
-        "items": []
+        "count": 2,
+        "items": [
+          {
+            "title": "High-Bandwidth Memory (HBM): HBM3E, HBM4 & Packaging",
+            "sourceUrl": "https://semiengineering.com/knowledge_centers/memory/volatile-memory/high-bandwidth-memory/",
+            "source": "semiengineering.com",
+            "date": "2026-02-05",
+            "language": "english",
+            "streamLanguage": "english",
+            "languageVerified": true,
+            "discoveryProvider": "bing-rss",
+            "summaryOriginal": "High-bandwidth memory (HBM) is a stacked DRAM technology designed to deliver very high memory bandwidth while reducing the distance and energy required to move data between memory and processing elements compared with conventional memory approaches. Multiple DRAM dies are stacked vertically and connected using through-silicon vias (TSVs), with HBM typically integrated alongside processors, GPUs, AI... » read more",
+            "summarySource": "source-meta",
+            "origin": "live-crawl",
+            "observedThisRun": true,
+            "dataStatus": "live-observed",
+            "preservedSeed": false,
+            "crawledAt": "2026-12-12T08:26:03.016Z",
+            "summary": "High-bandwidth memory (HBM) is a stacked DRAM technology designed to deliver very high memory bandwidth while reducing the distance and energy required to move data between memory and processing elements compared with conventional memory approaches. Multiple DRAM dies are stacked vertically and connected using through-silicon vias (TSVs), with HBM typically integrated alongside processors, GPUs, AI... » read more"
+          }
+        ]
       }
     ],
     "stream": [
+      {
+        "title": "Products - CXMT",
+        "sourceUrl": "https://www.cxmt.com/en/product.html",
+        "source": "cxmt.com",
+        "date": "2026-12-12",
+        "language": "english",
+        "streamLanguage": "english",
+        "languageVerified": true,
+        "discoveryProvider": "bing-rss",
+        "summaryOriginal": "Our sales team always communicates with customers to understand and satisfy their needs. We strive to provide the best quality products. Please contact our sales team if you are interested in CXMT's products and services.",
+        "summarySource": "source-meta",
+        "origin": "live-crawl",
+        "observedThisRun": true,
+        "dataStatus": "live-observed",
+        "preservedSeed": false,
+        "crawledAt": "2026-12-12T08:25:42.912Z",
+        "theme": "capacity",
+        "translation": {
+          "title": {
+            "status": "unverified",
+            "display": "source-original"
+          }
+        },
+        "summary": "Our sales team always communicates with customers to understand and satisfy their needs. We strive to provide the best quality products. Please contact our sales team if you are interested in CXMT's products and services."
+      },
       {
         "title": "CXMT DDR5 RAM: 가격, 전체 라인업, 내역 및 구매처",
         "originalTitle": "CXMT DDR5 RAM: Price, Full Lineup, History & Where to Buy",
@@ -4200,7 +4262,7 @@
         "observedThisRun": true,
         "dataStatus": "live-observed",
         "preservedSeed": false,
-        "crawledAt": "2026-12-12T02:18:58.698Z",
+        "crawledAt": "2026-12-12T08:25:42.912Z",
         "theme": "capacity",
         "translation": {
           "title": {
@@ -4210,31 +4272,6 @@
         },
         "titleKo": "CXMT DDR5 RAM: 가격, 전체 라인업, 내역 및 구매처",
         "summary": "CXMT DDR5 guide: 32 GB kit prices, why they track Samsung and SK hynix, the July 2026 Shanghai listing ($8.6 billion) and capacity plans."
-      },
-      {
-        "title": "Products - CXMT",
-        "sourceUrl": "https://www.cxmt.com/en/product.html",
-        "source": "cxmt.com",
-        "date": "2026-12-10",
-        "language": "english",
-        "streamLanguage": "english",
-        "languageVerified": true,
-        "discoveryProvider": "bing-rss",
-        "summaryOriginal": "Our sales team always communicates with customers to understand and satisfy their needs. We strive to provide the best quality products. Please contact our sales team if you are interested in CXMT's products and services.",
-        "summarySource": "source-meta",
-        "origin": "live-crawl",
-        "observedThisRun": true,
-        "dataStatus": "live-observed",
-        "preservedSeed": false,
-        "crawledAt": "2026-12-12T02:18:58.699Z",
-        "theme": "capacity",
-        "translation": {
-          "title": {
-            "status": "unverified",
-            "display": "source-original"
-          }
-        },
-        "summary": "Our sales team always communicates with customers to understand and satisfy their needs. We strive to provide the best quality products. Please contact our sales team if you are interested in CXMT's products and services."
       },
       {
         "title": "중국의 메모리 거대 기업들은 화웨이가 익명의 출처 없이 HBM을 출하하면서 기록적인 한 해를 보냈습니다.",
@@ -4251,7 +4288,7 @@
         "observedThisRun": true,
         "dataStatus": "live-observed",
         "preservedSeed": false,
-        "crawledAt": "2026-12-12T02:18:58.699Z",
+        "crawledAt": "2026-12-12T08:25:42.912Z",
         "theme": "capacity",
         "translation": {
           "title": {
@@ -4277,7 +4314,7 @@
         "observedThisRun": true,
         "dataStatus": "live-observed",
         "preservedSeed": false,
-        "crawledAt": "2026-12-12T02:18:58.699Z",
+        "crawledAt": "2026-12-12T08:25:42.912Z",
         "theme": "capacity",
         "translation": {
           "title": {
@@ -4289,6 +4326,33 @@
         "summary": "TAIPEI/PALO ALTO/SEOUL -- The world's top memory chipmakers, South Korea's Samsung Electronics and SK Hynix, are adopting chip-stacking technology fir"
       },
       {
+        "title": "중국 DRAM 회사인 CXMT에 투자하는 방법 - The Motley Fool",
+        "originalTitle": "How to Invest in CXMT, the Chinese DRAM Company - The Motley Fool",
+        "sourceUrl": "https://www.fool.com/investing/2026/11/09/how-to-invest-in-cxmt-the-chinese-dram-company/",
+        "source": "fool.com",
+        "date": "2026-11-09",
+        "language": "english",
+        "streamLanguage": "english",
+        "languageVerified": true,
+        "discoveryProvider": "bing-rss",
+        "summaryOriginal": "CXMT sounds like it should be the ticker for a Chinese Nasdaq memory stock, but it's not. Why is it so hard to invest in this company?",
+        "summarySource": "source-meta",
+        "origin": "live-crawl",
+        "observedThisRun": true,
+        "dataStatus": "live-observed",
+        "preservedSeed": false,
+        "crawledAt": "2026-12-12T08:25:42.912Z",
+        "theme": "capacity",
+        "translation": {
+          "title": {
+            "status": "verified",
+            "display": "translated"
+          }
+        },
+        "titleKo": "중국 DRAM 회사인 CXMT에 투자하는 방법 - The Motley Fool",
+        "summary": "CXMT sounds like it should be the ticker for a Chinese Nasdaq memory stock, but it's not. Why is it so hard to invest in this company?"
+      },
+      {
         "title": "ChangXin 메모리 기술 선물 가격 | CXMT 영구 가격, OI ...",
         "originalTitle": "ChangXin Memory Technologies Futures Price | CXMT Perpetual Price, OI ...",
         "sourceUrl": "https://www.coinglass.com/currencies/CXMT",
@@ -4298,13 +4362,13 @@
         "streamLanguage": "english",
         "languageVerified": true,
         "discoveryProvider": "bing-rss",
-        "summaryOriginal": "ChangXin Memory Technologies is $5.978 today, −0.48% in 24h, market cap $421.59B, ATH $6.649. Plus a live CXMT chart, candlesticks and a currency converter.",
+        "summaryOriginal": "ChangXin Memory Technologies is $5.983 today, +2.01% in 24h, market cap $421.59B, ATH $6.649. Plus a live CXMT chart, candlesticks and a currency converter.",
         "summarySource": "source-meta",
         "origin": "live-crawl",
         "observedThisRun": true,
         "dataStatus": "live-observed",
         "preservedSeed": false,
-        "crawledAt": "2026-12-12T02:18:58.699Z",
+        "crawledAt": "2026-12-12T08:25:42.912Z",
         "theme": "capacity",
         "translation": {
           "title": {
@@ -4313,23 +4377,50 @@
           }
         },
         "titleKo": "ChangXin 메모리 기술 선물 가격 | CXMT 영구 가격, OI ...",
-        "summary": "ChangXin Memory Technologies is $5.978 today, −0.48% in 24h, market cap $421.59B, ATH $6.649. Plus a live CXMT chart, candlesticks and a currency converter."
+        "summary": "ChangXin Memory Technologies is $5.983 today, +2.01% in 24h, market cap $421.59B, ATH $6.649. Plus a live CXMT chart, candlesticks and a currency converter."
+      },
+      {
+        "title": "고대역폭 메모리(HBM): HBM3E, HBM4 및 패키징",
+        "originalTitle": "High-Bandwidth Memory (HBM): HBM3E, HBM4 & Packaging",
+        "sourceUrl": "https://semiengineering.com/knowledge_centers/memory/volatile-memory/high-bandwidth-memory/",
+        "source": "semiengineering.com",
+        "date": "2026-02-05",
+        "language": "english",
+        "streamLanguage": "english",
+        "languageVerified": true,
+        "discoveryProvider": "bing-rss",
+        "summaryOriginal": "High-bandwidth memory (HBM) is a stacked DRAM technology designed to deliver very high memory bandwidth while reducing the distance and energy required to move data between memory and processing elements compared with conventional memory approaches. Multiple DRAM dies are stacked vertically and connected using through-silicon vias (TSVs), with HBM typically integrated alongside processors, GPUs, AI... » read more",
+        "summarySource": "source-meta",
+        "origin": "live-crawl",
+        "observedThisRun": true,
+        "dataStatus": "live-observed",
+        "preservedSeed": false,
+        "crawledAt": "2026-12-12T08:26:03.016Z",
+        "theme": "packaging",
+        "translation": {
+          "title": {
+            "status": "verified",
+            "display": "translated"
+          }
+        },
+        "titleKo": "고대역폭 메모리(HBM): HBM3E, HBM4 및 패키징",
+        "summary": "High-bandwidth memory (HBM) is a stacked DRAM technology designed to deliver very high memory bandwidth while reducing the distance and energy required to move data between memory and processing elements compared with conventional memory approaches. Multiple DRAM dies are stacked vertically and connected using through-silicon vias (TSVs), with HBM typically integrated alongside processors, GPUs, AI... » read more"
       }
     ],
     "stats": {
-      "total": 7,
-      "total24h": 1,
+      "total": 9,
+      "total24h": 2,
       "7d": 2,
       "30d": 4,
       "languages": {
-        "english": 7,
+        "english": 9,
         "japanese": 0,
         "chinese": 0
       }
     }
   },
   "chinaInfra": {
-    "updatedAt": "2026-12-12T02:18:39.449Z",
+    "updatedAt": "2026-12-12T08:25:29.393Z",
     "sources": [
       {
         "id": "wuxi-bonded-zone",
@@ -4358,7 +4449,7 @@
           }
         ],
         "excerpt": "The State Council approved on July 11 an application to adjust the area of the Comprehensive Bonded Zone in the Wuxi National Hi-Tech District (WND).",
-        "crawledAt": "2026-12-12T02:18:35.163Z",
+        "crawledAt": "2026-12-12T08:25:20.193Z",
         "attempts": 1
       },
       {
@@ -4389,7 +4480,7 @@
           }
         ],
         "excerpt": "NEW BIS LICENSE TYPE C79 NEW BIS LICENSE TYPE C79 NEW BIS LICENSE TYPE C79 - Fab License January 5, 2026 On September 2, 2025, the Department of Commerce, Bureau of Industry and Security (BIS) published a final rule “Revocation of Validated End-User Authorizations in the People's Republic of China” ( https://www.federalregister.gov/documents/2025/09/02/2025-",
-        "crawledAt": "2026-12-12T02:18:36.404Z",
+        "crawledAt": "2026-12-12T08:25:26.998Z",
         "attempts": 1
       },
       {
@@ -4420,7 +4511,7 @@
           }
         ],
         "excerpt": "January 22, 2026 /SemiMedia/ — SK hynix has completed the process upgrade at its Wuxi DRAM fab in China, moving from the 1z process to the more advanced 1a process. The Wuxi plant serves as a key production hub, accounting for 30% to 40% of the company’s overall DRAM output.&hellip;",
-        "crawledAt": "2026-12-12T02:18:38.627Z",
+        "crawledAt": "2026-12-12T08:25:28.047Z",
         "attempts": 1
       },
       {
@@ -4450,7 +4541,7 @@
             "hit": true
           }
         ],
-        "crawledAt": "2026-12-12T02:18:39.199Z",
+        "crawledAt": "2026-12-12T08:25:29.143Z",
         "attempts": 1
       }
     ],
@@ -4482,7 +4573,7 @@
           }
         ],
         "excerpt": "The State Council approved on July 11 an application to adjust the area of the Comprehensive Bonded Zone in the Wuxi National Hi-Tech District (WND).",
-        "crawledAt": "2026-12-12T02:18:35.163Z",
+        "crawledAt": "2026-12-12T08:25:20.193Z",
         "attempts": 1
       },
       {
@@ -4513,7 +4604,7 @@
           }
         ],
         "excerpt": "NEW BIS LICENSE TYPE C79 NEW BIS LICENSE TYPE C79 NEW BIS LICENSE TYPE C79 - Fab License January 5, 2026 On September 2, 2025, the Department of Commerce, Bureau of Industry and Security (BIS) published a final rule “Revocation of Validated End-User Authorizations in the People's Republic of China” ( https://www.federalregister.gov/documents/2025/09/02/2025-",
-        "crawledAt": "2026-12-12T02:18:36.404Z",
+        "crawledAt": "2026-12-12T08:25:26.998Z",
         "attempts": 1
       },
       {
@@ -4544,7 +4635,7 @@
           }
         ],
         "excerpt": "January 22, 2026 /SemiMedia/ — SK hynix has completed the process upgrade at its Wuxi DRAM fab in China, moving from the 1z process to the more advanced 1a process. The Wuxi plant serves as a key production hub, accounting for 30% to 40% of the company’s overall DRAM output.&hellip;",
-        "crawledAt": "2026-12-12T02:18:38.627Z",
+        "crawledAt": "2026-12-12T08:25:28.047Z",
         "attempts": 1
       },
       {
@@ -4574,7 +4665,7 @@
             "hit": true
           }
         ],
-        "crawledAt": "2026-12-12T02:18:39.199Z",
+        "crawledAt": "2026-12-12T08:25:29.143Z",
         "attempts": 1
       }
     ],
@@ -4583,7 +4674,7 @@
   "communitySignals": {
     "schemaVersion": "2.0-live-observed-only",
     "mode": "live-observed-only",
-    "updatedAt": "2026-12-12T02:18:47.629Z",
+    "updatedAt": "2026-12-12T08:25:30.788Z",
     "source": "Public Chinese forums · expert communities · public hiring listings · Bing Web Search RSS discovery",
     "total": 6,
     "recent30d": 0,
@@ -4631,7 +4722,7 @@
           "sourceUrl": "https://www.cxmt.com/",
           "date": "2026-12-10",
           "ts": 1796860800000,
-          "crawledAt": "2026-12-12T02:18:47.621Z",
+          "crawledAt": "2026-12-12T08:25:30.780Z",
           "entities": [
             "CXMT"
           ],
@@ -4697,7 +4788,7 @@
           "sourceUrl": "https://zhuanlan.zhihu.com/p/1953075799952451418",
           "date": "2026-10-28",
           "ts": 1793145600000,
-          "crawledAt": "2026-12-12T02:18:47.621Z",
+          "crawledAt": "2026-12-12T08:25:30.781Z",
           "entities": [
             "CXMT",
             "YMTC"
@@ -4766,7 +4857,7 @@
           "sourceUrl": "https://zhuanlan.zhihu.com/p/2021562217162647317",
           "date": "2026-10-17",
           "ts": 1792195200000,
-          "crawledAt": "2026-12-12T02:18:47.621Z",
+          "crawledAt": "2026-12-12T08:25:30.781Z",
           "entities": [
             "CXMT"
           ],
@@ -4832,7 +4923,7 @@
           "sourceUrl": "https://zhuanlan.zhihu.com/p/2056884791174342337",
           "date": "2026-08-28",
           "ts": 1787875200000,
-          "crawledAt": "2026-12-12T02:18:47.621Z",
+          "crawledAt": "2026-12-12T08:25:30.781Z",
           "entities": [
             "CXMT"
           ],
@@ -4901,7 +4992,7 @@
           "observedAt": "2026-07-17",
           "period": "2026년 7월 17일 공개 확인",
           "ts": 1784246400000,
-          "crawledAt": "2026-12-12T02:18:47.622Z",
+          "crawledAt": "2026-12-12T08:25:30.781Z",
           "entities": [
             "CXMT"
           ],
@@ -4971,7 +5062,7 @@
           "observedAt": "2026-07-17",
           "period": "2026년 7월 공개 확인",
           "ts": 1784246400000,
-          "crawledAt": "2026-12-12T02:18:47.622Z",
+          "crawledAt": "2026-12-12T08:25:30.782Z",
           "entities": [
             "CXMT"
           ],
@@ -5039,7 +5130,7 @@
           "sourceUrl": "https://xueqiu.com/2786522622/397346597",
           "date": "2026-06-29",
           "ts": 1782691200000,
-          "crawledAt": "2026-12-12T02:18:47.626Z",
+          "crawledAt": "2026-12-12T08:25:30.785Z",
           "entities": [
             "CXMT",
             "YMTC"
@@ -5108,7 +5199,7 @@
           "sourceUrl": "https://zhuanlan.zhihu.com/p/2046257095788574179",
           "date": "2026-06-05",
           "ts": 1780617600000,
-          "crawledAt": "2026-12-12T02:18:47.623Z",
+          "crawledAt": "2026-12-12T08:25:30.782Z",
           "entities": [
             "CXMT"
           ],
@@ -5176,7 +5267,7 @@
           "sourceUrl": "https://www.xueqiu.com/6600079272/390606880/408163672",
           "date": "2026-05-24",
           "ts": 1779580800000,
-          "crawledAt": "2026-12-12T02:18:47.626Z",
+          "crawledAt": "2026-12-12T08:25:30.785Z",
           "entities": [
             "CXMT"
           ],
@@ -5243,7 +5334,7 @@
           "sourceUrl": "https://www.xueqiu.com/3668938448/389331999/407841840",
           "date": "2026-05-22",
           "ts": 1779408000000,
-          "crawledAt": "2026-12-12T02:18:47.626Z",
+          "crawledAt": "2026-12-12T08:25:30.785Z",
           "entities": [
             "CXMT",
             "YMTC"
@@ -5296,7 +5387,7 @@
           "sourceUrl": "https://www.xueqiu.com/4481940052/389654930/407619465",
           "date": "2026-05-20",
           "ts": 1779235200000,
-          "crawledAt": "2026-12-12T02:18:47.626Z",
+          "crawledAt": "2026-12-12T08:25:30.785Z",
           "entities": [],
           "topics": [
             "장비·소재"
@@ -5345,7 +5436,7 @@
           "sourceUrl": "https://xueqiu.com/1980283165/386139941",
           "date": "2026-04-28",
           "ts": 1777334400000,
-          "crawledAt": "2026-12-12T02:18:47.626Z",
+          "crawledAt": "2026-12-12T08:25:30.785Z",
           "entities": [],
           "topics": [
             "장비·소재"
@@ -5394,7 +5485,7 @@
           "sourceUrl": "https://www.zhihu.com/tardis/jm/ans/2031120811633927844",
           "date": "2026-04-24",
           "ts": 1776988800000,
-          "crawledAt": "2026-12-12T02:18:47.626Z",
+          "crawledAt": "2026-12-12T08:25:30.785Z",
           "entities": [],
           "topics": [
             "DRAM",
@@ -5446,7 +5537,7 @@
           "date": "2026-04-23",
           "period": "2026년 4월 갱신",
           "ts": 1776902400000,
-          "crawledAt": "2026-12-12T02:18:47.623Z",
+          "crawledAt": "2026-12-12T08:25:30.782Z",
           "entities": [
             "CXMT"
           ],
@@ -5515,7 +5606,7 @@
           "date": "2026-04-23",
           "period": "2026년 4월 갱신",
           "ts": 1776902400000,
-          "crawledAt": "2026-12-12T02:18:47.623Z",
+          "crawledAt": "2026-12-12T08:25:30.782Z",
           "entities": [
             "CXMT"
           ],
@@ -5582,7 +5673,7 @@
           "sourceUrl": "https://www.zhaopin.com/jobdetail/CC604839930J40810641007.htm",
           "period": "공개 채용",
           "ts": 0,
-          "crawledAt": "2026-12-12T02:18:47.626Z",
+          "crawledAt": "2026-12-12T08:25:30.785Z",
           "entities": [
             "CXMT"
           ],
@@ -5651,7 +5742,7 @@
           "sourceUrl": "https://global.v2ex.com/t/983732",
           "period": "2023년 10월",
           "ts": 0,
-          "crawledAt": "2026-12-12T02:18:47.626Z",
+          "crawledAt": "2026-12-12T08:25:30.786Z",
           "entities": [
             "CXMT",
             "YMTC"
@@ -5720,7 +5811,7 @@
           "link": "https://whxmc.zhiye.com/jobs",
           "sourceUrl": "https://whxmc.zhiye.com/jobs",
           "ts": 0,
-          "crawledAt": "2026-12-12T02:18:47.624Z",
+          "crawledAt": "2026-12-12T08:25:30.783Z",
           "entities": [
             "XMC"
           ],
@@ -5787,7 +5878,7 @@
           "link": "https://cxmt.zhiye.com/",
           "sourceUrl": "https://cxmt.zhiye.com/",
           "ts": 0,
-          "crawledAt": "2026-12-12T02:18:47.624Z",
+          "crawledAt": "2026-12-12T08:25:30.783Z",
           "entities": [
             "CXMT"
           ],
@@ -5853,7 +5944,7 @@
           "link": "https://semiwiki.com/forum/threads/intel-ceo-hints-chipzilla%E2%80%99s-return-to-making-memory-as-he-teases-%E2%80%9Cnew-memory-architecture%E2%80%9D-3d-stacking-to-tackle-the-dram-wall.25707/post-102612",
           "sourceUrl": "https://semiwiki.com/forum/threads/intel-ceo-hints-chipzilla%E2%80%99s-return-to-making-memory-as-he-teases-%E2%80%9Cnew-memory-architecture%E2%80%9D-3d-stacking-to-tackle-the-dram-wall.25707/post-102612",
           "ts": 0,
-          "crawledAt": "2026-12-12T02:18:47.624Z",
+          "crawledAt": "2026-12-12T08:25:30.784Z",
           "entities": [
             "CXMT",
             "YMTC"
@@ -5925,7 +6016,7 @@
           "link": "https://semiwiki.com/forum/threads/how-chinas-dram-maker-cxmt-caught-up-with-micron-without-euv.25596/",
           "sourceUrl": "https://semiwiki.com/forum/threads/how-chinas-dram-maker-cxmt-caught-up-with-micron-without-euv.25596/",
           "ts": 0,
-          "crawledAt": "2026-12-12T02:18:47.624Z",
+          "crawledAt": "2026-12-12T08:25:30.784Z",
           "entities": [
             "CXMT",
             "YMTC"
@@ -6003,7 +6094,7 @@
           "link": "https://semiwiki.com/forum/threads/dram-hbm-supply-demand-balance.25208/post-101180",
           "sourceUrl": "https://semiwiki.com/forum/threads/dram-hbm-supply-demand-balance.25208/post-101180",
           "ts": 0,
-          "crawledAt": "2026-12-12T02:18:47.624Z",
+          "crawledAt": "2026-12-12T08:25:30.784Z",
           "entities": [
             "CXMT",
             "YMTC"
@@ -6071,7 +6162,7 @@
           "link": "https://semiwiki.com/forum/threads/wsj-why-the-memory-crunch-is-almost-impossible-to-solve.25348/post-101073",
           "sourceUrl": "https://semiwiki.com/forum/threads/wsj-why-the-memory-crunch-is-almost-impossible-to-solve.25348/post-101073",
           "ts": 0,
-          "crawledAt": "2026-12-12T02:18:47.624Z",
+          "crawledAt": "2026-12-12T08:25:30.784Z",
           "entities": [
             "CXMT",
             "YMTC"
@@ -6138,7 +6229,7 @@
           "link": "https://semiwiki.com/forum/threads/corsair-is-now-using-chinese-dram-in-its-ddr5-kits-memory-prices-could-finally-drop.25150/",
           "sourceUrl": "https://semiwiki.com/forum/threads/corsair-is-now-using-chinese-dram-in-its-ddr5-kits-memory-prices-could-finally-drop.25150/",
           "ts": 0,
-          "crawledAt": "2026-12-12T02:18:47.624Z",
+          "crawledAt": "2026-12-12T08:25:30.784Z",
           "entities": [
             "CXMT",
             "YMTC"
@@ -6207,7 +6298,7 @@
           "link": "https://semiwiki.com/forum/threads/chip-talk-dram-faces-unprecedented-demand-3d-evolution-opens-a-new-chapter.25550/",
           "sourceUrl": "https://semiwiki.com/forum/threads/chip-talk-dram-faces-unprecedented-demand-3d-evolution-opens-a-new-chapter.25550/",
           "ts": 0,
-          "crawledAt": "2026-12-12T02:18:47.624Z",
+          "crawledAt": "2026-12-12T08:25:30.784Z",
           "entities": [
             "CXMT",
             "YMTC"
@@ -6279,7 +6370,7 @@
           "link": "https://whxmc.zhiye.com/campus/jobs",
           "sourceUrl": "https://whxmc.zhiye.com/campus/jobs",
           "ts": 0,
-          "crawledAt": "2026-12-12T02:18:47.625Z",
+          "crawledAt": "2026-12-12T08:25:30.784Z",
           "entities": [
             "XMC"
           ],
@@ -6345,7 +6436,7 @@
           "link": "https://cxmt.zhiye.com/campus/detail",
           "sourceUrl": "https://cxmt.zhiye.com/campus/detail",
           "ts": 0,
-          "crawledAt": "2026-12-12T02:18:47.625Z",
+          "crawledAt": "2026-12-12T08:25:30.784Z",
           "entities": [
             "CXMT"
           ],
@@ -6411,7 +6502,7 @@
           "link": "https://semiwiki.com/forum/threads/cxmt-4f%C2%B2-dram.26040/post-103777",
           "sourceUrl": "https://semiwiki.com/forum/threads/cxmt-4f%C2%B2-dram.26040/post-103777",
           "ts": 0,
-          "crawledAt": "2026-12-12T02:18:47.625Z",
+          "crawledAt": "2026-12-12T08:25:30.784Z",
           "entities": [
             "CXMT"
           ],
@@ -6473,7 +6564,7 @@
           "link": "https://semiwiki.com/forum/threads/asml%E2%80%99s-strong-orders-signal-staying-power-for-the-ai-boom.26044/post-103891",
           "sourceUrl": "https://semiwiki.com/forum/threads/asml%E2%80%99s-strong-orders-signal-staying-power-for-the-ai-boom.26044/post-103891",
           "ts": 0,
-          "crawledAt": "2026-12-12T02:18:47.625Z",
+          "crawledAt": "2026-12-12T08:25:30.784Z",
           "entities": [
             "CXMT"
           ],
@@ -6540,7 +6631,7 @@
           "link": "https://semiwiki.com/forum/threads/chinas-cxmt-says-new-memory-chip-platform-enters-mass-production.25919/",
           "sourceUrl": "https://semiwiki.com/forum/threads/chinas-cxmt-says-new-memory-chip-platform-enters-mass-production.25919/",
           "ts": 0,
-          "crawledAt": "2026-12-12T02:18:47.625Z",
+          "crawledAt": "2026-12-12T08:25:30.784Z",
           "entities": [
             "CXMT"
           ],
@@ -6617,7 +6708,7 @@
           "link": "https://semiwiki.com/forum/threads/kioxia%E2%80%99s-flash-for-dram-initiative-eyes-ai-workloads.25842/",
           "sourceUrl": "https://semiwiki.com/forum/threads/kioxia%E2%80%99s-flash-for-dram-initiative-eyes-ai-workloads.25842/",
           "ts": 0,
-          "crawledAt": "2026-12-12T02:18:47.625Z",
+          "crawledAt": "2026-12-12T08:25:30.785Z",
           "entities": [
             "YMTC"
           ],
@@ -6685,7 +6776,7 @@
           "link": "https://semiwiki.com/forum/threads/cxmt-announces-new-g5-platform-enters-mass-production.25915/",
           "sourceUrl": "https://semiwiki.com/forum/threads/cxmt-announces-new-g5-platform-enters-mass-production.25915/",
           "ts": 0,
-          "crawledAt": "2026-12-12T02:18:47.625Z",
+          "crawledAt": "2026-12-12T08:25:30.785Z",
           "entities": [
             "CXMT"
           ],
@@ -6762,7 +6853,7 @@
           "link": "https://semiwiki.com/forum/threads/apple-scrambles-for-dram-cxmt-reportedly-rejects-negotiations.25661/post-102335",
           "sourceUrl": "https://semiwiki.com/forum/threads/apple-scrambles-for-dram-cxmt-reportedly-rejects-negotiations.25661/post-102335",
           "ts": 0,
-          "crawledAt": "2026-12-12T02:18:47.625Z",
+          "crawledAt": "2026-12-12T08:25:30.785Z",
           "entities": [
             "CXMT"
           ],
@@ -6828,7 +6919,7 @@
           "link": "https://semiwiki.com/forum/threads/is-sk-hynix-buying-intel%E2%80%99s-ohio-fab-korean-chipmaker-denies-report-%E2%80%94-now-all-eyes-are-on-earnings.25572/post-102248",
           "sourceUrl": "https://semiwiki.com/forum/threads/is-sk-hynix-buying-intel%E2%80%99s-ohio-fab-korean-chipmaker-denies-report-%E2%80%94-now-all-eyes-are-on-earnings.25572/post-102248",
           "ts": 0,
-          "crawledAt": "2026-12-12T02:18:47.625Z",
+          "crawledAt": "2026-12-12T08:25:30.785Z",
           "entities": [
             "CXMT"
           ],
@@ -6894,7 +6985,7 @@
           "link": "https://semiwiki.com/forum/threads/how-to-break-the-memory-supercycle-or-is-it-even-possible.25515/post-101769",
           "sourceUrl": "https://semiwiki.com/forum/threads/how-to-break-the-memory-supercycle-or-is-it-even-possible.25515/post-101769",
           "ts": 0,
-          "crawledAt": "2026-12-12T02:18:47.625Z",
+          "crawledAt": "2026-12-12T08:25:30.785Z",
           "entities": [
             "CXMT"
           ],
@@ -6971,7 +7062,7 @@
           "link": "https://semiwiki.com/forum/threads/memory-will-not-be-an-issue-in-5-years.25402/post-101366",
           "sourceUrl": "https://semiwiki.com/forum/threads/memory-will-not-be-an-issue-in-5-years.25402/post-101366",
           "ts": 0,
-          "crawledAt": "2026-12-12T02:18:47.625Z",
+          "crawledAt": "2026-12-12T08:25:30.785Z",
           "entities": [
             "CXMT"
           ],
@@ -7037,7 +7128,7 @@
           "link": "https://semiwiki.com/forum/threads/exclusive-chinese-chipmaker-ymtc-plans-new-factories-amid-heightened-us-sino-trade-tensions-sources-say.24937/post-99176",
           "sourceUrl": "https://semiwiki.com/forum/threads/exclusive-chinese-chipmaker-ymtc-plans-new-factories-amid-heightened-us-sino-trade-tensions-sources-say.24937/post-99176",
           "ts": 0,
-          "crawledAt": "2026-12-12T02:18:47.625Z",
+          "crawledAt": "2026-12-12T08:25:30.785Z",
           "entities": [
             "YMTC"
           ],
@@ -7103,7 +7194,7 @@
           "link": "https://forums.servethehome.com/index.php?threads/ymtc-xtacking-3d-nand-launched.21406/",
           "sourceUrl": "https://forums.servethehome.com/index.php?threads/ymtc-xtacking-3d-nand-launched.21406/",
           "ts": 0,
-          "crawledAt": "2026-12-12T02:18:47.621Z",
+          "crawledAt": "2026-12-12T08:25:30.780Z",
           "entities": [
             "YMTC"
           ],
@@ -7154,7 +7245,7 @@
           "link": "https://www.eet-china.com/mp/a521899.html",
           "sourceUrl": "https://www.eet-china.com/mp/a521899.html",
           "ts": 0,
-          "crawledAt": "2026-12-12T02:18:47.625Z",
+          "crawledAt": "2026-12-12T08:25:30.785Z",
           "entities": [
             "CXMT"
           ],
@@ -7222,7 +7313,7 @@
           "link": "https://www.nowcoder.com/enterprise/5758/?recruitType=0&page=1",
           "sourceUrl": "https://www.nowcoder.com/enterprise/5758/?recruitType=0&page=1",
           "ts": 0,
-          "crawledAt": "2026-12-12T02:18:47.625Z",
+          "crawledAt": "2026-12-12T08:25:30.785Z",
           "entities": [
             "CXMT"
           ],
@@ -7277,7 +7368,7 @@
     }
   },
   "facts": {
-    "generatedAt": "2026-12-12T02:23:49.790Z",
+    "generatedAt": "2026-12-12T08:30:35.535Z",
     "methodology": "event-stage-resolution-v1",
     "eventCount": 0,
     "currentFactCount": 0,
@@ -7285,7 +7376,7 @@
     "events": []
   },
   "intelligence": {
-    "generatedAt": "2026-12-12T02:24:04.556Z",
+    "generatedAt": "2026-12-12T08:30:50.745Z",
     "methodologyVersion": "4.0-source-provenance",
     "generation": {
       "method": "deterministic-template",
@@ -7294,11 +7385,11 @@
     },
     "validation": {
       "status": "OK",
-      "newsItems": 44,
-      "displayedNews": 44,
-      "directSources": 44,
+      "newsItems": 41,
+      "displayedNews": 41,
+      "directSources": 41,
       "directSourceRatio": 1,
-      "summarizedItems": 44,
+      "summarizedItems": 41,
       "summaryRatio": 1,
       "priceRows": 41,
       "briefCount": 5,
@@ -7308,61 +7399,119 @@
       {
         "id": "hbm",
         "label": "HBM·AI 서버",
-        "generatedAt": "2026-12-12T02:24:04.556Z",
+        "generatedAt": "2026-12-12T08:30:50.745Z",
         "generation": {
           "method": "deterministic-template",
           "llmUsed": false,
           "sourceEntailment": "not-applicable"
         },
-        "evidenceCount": 3,
+        "evidenceCount": 1,
         "latest": {
-          "title": "HBM 하이브리드 본딩은 HBM5로 넘어갈 수 있습니다",
-          "originalTitle": "HBM hybrid bonding could slip to HBM5",
-          "summary": "웨이퍼 다이싱 중 입자 오염으로 인해 고대역폭 메모리(HBM)의 하이브리드 본딩 채택이 HBM5까지 지연되어 삼성전자와 SKHY에서 기존 칩 적층 기술의 사용이 연장될 수 있습니다.",
+          "title": "메모리 벽 확장: AI용 Sandisk의 고대역폭 플래시 뒤에 ...",
+          "originalTitle": "Scaling the Memory Wall: Behind Sandisk’s High Bandwidth Flash for AI ...",
+          "summary": "새로운 형태의 NAND인 고대역폭 플래시(HBF)는 무제한 용량 HBM의 2.2% 이내의 성능을 제공하는 동시에 메모리 용량을 크게 늘려 기존 HBM이 지원할 수 없는 AI 서비스를 제공합니다. Sandisk의 CBA(CMOS direct Bonded to Array) 기술로 구동되는 HBF는 단일 아키텍처에 탁월한 속도, 밀도 및 에너지 효율성을 결합하여 고대역폭 메모리의 새로운 표준을 설정합니다.",
           "summaryLanguage": "ko",
-          "source": "digitimes.com",
-          "url": "https://www.digitimes.com/news/a20261210VL233/hbm-wafer-adoption-equipment-production.html",
+          "source": "sandisk.com",
+          "url": "https://www.sandisk.com/company/newsroom/blogs/2025/scaling-beyond-the-wall-inside-sandisks-high-bandwidth-flash-for-ai",
           "publishedAt": "2026-12-11",
           "language": "english",
-          "sourceType": "외신",
-          "claimType": "전망·추정",
-          "evidenceLevel": "Watch",
+          "sourceType": "공식",
+          "claimType": "사실(1차 확인)",
+          "evidenceLevel": "Confirmed",
           "translationStatus": "verified",
           "translationMatchPct": 100,
-          "provenanceId": "b5a021b5b15eea4c9e45",
-          "sourceClass": "authoritative-media"
+          "provenanceId": "265af9ba5e1220b53072",
+          "sourceClass": "official"
         },
         "factReferences": [],
-        "insight": "웨이퍼 다이싱 중 입자 오염으로 인해 고대역폭 메모리(HBM)의 하이브리드 본딩 채택이 HBM5까지 지연되어 삼성전자와 SKHY에서 기존 칩 적층 기술의 사용이 연장될 수 있습니다.",
+        "insight": "새로운 형태의 NAND인 고대역폭 플래시(HBF)는 무제한 용량 HBM의 2.2% 이내의 성능을 제공하는 동시에 메모리 용량을 크게 늘려 기존 HBM이 지원할 수 없는 AI 서비스를 제공합니다. Sandisk의 CBA(CMOS direct Bonded to Array) 기술로 구동되는 HBF는 단일 아키텍처에 탁월한 속도, 밀도 및 에너지 효율성을 결합하여 고대역폭 메모리의 새로운 표준을 설정합니다.",
         "decision": "고객 인증·공급 일정·베이스 다이·패키징 병목을 함께 확인한 뒤 프리미엄 캐파를 배분합니다.",
         "reversalKpi": "고객별 HBM4 인증 일정, 패키징 할당 또는 양산 수율의 공식 변경"
       },
       {
-        "id": "nand",
-        "label": "NAND·eSSD",
-        "generatedAt": "2026-12-12T02:24:04.556Z",
+        "id": "dram",
+        "label": "DRAM·범용 가격",
+        "generatedAt": "2026-12-12T08:30:50.745Z",
         "generation": {
           "method": "deterministic-template",
           "llmUsed": false,
           "sourceEntailment": "not-applicable"
         },
-        "evidenceCount": 15,
+        "evidenceCount": 2,
         "latest": {
-          "title": "Introducing Solidigm - A Market Leader in NAND Flash Technology",
-          "originalTitle": "Introducing Solidigm - A Market Leader in NAND Flash Technology",
-          "summary": "캘리포니아주 새너제이 – Solidigm은 오늘 한국 반도체 공급업체 SK hynix Inc.의 독립 미국 자회사로 출범했습니다.",
+          "title": "Micron, 자동차 LPDDR6 샘플 출하로 물리적 AI 발전",
+          "originalTitle": "Micron ships automotive LPDDR6 samples, advancing physical AI",
+          "summary": "마이크론은 자격을 갖춘 자동차 등급 LPDDR6 메모리 샘플을 최초로 출하해 차세대 소프트웨어 정의 차량(SDV) 개발을 가속화하는 동시에 범용 로봇과 휴머노이드 로봇을 포함한 광범위한 물리적 AI 시스템의 기반을 마련했다고 밝혔습니다.",
           "summaryLanguage": "ko",
-          "source": "news.solidigm.com",
-          "url": "https://news.solidigm.com/en-WW/212941-introducing-solidigm-a-market-leader-in-nand-flash-technology/",
-          "publishedAt": "2026-12-08",
+          "source": "digitimes.com",
+          "url": "https://www.digitimes.com/news/a20261211PD236/micron-automotive-lpddr-bandwidth-data-development.html",
+          "publishedAt": "2026-12-12",
+          "language": "english",
+          "sourceType": "외신",
+          "claimType": "보도됨(1차 미확인)",
+          "evidenceLevel": "Reported",
+          "translationStatus": "verified",
+          "translationMatchPct": 100,
+          "provenanceId": "15852dec5e34bf2ba6f6",
+          "sourceClass": "authoritative-media"
+        },
+        "price": {
+          "item": "DDR4 16Gb (2Gx8) 3200",
+          "group": "DRAM",
+          "table": "DRAM Spot Price",
+          "latest": 70.625,
+          "latestRaw": "70.625",
+          "dailyChangePct": -1.4,
+          "periodChangePct": 2178.23,
+          "periodChangeValidation": {
+            "status": "review-required",
+            "rawPeriodChangePct": 2178.23,
+            "observedPoints": 160,
+            "spanDays": 25.7,
+            "thresholdPct": 400,
+            "reasons": [
+              "change-outlier"
+            ]
+          },
+          "observedPoints": 160,
+          "firstObservedAt": "2026-11-16T02:24:39.048Z",
+          "lastUpdate": "2026-12-11 18:10 (GMT+8)",
+          "sourceUrl": "https://www.trendforce.com/price/dram/dram_spot",
+          "sourceCount": 1,
+          "crossCheckStatus": "single-source",
+          "isProxy": false
+        },
+        "factReferences": [],
+        "insight": "마이크론은 자격을 갖춘 자동차 등급 LPDDR6 메모리 샘플을 최초로 출하해 차세대 소프트웨어 정의 차량(SDV) 개발을 가속화하는 동시에 범용 로봇과 휴머노이드 로봇을 포함한 광범위한 물리적 AI 시스템의 기반을 마련했다고 밝혔습니다. DDR4 16Gb (2Gx8) 3200의 누적 변동률은 관측 구간 또는 이상치 검증이 필요해 의사결정 수치로 사용하지 않습니다.",
+        "decision": "Spot 방향이 계약가로 전이되는지와 CXMT 고객·캐파 신호를 함께 확인해 범용 DRAM 가격 방어 강도 결정",
+        "reversalKpi": "DDR5 Spot 누적 하락 뒤 계약가 하락이 확인되거나 CXMT 매출 점유율이 2%p 이상 변동"
+      },
+      {
+        "id": "nand",
+        "label": "NAND·eSSD",
+        "generatedAt": "2026-12-12T08:30:50.745Z",
+        "generation": {
+          "method": "deterministic-template",
+          "llmUsed": false,
+          "sourceEntailment": "not-applicable"
+        },
+        "evidenceCount": 14,
+        "latest": {
+          "title": "플래시 가격이 떨어지면서 SSD는 더 저렴해질 준비가 되어 있습니다. 현물 가격의 급격한 하락은 온라인에서 더 많은 용량을 제공하는 것과 충돌할 것입니다.",
+          "originalTitle": "With flash prices dropping, SSDs are primed to get cheaper — steep declines in spot pricing are set to collide with more capacity coming online",
+          "summary": "2028년은 더 많은 플래시와 (희망적으로) 더 저렴한 SSD를 볼 수 있는 시기인 것 같습니다.",
+          "summaryLanguage": "ko",
+          "source": "tomshardware.com",
+          "url": "https://www.tomshardware.com/pc-components/ssds/with-flash-prices-dropping-ssds-are-primed-to-get-cheaper-steep-declines-in-spot-pricing-are-set-to-collide-with-more-capacity-coming-online",
+          "publishedAt": "2026-12-11",
           "language": "english",
           "sourceType": "내부추정",
           "claimType": "검증 대기",
           "evidenceLevel": "Watch",
           "translationStatus": "verified",
           "translationMatchPct": 100,
-          "provenanceId": "c54bc04e5f50393e4baf",
-          "sourceClass": "official"
+          "provenanceId": "03935be14023f195c9e2",
+          "sourceClass": "authoritative-media"
         },
         "price": {
           "item": "1TB-mSATA/M.2 TLC PCIe-Value Grade",
@@ -7390,35 +7539,35 @@
           "isProxy": false
         },
         "factReferences": [],
-        "insight": "캘리포니아주 새너제이 – Solidigm은 오늘 한국 반도체 공급업체 SK hynix Inc.의 독립 미국 자회사로 출범했습니다. 1TB-mSATA/M.2 TLC PCIe-Value Grade의 누적 변동률은 관측 구간 또는 이상치 검증이 필요해 의사결정 수치로 사용하지 않습니다.",
+        "insight": "2028년은 더 많은 플래시와 (희망적으로) 더 저렴한 SSD를 볼 수 있는 시기인 것 같습니다. 1TB-mSATA/M.2 TLC PCIe-Value Grade의 누적 변동률은 관측 구간 또는 이상치 검증이 필요해 의사결정 수치로 사용하지 않습니다.",
         "decision": "NAND 계약가·웨이퍼 가격·eSSD 고객 신호를 분리해 Dalian/Solidigm의 제품 믹스와 가격 방어를 결정합니다.",
         "reversalKpi": "NAND 계약가와 웨이퍼 가격이 동시에 반전하거나 YMTC 고객 인증·가동률이 공식 확인"
       },
       {
         "id": "china",
         "label": "중국 경쟁",
-        "generatedAt": "2026-12-12T02:24:04.556Z",
+        "generatedAt": "2026-12-12T08:30:50.745Z",
         "generation": {
           "method": "deterministic-template",
           "llmUsed": false,
           "sourceEntailment": "not-applicable"
         },
-        "evidenceCount": 4,
+        "evidenceCount": 2,
         "latest": {
-          "title": "중국에 대한 미국의 칩 도구 억제로 인해 메모리 부족이 장기화될 수 있음",
-          "originalTitle": "US chip tool curbs on China could prolong memory shortages",
-          "summary": "중국으로의 반도체 제조 장비 수출에 대한 미국의 제안은 2028년까지 중국 메모리 칩 제조업체의 생산 능력 확장을 둔화시켜 글로벌 공급 부족을 연장하고 AI 데이터 센터 수요가 계속 증가함에 따라 삼성전자와 SKHY가 가격 결정력을 유지하는 데 도움이 될 수 있습니다.",
+          "title": "AI 침투 테스트 프레임워크 ARTEX를 악용하는 중국 해커의 공격 규모가 확대되어 Taiwan Semiconductor 및 Shipping Corporation을 포함하여 약 300개 조직이 피해를 입었습니다.",
+          "originalTitle": "中國駭客濫用AI滲透測試框架ARTEX的攻擊規模擴大，近300個組織受害，其中包括臺灣半導體與航運公司",
+          "summary": "중국 해커그룹 베이퍼팬더(Vapor Panda)는 지난 10월 말부터 AI 침투 테스트 도구인 ARTEX를 이용해 글로벌 사이버 스파이 활동을 벌여왔다. 이제 공격 범위가 대만을 포함하여 약 60개 국가와 지역으로 크게 확장되었으며 약 290개 조직에 영향을 미쳤습니다. 이러한 해킹 활동을 폭로하고 지속적으로 추적하는 정보 보안 회사 CrowdStrike는 이것이 현재 가장 큰 AI 자율 공격 중 하나라고 지적했습니다.",
           "summaryLanguage": "ko",
-          "source": "digitimes.com",
-          "url": "https://www.digitimes.com/news/a20261211VL209/dram-nand-flash-usa-exports-regulation-capacity-equipment-2027.html",
+          "source": "ithome.com.tw",
+          "url": "https://www.ithome.com.tw/news/181231",
           "publishedAt": "2026-12-11",
-          "language": "english",
-          "sourceType": "외신",
-          "claimType": "전망·추정",
+          "language": "chinese",
+          "sourceType": "내부추정",
+          "claimType": "검증 대기",
           "evidenceLevel": "Watch",
           "translationStatus": "verified",
           "translationMatchPct": 100,
-          "provenanceId": "3076ec66e9127abe76bb",
+          "provenanceId": "ca5260dfa23cd0d4b715",
           "sourceClass": "authoritative-media"
         },
         "price": {
@@ -7447,20 +7596,20 @@
           "isProxy": true
         },
         "factReferences": [],
-        "insight": "중국으로의 반도체 제조 장비 수출에 대한 미국의 제안은 2028년까지 중국 메모리 칩 제조업체의 생산 능력 확장을 둔화시켜 글로벌 공급 부족을 연장하고 AI 데이터 센터 수요가 계속 증가함에 따라 삼성전자와 SKHY가 가격 결정력을 유지하는 데 도움이 될 수 있습니다. 512Gb TLC은 공개 누적 127개 관측에서 +158.88% 변동(직접 가격이 아닌 proxy)",
+        "insight": "중국 해커그룹 베이퍼팬더(Vapor Panda)는 지난 10월 말부터 AI 침투 테스트 도구인 ARTEX를 이용해 글로벌 사이버 스파이 활동을 벌여왔다. 이제 공격 범위가 대만을 포함하여 약 60개 국가와 지역으로 크게 확장되었으며 약 290개 조직에 영향을 미쳤습니다. 이러한 해킹 활동을 폭로하고 지속적으로 추적하는 정보 보안 회사 CrowdStrike는 이것이 현재 가장 큰 AI 자율 공격 중 하나라고 지적했습니다. 512Gb TLC은 공개 누적 127개 관측에서 +158.88% 변동(직접 가격이 아닌 proxy)",
         "decision": "DRAM 가격, NAND·eSSD, 패키징, 장비 내재화를 별도 축으로 보고 공식 투자·고객·양산 신호가 겹칠 때만 경보 상향",
         "reversalKpi": "공식 공시·고객 계약·장비 반입·양산 램프 가운데 두 개 이상의 독립 근거가 같은 방향으로 확인"
       },
       {
         "id": "demand",
         "label": "수요·고객",
-        "generatedAt": "2026-12-12T02:24:04.556Z",
+        "generatedAt": "2026-12-12T08:30:50.745Z",
         "generation": {
           "method": "deterministic-template",
           "llmUsed": false,
           "sourceEntailment": "not-applicable"
         },
-        "evidenceCount": 7,
+        "evidenceCount": 6,
         "latest": {
           "title": "Kioxia는 에이전트 AI 및 SSD 수요를 위해 2026년 R&D 지출을 60% 늘립니다.",
           "originalTitle": "Kioxia boosts 2026 R&D spending 60% for agentic AI and SSD demand",
@@ -7507,49 +7656,17 @@
         "insight": "AI가 훈련에서 추론으로 전환함에 따라 저장 및 데이터 전송에 대한 수요가 증가하고 있습니다. Kioxia는 에이전트 AI 및 차세대 데이터 센터를 목표로 NAND 플래시 및 SSD 기술에 대한 투자를 늘리고 있습니다. DDR5 RDIMM 32GB 4800/5600은 공개 누적 49개 관측에서 +311.84% 변동(직접 가격이 아닌 proxy)",
         "decision": "출하량과 대당 탑재량을 분리하고 고객 CapEx·전력·패키징 제약을 반영해 제품군 시나리오를 갱신합니다.",
         "reversalKpi": "공식 출하 전망 또는 고객 CapEx가 기준 시나리오 대비 10% 이상 변경"
-      },
-      {
-        "id": "capital",
-        "label": "자본시장·CAPEX",
-        "generatedAt": "2026-12-12T02:24:04.556Z",
-        "generation": {
-          "method": "deterministic-template",
-          "llmUsed": false,
-          "sourceEntailment": "not-applicable"
-        },
-        "evidenceCount": 1,
-        "latest": {
-          "title": "메모리 벽 확장: AI용 Sandisk의 고대역폭 플래시 뒤에 ...",
-          "originalTitle": "Scaling the Memory Wall: Behind Sandisk’s High Bandwidth Flash for AI ...",
-          "summary": "새로운 형태의 NAND인 고대역폭 플래시(HBF)는 무제한 용량 HBM의 2.2% 이내의 성능을 제공하는 동시에 메모리 용량을 크게 늘려 기존 HBM이 지원할 수 없는 AI 서비스를 제공합니다. Sandisk의 CBA(CMOS direct Bonded to Array) 기술로 구동되는 HBF는 단일 아키텍처에 탁월한 속도, 밀도 및 에너지 효율성을 결합하여 고대역폭 메모리의 새로운 표준을 설정합니다.",
-          "summaryLanguage": "ko",
-          "source": "sandisk.com",
-          "url": "https://www.sandisk.com/company/newsroom/blogs/2025/scaling-beyond-the-wall-inside-sandisks-high-bandwidth-flash-for-ai",
-          "publishedAt": "2026-12-11",
-          "language": "english",
-          "sourceType": "공식",
-          "claimType": "사실(1차 확인)",
-          "evidenceLevel": "Confirmed",
-          "translationStatus": "verified",
-          "translationMatchPct": 100,
-          "provenanceId": "265af9ba5e1220b53072",
-          "sourceClass": "official"
-        },
-        "factReferences": [],
-        "insight": "새로운 형태의 NAND인 고대역폭 플래시(HBF)는 무제한 용량 HBM의 2.2% 이내의 성능을 제공하는 동시에 메모리 용량을 크게 늘려 기존 HBM이 지원할 수 없는 AI 서비스를 제공합니다. Sandisk의 CBA(CMOS direct Bonded to Array) 기술로 구동되는 HBF는 단일 아키텍처에 탁월한 속도, 밀도 및 에너지 효율성을 결합하여 고대역폭 메모리의 새로운 표준을 설정합니다.",
-        "decision": "공모 계획액, 확정 조달액, 조건부 초과배정과 연간 CAPEX를 같은 숫자로 합치지 않고 자금 용도와 공급 증가 시점을 따로 판단합니다.",
-        "reversalKpi": "최종 투자설명서, 거래소 공시, 이사회 CAPEX 가이던스 또는 실제 자금 집행 일정 변경"
       }
     ],
     "executive": [
-      "demand",
-      "china",
-      "hbm"
+      "dram",
+      "nand",
+      "demand"
     ]
   },
   "brokerResearch": {
     "schemaVersion": "2.1",
-    "updatedAt": "2026-12-12T02:24:04.564Z",
+    "updatedAt": "2026-12-12T08:30:50.752Z",
     "methodology": "공개 원문 URL과 정확한 날짜가 확인된 증권사 공식 발간물·권위 매체 인용을 실행 간 누적하고 중복 URL만 병합함.",
     "institutions": [
       "Barclays",
@@ -8092,8 +8209,193 @@
     {
       "id": "aidemand",
       "label": "aidemand",
-      "count": 34,
+      "count": 32,
       "items": [
+        {
+          "title": "일본의 홋카이도 우주항은 아시아 상업 우주 경쟁의 새로운 지평을 열었습니다.",
+          "originalTitle": "Japan's Hokkaido spaceport finds a new frontier in Asia's commercial space race",
+          "sourceUrl": "https://www.digitimes.com/news/a20261209VL234/commercial-launch-manufacturing-asia-economy.html",
+          "source": "digitimes.com",
+          "date": "2026-12-12",
+          "category": "aidemand",
+          "language": "english",
+          "streamLanguage": "english",
+          "languageVerified": true,
+          "rssDescription": "The accelerating commercialization of the global space economy has catalyzed unprecedented investment in satellite manufacturing, enabling East Asian economies with established strengths in semiconductor manufacturing, telecommunications, and precision engineering to extend their industrial presence into the aerospace sector.",
+          "discoveryProvider": "publisher-feed",
+          "discoveryQuery": "https://www.digitimes.com/rss/daily.xml",
+          "sourceCatalogId": "digitimes-en-feed",
+          "summaryOriginal": "The accelerating commercialization of the global space economy has catalyzed unprecedented investment in satellite manufacturing, enabling East Asian economies with established strengths in semiconductor manufacturing, telecommunications, and precision engineering to extend their industrial presence into the aerospace sector.",
+          "summarySource": "source-meta",
+          "sourceCategory": "source-catalog",
+          "entities": [],
+          "meceAxis": "capital-competition",
+          "verification": {
+            "id": "52920fb79e36bd8dd146",
+            "status": "promoted",
+            "canonicalUrl": "https://www.digitimes.com/news/a20261209vl234/commercial-launch-manufacturing-asia-economy.html",
+            "origin": "live-crawl",
+            "observedThisRun": true,
+            "sourceClass": "authoritative-media",
+            "freshness": "current",
+            "claimClass": "general-news",
+            "claimStage": "reported",
+            "claimType": "source-classified",
+            "structuredFactEligible": true,
+            "entities": [],
+            "meceAxis": "capital-competition",
+            "checks": {
+              "directSource": true,
+              "canonicalUrl": true,
+              "language": true,
+              "sourceSummary": true,
+              "publishedDate": true,
+              "retention": true,
+              "moderation": true,
+              "duplicate": true,
+              "storyIdentity": true,
+              "claimBoundary": true
+            }
+          },
+          "translation": {
+            "title": {
+              "status": "verified",
+              "display": "translated"
+            },
+            "summary": {
+              "status": "verified",
+              "display": "translated"
+            }
+          },
+          "titleKo": "일본의 홋카이도 우주항은 아시아 상업 우주 경쟁의 새로운 지평을 열었습니다.",
+          "summary": "글로벌 우주 경제의 상용화가 가속화되면서 위성 제조에 대한 전례 없는 투자가 촉진되었으며, 이를 통해 반도체 제조, 통신 및 정밀 엔지니어링 분야에서 확고한 강점을 지닌 동아시아 경제가 산업 입지를 항공우주 부문으로 확장할 수 있게 되었습니다."
+        },
+        {
+          "title": "삼성, TSMC, 테슬라, 텍사스에서 엔지니어 경쟁",
+          "originalTitle": "Samsung, TSMC, Tesla compete for engineers in Texas",
+          "sourceUrl": "https://www.digitimes.com/news/a20261211VL214/texas-samsung-tsmc-tesla-production.html",
+          "source": "digitimes.com",
+          "date": "2026-12-12",
+          "category": "aidemand",
+          "language": "english",
+          "streamLanguage": "english",
+          "languageVerified": true,
+          "rssDescription": "Competition for engineers is intensifying in Texas as Samsung Electronics prepares to start mass production of 2nm chips in 2027, TSMC weighs a US$22.6 billion investment, and Elon Musk's SpaceX and Tesla pursue a semiconductor manufacturing complex. The construction of AI data centers across the state is adding to demand for electrical engineers, equipment technicians, and other skilled workers.",
+          "discoveryProvider": "publisher-feed",
+          "discoveryQuery": "https://www.digitimes.com/rss/daily.xml",
+          "sourceCatalogId": "digitimes-en-feed",
+          "summaryOriginal": "Competition for engineers is intensifying in Texas as Samsung Electronics prepares to start mass production of 2nm chips in 2027, TSMC weighs a US$22.6 billion investment, and Elon Musk's SpaceX and Tesla pursue a semiconductor manufacturing complex. The construction of AI data centers across the state is adding to demand for electrical engineers, equipment technicians, and other skilled workers.",
+          "summarySource": "source-meta",
+          "sourceCategory": "source-catalog",
+          "entities": [
+            "samsung",
+            "tsmc",
+            "tesla"
+          ],
+          "meceAxis": "capital-competition",
+          "verification": {
+            "id": "5504560d73199a320455",
+            "status": "promoted",
+            "canonicalUrl": "https://www.digitimes.com/news/a20261211vl214/texas-samsung-tsmc-tesla-production.html",
+            "origin": "live-crawl",
+            "observedThisRun": true,
+            "sourceClass": "authoritative-media",
+            "freshness": "current",
+            "claimClass": "general-news",
+            "claimStage": "reported",
+            "claimType": "source-classified",
+            "structuredFactEligible": true,
+            "entities": [
+              "samsung",
+              "tsmc",
+              "tesla"
+            ],
+            "meceAxis": "capital-competition",
+            "checks": {
+              "directSource": true,
+              "canonicalUrl": true,
+              "language": true,
+              "sourceSummary": true,
+              "publishedDate": true,
+              "retention": true,
+              "moderation": true,
+              "duplicate": true,
+              "storyIdentity": true,
+              "claimBoundary": true
+            }
+          },
+          "translation": {
+            "title": {
+              "status": "verified",
+              "display": "translated"
+            },
+            "summary": {
+              "status": "verified",
+              "display": "translated"
+            }
+          },
+          "titleKo": "삼성, TSMC, 테슬라, 텍사스에서 엔지니어 경쟁",
+          "summary": "삼성전자가 2027년 2나노 칩 양산을 준비하고, TSMC가 226억 달러를 투자하고, 일론 머스크의 스페이스X와 테슬라가 반도체 제조 단지를 추진하면서 텍사스에서는 엔지니어 경쟁이 치열해지고 있다. 주 전역에 AI 데이터 센터가 건설되면서 전기 엔지니어, 장비 기술자 및 기타 숙련된 인력에 대한 수요가 늘어나고 있습니다."
+        },
+        {
+          "title": "Taiyo Holdings는 차세대 반도체 패키징 소재 FPIM 시리즈를 바탕으로 최초로 12인치 웨이퍼에서 CD 500nm의 RDL을 생산했습니다.",
+          "originalTitle": "依托下代半導體封裝材料 FPIM Series，Taiyo Holdings 首次在 12 吋晶圓製備出 CD 為 500奈米的 RDL",
+          "sourceUrl": "https://technews.tw/2026/12/12/aiyo-holdings-fpim-series/",
+          "source": "technews.tw",
+          "date": "2026-12-12",
+          "category": "aidemand",
+          "language": "chinese",
+          "streamLanguage": "chinese",
+          "languageVerified": true,
+          "rssDescription": "總部位於東京豐島區的 Taiyo Holdings 於 2026 年 12 月 4 日，在新加坡舉行的國際電子 […]",
+          "discoveryProvider": "publisher-feed",
+          "discoveryQuery": "https://technews.tw/feed/",
+          "sourceCatalogId": "technews-tw-feed",
+          "summaryOriginal": "總部位於東京豐島區的 Taiyo Holdings 於 2026 年 12 月 4 日，在新加坡舉行的國際電子封裝技術大會 IEEE 28th Electronics Packaging Technology Conference（EPTC 2026）上發表論文，介紹下一代半導體封裝材料「FPIM Series」（以下簡稱「該材料」）。該材料是一種面向雙大馬士革製程的細間距 RDL（註 1）負性 i 線感光絕緣材料。",
+          "summarySource": "source-meta",
+          "sourceCategory": "source-catalog",
+          "entities": [],
+          "meceAxis": "technology-product",
+          "verification": {
+            "id": "d98d5de1819940b5596a",
+            "status": "promoted",
+            "canonicalUrl": "https://technews.tw/2026/12/12/aiyo-holdings-fpim-series",
+            "origin": "live-crawl",
+            "observedThisRun": true,
+            "sourceClass": "authoritative-media",
+            "freshness": "current",
+            "claimClass": "general-news",
+            "claimStage": "reported",
+            "claimType": "source-classified",
+            "structuredFactEligible": true,
+            "entities": [],
+            "meceAxis": "technology-product",
+            "checks": {
+              "directSource": true,
+              "canonicalUrl": true,
+              "language": true,
+              "sourceSummary": true,
+              "publishedDate": true,
+              "retention": true,
+              "moderation": true,
+              "duplicate": true,
+              "storyIdentity": true,
+              "claimBoundary": true
+            }
+          },
+          "translation": {
+            "title": {
+              "status": "verified",
+              "display": "translated"
+            },
+            "summary": {
+              "status": "verified",
+              "display": "translated"
+            }
+          },
+          "titleKo": "Taiyo Holdings는 차세대 반도체 패키징 소재 FPIM 시리즈를 바탕으로 최초로 12인치 웨이퍼에서 CD 500nm의 RDL을 생산했습니다.",
+          "summary": "도쿄도 도시마구에 본사를 둔 타이요 홀딩스는 2026년 12월 4일 싱가포르에서 열린 IEEE 제28회 전자 패키징 기술 컨퍼런스(EPTC 2026)에서 차세대 반도체 패키징 소재 'FPIM 시리즈'(이하 '소재')를 소개하는 논문을 발표했다. 이 소재는 듀얼 다마스커스 공정을 위한 미세 피치 RDL(주1) 네거티브 i라인 감광성 절연 소재이다."
+        },
         {
           "title": "AI 침투 테스트 프레임워크 ARTEX를 악용하는 중국 해커의 공격 규모가 확대되어 Taiwan Semiconductor 및 Shipping Corporation을 포함하여 약 300개 조직이 피해를 입었습니다.",
           "originalTitle": "中國駭客濫用AI滲透測試框架ARTEX的攻擊規模擴大，近300個組織受害，其中包括臺灣半導體與航運公司",
@@ -8573,65 +8875,6 @@
           "summary": "차트 3: 추론 캐시 SSD는 2030년까지 데이터 센터 NAND 수요의 1%에서 19%로 급증할 것입니다."
         },
         {
-          "title": "미국은 포스트 양자 암호화로의 전환을 가속화하여 글로벌 네트워크 통신 및 메모리 업그레이드를 촉진할 것입니다.",
-          "originalTitle": "美國將加速轉向後量子密碼，催化全球網通、記憶體升級",
-          "sourceUrl": "https://infosecu.technews.tw/2026/12/11/us-accelerate-post-quantum-crypto-networking-memory-upgrades/",
-          "source": "infosecu.technews.tw",
-          "date": "2026-12-11",
-          "category": "aidemand",
-          "language": "chinese",
-          "streamLanguage": "chinese",
-          "languageVerified": true,
-          "rssDescription": "根據 TrendForce 最新通訊產業研究，美國國家安全局（NSA）近期加速推動「商用國家安全演算法套件 2 […]",
-          "discoveryProvider": "publisher-feed",
-          "discoveryQuery": "https://technews.tw/feed/",
-          "sourceCatalogId": "technews-tw-feed",
-          "summaryOriginal": "根據 TrendForce 最新通訊產業研究，美國國家安全局（NSA）近期加速推動「商用國家安全演算法套件 2.0」（CNSA 2.0），將後量子密碼（PQC）標準列為規範。 此舉將帶動全球網通設備從單純追求傳輸效能，跨入「 量子安全網路」（Quantum-Safe Networking）的架構革新，並引發新一輪跨越半導體、 記憶體及網通設備的換機潮。",
-          "summarySource": "source-meta",
-          "sourceCategory": "source-catalog",
-          "entities": [],
-          "meceAxis": "technology-product",
-          "verification": {
-            "id": "f69782da22da506931e0",
-            "status": "promoted",
-            "canonicalUrl": "https://infosecu.technews.tw/2026/12/11/us-accelerate-post-quantum-crypto-networking-memory-upgrades",
-            "origin": "live-crawl",
-            "observedThisRun": true,
-            "sourceClass": "authoritative-media",
-            "freshness": "current",
-            "claimClass": "general-news",
-            "claimStage": "reported",
-            "claimType": "source-classified",
-            "structuredFactEligible": true,
-            "entities": [],
-            "meceAxis": "technology-product",
-            "checks": {
-              "directSource": true,
-              "canonicalUrl": true,
-              "language": true,
-              "sourceSummary": true,
-              "publishedDate": true,
-              "retention": true,
-              "moderation": true,
-              "duplicate": true,
-              "storyIdentity": true,
-              "claimBoundary": true
-            }
-          },
-          "translation": {
-            "title": {
-              "status": "verified",
-              "display": "translated"
-            },
-            "summary": {
-              "status": "verified",
-              "display": "translated"
-            }
-          },
-          "titleKo": "미국은 포스트 양자 암호화로의 전환을 가속화하여 글로벌 네트워크 통신 및 메모리 업그레이드를 촉진할 것입니다.",
-          "summary": "트렌드포스의 최신 통신업계 조사에 따르면 미국 국가안보국(NSA)은 최근 '상업 국가 보안 알고리즘 스위트 2.0(CNSA 2.0)' 추진에 박차를 가하고 양자암호화(PQC) 표준을 사양으로 등재했다. 이번 움직임은 글로벌 네트워크 장비를 순수한 전송 성능 추구에서 '양자 안전 네트워킹'이라는 아키텍처 혁신으로 이끌며, 반도체, 메모리, 네트워크 장비 전반에 걸쳐 새로운 교체 물결을 촉발할 것입니다."
-        },
-        {
           "title": "Kioxia는 에이전트 AI 및 SSD 수요를 위해 2026년 R&D 지출을 60% 늘립니다.",
           "originalTitle": "Kioxia boosts 2026 R&D spending 60% for agentic AI and SSD demand",
           "sourceUrl": "https://www.digitimes.com/news/a20261210PD218/demand-kioxia-ssd-2026-training.html",
@@ -8693,189 +8936,6 @@
           },
           "titleKo": "Kioxia는 에이전트 AI 및 SSD 수요를 위해 2026년 R&D 지출을 60% 늘립니다.",
           "summary": "AI가 훈련에서 추론으로 전환함에 따라 저장 및 데이터 전송에 대한 수요가 증가하고 있습니다. Kioxia는 에이전트 AI 및 차세대 데이터 센터를 목표로 NAND 플래시 및 SSD 기술에 대한 투자를 늘리고 있습니다."
-        },
-        {
-          "title": "중국에 대한 미국의 칩 도구 억제로 인해 메모리 부족이 장기화될 수 있음",
-          "originalTitle": "US chip tool curbs on China could prolong memory shortages",
-          "sourceUrl": "https://www.digitimes.com/news/a20261211VL209/dram-nand-flash-usa-exports-regulation-capacity-equipment-2027.html",
-          "source": "digitimes.com",
-          "date": "2026-12-11",
-          "category": "aidemand",
-          "language": "english",
-          "streamLanguage": "english",
-          "languageVerified": true,
-          "rssDescription": "Proposed US restrictions on semiconductor manufacturing equipment exports to China could slow capacity expansion at Chinese memory chipmakers through 2028, prolonging global supply shortages and helping Samsung Electronics and SK Hynix retain pricing power as AI data center demand continues to grow.",
-          "discoveryProvider": "publisher-feed",
-          "discoveryQuery": "https://www.digitimes.com/rss/daily.xml",
-          "sourceCatalogId": "digitimes-en-feed",
-          "summaryOriginal": "Proposed US restrictions on semiconductor manufacturing equipment exports to China could slow capacity expansion at Chinese memory chipmakers through 2028, prolonging global supply shortages and helping Samsung Electronics and SK Hynix retain pricing power as AI data center demand continues to grow.",
-          "summarySource": "source-meta",
-          "sourceCategory": "source-catalog",
-          "entities": [
-            "sk_hynix",
-            "samsung"
-          ],
-          "meceAxis": "price-cycle",
-          "verification": {
-            "id": "3076ec66e9127abe76bb",
-            "status": "promoted",
-            "canonicalUrl": "https://www.digitimes.com/news/a20261211vl209/dram-nand-flash-usa-exports-regulation-capacity-equipment-2027.html",
-            "origin": "live-crawl",
-            "observedThisRun": true,
-            "sourceClass": "authoritative-media",
-            "freshness": "current",
-            "claimClass": "general-news",
-            "claimStage": "reported",
-            "claimType": "source-classified",
-            "structuredFactEligible": true,
-            "entities": [
-              "sk_hynix",
-              "samsung"
-            ],
-            "meceAxis": "price-cycle",
-            "checks": {
-              "directSource": true,
-              "canonicalUrl": true,
-              "language": true,
-              "sourceSummary": true,
-              "publishedDate": true,
-              "retention": true,
-              "moderation": true,
-              "duplicate": true,
-              "storyIdentity": true,
-              "claimBoundary": true
-            }
-          },
-          "translation": {
-            "title": {
-              "status": "verified",
-              "display": "translated"
-            },
-            "summary": {
-              "status": "verified",
-              "display": "translated"
-            }
-          },
-          "titleKo": "중국에 대한 미국의 칩 도구 억제로 인해 메모리 부족이 장기화될 수 있음",
-          "summary": "중국으로의 반도체 제조 장비 수출에 대한 미국의 제안은 2028년까지 중국 메모리 칩 제조업체의 생산 능력 확장을 둔화시켜 글로벌 공급 부족을 연장하고 AI 데이터 센터 수요가 계속 증가함에 따라 삼성전자와 SKHY가 가격 결정력을 유지하는 데 도움이 될 수 있습니다."
-        },
-        {
-          "title": "ASE는 자사의 오류 분석 기술이 1초 이내에 패키지 오류를 찾을 수 있다고 주장합니다.",
-          "originalTitle": "ASE claims its failure analysis tech can locate package faults within 1 sec",
-          "sourceUrl": "https://www.digitimes.com/news/a20261211PD205/ase-packaging-technology-production-online.html",
-          "source": "digitimes.com",
-          "date": "2026-12-11",
-          "category": "aidemand",
-          "language": "english",
-          "streamLanguage": "english",
-          "languageVerified": true,
-          "rssDescription": "Advanced Semiconductor Engineering, a unit of ASE, has introduced a dedicated online workflow that identifies open- or short-circuit (O/S) failure locations in low-power device packages within 1 second. The failure analysis (FA) technology has been deployed on a wire-bonded, multi-chip stacked BGA production line, replacing a traditional analysis preparation step that took about 100 minutes and raising failure-location identification accuracy from about 50% to more than 90%.",
-          "discoveryProvider": "publisher-feed",
-          "discoveryQuery": "https://www.digitimes.com/rss/daily.xml",
-          "sourceCatalogId": "digitimes-en-feed",
-          "summaryOriginal": "Advanced Semiconductor Engineering, a unit of ASE, has introduced a dedicated online workflow that identifies open- or short-circuit (O/S) failure locations in low-power device packages within 1 second. The failure analysis (FA) technology has been deployed on a wire-bonded, multi-chip stacked BGA production line, replacing a traditional analysis preparation step that took about 100 minutes and raising failure-location identification accuracy from about 50% to more than 90%.",
-          "summarySource": "source-meta",
-          "sourceCategory": "source-catalog",
-          "entities": [],
-          "meceAxis": "supply-capacity",
-          "verification": {
-            "id": "af4772f966eafb05b723",
-            "status": "promoted",
-            "canonicalUrl": "https://www.digitimes.com/news/a20261211pd205/ase-packaging-technology-production-online.html",
-            "origin": "live-crawl",
-            "observedThisRun": true,
-            "sourceClass": "authoritative-media",
-            "freshness": "current",
-            "claimClass": "general-news",
-            "claimStage": "reported",
-            "claimType": "source-classified",
-            "structuredFactEligible": true,
-            "entities": [],
-            "meceAxis": "supply-capacity",
-            "checks": {
-              "directSource": true,
-              "canonicalUrl": true,
-              "language": true,
-              "sourceSummary": true,
-              "publishedDate": true,
-              "retention": true,
-              "moderation": true,
-              "duplicate": true,
-              "storyIdentity": true,
-              "claimBoundary": true
-            }
-          },
-          "translation": {
-            "title": {
-              "status": "verified",
-              "display": "translated"
-            },
-            "summary": {
-              "status": "verified",
-              "display": "translated"
-            }
-          },
-          "titleKo": "ASE는 자사의 오류 분석 기술이 1초 이내에 패키지 오류를 찾을 수 있다고 주장합니다.",
-          "summary": "ASE의 계열사인 Advanced Semiconductor Engineering은 저전력 장치 패키지에서 개방 또는 단락(O/S) 오류 위치를 1초 이내에 식별하는 전용 온라인 워크플로우를 도입했습니다. FA(고장 분석) 기술은 와이어 본딩, 멀티 칩 적층 BGA 생산 라인에 배치되어 약 100분이 소요되는 기존 분석 준비 단계를 대체하고 고장 위치 식별 정확도를 약 50%에서 90% 이상으로 높였습니다."
-        },
-        {
-          "title": "Aspeed, Nuvoton, 대만 BMC 거점에서 NXP 도전에 직면",
-          "originalTitle": "Aspeed, Nuvoton face NXP challenge in Taiwan's BMC stronghold",
-          "sourceUrl": "https://www.digitimes.com/news/a20261211PD220/bmc-nuvoton-nxp-aspeed-taiwan.html",
-          "source": "digitimes.com",
-          "date": "2026-12-11",
-          "category": "aidemand",
-          "language": "english",
-          "streamLanguage": "english",
-          "languageVerified": true,
-          "rssDescription": "As AI data centers expand rapidly, Aspeed Technology and Nuvoton have built a formidable Taiwan-based stronghold in the global baseboard management controller (BMC) market. The companies now face NXP Semiconductors and Taiwanese and US firmware companies, which are targeting the nerve center of AI racks with post-quantum cryptography (PQC), potentially reshaping the global BMC ecosystem from two fronts—market share and security technology—from the second half of 2027.",
-          "discoveryProvider": "publisher-feed",
-          "discoveryQuery": "https://www.digitimes.com/rss/daily.xml",
-          "sourceCatalogId": "digitimes-en-feed",
-          "summaryOriginal": "As AI data centers expand rapidly, Aspeed Technology and Nuvoton have built a formidable Taiwan-based stronghold in the global baseboard management controller (BMC) market. The companies now face NXP Semiconductors and Taiwanese and US firmware companies, which are targeting the nerve center of AI racks with post-quantum cryptography (PQC), potentially reshaping the global BMC ecosystem from two fronts—market share and security technology—from the second half of 2027.",
-          "summarySource": "source-meta",
-          "sourceCategory": "source-catalog",
-          "entities": [],
-          "meceAxis": "capital-competition",
-          "verification": {
-            "id": "32cdc330b1baf6bd32c8",
-            "status": "promoted",
-            "canonicalUrl": "https://www.digitimes.com/news/a20261211pd220/bmc-nuvoton-nxp-aspeed-taiwan.html",
-            "origin": "live-crawl",
-            "observedThisRun": true,
-            "sourceClass": "authoritative-media",
-            "freshness": "current",
-            "claimClass": "general-news",
-            "claimStage": "reported",
-            "claimType": "source-classified",
-            "structuredFactEligible": true,
-            "entities": [],
-            "meceAxis": "capital-competition",
-            "checks": {
-              "directSource": true,
-              "canonicalUrl": true,
-              "language": true,
-              "sourceSummary": true,
-              "publishedDate": true,
-              "retention": true,
-              "moderation": true,
-              "duplicate": true,
-              "storyIdentity": true,
-              "claimBoundary": true
-            }
-          },
-          "translation": {
-            "title": {
-              "status": "verified",
-              "display": "translated"
-            },
-            "summary": {
-              "status": "verified",
-              "display": "translated"
-            }
-          },
-          "titleKo": "Aspeed, Nuvoton, 대만 BMC 거점에서 NXP 도전에 직면",
-          "summary": "AI 데이터 센터가 빠르게 확장됨에 따라 Aspeed Technology와 Nuvoton은 글로벌 베이스보드 관리 컨트롤러(BMC) 시장에서 대만 기반의 강력한 거점을 구축했습니다. 양사는 이제 포스트양자암호(PQC)로 AI 랙의 신경 중심을 목표로 삼고 있는 NXP 반도체와 대만 및 미국 펌웨어 회사와 마주하고 있으며, 잠재적으로 2027년 하반기부터 시장 점유율과 보안 기술이라는 두 가지 측면에서 글로벌 BMC 생태계를 재편하고 있습니다."
         }
       ]
     },
@@ -8947,7 +9007,66 @@
           "summary": "새로운 형태의 NAND인 고대역폭 플래시(HBF)는 무제한 용량 HBM의 2.2% 이내의 성능을 제공하는 동시에 메모리 용량을 크게 늘려 기존 HBM이 지원할 수 없는 AI 서비스를 제공합니다. Sandisk의 CBA(CMOS direct Bonded to Array) 기술로 구동되는 HBF는 단일 아키텍처에 탁월한 속도, 밀도 및 에너지 효율성을 결합하여 고대역폭 메모리의 새로운 표준을 설정합니다."
         },
         {
-          "title": "Global retail SSD shipments fell 19% in 2025 amid sky-high NAND prices",
+          "title": "Solidigm, 새로운 공동 CEO Xin Guo와 Richard Chin 발표",
+          "originalTitle": "Solidigm Announces New Co-CEOs Xin Guo and Richard Chin",
+          "sourceUrl": "https://news.solidigm.com/en-WW/266116-solidigm-announces-new-co-ceos-xin-guo-and-richard-chin/",
+          "source": "news.solidigm.com",
+          "date": "2026-12-11",
+          "category": "nand",
+          "language": "english",
+          "streamLanguage": "english",
+          "languageVerified": true,
+          "discoveryProvider": "bing-rss",
+          "discoveryQuery": "Solidigm enterprise SSD QLC data center demand",
+          "automationAccountIds": [],
+          "summaryOriginal": "Solidigm, a pioneer in enterprise data storage, announced new co-chief executive officers, Xin Guo and Richard Chin.",
+          "summarySource": "source-meta",
+          "sourceCategory": "account-demand",
+          "entities": [],
+          "meceAxis": "demand-customers",
+          "verification": {
+            "id": "faf192f6a844bb62c2d0",
+            "status": "promoted",
+            "canonicalUrl": "https://news.solidigm.com/en-ww/266116-solidigm-announces-new-co-ceos-xin-guo-and-richard-chin",
+            "origin": "live-crawl",
+            "observedThisRun": true,
+            "sourceClass": "official",
+            "freshness": "current",
+            "claimClass": "general-news",
+            "claimStage": "reported",
+            "claimType": "source-classified",
+            "structuredFactEligible": true,
+            "entities": [],
+            "meceAxis": "demand-customers",
+            "checks": {
+              "directSource": true,
+              "canonicalUrl": true,
+              "language": true,
+              "sourceSummary": true,
+              "publishedDate": true,
+              "retention": true,
+              "moderation": true,
+              "duplicate": true,
+              "storyIdentity": true,
+              "claimBoundary": true
+            }
+          },
+          "translation": {
+            "title": {
+              "status": "verified",
+              "display": "translated"
+            },
+            "summary": {
+              "status": "verified",
+              "display": "translated"
+            }
+          },
+          "titleKo": "Solidigm, 새로운 공동 CEO Xin Guo와 Richard Chin 발표",
+          "summary": "엔터프라이즈 데이터 스토리지 분야의 선구자인 Solidigm은 새로운 공동 CEO인 Xin Guo와 Richard Chin을 발표했습니다."
+        },
+        {
+          "title": "NAND 가격이 치솟으면서 2025년 글로벌 소매 SSD 출하량이 19% 감소했습니다.",
+          "originalTitle": "Global retail SSD shipments fell 19% in 2025 amid sky-high NAND prices",
           "sourceUrl": "https://www.tomshardware.com/pc-components/ssds/global-retail-ssd-shipments-fell-19-percent-in-2025-amid-sky-high-nand-prices-seven-of-the-top-10-brands-are-now-chinese-as-smaller-firms-get-pushed-out",
           "source": "tomshardware.com",
           "date": "2026-12-09",
@@ -8991,63 +9110,18 @@
               "claimBoundary": true
             }
           },
-          "summary": "It's not all black clouds, however, as a reprieve may be coming"
-        },
-        {
-          "title": "Introducing Solidigm - A Market Leader in NAND Flash Technology",
-          "sourceUrl": "https://news.solidigm.com/en-WW/212941-introducing-solidigm-a-market-leader-in-nand-flash-technology/",
-          "source": "news.solidigm.com",
-          "date": "2026-12-08",
-          "category": "nand",
-          "language": "english",
-          "streamLanguage": "english",
-          "languageVerified": true,
-          "discoveryProvider": "bing-rss",
-          "discoveryQuery": "Solidigm enterprise SSD QLC data center demand",
-          "automationAccountIds": [],
-          "summaryOriginal": "SAN JOSE, CA, – Solidigm launches today as a standalone U.S. subsidiary of South Korean semiconductor supplier SK hynix Inc.",
-          "summarySource": "source-meta",
-          "sourceCategory": "account-demand",
-          "entities": [
-            "sk_hynix"
-          ],
-          "meceAxis": "demand-customers",
-          "verification": {
-            "id": "c54bc04e5f50393e4baf",
-            "status": "promoted",
-            "canonicalUrl": "https://news.solidigm.com/en-ww/212941-introducing-solidigm-a-market-leader-in-nand-flash-technology",
-            "origin": "live-crawl",
-            "observedThisRun": true,
-            "sourceClass": "official",
-            "freshness": "current",
-            "claimClass": "general-news",
-            "claimStage": "reported",
-            "claimType": "source-classified",
-            "structuredFactEligible": true,
-            "entities": [
-              "sk_hynix"
-            ],
-            "meceAxis": "demand-customers",
-            "checks": {
-              "directSource": true,
-              "canonicalUrl": true,
-              "language": true,
-              "sourceSummary": true,
-              "publishedDate": true,
-              "retention": true,
-              "moderation": true,
-              "duplicate": true,
-              "storyIdentity": true,
-              "claimBoundary": true
-            }
-          },
           "translation": {
+            "title": {
+              "status": "verified",
+              "display": "translated"
+            },
             "summary": {
               "status": "verified",
               "display": "translated"
             }
           },
-          "summary": "캘리포니아주 새너제이 – Solidigm은 오늘 한국 반도체 공급업체 SK hynix Inc.의 독립 미국 자회사로 출범했습니다."
+          "titleKo": "NAND 가격이 치솟으면서 2025년 글로벌 소매 SSD 출하량이 19% 감소했습니다.",
+          "summary": "그러나 모든 것이 검은 구름은 아닙니다. 집행 유예가 올 수 있기 때문입니다."
         },
         {
           "title": "Samsung 500-layer 3D-NAND coming next year",
@@ -9102,33 +9176,35 @@
       ]
     },
     {
-      "id": "hbm",
-      "label": "Custom HBM · HBM4",
-      "count": 2,
+      "id": "dram",
+      "label": "범용 DRAM · CXMT",
+      "count": 3,
       "items": [
         {
-          "title": "HBM이 너무 비싸서 중국 AI 기업들이 메모리 병목 현상을 극복하기 위해 SSD를 사용하려고 합니다.",
-          "originalTitle": "HBM 太貴，中國 AI 業者試圖用 SSD 突破記憶體瓶頸",
-          "sourceUrl": "https://technews.tw/2026/12/11/china-ai-ssds-replace-hbm/",
-          "source": "technews.tw",
-          "date": "2026-12-11",
-          "category": "hbm",
-          "language": "chinese",
-          "streamLanguage": "chinese",
+          "title": "Micron, 자동차 LPDDR6 샘플 출하로 물리적 AI 발전",
+          "originalTitle": "Micron ships automotive LPDDR6 samples, advancing physical AI",
+          "sourceUrl": "https://www.digitimes.com/news/a20261211PD236/micron-automotive-lpddr-bandwidth-data-development.html",
+          "source": "digitimes.com",
+          "date": "2026-12-12",
+          "category": "dram",
+          "language": "english",
+          "streamLanguage": "english",
           "languageVerified": true,
-          "rssDescription": "隨著大型語言模型規模持續擴大，高頻寬記憶體（HBM）已成為 AI 算力基礎設施的重要資源，但高昂的成本與有限的 […]",
+          "rssDescription": "Micron said it has become the first to ship qualified automotive-grade LPDDR6 memory samples, helping accelerate development of next-generation software-defined vehicles (SDVs) while laying the foundation for broader physical AI systems, including general-purpose and humanoid robots.",
           "discoveryProvider": "publisher-feed",
-          "discoveryQuery": "https://technews.tw/feed/",
-          "sourceCatalogId": "technews-tw-feed",
-          "summaryOriginal": "隨著大型語言模型規模持續擴大，高頻寬記憶體（HBM）已成為 AI 算力基礎設施的重要資源，但高昂的成本與有限的供應量，也促使 AI 業者重新思考記憶體架構。中國 AI 業者 MiniMax 近日 宣布 將 MFlashKV 技術開源，透過模型與儲存架構的協同設計，將部分原本由 HBM 承擔的工作負載轉移至固態硬碟（SSD），試圖在維持 AI 推論效能的同時，降低對高階記憶體的依賴。",
+          "discoveryQuery": "https://www.digitimes.com/rss/daily.xml",
+          "sourceCatalogId": "digitimes-en-feed",
+          "summaryOriginal": "Micron said it has become the first to ship qualified automotive-grade LPDDR6 memory samples, helping accelerate development of next-generation software-defined vehicles (SDVs) while laying the foundation for broader physical AI systems, including general-purpose and humanoid robots.",
           "summarySource": "source-meta",
           "sourceCategory": "source-catalog",
-          "entities": [],
+          "entities": [
+            "micron"
+          ],
           "meceAxis": "technology-product",
           "verification": {
-            "id": "45895181b47aafb2a981",
+            "id": "15852dec5e34bf2ba6f6",
             "status": "promoted",
-            "canonicalUrl": "https://technews.tw/2026/12/11/china-ai-ssds-replace-hbm",
+            "canonicalUrl": "https://www.digitimes.com/news/a20261211pd236/micron-automotive-lpddr-bandwidth-data-development.html",
             "origin": "live-crawl",
             "observedThisRun": true,
             "sourceClass": "authoritative-media",
@@ -9137,7 +9213,9 @@
             "claimStage": "reported",
             "claimType": "source-classified",
             "structuredFactEligible": true,
-            "entities": [],
+            "entities": [
+              "micron"
+            ],
             "meceAxis": "technology-product",
             "checks": {
               "directSource": true,
@@ -9162,48 +9240,44 @@
               "display": "translated"
             }
           },
-          "titleKo": "HBM이 너무 비싸서 중국 AI 기업들이 메모리 병목 현상을 극복하기 위해 SSD를 사용하려고 합니다.",
-          "summary": "대규모 언어 모델의 규모가 계속 확장되면서 고대역폭 메모리(HBM)는 AI 컴퓨팅 인프라의 중요한 리소스가 되었습니다. 그러나 높은 비용과 제한된 공급으로 인해 AI 업계 관계자들은 메모리 아키텍처를 재고하게 되었습니다. 중국 AI 기업 미니맥스(MiniMax)는 최근 자사의 MFlashKV 기술을 오픈소스화하겠다고 발표했다. AI 추론 성능을 유지하면서 고급 메모리에 대한 의존도를 줄이기 위해 모델과 스토리지 아키텍처의 공동 설계를 통해 HBM이 원래 수행했던 워크로드 중 일부를 솔리드 스테이트 드라이브(SSD)로 이전할 것입니다."
+          "titleKo": "Micron, 자동차 LPDDR6 샘플 출하로 물리적 AI 발전",
+          "summary": "마이크론은 자격을 갖춘 자동차 등급 LPDDR6 메모리 샘플을 최초로 출하해 차세대 소프트웨어 정의 차량(SDV) 개발을 가속화하는 동시에 범용 로봇과 휴머노이드 로봇을 포함한 광범위한 물리적 AI 시스템의 기반을 마련했다고 밝혔습니다."
         },
         {
-          "title": "HBM 하이브리드 본딩은 HBM5로 넘어갈 수 있습니다",
-          "originalTitle": "HBM hybrid bonding could slip to HBM5",
-          "sourceUrl": "https://www.digitimes.com/news/a20261210VL233/hbm-wafer-adoption-equipment-production.html",
-          "source": "digitimes.com",
-          "date": "2026-12-11",
-          "category": "hbm",
+          "title": "Products - CXMT",
+          "sourceUrl": "https://www.cxmt.com/en/product.html",
+          "source": "cxmt.com",
+          "date": "2026-12-12",
+          "category": "dram",
           "language": "english",
           "streamLanguage": "english",
           "languageVerified": true,
-          "rssDescription": "Particle contamination during wafer dicing could delay widespread adoption of hybrid bonding in high-bandwidth memory (HBM) until HBM5, prolonging the use of conventional chip-stacking technologies at Samsung Electronics and SK Hynix.",
-          "discoveryProvider": "publisher-feed",
-          "discoveryQuery": "https://www.digitimes.com/rss/daily.xml",
-          "sourceCatalogId": "digitimes-en-feed",
-          "summaryOriginal": "Particle contamination during wafer dicing could delay widespread adoption of hybrid bonding in high-bandwidth memory (HBM) until HBM5, prolonging the use of conventional chip-stacking technologies at Samsung Electronics and SK Hynix.",
+          "discoveryProvider": "bing-rss",
+          "discoveryQuery": "CXMT DDR5 server qualification customer contract",
+          "automationAccountIds": [],
+          "summaryOriginal": "Our sales team always communicates with customers to understand and satisfy their needs. We strive to provide the best quality products. Please contact our sales team if you are interested in CXMT's products and services.",
           "summarySource": "source-meta",
-          "sourceCategory": "source-catalog",
+          "sourceCategory": "dram",
           "entities": [
-            "sk_hynix",
-            "samsung"
+            "cxmt"
           ],
-          "meceAxis": "supply-capacity",
+          "meceAxis": "technology-product",
           "verification": {
-            "id": "b5a021b5b15eea4c9e45",
+            "id": "90fe18d80108e0b59ad9",
             "status": "promoted",
-            "canonicalUrl": "https://www.digitimes.com/news/a20261210vl233/hbm-wafer-adoption-equipment-production.html",
+            "canonicalUrl": "https://www.cxmt.com/en/product.html",
             "origin": "live-crawl",
             "observedThisRun": true,
-            "sourceClass": "authoritative-media",
+            "sourceClass": "general-media",
             "freshness": "current",
             "claimClass": "general-news",
             "claimStage": "reported",
             "claimType": "source-classified",
             "structuredFactEligible": true,
             "entities": [
-              "sk_hynix",
-              "samsung"
+              "cxmt"
             ],
-            "meceAxis": "supply-capacity",
+            "meceAxis": "technology-product",
             "checks": {
               "directSource": true,
               "canonicalUrl": true,
@@ -9219,24 +9293,16 @@
           },
           "translation": {
             "title": {
-              "status": "verified",
-              "display": "translated"
+              "status": "unverified",
+              "display": "source-original"
             },
             "summary": {
               "status": "verified",
               "display": "translated"
             }
           },
-          "titleKo": "HBM 하이브리드 본딩은 HBM5로 넘어갈 수 있습니다",
-          "summary": "웨이퍼 다이싱 중 입자 오염으로 인해 고대역폭 메모리(HBM)의 하이브리드 본딩 채택이 HBM5까지 지연되어 삼성전자와 SKHY에서 기존 칩 적층 기술의 사용이 연장될 수 있습니다."
-        }
-      ]
-    },
-    {
-      "id": "dram",
-      "label": "범용 DRAM · CXMT",
-      "count": 2,
-      "items": [
+          "summary": "우리 영업팀은 항상 고객과 소통하여 고객의 요구 사항을 이해하고 만족시킵니다. 우리는 최고의 품질의 제품을 제공하기 위해 노력합니다. CXMT의 제품과 서비스에 관심이 있으시면 영업팀에 문의해 주세요."
+        },
         {
           "title": "CXMT DDR5 RAM: 가격, 전체 라인업, 내역 및 구매처",
           "originalTitle": "CXMT DDR5 RAM: Price, Full Lineup, History & Where to Buy",
@@ -9302,66 +9368,6 @@
           },
           "titleKo": "CXMT DDR5 RAM: 가격, 전체 라인업, 내역 및 구매처",
           "summary": "CXMT DDR5 guide: 32 GB kit prices, why they track Samsung and SK hynix, the July 2026 Shanghai listing ($8.6 billion) and capacity plans."
-        },
-        {
-          "title": "Products - CXMT",
-          "sourceUrl": "https://www.cxmt.com/en/product.html",
-          "source": "cxmt.com",
-          "date": "2026-12-10",
-          "category": "dram",
-          "language": "english",
-          "streamLanguage": "english",
-          "languageVerified": true,
-          "discoveryProvider": "bing-rss",
-          "discoveryQuery": "CXMT DDR5 server qualification customer contract",
-          "automationAccountIds": [],
-          "summaryOriginal": "Our sales team always communicates with customers to understand and satisfy their needs. We strive to provide the best quality products. Please contact our sales team if you are interested in CXMT's products and services.",
-          "summarySource": "source-meta",
-          "sourceCategory": "dram",
-          "entities": [
-            "cxmt"
-          ],
-          "meceAxis": "technology-product",
-          "verification": {
-            "id": "90fe18d80108e0b59ad9",
-            "status": "promoted",
-            "canonicalUrl": "https://www.cxmt.com/en/product.html",
-            "origin": "live-crawl",
-            "observedThisRun": true,
-            "sourceClass": "general-media",
-            "freshness": "current",
-            "claimClass": "general-news",
-            "claimStage": "reported",
-            "claimType": "source-classified",
-            "structuredFactEligible": true,
-            "entities": [
-              "cxmt"
-            ],
-            "meceAxis": "technology-product",
-            "checks": {
-              "directSource": true,
-              "canonicalUrl": true,
-              "language": true,
-              "sourceSummary": true,
-              "publishedDate": true,
-              "retention": true,
-              "moderation": true,
-              "duplicate": true,
-              "storyIdentity": true,
-              "claimBoundary": true
-            }
-          },
-          "translation": {
-            "title": {
-              "status": "unverified",
-              "display": "source-original"
-            },
-            "summary": {
-              "status": "verified",
-              "display": "translated"
-            }
-          },
-          "summary": "우리 영업팀은 항상 고객과 소통하여 고객의 요구 사항을 이해하고 만족시킵니다. 우리는 최고의 품질의 제품을 제공하기 위해 노력합니다. CXMT의 제품과 서비스에 관심이 있으시면 영업팀에 문의해 주세요."
         }
       ]
     },
@@ -9431,6 +9437,314 @@
     }
   ],
   "news": [
+    {
+      "title": "일본의 홋카이도 우주항은 아시아 상업 우주 경쟁의 새로운 지평을 열었음",
+      "originalTitle": "Japan's Hokkaido spaceport finds a new frontier in Asia's commercial space race",
+      "sourceUrl": "https://www.digitimes.com/news/a20261209VL234/commercial-launch-manufacturing-asia-economy.html",
+      "source": "digitimes.com",
+      "date": "2026-12-12",
+      "category": "aidemand",
+      "language": "english",
+      "streamLanguage": "english",
+      "languageVerified": true,
+      "rssDescription": "The accelerating commercialization of the global space economy has catalyzed unprecedented investment in satellite manufacturing, enabling East Asian economies with established strengths in semiconductor manufacturing, telecommunications, and precision engineering to extend their industrial presence into the aerospace sector.",
+      "discoveryProvider": "publisher-feed",
+      "discoveryQuery": "https://www.digitimes.com/rss/daily.xml",
+      "sourceCatalogId": "digitimes-en-feed",
+      "summaryOriginal": "The accelerating commercialization of the global space economy has catalyzed unprecedented investment in satellite manufacturing, enabling East Asian economies with established strengths in semiconductor manufacturing, telecommunications, and precision engineering to extend their industrial presence into the aerospace sector.",
+      "summarySource": "source-meta",
+      "sourceCategory": "source-catalog",
+      "entities": [],
+      "meceAxis": "capital-competition",
+      "verification": {
+        "id": "52920fb79e36bd8dd146",
+        "status": "promoted",
+        "canonicalUrl": "https://www.digitimes.com/news/a20261209vl234/commercial-launch-manufacturing-asia-economy.html",
+        "origin": "live-crawl",
+        "observedThisRun": true,
+        "sourceClass": "authoritative-media",
+        "freshness": "current",
+        "claimClass": "general-news",
+        "claimStage": "reported",
+        "claimType": "source-classified",
+        "structuredFactEligible": true,
+        "entities": [],
+        "meceAxis": "capital-competition",
+        "checks": {
+          "directSource": true,
+          "canonicalUrl": true,
+          "language": true,
+          "sourceSummary": true,
+          "publishedDate": true,
+          "retention": true,
+          "moderation": true,
+          "duplicate": true,
+          "storyIdentity": true,
+          "claimBoundary": true
+        }
+      },
+      "translation": {
+        "title": {
+          "status": "verified",
+          "display": "translated"
+        },
+        "summary": {
+          "status": "verified",
+          "display": "translated"
+        }
+      },
+      "titleKo": "일본의 홋카이도 우주항은 아시아 상업 우주 경쟁의 새로운 지평을 열었음",
+      "summary": "글로벌 우주 경제의 상용화가 가속화되면서 위성 제조에 대한 전례 없는 투자가 촉진되었으며, 이를 통해 반도체 제조, 통신 및 정밀 엔지니어링 분야에서 확고한 강점을 지닌 동아시아 경제가 산업 입지를 항공우주 부문으로 확장할 수 있게 되었음"
+    },
+    {
+      "title": "삼성, TSMC, 테슬라, 텍사스에서 엔지니어 경쟁",
+      "originalTitle": "Samsung, TSMC, Tesla compete for engineers in Texas",
+      "sourceUrl": "https://www.digitimes.com/news/a20261211VL214/texas-samsung-tsmc-tesla-production.html",
+      "source": "digitimes.com",
+      "date": "2026-12-12",
+      "category": "aidemand",
+      "language": "english",
+      "streamLanguage": "english",
+      "languageVerified": true,
+      "rssDescription": "Competition for engineers is intensifying in Texas as Samsung Electronics prepares to start mass production of 2nm chips in 2027, TSMC weighs a US$22.6 billion investment, and Elon Musk's SpaceX and Tesla pursue a semiconductor manufacturing complex. The construction of AI data centers across the state is adding to demand for electrical engineers, equipment technicians, and other skilled workers.",
+      "discoveryProvider": "publisher-feed",
+      "discoveryQuery": "https://www.digitimes.com/rss/daily.xml",
+      "sourceCatalogId": "digitimes-en-feed",
+      "summaryOriginal": "Competition for engineers is intensifying in Texas as Samsung Electronics prepares to start mass production of 2nm chips in 2027, TSMC weighs a US$22.6 billion investment, and Elon Musk's SpaceX and Tesla pursue a semiconductor manufacturing complex. The construction of AI data centers across the state is adding to demand for electrical engineers, equipment technicians, and other skilled workers.",
+      "summarySource": "source-meta",
+      "sourceCategory": "source-catalog",
+      "entities": [
+        "samsung",
+        "tsmc",
+        "tesla"
+      ],
+      "meceAxis": "capital-competition",
+      "verification": {
+        "id": "5504560d73199a320455",
+        "status": "promoted",
+        "canonicalUrl": "https://www.digitimes.com/news/a20261211vl214/texas-samsung-tsmc-tesla-production.html",
+        "origin": "live-crawl",
+        "observedThisRun": true,
+        "sourceClass": "authoritative-media",
+        "freshness": "current",
+        "claimClass": "general-news",
+        "claimStage": "reported",
+        "claimType": "source-classified",
+        "structuredFactEligible": true,
+        "entities": [
+          "samsung",
+          "tsmc",
+          "tesla"
+        ],
+        "meceAxis": "capital-competition",
+        "checks": {
+          "directSource": true,
+          "canonicalUrl": true,
+          "language": true,
+          "sourceSummary": true,
+          "publishedDate": true,
+          "retention": true,
+          "moderation": true,
+          "duplicate": true,
+          "storyIdentity": true,
+          "claimBoundary": true
+        }
+      },
+      "translation": {
+        "title": {
+          "status": "verified",
+          "display": "translated"
+        },
+        "summary": {
+          "status": "verified",
+          "display": "translated"
+        }
+      },
+      "titleKo": "삼성, TSMC, 테슬라, 텍사스에서 엔지니어 경쟁",
+      "summary": "삼성전자가 2027년 2나노 칩 양산을 준비하고, TSMC가 226억 달러를 투자하고, 일론 머스크의 스페이스X와 테슬라가 반도체 제조 단지를 추진하면서 텍사스에서는 엔지니어 경쟁이 치열해지고 있음. 주 전역에 AI 데이터 센터가 건설되면서 전기 엔지니어, 장비 기술자 및 기타 숙련된 인력에 대한 수요가 늘어나고 있음"
+    },
+    {
+      "title": "Micron, 자동차 LPDDR6 샘플 출하로 물리적 AI 발전",
+      "originalTitle": "Micron ships automotive LPDDR6 samples, advancing physical AI",
+      "sourceUrl": "https://www.digitimes.com/news/a20261211PD236/micron-automotive-lpddr-bandwidth-data-development.html",
+      "source": "digitimes.com",
+      "date": "2026-12-12",
+      "category": "dram",
+      "language": "english",
+      "streamLanguage": "english",
+      "languageVerified": true,
+      "rssDescription": "Micron said it has become the first to ship qualified automotive-grade LPDDR6 memory samples, helping accelerate development of next-generation software-defined vehicles (SDVs) while laying the foundation for broader physical AI systems, including general-purpose and humanoid robots.",
+      "discoveryProvider": "publisher-feed",
+      "discoveryQuery": "https://www.digitimes.com/rss/daily.xml",
+      "sourceCatalogId": "digitimes-en-feed",
+      "summaryOriginal": "Micron said it has become the first to ship qualified automotive-grade LPDDR6 memory samples, helping accelerate development of next-generation software-defined vehicles (SDVs) while laying the foundation for broader physical AI systems, including general-purpose and humanoid robots.",
+      "summarySource": "source-meta",
+      "sourceCategory": "source-catalog",
+      "entities": [
+        "micron"
+      ],
+      "meceAxis": "technology-product",
+      "verification": {
+        "id": "15852dec5e34bf2ba6f6",
+        "status": "promoted",
+        "canonicalUrl": "https://www.digitimes.com/news/a20261211pd236/micron-automotive-lpddr-bandwidth-data-development.html",
+        "origin": "live-crawl",
+        "observedThisRun": true,
+        "sourceClass": "authoritative-media",
+        "freshness": "current",
+        "claimClass": "general-news",
+        "claimStage": "reported",
+        "claimType": "source-classified",
+        "structuredFactEligible": true,
+        "entities": [
+          "micron"
+        ],
+        "meceAxis": "technology-product",
+        "checks": {
+          "directSource": true,
+          "canonicalUrl": true,
+          "language": true,
+          "sourceSummary": true,
+          "publishedDate": true,
+          "retention": true,
+          "moderation": true,
+          "duplicate": true,
+          "storyIdentity": true,
+          "claimBoundary": true
+        }
+      },
+      "translation": {
+        "title": {
+          "status": "verified",
+          "display": "translated"
+        },
+        "summary": {
+          "status": "verified",
+          "display": "translated"
+        }
+      },
+      "titleKo": "Micron, 자동차 LPDDR6 샘플 출하로 물리적 AI 발전",
+      "summary": "마이크론은 자격을 갖춘 자동차 등급 LPDDR6 메모리 샘플을 최초로 출하해 차세대 소프트웨어 정의 차량(SDV) 개발을 가속화하는 동시에 범용 로봇과 휴머노이드 로봇을 포함한 광범위한 물리적 AI 시스템의 기반을 마련했다고 밝혔음"
+    },
+    {
+      "title": "Taiyo Holdings는 차세대 반도체 패키징 소재 FPIM 시리즈를 바탕으로 최초로 12인치 웨이퍼에서 CD 500nm의 RDL을 생산했음",
+      "originalTitle": "依托下代半導體封裝材料 FPIM Series，Taiyo Holdings 首次在 12 吋晶圓製備出 CD 為 500奈米的 RDL",
+      "sourceUrl": "https://technews.tw/2026/12/12/aiyo-holdings-fpim-series/",
+      "source": "technews.tw",
+      "date": "2026-12-12",
+      "category": "aidemand",
+      "language": "chinese",
+      "streamLanguage": "chinese",
+      "languageVerified": true,
+      "rssDescription": "總部位於東京豐島區的 Taiyo Holdings 於 2026 年 12 月 4 日，在新加坡舉行的國際電子 […]",
+      "discoveryProvider": "publisher-feed",
+      "discoveryQuery": "https://technews.tw/feed/",
+      "sourceCatalogId": "technews-tw-feed",
+      "summaryOriginal": "總部位於東京豐島區的 Taiyo Holdings 於 2026 年 12 月 4 日，在新加坡舉行的國際電子封裝技術大會 IEEE 28th Electronics Packaging Technology Conference（EPTC 2026）上發表論文，介紹下一代半導體封裝材料「FPIM Series」（以下簡稱「該材料」）。該材料是一種面向雙大馬士革製程的細間距 RDL（註 1）負性 i 線感光絕緣材料。",
+      "summarySource": "source-meta",
+      "sourceCategory": "source-catalog",
+      "entities": [],
+      "meceAxis": "technology-product",
+      "verification": {
+        "id": "d98d5de1819940b5596a",
+        "status": "promoted",
+        "canonicalUrl": "https://technews.tw/2026/12/12/aiyo-holdings-fpim-series",
+        "origin": "live-crawl",
+        "observedThisRun": true,
+        "sourceClass": "authoritative-media",
+        "freshness": "current",
+        "claimClass": "general-news",
+        "claimStage": "reported",
+        "claimType": "source-classified",
+        "structuredFactEligible": true,
+        "entities": [],
+        "meceAxis": "technology-product",
+        "checks": {
+          "directSource": true,
+          "canonicalUrl": true,
+          "language": true,
+          "sourceSummary": true,
+          "publishedDate": true,
+          "retention": true,
+          "moderation": true,
+          "duplicate": true,
+          "storyIdentity": true,
+          "claimBoundary": true
+        }
+      },
+      "translation": {
+        "title": {
+          "status": "verified",
+          "display": "translated"
+        },
+        "summary": {
+          "status": "verified",
+          "display": "translated"
+        }
+      },
+      "titleKo": "Taiyo Holdings는 차세대 반도체 패키징 소재 FPIM 시리즈를 바탕으로 최초로 12인치 웨이퍼에서 CD 500nm의 RDL을 생산했음",
+      "summary": "도쿄도 도시마구에 본사를 둔 타이요 홀딩스는 2026년 12월 4일 싱가포르에서 열린 IEEE 제28회 전자 패키징 기술 컨퍼런스(EPTC 2026)에서 차세대 반도체 패키징 소재 'FPIM 시리즈'(이하 '소재')를 소개하는 논문을 발표함. 이 소재는 듀얼 다마스커스 공정을 위한 미세 피치 RDL(주1) 네거티브 i라인 감광성 절연 소재임"
+    },
+    {
+      "title": "Products - CXMT",
+      "sourceUrl": "https://www.cxmt.com/en/product.html",
+      "source": "cxmt.com",
+      "date": "2026-12-12",
+      "category": "dram",
+      "language": "english",
+      "streamLanguage": "english",
+      "languageVerified": true,
+      "discoveryProvider": "bing-rss",
+      "discoveryQuery": "CXMT DDR5 server qualification customer contract",
+      "automationAccountIds": [],
+      "summaryOriginal": "Our sales team always communicates with customers to understand and satisfy their needs. We strive to provide the best quality products. Please contact our sales team if you are interested in CXMT's products and services.",
+      "summarySource": "source-meta",
+      "sourceCategory": "dram",
+      "entities": [
+        "cxmt"
+      ],
+      "meceAxis": "technology-product",
+      "verification": {
+        "id": "90fe18d80108e0b59ad9",
+        "status": "promoted",
+        "canonicalUrl": "https://www.cxmt.com/en/product.html",
+        "origin": "live-crawl",
+        "observedThisRun": true,
+        "sourceClass": "general-media",
+        "freshness": "current",
+        "claimClass": "general-news",
+        "claimStage": "reported",
+        "claimType": "source-classified",
+        "structuredFactEligible": true,
+        "entities": [
+          "cxmt"
+        ],
+        "meceAxis": "technology-product",
+        "checks": {
+          "directSource": true,
+          "canonicalUrl": true,
+          "language": true,
+          "sourceSummary": true,
+          "publishedDate": true,
+          "retention": true,
+          "moderation": true,
+          "duplicate": true,
+          "storyIdentity": true,
+          "claimBoundary": true
+        }
+      },
+      "translation": {
+        "title": {
+          "status": "unverified",
+          "display": "source-original"
+        },
+        "summary": {
+          "status": "verified",
+          "display": "translated"
+        }
+      },
+      "summary": "우리 영업팀은 항상 고객과 소통하여 고객의 요구 사항을 이해하고 만족시킵니다. 우리는 최고의 품질의 제품을 제공하기 위해 노력함. CXMT의 제품과 서비스에 관심이 있으시면 영업팀에 문의해 주세요"
+    },
     {
       "title": "CXMT DDR5 RAM: 가격, 전체 라인업, 내역 및 구매처",
       "originalTitle": "CXMT DDR5 RAM: Price, Full Lineup, History & Where to Buy",
@@ -9800,37 +10114,37 @@
       "summary": "최태원 SK그룹 회장은 AI 에이전트와 휴머노이드 로봇이 메모리 소비 방식을 변화시키면서 메모리 칩 수요가 강세를 유지할 것으로 기대함"
     },
     {
-      "title": "Tsang Yow's semiconductor equipment parts top 15% of November revenue",
-      "sourceUrl": "https://www.digitimes.com/news/a20261211PD227/tsang-yow-equipment-revenue-shipments-demand.html",
-      "source": "digitimes.com",
+      "title": "Solidigm, 새로운 공동 CEO Xin Guo와 Richard Chin 발표",
+      "originalTitle": "Solidigm Announces New Co-CEOs Xin Guo and Richard Chin",
+      "sourceUrl": "https://news.solidigm.com/en-WW/266116-solidigm-announces-new-co-ceos-xin-guo-and-richard-chin/",
+      "source": "news.solidigm.com",
       "date": "2026-12-11",
-      "category": "equipment",
+      "category": "nand",
       "language": "english",
       "streamLanguage": "english",
       "languageVerified": true,
-      "rssDescription": "Tsang Yow said strong shipments of high-margin front-end semiconductor equipment and industrial machinery components, together with sustained demand from the automotive OEM market, lifted its consolidated revenue for November and the first 11 months of 2026.",
-      "discoveryProvider": "publisher-feed",
-      "discoveryQuery": "https://www.digitimes.com/rss/daily.xml",
-      "sourceCatalogId": "digitimes-en-feed",
-      "summaryOriginal": "Tsang Yow said strong shipments of high-margin front-end semiconductor equipment and industrial machinery components, together with sustained demand from the automotive OEM market, lifted its consolidated revenue for November and the first 11 months of 2026.",
+      "discoveryProvider": "bing-rss",
+      "discoveryQuery": "Solidigm enterprise SSD QLC data center demand",
+      "automationAccountIds": [],
+      "summaryOriginal": "Solidigm, a pioneer in enterprise data storage, announced new co-chief executive officers, Xin Guo and Richard Chin.",
       "summarySource": "source-meta",
-      "sourceCategory": "source-catalog",
+      "sourceCategory": "account-demand",
       "entities": [],
-      "meceAxis": "technology-product",
+      "meceAxis": "demand-customers",
       "verification": {
-        "id": "99ca89930db0a0c870fc",
+        "id": "faf192f6a844bb62c2d0",
         "status": "promoted",
-        "canonicalUrl": "https://www.digitimes.com/news/a20261211pd227/tsang-yow-equipment-revenue-shipments-demand.html",
+        "canonicalUrl": "https://news.solidigm.com/en-ww/266116-solidigm-announces-new-co-ceos-xin-guo-and-richard-chin",
         "origin": "live-crawl",
         "observedThisRun": true,
-        "sourceClass": "authoritative-media",
+        "sourceClass": "official",
         "freshness": "current",
         "claimClass": "general-news",
         "claimStage": "reported",
         "claimType": "source-classified",
         "structuredFactEligible": true,
         "entities": [],
-        "meceAxis": "technology-product",
+        "meceAxis": "demand-customers",
         "checks": {
           "directSource": true,
           "canonicalUrl": true,
@@ -9846,15 +10160,16 @@
       },
       "translation": {
         "title": {
-          "status": "unverified",
-          "display": "source-original"
+          "status": "verified",
+          "display": "translated"
         },
         "summary": {
-          "status": "unverified",
-          "display": "translation-pending"
+          "status": "verified",
+          "display": "translated"
         }
       },
-      "summary": "Tsang Yow said strong shipments of high-margin front-end semiconductor equipment and industrial machinery components, together with sustained demand from the automotive OEM market, lifted its consolidated revenue for November and the first 11 months of 2026."
+      "titleKo": "Solidigm, 새로운 공동 CEO Xin Guo와 Richard Chin 발표",
+      "summary": "엔터프라이즈 데이터 스토리지 분야의 선구자인 Solidigm은 새로운 공동 CEO인 Xin Guo와 Richard Chin을 발표했음"
     },
     {
       "title": "메모리 비용이 디스플레이에 타격: 4Q26에 노트북 패널 주문이 25% 감소할 수 있음",
@@ -9914,6 +10229,63 @@
       },
       "titleKo": "메모리 비용이 디스플레이에 타격: 4Q26에 노트북 패널 주문이 25% 감소할 수 있음",
       "summary": "Panel makers including AUO, Innolux and HannStar face a fourth-quarter squeeze in 2026. Component and raw material costs are rising, while higher end-product prices hold back demand. Panel purchases for LCD TVs, LCD monitors and notebooks, the industry's three main applications, are falling at the same time, and shipments are heading for a slump."
+    },
+    {
+      "title": "Tsang Yow's semiconductor equipment parts top 15% of November revenue",
+      "sourceUrl": "https://www.digitimes.com/news/a20261211PD227/tsang-yow-equipment-revenue-shipments-demand.html",
+      "source": "digitimes.com",
+      "date": "2026-12-11",
+      "category": "equipment",
+      "language": "english",
+      "streamLanguage": "english",
+      "languageVerified": true,
+      "rssDescription": "Tsang Yow said strong shipments of high-margin front-end semiconductor equipment and industrial machinery components, together with sustained demand from the automotive OEM market, lifted its consolidated revenue for November and the first 11 months of 2026.",
+      "discoveryProvider": "publisher-feed",
+      "discoveryQuery": "https://www.digitimes.com/rss/daily.xml",
+      "sourceCatalogId": "digitimes-en-feed",
+      "summaryOriginal": "Tsang Yow said strong shipments of high-margin front-end semiconductor equipment and industrial machinery components, together with sustained demand from the automotive OEM market, lifted its consolidated revenue for November and the first 11 months of 2026.",
+      "summarySource": "source-meta",
+      "sourceCategory": "source-catalog",
+      "entities": [],
+      "meceAxis": "technology-product",
+      "verification": {
+        "id": "99ca89930db0a0c870fc",
+        "status": "promoted",
+        "canonicalUrl": "https://www.digitimes.com/news/a20261211pd227/tsang-yow-equipment-revenue-shipments-demand.html",
+        "origin": "live-crawl",
+        "observedThisRun": true,
+        "sourceClass": "authoritative-media",
+        "freshness": "current",
+        "claimClass": "general-news",
+        "claimStage": "reported",
+        "claimType": "source-classified",
+        "structuredFactEligible": true,
+        "entities": [],
+        "meceAxis": "technology-product",
+        "checks": {
+          "directSource": true,
+          "canonicalUrl": true,
+          "language": true,
+          "sourceSummary": true,
+          "publishedDate": true,
+          "retention": true,
+          "moderation": true,
+          "duplicate": true,
+          "storyIdentity": true,
+          "claimBoundary": true
+        }
+      },
+      "translation": {
+        "title": {
+          "status": "unverified",
+          "display": "source-original"
+        },
+        "summary": {
+          "status": "unverified",
+          "display": "translation-pending"
+        }
+      },
+      "summary": "Tsang Yow said strong shipments of high-margin front-end semiconductor equipment and industrial machinery components, together with sustained demand from the automotive OEM market, lifted its consolidated revenue for November and the first 11 months of 2026."
     },
     {
       "title": "Seagate says HDD orders locked in for next four quarters, price tests yet to find ceiling",
@@ -10032,124 +10404,6 @@
       "summary": "차트 3: 추론 캐시 SSD는 2030년까지 데이터 센터 NAND 수요의 1%에서 19%로 급증할 것임"
     },
     {
-      "title": "HBM이 너무 비싸서 중국 AI 기업들이 메모리 병목 현상을 극복하기 위해 SSD를 사용하려고 함",
-      "originalTitle": "HBM 太貴，中國 AI 業者試圖用 SSD 突破記憶體瓶頸",
-      "sourceUrl": "https://technews.tw/2026/12/11/china-ai-ssds-replace-hbm/",
-      "source": "technews.tw",
-      "date": "2026-12-11",
-      "category": "hbm",
-      "language": "chinese",
-      "streamLanguage": "chinese",
-      "languageVerified": true,
-      "rssDescription": "隨著大型語言模型規模持續擴大，高頻寬記憶體（HBM）已成為 AI 算力基礎設施的重要資源，但高昂的成本與有限的 […]",
-      "discoveryProvider": "publisher-feed",
-      "discoveryQuery": "https://technews.tw/feed/",
-      "sourceCatalogId": "technews-tw-feed",
-      "summaryOriginal": "隨著大型語言模型規模持續擴大，高頻寬記憶體（HBM）已成為 AI 算力基礎設施的重要資源，但高昂的成本與有限的供應量，也促使 AI 業者重新思考記憶體架構。中國 AI 業者 MiniMax 近日 宣布 將 MFlashKV 技術開源，透過模型與儲存架構的協同設計，將部分原本由 HBM 承擔的工作負載轉移至固態硬碟（SSD），試圖在維持 AI 推論效能的同時，降低對高階記憶體的依賴。",
-      "summarySource": "source-meta",
-      "sourceCategory": "source-catalog",
-      "entities": [],
-      "meceAxis": "technology-product",
-      "verification": {
-        "id": "45895181b47aafb2a981",
-        "status": "promoted",
-        "canonicalUrl": "https://technews.tw/2026/12/11/china-ai-ssds-replace-hbm",
-        "origin": "live-crawl",
-        "observedThisRun": true,
-        "sourceClass": "authoritative-media",
-        "freshness": "current",
-        "claimClass": "general-news",
-        "claimStage": "reported",
-        "claimType": "source-classified",
-        "structuredFactEligible": true,
-        "entities": [],
-        "meceAxis": "technology-product",
-        "checks": {
-          "directSource": true,
-          "canonicalUrl": true,
-          "language": true,
-          "sourceSummary": true,
-          "publishedDate": true,
-          "retention": true,
-          "moderation": true,
-          "duplicate": true,
-          "storyIdentity": true,
-          "claimBoundary": true
-        }
-      },
-      "translation": {
-        "title": {
-          "status": "verified",
-          "display": "translated"
-        },
-        "summary": {
-          "status": "verified",
-          "display": "translated"
-        }
-      },
-      "titleKo": "HBM이 너무 비싸서 중국 AI 기업들이 메모리 병목 현상을 극복하기 위해 SSD를 사용하려고 함",
-      "summary": "대규모 언어 모델의 규모가 계속 확장되면서 고대역폭 메모리(HBM)는 AI 컴퓨팅 인프라의 중요한 리소스가 되었음. 그러나 높은 비용과 제한된 공급으로 인해 AI 업계 관계자들은 메모리 아키텍처를 재고하게 되었음. 중국 AI 기업 미니맥스(MiniMax)는 최근 자사의 MFlashKV 기술을 오픈소스화하겠다고 발표함. AI 추론 성능을 유지하면서 고급 메모리에 대한 의존도를 줄이기 위해 모델과 스토리지 아키텍처의 공동 설계를 통해 HBM이 원래 수행했던 워크로드 중 일부를 솔리드 스테이트 드라이브(SSD)로 이전할 것임"
-    },
-    {
-      "title": "미국은 포스트 양자 암호화로의 전환을 가속화하여 글로벌 네트워크 통신 및 메모리 업그레이드를 촉진할 것임",
-      "originalTitle": "美國將加速轉向後量子密碼，催化全球網通、記憶體升級",
-      "sourceUrl": "https://infosecu.technews.tw/2026/12/11/us-accelerate-post-quantum-crypto-networking-memory-upgrades/",
-      "source": "infosecu.technews.tw",
-      "date": "2026-12-11",
-      "category": "aidemand",
-      "language": "chinese",
-      "streamLanguage": "chinese",
-      "languageVerified": true,
-      "rssDescription": "根據 TrendForce 最新通訊產業研究，美國國家安全局（NSA）近期加速推動「商用國家安全演算法套件 2 […]",
-      "discoveryProvider": "publisher-feed",
-      "discoveryQuery": "https://technews.tw/feed/",
-      "sourceCatalogId": "technews-tw-feed",
-      "summaryOriginal": "根據 TrendForce 最新通訊產業研究，美國國家安全局（NSA）近期加速推動「商用國家安全演算法套件 2.0」（CNSA 2.0），將後量子密碼（PQC）標準列為規範。 此舉將帶動全球網通設備從單純追求傳輸效能，跨入「 量子安全網路」（Quantum-Safe Networking）的架構革新，並引發新一輪跨越半導體、 記憶體及網通設備的換機潮。",
-      "summarySource": "source-meta",
-      "sourceCategory": "source-catalog",
-      "entities": [],
-      "meceAxis": "technology-product",
-      "verification": {
-        "id": "f69782da22da506931e0",
-        "status": "promoted",
-        "canonicalUrl": "https://infosecu.technews.tw/2026/12/11/us-accelerate-post-quantum-crypto-networking-memory-upgrades",
-        "origin": "live-crawl",
-        "observedThisRun": true,
-        "sourceClass": "authoritative-media",
-        "freshness": "current",
-        "claimClass": "general-news",
-        "claimStage": "reported",
-        "claimType": "source-classified",
-        "structuredFactEligible": true,
-        "entities": [],
-        "meceAxis": "technology-product",
-        "checks": {
-          "directSource": true,
-          "canonicalUrl": true,
-          "language": true,
-          "sourceSummary": true,
-          "publishedDate": true,
-          "retention": true,
-          "moderation": true,
-          "duplicate": true,
-          "storyIdentity": true,
-          "claimBoundary": true
-        }
-      },
-      "translation": {
-        "title": {
-          "status": "verified",
-          "display": "translated"
-        },
-        "summary": {
-          "status": "verified",
-          "display": "translated"
-        }
-      },
-      "titleKo": "미국은 포스트 양자 암호화로의 전환을 가속화하여 글로벌 네트워크 통신 및 메모리 업그레이드를 촉진할 것임",
-      "summary": "트렌드포스의 최신 통신업계 조사에 따르면 미국 국가안보국(NSA)은 최근 '상업 국가 보안 알고리즘 스위트 2.0(CNSA 2.0)' 추진에 박차를 가하고 양자암호화(PQC) 표준을 사양으로 등재함. 이번 움직임은 글로벌 네트워크 장비를 순수한 전송 성능 추구에서 '양자 안전 네트워킹'이라는 아키텍처 혁신으로 이끌며, 반도체, 메모리, 네트워크 장비 전반에 걸쳐 새로운 교체 물결을 촉발할 것임"
-    },
-    {
       "title": "Kioxia는 에이전트 AI 및 SSD 수요를 위해 2026년 R&D 지출을 60% 늘립니다",
       "originalTitle": "Kioxia boosts 2026 R&D spending 60% for agentic AI and SSD demand",
       "sourceUrl": "https://www.digitimes.com/news/a20261210PD218/demand-kioxia-ssd-2026-training.html",
@@ -10211,313 +10465,6 @@
       },
       "titleKo": "Kioxia는 에이전트 AI 및 SSD 수요를 위해 2026년 R&D 지출을 60% 늘립니다",
       "summary": "AI가 훈련에서 추론으로 전환함에 따라 저장 및 데이터 전송에 대한 수요가 증가하고 있음. Kioxia는 에이전트 AI 및 차세대 데이터 센터를 목표로 NAND 플래시 및 SSD 기술에 대한 투자를 늘리고 있음"
-    },
-    {
-      "title": "중국에 대한 미국의 칩 도구 억제로 인해 메모리 부족이 장기화될 수 있음",
-      "originalTitle": "US chip tool curbs on China could prolong memory shortages",
-      "sourceUrl": "https://www.digitimes.com/news/a20261211VL209/dram-nand-flash-usa-exports-regulation-capacity-equipment-2027.html",
-      "source": "digitimes.com",
-      "date": "2026-12-11",
-      "category": "aidemand",
-      "language": "english",
-      "streamLanguage": "english",
-      "languageVerified": true,
-      "rssDescription": "Proposed US restrictions on semiconductor manufacturing equipment exports to China could slow capacity expansion at Chinese memory chipmakers through 2028, prolonging global supply shortages and helping Samsung Electronics and SK Hynix retain pricing power as AI data center demand continues to grow.",
-      "discoveryProvider": "publisher-feed",
-      "discoveryQuery": "https://www.digitimes.com/rss/daily.xml",
-      "sourceCatalogId": "digitimes-en-feed",
-      "summaryOriginal": "Proposed US restrictions on semiconductor manufacturing equipment exports to China could slow capacity expansion at Chinese memory chipmakers through 2028, prolonging global supply shortages and helping Samsung Electronics and SK Hynix retain pricing power as AI data center demand continues to grow.",
-      "summarySource": "source-meta",
-      "sourceCategory": "source-catalog",
-      "entities": [
-        "sk_hynix",
-        "samsung"
-      ],
-      "meceAxis": "price-cycle",
-      "verification": {
-        "id": "3076ec66e9127abe76bb",
-        "status": "promoted",
-        "canonicalUrl": "https://www.digitimes.com/news/a20261211vl209/dram-nand-flash-usa-exports-regulation-capacity-equipment-2027.html",
-        "origin": "live-crawl",
-        "observedThisRun": true,
-        "sourceClass": "authoritative-media",
-        "freshness": "current",
-        "claimClass": "general-news",
-        "claimStage": "reported",
-        "claimType": "source-classified",
-        "structuredFactEligible": true,
-        "entities": [
-          "sk_hynix",
-          "samsung"
-        ],
-        "meceAxis": "price-cycle",
-        "checks": {
-          "directSource": true,
-          "canonicalUrl": true,
-          "language": true,
-          "sourceSummary": true,
-          "publishedDate": true,
-          "retention": true,
-          "moderation": true,
-          "duplicate": true,
-          "storyIdentity": true,
-          "claimBoundary": true
-        }
-      },
-      "translation": {
-        "title": {
-          "status": "verified",
-          "display": "translated"
-        },
-        "summary": {
-          "status": "verified",
-          "display": "translated"
-        }
-      },
-      "titleKo": "중국에 대한 미국의 칩 도구 억제로 인해 메모리 부족이 장기화될 수 있음",
-      "summary": "중국으로의 반도체 제조 장비 수출에 대한 미국의 제안은 2028년까지 중국 메모리 칩 제조업체의 생산 능력 확장을 둔화시켜 글로벌 공급 부족을 연장하고 AI 데이터 센터 수요가 계속 증가함에 따라 삼성전자와 SKHY가 가격 결정력을 유지하는 데 도움이 될 수 있음"
-    },
-    {
-      "title": "ASE는 자사의 오류 분석 기술이 1초 이내에 패키지 오류를 찾을 수 있다고 주장함",
-      "originalTitle": "ASE claims its failure analysis tech can locate package faults within 1 sec",
-      "sourceUrl": "https://www.digitimes.com/news/a20261211PD205/ase-packaging-technology-production-online.html",
-      "source": "digitimes.com",
-      "date": "2026-12-11",
-      "category": "aidemand",
-      "language": "english",
-      "streamLanguage": "english",
-      "languageVerified": true,
-      "rssDescription": "Advanced Semiconductor Engineering, a unit of ASE, has introduced a dedicated online workflow that identifies open- or short-circuit (O/S) failure locations in low-power device packages within 1 second. The failure analysis (FA) technology has been deployed on a wire-bonded, multi-chip stacked BGA production line, replacing a traditional analysis preparation step that took about 100 minutes and raising failure-location identification accuracy from about 50% to more than 90%.",
-      "discoveryProvider": "publisher-feed",
-      "discoveryQuery": "https://www.digitimes.com/rss/daily.xml",
-      "sourceCatalogId": "digitimes-en-feed",
-      "summaryOriginal": "Advanced Semiconductor Engineering, a unit of ASE, has introduced a dedicated online workflow that identifies open- or short-circuit (O/S) failure locations in low-power device packages within 1 second. The failure analysis (FA) technology has been deployed on a wire-bonded, multi-chip stacked BGA production line, replacing a traditional analysis preparation step that took about 100 minutes and raising failure-location identification accuracy from about 50% to more than 90%.",
-      "summarySource": "source-meta",
-      "sourceCategory": "source-catalog",
-      "entities": [],
-      "meceAxis": "supply-capacity",
-      "verification": {
-        "id": "af4772f966eafb05b723",
-        "status": "promoted",
-        "canonicalUrl": "https://www.digitimes.com/news/a20261211pd205/ase-packaging-technology-production-online.html",
-        "origin": "live-crawl",
-        "observedThisRun": true,
-        "sourceClass": "authoritative-media",
-        "freshness": "current",
-        "claimClass": "general-news",
-        "claimStage": "reported",
-        "claimType": "source-classified",
-        "structuredFactEligible": true,
-        "entities": [],
-        "meceAxis": "supply-capacity",
-        "checks": {
-          "directSource": true,
-          "canonicalUrl": true,
-          "language": true,
-          "sourceSummary": true,
-          "publishedDate": true,
-          "retention": true,
-          "moderation": true,
-          "duplicate": true,
-          "storyIdentity": true,
-          "claimBoundary": true
-        }
-      },
-      "translation": {
-        "title": {
-          "status": "verified",
-          "display": "translated"
-        },
-        "summary": {
-          "status": "verified",
-          "display": "translated"
-        }
-      },
-      "titleKo": "ASE는 자사의 오류 분석 기술이 1초 이내에 패키지 오류를 찾을 수 있다고 주장함",
-      "summary": "ASE의 계열사인 Advanced Semiconductor Engineering은 저전력 장치 패키지에서 개방 또는 단락(O/S) 오류 위치를 1초 이내에 식별하는 전용 온라인 워크플로우를 도입했음. FA(고장 분석) 기술은 와이어 본딩, 멀티 칩 적층 BGA 생산 라인에 배치되어 약 100분이 소요되는 기존 분석 준비 단계를 대체하고 고장 위치 식별 정확도를 약 50%에서 90% 이상으로 높였음"
-    },
-    {
-      "title": "Aspeed, Nuvoton, 대만 BMC 거점에서 NXP 도전에 직면",
-      "originalTitle": "Aspeed, Nuvoton face NXP challenge in Taiwan's BMC stronghold",
-      "sourceUrl": "https://www.digitimes.com/news/a20261211PD220/bmc-nuvoton-nxp-aspeed-taiwan.html",
-      "source": "digitimes.com",
-      "date": "2026-12-11",
-      "category": "aidemand",
-      "language": "english",
-      "streamLanguage": "english",
-      "languageVerified": true,
-      "rssDescription": "As AI data centers expand rapidly, Aspeed Technology and Nuvoton have built a formidable Taiwan-based stronghold in the global baseboard management controller (BMC) market. The companies now face NXP Semiconductors and Taiwanese and US firmware companies, which are targeting the nerve center of AI racks with post-quantum cryptography (PQC), potentially reshaping the global BMC ecosystem from two fronts—market share and security technology—from the second half of 2027.",
-      "discoveryProvider": "publisher-feed",
-      "discoveryQuery": "https://www.digitimes.com/rss/daily.xml",
-      "sourceCatalogId": "digitimes-en-feed",
-      "summaryOriginal": "As AI data centers expand rapidly, Aspeed Technology and Nuvoton have built a formidable Taiwan-based stronghold in the global baseboard management controller (BMC) market. The companies now face NXP Semiconductors and Taiwanese and US firmware companies, which are targeting the nerve center of AI racks with post-quantum cryptography (PQC), potentially reshaping the global BMC ecosystem from two fronts—market share and security technology—from the second half of 2027.",
-      "summarySource": "source-meta",
-      "sourceCategory": "source-catalog",
-      "entities": [],
-      "meceAxis": "capital-competition",
-      "verification": {
-        "id": "32cdc330b1baf6bd32c8",
-        "status": "promoted",
-        "canonicalUrl": "https://www.digitimes.com/news/a20261211pd220/bmc-nuvoton-nxp-aspeed-taiwan.html",
-        "origin": "live-crawl",
-        "observedThisRun": true,
-        "sourceClass": "authoritative-media",
-        "freshness": "current",
-        "claimClass": "general-news",
-        "claimStage": "reported",
-        "claimType": "source-classified",
-        "structuredFactEligible": true,
-        "entities": [],
-        "meceAxis": "capital-competition",
-        "checks": {
-          "directSource": true,
-          "canonicalUrl": true,
-          "language": true,
-          "sourceSummary": true,
-          "publishedDate": true,
-          "retention": true,
-          "moderation": true,
-          "duplicate": true,
-          "storyIdentity": true,
-          "claimBoundary": true
-        }
-      },
-      "translation": {
-        "title": {
-          "status": "verified",
-          "display": "translated"
-        },
-        "summary": {
-          "status": "verified",
-          "display": "translated"
-        }
-      },
-      "titleKo": "Aspeed, Nuvoton, 대만 BMC 거점에서 NXP 도전에 직면",
-      "summary": "AI 데이터 센터가 빠르게 확장됨에 따라 Aspeed Technology와 Nuvoton은 글로벌 베이스보드 관리 컨트롤러(BMC) 시장에서 대만 기반의 강력한 거점을 구축했음. 양사는 이제 포스트양자암호(PQC)로 AI 랙의 신경 중심을 목표로 삼고 있는 NXP 반도체와 대만 및 미국 펌웨어 회사와 마주하고 있으며, 잠재적으로 2027년 하반기부터 시장 점유율과 보안 기술이라는 두 가지 측면에서 글로벌 BMC 생태계를 재편하고 있음"
-    },
-    {
-      "title": "HBM 하이브리드 본딩은 HBM5로 넘어갈 수 있음",
-      "originalTitle": "HBM hybrid bonding could slip to HBM5",
-      "sourceUrl": "https://www.digitimes.com/news/a20261210VL233/hbm-wafer-adoption-equipment-production.html",
-      "source": "digitimes.com",
-      "date": "2026-12-11",
-      "category": "hbm",
-      "language": "english",
-      "streamLanguage": "english",
-      "languageVerified": true,
-      "rssDescription": "Particle contamination during wafer dicing could delay widespread adoption of hybrid bonding in high-bandwidth memory (HBM) until HBM5, prolonging the use of conventional chip-stacking technologies at Samsung Electronics and SK Hynix.",
-      "discoveryProvider": "publisher-feed",
-      "discoveryQuery": "https://www.digitimes.com/rss/daily.xml",
-      "sourceCatalogId": "digitimes-en-feed",
-      "summaryOriginal": "Particle contamination during wafer dicing could delay widespread adoption of hybrid bonding in high-bandwidth memory (HBM) until HBM5, prolonging the use of conventional chip-stacking technologies at Samsung Electronics and SK Hynix.",
-      "summarySource": "source-meta",
-      "sourceCategory": "source-catalog",
-      "entities": [
-        "sk_hynix",
-        "samsung"
-      ],
-      "meceAxis": "supply-capacity",
-      "verification": {
-        "id": "b5a021b5b15eea4c9e45",
-        "status": "promoted",
-        "canonicalUrl": "https://www.digitimes.com/news/a20261210vl233/hbm-wafer-adoption-equipment-production.html",
-        "origin": "live-crawl",
-        "observedThisRun": true,
-        "sourceClass": "authoritative-media",
-        "freshness": "current",
-        "claimClass": "general-news",
-        "claimStage": "reported",
-        "claimType": "source-classified",
-        "structuredFactEligible": true,
-        "entities": [
-          "sk_hynix",
-          "samsung"
-        ],
-        "meceAxis": "supply-capacity",
-        "checks": {
-          "directSource": true,
-          "canonicalUrl": true,
-          "language": true,
-          "sourceSummary": true,
-          "publishedDate": true,
-          "retention": true,
-          "moderation": true,
-          "duplicate": true,
-          "storyIdentity": true,
-          "claimBoundary": true
-        }
-      },
-      "translation": {
-        "title": {
-          "status": "verified",
-          "display": "translated"
-        },
-        "summary": {
-          "status": "verified",
-          "display": "translated"
-        }
-      },
-      "titleKo": "HBM 하이브리드 본딩은 HBM5로 넘어갈 수 있음",
-      "summary": "웨이퍼 다이싱 중 입자 오염으로 인해 고대역폭 메모리(HBM)의 하이브리드 본딩 채택이 HBM5까지 지연되어 삼성전자와 SKHY에서 기존 칩 적층 기술의 사용이 연장될 수 있음"
-    },
-    {
-      "title": "토지 분쟁으로 램리서치의 벵갈루루 연구소 계획, 미국과 일본 칩 기업이 인도 투자 심화",
-      "originalTitle": "Land dispute clouds Lam Research's planned Bengaluru lab as US, Japanese chip firms deepen India bets",
-      "sourceUrl": "https://www.digitimes.com/news/a20261211VL201/karnataka-lam-research-industrial-investment-manufacturing.html",
-      "source": "digitimes.com",
-      "date": "2026-12-11",
-      "category": "aidemand",
-      "language": "english",
-      "streamLanguage": "english",
-      "languageVerified": true,
-      "rssDescription": "A land dispute between Karnataka's industrial board and developer Embassy East Business Park Ltd (EEBPL) has put Lam Research's planned systems laboratory in Bengaluru at risk, The Economic Times reported, even as US and Japanese semiconductor companies step up investment in India.",
-      "discoveryProvider": "publisher-feed",
-      "discoveryQuery": "https://www.digitimes.com/rss/daily.xml",
-      "sourceCatalogId": "digitimes-en-feed",
-      "summaryOriginal": "A land dispute between Karnataka's industrial board and developer Embassy East Business Park Ltd (EEBPL) has put Lam Research's planned systems laboratory in Bengaluru at risk, reported, even as US and Japanese semiconductor companies step up investment in India.",
-      "summarySource": "source-meta",
-      "sourceCategory": "source-catalog",
-      "entities": [],
-      "meceAxis": "capital-competition",
-      "verification": {
-        "id": "5f2583b4b5df009aa596",
-        "status": "promoted",
-        "canonicalUrl": "https://www.digitimes.com/news/a20261211vl201/karnataka-lam-research-industrial-investment-manufacturing.html",
-        "origin": "live-crawl",
-        "observedThisRun": true,
-        "sourceClass": "authoritative-media",
-        "freshness": "current",
-        "claimClass": "general-news",
-        "claimStage": "reported",
-        "claimType": "source-classified",
-        "structuredFactEligible": true,
-        "entities": [],
-        "meceAxis": "capital-competition",
-        "checks": {
-          "directSource": true,
-          "canonicalUrl": true,
-          "language": true,
-          "sourceSummary": true,
-          "publishedDate": true,
-          "retention": true,
-          "moderation": true,
-          "duplicate": true,
-          "storyIdentity": true,
-          "claimBoundary": true
-        }
-      },
-      "translation": {
-        "title": {
-          "status": "verified",
-          "display": "translated"
-        },
-        "summary": {
-          "status": "verified",
-          "display": "translated"
-        }
-      },
-      "titleKo": "토지 분쟁으로 램리서치의 벵갈루루 연구소 계획, 미국과 일본 칩 기업이 인도 투자 심화",
-      "summary": "카르나타카 산업위원회와 개발자 EEBPL(Embassy East Business Park Ltd) 사이의 토지 분쟁으로 인해 미국과 일본 반도체 회사들이 인도에 대한 투자를 늘리고 있음에도 불구하고 Lam Research가 계획하고 있는 벵갈루루의 시스템 연구소가 위험에 처하게 되었다고 함"
     },
     {
       "title": "EUV 마스크 30년 만에 첫 사양 혁명, 대만 제조업체, 공급망 레이아웃 표준화해 막대한 사업 기회 포착",
@@ -10648,66 +10595,6 @@
       "summary": "12월 10일, AWS는 AI 에이전트 장기 기억 시스템 NeptuneMemory를 오픈 소스화했음. MCP(Model Context Agreement)를 통해 다양한 AI 개발 도구를 사용하는 에이전트는 프로젝트 결정, 개발 규칙 및 운영 경험을 공유할 수 있어 팀원이 서로 다른 AI 도구를 사용하더라도 서로의 작업을 계속할 수 있음"
     },
     {
-      "title": "Products - CXMT",
-      "sourceUrl": "https://www.cxmt.com/en/product.html",
-      "source": "cxmt.com",
-      "date": "2026-12-10",
-      "category": "dram",
-      "language": "english",
-      "streamLanguage": "english",
-      "languageVerified": true,
-      "discoveryProvider": "bing-rss",
-      "discoveryQuery": "CXMT DDR5 server qualification customer contract",
-      "automationAccountIds": [],
-      "summaryOriginal": "Our sales team always communicates with customers to understand and satisfy their needs. We strive to provide the best quality products. Please contact our sales team if you are interested in CXMT's products and services.",
-      "summarySource": "source-meta",
-      "sourceCategory": "dram",
-      "entities": [
-        "cxmt"
-      ],
-      "meceAxis": "technology-product",
-      "verification": {
-        "id": "90fe18d80108e0b59ad9",
-        "status": "promoted",
-        "canonicalUrl": "https://www.cxmt.com/en/product.html",
-        "origin": "live-crawl",
-        "observedThisRun": true,
-        "sourceClass": "general-media",
-        "freshness": "current",
-        "claimClass": "general-news",
-        "claimStage": "reported",
-        "claimType": "source-classified",
-        "structuredFactEligible": true,
-        "entities": [
-          "cxmt"
-        ],
-        "meceAxis": "technology-product",
-        "checks": {
-          "directSource": true,
-          "canonicalUrl": true,
-          "language": true,
-          "sourceSummary": true,
-          "publishedDate": true,
-          "retention": true,
-          "moderation": true,
-          "duplicate": true,
-          "storyIdentity": true,
-          "claimBoundary": true
-        }
-      },
-      "translation": {
-        "title": {
-          "status": "unverified",
-          "display": "source-original"
-        },
-        "summary": {
-          "status": "verified",
-          "display": "translated"
-        }
-      },
-      "summary": "우리 영업팀은 항상 고객과 소통하여 고객의 요구 사항을 이해하고 만족시킵니다. 우리는 최고의 품질의 제품을 제공하기 위해 노력함. CXMT의 제품과 서비스에 관심이 있으시면 영업팀에 문의해 주세요"
-    },
-    {
       "title": "삼성 포터블 SSD P7 1TB 리뷰: 폭발적이고 좋은 첫인상",
       "originalTitle": "Samsung Portable SSD P7 1TB review: A bursty, good first impression",
       "sourceUrl": "https://www.tomshardware.com/pc-components/external-ssds/samsung-portable-ssd-p7-1tb-review",
@@ -10771,7 +10658,8 @@
       "summary": "게임과 기본 저장 작업에는 적합하지만 지속적인 쓰기에는 P9가 훨씬 좋음"
     },
     {
-      "title": "Global retail SSD shipments fell 19% in 2025 amid sky-high NAND prices",
+      "title": "NAND 가격이 치솟으면서 2025년 글로벌 소매 SSD 출하량이 19% 감소했음",
+      "originalTitle": "Global retail SSD shipments fell 19% in 2025 amid sky-high NAND prices",
       "sourceUrl": "https://www.tomshardware.com/pc-components/ssds/global-retail-ssd-shipments-fell-19-percent-in-2025-amid-sky-high-nand-prices-seven-of-the-top-10-brands-are-now-chinese-as-smaller-firms-get-pushed-out",
       "source": "tomshardware.com",
       "date": "2026-12-09",
@@ -10815,7 +10703,18 @@
           "claimBoundary": true
         }
       },
-      "summary": "It's not all black clouds, however, as a reprieve may be coming"
+      "translation": {
+        "title": {
+          "status": "verified",
+          "display": "translated"
+        },
+        "summary": {
+          "status": "verified",
+          "display": "translated"
+        }
+      },
+      "titleKo": "NAND 가격이 치솟으면서 2025년 글로벌 소매 SSD 출하량이 19% 감소했음",
+      "summary": "그러나 모든 것이 검은 구름은 아닙니다. 집행 유예가 올 수 있기 때문임"
     },
     {
       "title": "SSD pricing relief could be coming as flash pricing plummets more than 20% in spot market as demand weakens",
@@ -11162,10 +11061,90 @@
   "referenceNews": {
     "schemaVersion": "1.0",
     "mode": "reference-only",
-    "generatedAt": "2026-12-12T02:23:49.790Z",
-    "itemCount": 2744,
+    "generatedAt": "2026-12-12T08:30:35.535Z",
+    "itemCount": 2745,
     "methodology": "cumulative English and Chinese article archive with curated seeds and prior verified runs; excluded from live evidence promotion, derived signals, and quality counts",
     "items": [
+      {
+        "title": "CXMT DDR5 RAM: 가격, 전체 라인업, 내역 및 구매처",
+        "originalTitle": "CXMT DDR5 RAM: Price, Full Lineup, History & Where to Buy",
+        "sourceUrl": "https://originalpricing.com/cxmt-ddr5-ram-price/",
+        "source": "originalpricing.com",
+        "date": "2026-12-11",
+        "category": "dram",
+        "language": "english",
+        "streamLanguage": "english",
+        "languageVerified": true,
+        "discoveryProvider": "bing-rss",
+        "discoveryQuery": "CXMT DDR5 server qualification customer contract",
+        "automationAccountIds": [],
+        "summaryOriginal": "CXMT DDR5 guide: 32 GB kit prices, why they track Samsung and SK hynix, the July 2026 Shanghai listing ($8.6 billion) and capacity plans.",
+        "summarySource": "source-meta",
+        "sourceCategory": "dram",
+        "entities": [
+          "sk_hynix",
+          "samsung",
+          "cxmt"
+        ],
+        "meceAxis": "supply-capacity",
+        "continuityFallback": true,
+        "referenceOnly": true,
+        "referenceOrigin": "previous-verified-run",
+        "origin": "reference-archive",
+        "observedThisRun": false,
+        "dataStatus": "reference-only",
+        "summary": "CXMT DDR5 guide: 32 GB kit prices, why they track Samsung and SK hynix, the July 2026 Shanghai listing ($8.6 billion) and capacity plans.",
+        "translation": {
+          "title": {
+            "status": "verified",
+            "display": "translated"
+          },
+          "summary": {
+            "status": "unverified",
+            "display": "translation-pending"
+          }
+        },
+        "titleKo": "CXMT DDR5 RAM: 가격, 전체 라인업, 내역 및 구매처"
+      },
+      {
+        "title": "메모리 벽 확장: AI용 Sandisk의 고대역폭 플래시 뒤에 ...",
+        "originalTitle": "Scaling the Memory Wall: Behind Sandisk’s High Bandwidth Flash for AI ...",
+        "sourceUrl": "https://www.sandisk.com/company/newsroom/blogs/2025/scaling-beyond-the-wall-inside-sandisks-high-bandwidth-flash-for-ai",
+        "source": "sandisk.com",
+        "date": "2026-12-11",
+        "category": "nand",
+        "language": "english",
+        "streamLanguage": "english",
+        "languageVerified": true,
+        "discoveryProvider": "bing-rss",
+        "discoveryQuery": "site:sandisk.com/company/newsroom (HBF OR enterprise SSD OR AI storage)",
+        "automationAccountIds": [],
+        "summaryOriginal": "High Bandwidth Flash (HBF)—a new form of NAND—delivers performance within 2.2% of unlimited-capacity HBM, while offering a significant increase in memory capacity—unlocking AI services that traditional HBM simply can’t support. Powered by Sandisk’s CBA (CMOS directly Bonded to Array) technology, HBF sets a new standard for high-bandwidth memory, combining exceptional speed, density, and energy efficiency in a single architecture.",
+        "summarySource": "source-meta",
+        "sourceCategory": "catalog-sandisk-newsroom",
+        "entities": [
+          "sandisk"
+        ],
+        "meceAxis": "supply-capacity",
+        "translation": {
+          "title": {
+            "status": "verified",
+            "display": "translated"
+          },
+          "summary": {
+            "status": "verified",
+            "display": "translated"
+          }
+        },
+        "titleKo": "메모리 벽 확장: AI용 Sandisk의 고대역폭 플래시 뒤에 ...",
+        "summary": "새로운 형태의 NAND인 고대역폭 플래시(HBF)는 무제한 용량 HBM의 2.2% 이내의 성능을 제공하는 동시에 메모리 용량을 크게 늘려 기존 HBM이 지원할 수 없는 AI 서비스를 제공합니다. Sandisk의 CBA(CMOS direct Bonded to Array) 기술로 구동되는 HBF는 단일 아키텍처에 탁월한 속도, 밀도 및 에너지 효율성을 결합하여 고대역폭 메모리의 새로운 표준을 설정합니다.",
+        "continuityFallback": true,
+        "referenceOnly": true,
+        "referenceOrigin": "previous-verified-run",
+        "origin": "reference-archive",
+        "observedThisRun": false,
+        "dataStatus": "reference-only"
+      },
       {
         "title": "AI 침투 테스트 프레임워크 ARTEX를 악용하는 중국 해커의 공격 규모가 확대되어 Taiwan Semiconductor 및 Shipping Corporation을 포함하여 약 300개 조직이 피해를 입었습니다.",
         "originalTitle": "中國駭客濫用AI滲透測試框架ARTEX的攻擊規模擴大，近300個組織受害，其中包括臺灣半導體與航運公司",
@@ -11235,43 +11214,6 @@
         },
         "titleKo": "플래시 가격이 떨어지면서 SSD는 더 저렴해질 준비가 되어 있습니다. 현물 가격의 급격한 하락은 온라인에서 더 많은 용량을 제공하는 것과 충돌할 것입니다.",
         "summary": "2028년은 더 많은 플래시와 (희망적으로) 더 저렴한 SSD를 볼 수 있는 시기인 것 같습니다.",
-        "continuityFallback": true,
-        "referenceOnly": true,
-        "referenceOrigin": "previous-verified-run",
-        "origin": "reference-archive",
-        "observedThisRun": false,
-        "dataStatus": "reference-only"
-      },
-      {
-        "title": "Solidigm 리더십 & 엔지니어링 팀을 만나보세요",
-        "originalTitle": "Meet the Solidigm Leadership & Engineering Team",
-        "sourceUrl": "https://www.solidigm.com/our-team.html",
-        "source": "solidigm.com",
-        "date": "2026-12-11",
-        "category": "nand",
-        "language": "english",
-        "streamLanguage": "english",
-        "languageVerified": true,
-        "discoveryProvider": "bing-rss",
-        "discoveryQuery": "Solidigm enterprise SSD QLC data center demand",
-        "automationAccountIds": [],
-        "summaryOriginal": "Solidigm’s leadership team—seasoned engineers, business innovators, and strategic problem solvers with decades of NAND and data infrastructure experience—brings a track record of scaling businesses on a global scale. Their focus on building world-class teams and technologies is instrumental in shaping the AI data infrastructure market.",
-        "summarySource": "source-meta",
-        "sourceCategory": "account-demand",
-        "entities": [],
-        "meceAxis": "demand-customers",
-        "translation": {
-          "title": {
-            "status": "verified",
-            "display": "translated"
-          },
-          "summary": {
-            "status": "verified",
-            "display": "translated"
-          }
-        },
-        "titleKo": "Solidigm 리더십 & 엔지니어링 팀을 만나보세요",
-        "summary": "Solidigm의 리더십 팀은 노련한 엔지니어, 비즈니스 혁신가, 수십 년간의 NAND 및 데이터 인프라 경험을 갖춘 전략적 문제 해결사로 구성되어 글로벌 규모로 비즈니스를 확장한 실적을 보유하고 있습니다. 세계적 수준의 팀과 기술을 구축하는 데 중점을 두는 것은 AI 데이터 인프라 시장을 형성하는 데 중요한 역할을 합니다.",
         "continuityFallback": true,
         "referenceOnly": true,
         "referenceOrigin": "previous-verified-run",
@@ -11350,43 +11292,6 @@
         },
         "titleKo": "SK 회장, AI 에이전트·휴머노이드 로봇으로 메모리 수요 견인할 듯",
         "summary": "최태원 SK그룹 회장은 AI 에이전트와 휴머노이드 로봇이 메모리 소비 방식을 변화시키면서 메모리 칩 수요가 강세를 유지할 것으로 기대했다.",
-        "continuityFallback": true,
-        "referenceOnly": true,
-        "referenceOrigin": "previous-verified-run",
-        "origin": "reference-archive",
-        "observedThisRun": false,
-        "dataStatus": "reference-only"
-      },
-      {
-        "title": "Solidigm, 새로운 공동 CEO Xin Guo와 Richard Chin 발표",
-        "originalTitle": "Solidigm Announces New Co-CEOs Xin Guo and Richard Chin",
-        "sourceUrl": "https://news.solidigm.com/en-WW/266116-solidigm-announces-new-co-ceos-xin-guo-and-richard-chin/",
-        "source": "news.solidigm.com",
-        "date": "2026-12-11",
-        "category": "nand",
-        "language": "english",
-        "streamLanguage": "english",
-        "languageVerified": true,
-        "discoveryProvider": "bing-rss",
-        "discoveryQuery": "Solidigm enterprise SSD QLC data center demand",
-        "automationAccountIds": [],
-        "summaryOriginal": "Solidigm, a pioneer in enterprise data storage, announced new co-chief executive officers, Xin Guo and Richard Chin.",
-        "summarySource": "source-meta",
-        "sourceCategory": "account-demand",
-        "entities": [],
-        "meceAxis": "demand-customers",
-        "translation": {
-          "title": {
-            "status": "verified",
-            "display": "translated"
-          },
-          "summary": {
-            "status": "verified",
-            "display": "translated"
-          }
-        },
-        "titleKo": "Solidigm, 새로운 공동 CEO Xin Guo와 Richard Chin 발표",
-        "summary": "엔터프라이즈 데이터 스토리지 분야의 선구자인 Solidigm은 새로운 공동 CEO인 Xin Guo와 Richard Chin을 발표했습니다.",
         "continuityFallback": true,
         "referenceOnly": true,
         "referenceOrigin": "previous-verified-run",
@@ -11976,6 +11881,80 @@
         "dataStatus": "reference-only"
       },
       {
+        "title": "Solidigm 리더십 & 엔지니어링 팀을 만나보세요",
+        "originalTitle": "Meet the Solidigm Leadership & Engineering Team",
+        "sourceUrl": "https://www.solidigm.com/our-team.html",
+        "source": "solidigm.com",
+        "date": "2026-12-11",
+        "category": "nand",
+        "language": "english",
+        "streamLanguage": "english",
+        "languageVerified": true,
+        "discoveryProvider": "bing-rss",
+        "discoveryQuery": "Solidigm enterprise SSD QLC data center demand",
+        "automationAccountIds": [],
+        "summaryOriginal": "Solidigm’s leadership team—seasoned engineers, business innovators, and strategic problem solvers with decades of NAND and data infrastructure experience—brings a track record of scaling businesses on a global scale. Their focus on building world-class teams and technologies is instrumental in shaping the AI data infrastructure market.",
+        "summarySource": "source-meta",
+        "sourceCategory": "account-demand",
+        "entities": [],
+        "meceAxis": "demand-customers",
+        "translation": {
+          "title": {
+            "status": "verified",
+            "display": "translated"
+          },
+          "summary": {
+            "status": "verified",
+            "display": "translated"
+          }
+        },
+        "titleKo": "Solidigm 리더십 & 엔지니어링 팀을 만나보세요",
+        "summary": "Solidigm의 리더십 팀은 노련한 엔지니어, 비즈니스 혁신가, 수십 년간의 NAND 및 데이터 인프라 경험을 갖춘 전략적 문제 해결사로 구성되어 글로벌 규모로 비즈니스를 확장한 실적을 보유하고 있습니다. 세계적 수준의 팀과 기술을 구축하는 데 중점을 두는 것은 AI 데이터 인프라 시장을 형성하는 데 중요한 역할을 합니다.",
+        "continuityFallback": true,
+        "referenceOnly": true,
+        "referenceOrigin": "previous-verified-run",
+        "origin": "reference-archive",
+        "observedThisRun": false,
+        "dataStatus": "reference-only"
+      },
+      {
+        "title": "Solidigm, 새로운 공동 CEO Xin Guo와 Richard Chin 발표",
+        "originalTitle": "Solidigm Announces New Co-CEOs Xin Guo and Richard Chin",
+        "sourceUrl": "https://news.solidigm.com/en-WW/266116-solidigm-announces-new-co-ceos-xin-guo-and-richard-chin/",
+        "source": "news.solidigm.com",
+        "date": "2026-12-11",
+        "category": "nand",
+        "language": "english",
+        "streamLanguage": "english",
+        "languageVerified": true,
+        "discoveryProvider": "bing-rss",
+        "discoveryQuery": "Solidigm enterprise SSD QLC data center demand",
+        "automationAccountIds": [],
+        "summaryOriginal": "Solidigm, a pioneer in enterprise data storage, announced new co-chief executive officers, Xin Guo and Richard Chin.",
+        "summarySource": "source-meta",
+        "sourceCategory": "account-demand",
+        "entities": [],
+        "meceAxis": "demand-customers",
+        "translation": {
+          "title": {
+            "status": "verified",
+            "display": "translated"
+          },
+          "summary": {
+            "status": "verified",
+            "display": "translated"
+          }
+        },
+        "titleKo": "Solidigm, 새로운 공동 CEO Xin Guo와 Richard Chin 발표",
+        "summary": "엔터프라이즈 데이터 스토리지 분야의 선구자인 Solidigm은 새로운 공동 CEO인 Xin Guo와 Richard Chin을 발표했습니다.",
+        "continuityFallback": true,
+        "referenceOnly": true,
+        "referenceOrigin": "previous-verified-run",
+        "origin": "reference-archive",
+        "observedThisRun": false,
+        "dataStatus": "reference-only"
+      },
+      {
         "title": "CUMI와 인피니언, 인도 최대 SiC 기판 웨이퍼 공장 건설",
         "originalTitle": "CUMI and Infineon to build India's largest SiC substrate wafer fab",
         "sourceUrl": "https://www.digitimes.com/news/a20261211PR200/sic-substrate-infineon-wafer-silicon.html",
@@ -12127,47 +12106,6 @@
         "origin": "reference-archive",
         "observedThisRun": false,
         "dataStatus": "reference-only"
-      },
-      {
-        "title": "CXMT DDR5 RAM: 가격, 전체 라인업, 내역 및 구매처",
-        "originalTitle": "CXMT DDR5 RAM: Price, Full Lineup, History & Where to Buy",
-        "sourceUrl": "https://originalpricing.com/cxmt-ddr5-ram-price/",
-        "source": "originalpricing.com",
-        "date": "2026-12-10",
-        "category": "dram",
-        "language": "english",
-        "streamLanguage": "english",
-        "languageVerified": true,
-        "discoveryProvider": "bing-rss",
-        "discoveryQuery": "CXMT DDR5 server qualification customer contract",
-        "automationAccountIds": [],
-        "summaryOriginal": "CXMT DDR5 guide: 32 GB kit prices, why they track Samsung and SK hynix, the July 2026 Shanghai listing ($8.6 billion) and capacity plans.",
-        "summarySource": "source-meta",
-        "sourceCategory": "dram",
-        "entities": [
-          "sk_hynix",
-          "samsung",
-          "cxmt"
-        ],
-        "meceAxis": "supply-capacity",
-        "continuityFallback": true,
-        "referenceOnly": true,
-        "referenceOrigin": "previous-verified-run",
-        "origin": "reference-archive",
-        "observedThisRun": false,
-        "dataStatus": "reference-only",
-        "summary": "CXMT DDR5 guide: 32 GB kit prices, why they track Samsung and SK hynix, the July 2026 Shanghai listing ($8.6 billion) and capacity plans.",
-        "translation": {
-          "title": {
-            "status": "verified",
-            "display": "translated"
-          },
-          "summary": {
-            "status": "unverified",
-            "display": "translation-pending"
-          }
-        },
-        "titleKo": "CXMT DDR5 RAM: 가격, 전체 라인업, 내역 및 구매처"
       },
       {
         "title": "CMI shipments recover in November, new products target 2027 growth",
@@ -12354,45 +12292,6 @@
         },
         "titleKo": "노트북 시장 침체 지속, 5년간 출하량 CAGR 2%에 그쳐",
         "summary": "노트북 공급망은 2026년 하반기의 부진한 성수기가 2027년 상반기까지 이어질 것으로 예상하고 있으며, 이에 대한 안도감은 거의 없습니다. 메모리 및 기타 주요 구성 요소의 지속적으로 높은 가격으로 인해 브랜드 공급업체는 소매 가격을 인상하고 수요를 위축시키고 있습니다. 소비자 지출이 줄어들고 있는 반면, AI 배포 예산으로 인해 기존 IT 지출이 밀려나면서 기업 조달은 여전히 ​​보수적입니다.",
-        "continuityFallback": true,
-        "referenceOnly": true,
-        "referenceOrigin": "previous-verified-run",
-        "origin": "reference-archive",
-        "observedThisRun": false,
-        "dataStatus": "reference-only"
-      },
-      {
-        "title": "메모리 벽 확장: AI용 Sandisk의 고대역폭 플래시 뒤에 ...",
-        "originalTitle": "Scaling the Memory Wall: Behind Sandisk’s High Bandwidth Flash for AI ...",
-        "sourceUrl": "https://www.sandisk.com/company/newsroom/blogs/2025/scaling-beyond-the-wall-inside-sandisks-high-bandwidth-flash-for-ai",
-        "source": "sandisk.com",
-        "date": "2026-12-10",
-        "category": "nand",
-        "language": "english",
-        "streamLanguage": "english",
-        "languageVerified": true,
-        "discoveryProvider": "bing-rss",
-        "discoveryQuery": "site:sandisk.com/company/newsroom (HBF OR enterprise SSD OR AI storage)",
-        "automationAccountIds": [],
-        "summaryOriginal": "High Bandwidth Flash (HBF)—a new form of NAND—delivers performance within 2.2% of unlimited-capacity HBM, while offering a significant increase in memory capacity—unlocking AI services that traditional HBM simply can’t support. Powered by Sandisk’s CBA (CMOS directly Bonded to Array) technology, HBF sets a new standard for high-bandwidth memory, combining exceptional speed, density, and energy efficiency in a single architecture.",
-        "summarySource": "source-meta",
-        "sourceCategory": "catalog-sandisk-newsroom",
-        "entities": [
-          "sandisk"
-        ],
-        "meceAxis": "supply-capacity",
-        "translation": {
-          "title": {
-            "status": "verified",
-            "display": "translated"
-          },
-          "summary": {
-            "status": "verified",
-            "display": "translated"
-          }
-        },
-        "titleKo": "메모리 벽 확장: AI용 Sandisk의 고대역폭 플래시 뒤에 ...",
-        "summary": "새로운 형태의 NAND인 고대역폭 플래시(HBF)는 무제한 용량 HBM의 2.2% 이내의 성능을 제공하는 동시에 메모리 용량을 크게 늘려 기존 HBM이 지원할 수 없는 AI 서비스를 제공합니다. Sandisk의 CBA(CMOS direct Bonded to Array) 기술로 구동되는 HBF는 단일 아키텍처에 탁월한 속도, 밀도 및 에너지 효율성을 결합하여 고대역폭 메모리의 새로운 표준을 설정합니다.",
         "continuityFallback": true,
         "referenceOnly": true,
         "referenceOrigin": "previous-verified-run",
@@ -14516,6 +14415,45 @@
         "origin": "reference-archive",
         "observedThisRun": false,
         "dataStatus": "reference-only"
+      },
+      {
+        "title": "Solidigm을 소개합니다 - NAND 플래시 기술의 시장 리더",
+        "originalTitle": "Introducing Solidigm - A Market Leader in NAND Flash Technology",
+        "sourceUrl": "https://news.solidigm.com/en-WW/212941-introducing-solidigm-a-market-leader-in-nand-flash-technology/",
+        "source": "news.solidigm.com",
+        "date": "2026-12-08",
+        "category": "nand",
+        "language": "english",
+        "streamLanguage": "english",
+        "languageVerified": true,
+        "discoveryProvider": "bing-rss",
+        "discoveryQuery": "Solidigm enterprise SSD QLC data center demand",
+        "automationAccountIds": [],
+        "summaryOriginal": "SAN JOSE, CA, – Solidigm launches today as a standalone U.S. subsidiary of South Korean semiconductor supplier SK hynix Inc.",
+        "summarySource": "source-meta",
+        "sourceCategory": "account-demand",
+        "entities": [
+          "sk_hynix"
+        ],
+        "meceAxis": "demand-customers",
+        "translation": {
+          "title": {
+            "status": "verified",
+            "display": "translated"
+          },
+          "summary": {
+            "status": "verified",
+            "display": "translated"
+          }
+        },
+        "summary": "캘리포니아주 새너제이 – Solidigm은 오늘 한국 반도체 공급업체 SK hynix Inc.의 독립 미국 자회사로 출범했습니다.",
+        "continuityFallback": true,
+        "referenceOnly": true,
+        "referenceOrigin": "previous-verified-run",
+        "origin": "reference-archive",
+        "observedThisRun": false,
+        "dataStatus": "reference-only",
+        "titleKo": "Solidigm을 소개합니다 - NAND 플래시 기술의 시장 리더"
       },
       {
         "title": "Alibaba의 최신 Qwen 4 모델은 200억 개의 매개변수를 SSD 또는 RAM으로 오프로드하여 로컬 AI에 대한 장벽을 낮춥니다.",
@@ -18751,45 +18689,6 @@
         "observedThisRun": false,
         "dataStatus": "reference-only",
         "summary": "오늘 우리는 빠른 읽기 성능에 최적화된 작은 E1.S 폼 팩터의 PCIe Gen5 데이터 센터 드라이브인 Kioxia의 XD8을 살펴보겠습니다."
-      },
-      {
-        "title": "Solidigm을 소개합니다 - NAND 플래시 기술의 시장 리더",
-        "originalTitle": "Introducing Solidigm - A Market Leader in NAND Flash Technology",
-        "sourceUrl": "https://news.solidigm.com/en-WW/212941-introducing-solidigm-a-market-leader-in-nand-flash-technology/",
-        "source": "news.solidigm.com",
-        "date": "2026-12-03",
-        "category": "nand",
-        "language": "english",
-        "streamLanguage": "english",
-        "languageVerified": true,
-        "discoveryProvider": "bing-rss",
-        "discoveryQuery": "Solidigm enterprise SSD QLC data center demand",
-        "automationAccountIds": [],
-        "summaryOriginal": "SAN JOSE, CA, – Solidigm launches today as a standalone U.S. subsidiary of South Korean semiconductor supplier SK hynix Inc.",
-        "summarySource": "source-meta",
-        "sourceCategory": "account-demand",
-        "entities": [
-          "sk_hynix"
-        ],
-        "meceAxis": "demand-customers",
-        "translation": {
-          "title": {
-            "status": "verified",
-            "display": "translated"
-          },
-          "summary": {
-            "status": "verified",
-            "display": "translated"
-          }
-        },
-        "summary": "캘리포니아주 새너제이 – Solidigm은 오늘 한국 반도체 공급업체 SK hynix Inc.의 독립 미국 자회사로 출범했습니다.",
-        "continuityFallback": true,
-        "referenceOnly": true,
-        "referenceOrigin": "previous-verified-run",
-        "origin": "reference-archive",
-        "observedThisRun": false,
-        "dataStatus": "reference-only",
-        "titleKo": "Solidigm을 소개합니다 - NAND 플래시 기술의 시장 리더"
       },
       {
         "title": "MA-tek, 일본과 미국 매출 급증에 따라 성장 엔진을 실리콘 포토닉스로 전환",
@@ -89035,19 +88934,23 @@
   "trending": [
     {
       "term": "SSD",
-      "count": 7
-    },
-    {
-      "term": "NAND",
-      "count": 5
+      "count": 6
     },
     {
       "term": "High",
       "count": 4
     },
     {
-      "term": "Flash",
+      "term": "NAND",
       "count": 4
+    },
+    {
+      "term": "Samsung",
+      "count": 3
+    },
+    {
+      "term": "Flash",
+      "count": 3
     },
     {
       "term": "coming",
@@ -89056,6 +88959,14 @@
     {
       "term": "demand",
       "count": 3
+    },
+    {
+      "term": "Japan",
+      "count": 2
+    },
+    {
+      "term": "500",
+      "count": 2
     },
     {
       "term": "CXMT",
@@ -89084,22 +88995,10 @@
     {
       "term": "next",
       "count": 2
-    },
-    {
-      "term": "HBM",
-      "count": 2
-    },
-    {
-      "term": "Kioxia",
-      "count": 2
-    },
-    {
-      "term": "Samsung",
-      "count": 2
     }
   ],
   "evidence": {
-    "promotedCount": 30
+    "promotedCount": 28
   },
   "health": [
     {
@@ -89110,7 +89009,7 @@
     {
       "step": "경쟁사:Samsung",
       "ok": true,
-      "msg": "2건 / score 32"
+      "msg": "1건 / score 30"
     },
     {
       "step": "주가:SKHY",
@@ -89123,24 +89022,24 @@
       "msg": "1건 / score 88"
     },
     {
+      "step": "주가:Micron",
+      "ok": true,
+      "msg": "756.75 USD (6.62%) · 2026-12-11T14:30:00.000Z"
+    },
+    {
       "step": "가격:DRAM",
       "ok": true,
       "msg": "4개 표"
     },
     {
-      "step": "주가:Micron",
+      "step": "가격:NAND / Storage",
       "ok": true,
-      "msg": "709.77 USD (-3.97%) · 2026-12-10T14:30:00.000Z"
+      "msg": "6개 표"
     },
     {
       "step": "중국Fab인프라:Wuxi bonded zone expansion",
       "ok": true,
       "msg": "4/4 markers · 1회 확인"
-    },
-    {
-      "step": "가격:NAND / Storage",
-      "ok": true,
-      "msg": "6개 표"
     },
     {
       "step": "중국Fab인프라:BIS VEU China fabs",
@@ -89170,12 +89069,12 @@
     {
       "step": "경쟁사:Micron",
       "ok": true,
-      "msg": "2건 / score 34"
+      "msg": "3건 / score 36"
     },
     {
       "step": "경쟁사:CXMT",
       "ok": true,
-      "msg": "6건 / score 47"
+      "msg": "6건 / score 51"
     },
     {
       "step": "경쟁사:YMTC",
@@ -89185,7 +89084,7 @@
     {
       "step": "뉴스:Custom HBM · HBM4",
       "ok": true,
-      "msg": "1건"
+      "msg": "2건"
     },
     {
       "step": "뉴스:범용 DRAM · CXMT",
@@ -89200,12 +89099,12 @@
     {
       "step": "뉴스:베이스 다이 · 패키징",
       "ok": true,
-      "msg": "1건"
+      "msg": "2건"
     },
     {
       "step": "뉴스:수요처 계정 실적·CapEx·출하",
       "ok": true,
-      "msg": "3건"
+      "msg": "2건"
     },
     {
       "step": "뉴스:Sandisk Newsroom · catalog",
@@ -89215,7 +89114,7 @@
     {
       "step": "발행처피드:TechNews 科技新報 · feed",
       "ok": true,
-      "msg": "4건"
+      "msg": "3건"
     },
     {
       "step": "발행처피드:TechNews 財經 · feed",
@@ -89235,7 +89134,7 @@
     {
       "step": "발행처피드:DIGITIMES Asia · feed",
       "ok": true,
-      "msg": "12건"
+      "msg": "10건"
     },
     {
       "step": "발행처피드:Tom's Hardware · feed",
@@ -89256,11 +89155,6 @@
       "step": "발행처피드:Blocks & Files · feed",
       "ok": true,
       "msg": "4건"
-    },
-    {
-      "step": "뉴스:DRAM 중국어 권위 소스",
-      "ok": true,
-      "msg": "1건"
     },
     {
       "step": "뉴스원문요약",
@@ -89740,17 +89634,22 @@
     {
       "step": "뉴스증거게이트",
       "ok": true,
-      "msg": "승격 44건 · 격리 7건"
+      "msg": "승격 41건 · 격리 8건"
+    },
+    {
+      "step": "번역:KO",
+      "ok": true,
+      "msg": "8건 신규 · 캐시 57건 · 요청 16회 · 품질게이트 폴백 73건"
     },
     {
       "step": "quant:FRED USD/KRW",
       "ok": true,
-      "msg": "FRED unavailable · Yahoo fallback 1300 observations"
+      "msg": "FRED unavailable · Yahoo fallback 1301 observations"
     },
     {
       "step": "quant:FX USD/KRW",
       "ok": true,
-      "msg": "1325.91 (2026-12-11)"
+      "msg": "1323.7 (2026-12-12)"
     },
     {
       "step": "quant:FRED USD/TWD",
@@ -89815,7 +89714,12 @@
     {
       "step": "quant:라이브 수치",
       "ok": true,
-      "msg": "원문 정량 수치 8건 추출"
+      "msg": "원문 정량 수치 9건 추출"
+    },
+    {
+      "step": "derived:decision-intelligence",
+      "ok": true,
+      "msg": "직접 피드 36/41 · ClaimEvent 44건 · Decision Ready 4건 · 증분 재색인 1건 · 평가 pass"
     },
     {
       "step": "derived:account-signals",
@@ -89823,9 +89727,29 @@
       "msg": "수요처 27개 전수 · 직접 근거 1개"
     },
     {
+      "step": "derived:strategy-account-intelligence",
+      "ok": true,
+      "msg": "핵심 계정 14개 · 전체 렌즈 20개 · 주간 GPU/ASIC 실측 1건"
+    },
+    {
       "step": "derived:baseline-freshness",
       "ok": true,
       "msg": "기준 서술 175개 · 재검증 135개"
+    },
+    {
+      "step": "official:catalog-meta-mtia300-2026",
+      "ok": true,
+      "msg": "Meta MTIA 300 Architecture 직접 연결 · 1회 확인"
+    },
+    {
+      "step": "official:catalog-broadcom-ai",
+      "ok": true,
+      "msg": "Broadcom AI Infrastructure 직접 연결 · 1회 확인"
+    },
+    {
+      "step": "official:catalog-nvidia-openai-investment",
+      "ok": false,
+      "msg": "HTTP 200 또는 본문 표식 불일치"
     },
     {
       "step": "official:marvell-skhynix-cmmax-2026",
@@ -89833,9 +89757,39 @@
       "msg": "Marvell·SK hynix CMM-Ax CXL-PNM 직접 연결 · 1회 확인"
     },
     {
-      "step": "official:catalog-google-cloud-next26-tpu8",
+      "step": "official:catalog-nvidia-dynamo",
       "ok": true,
-      "msg": "Google Cloud Next 2026 TPU 8t and 8i 직접 연결 · 1회 확인"
+      "msg": "NVIDIA Dynamo 직접 연결 · 1회 확인"
+    },
+    {
+      "step": "official:catalog-microsoft-ai-infra",
+      "ok": true,
+      "msg": "Microsoft Official Blog 직접 연결 · 1회 확인"
+    },
+    {
+      "step": "official:catalog-anthropic-compute",
+      "ok": true,
+      "msg": "Anthropic Compute Infrastructure 직접 연결 · 1회 확인"
+    },
+    {
+      "step": "official:catalog-skhynix-sandisk-hbf-2026",
+      "ok": true,
+      "msg": "SK hynix × Sandisk HBF Consortium 직접 연결 · 1회 확인"
+    },
+    {
+      "step": "official:catalog-skhynix-vlsi-3d-dram-2025",
+      "ok": true,
+      "msg": "SK hynix Future DRAM Roadmap · 4F² VG and 3D DRAM 직접 연결 · 1회 확인"
+    },
+    {
+      "step": "official:catalog-openai-infrastructure",
+      "ok": true,
+      "msg": "OpenAI Infrastructure 직접 연결 · 1회 확인"
+    },
+    {
+      "step": "official:catalog-skhynix-ai-infra-org",
+      "ok": true,
+      "msg": "SK hynix AI Infra Organization 직접 연결 · 1회 확인"
     },
     {
       "step": "official:company-samsung-leadership",
@@ -89848,19 +89802,24 @@
       "msg": "Micron official leadership 직접 연결 · 1회 확인"
     },
     {
-      "step": "official:company-amd-leadership",
-      "ok": true,
-      "msg": "AMD official leadership 직접 연결 · 1회 확인"
-    },
-    {
       "step": "official:wsts",
       "ok": true,
       "msg": "WSTS forecast 직접 연결 · 1회 확인"
     },
     {
+      "step": "official:company-amd-leadership",
+      "ok": true,
+      "msg": "AMD official leadership 직접 연결 · 1회 확인"
+    },
+    {
       "step": "official:trendforce-memory-2026",
       "ok": true,
       "msg": "TrendForce 2026/2027 memory forecast 직접 연결 · 1회 확인"
+    },
+    {
+      "step": "official:company-asml-leadership",
+      "ok": true,
+      "msg": "ASML board of management 직접 연결 · 1회 확인"
     },
     {
       "step": "official:trendforce-rubin-mix-2026",
@@ -89873,19 +89832,19 @@
       "msg": "TrendForce 3Q26 DRAM and NAND contract prices 직접 연결 · 1회 확인"
     },
     {
-      "step": "official:company-asml-leadership",
+      "step": "official:skhynix-ces-2026-ai-memory",
       "ok": true,
-      "msg": "ASML board of management 직접 연결 · 1회 확인"
+      "msg": "SK hynix CES 2026 AI memory portfolio 직접 연결 · 1회 확인"
+    },
+    {
+      "step": "official:company-skhynix-leadership",
+      "ok": true,
+      "msg": "SK hynix official leadership 공식 대체 경로 · 2회 확인"
     },
     {
       "step": "official:company-amec-profile",
       "ok": true,
       "msg": "AMEC official company profile 직접 연결 · 1회 확인"
-    },
-    {
-      "step": "official:xmc-company-profile",
-      "ok": true,
-      "msg": "XMC official company classification 직접 연결 · 1회 확인"
     },
     {
       "step": "official:sandisk-bics10-sampling",
@@ -89908,29 +89867,9 @@
       "msg": "Microsoft FY2026 Q3 Earnings 직접 연결 · 1회 확인"
     },
     {
-      "step": "official:catalog-skhynix-newsroom",
+      "step": "official:catalog-skhynix-dtf-2026",
       "ok": true,
-      "msg": "SK hynix Newsroom 직접 연결 · 1회 확인"
-    },
-    {
-      "step": "official:catalog-meta-mtia300-2026",
-      "ok": true,
-      "msg": "Meta MTIA 300 Architecture 직접 연결 · 1회 확인"
-    },
-    {
-      "step": "official:catalog-microsoft-ai-infra",
-      "ok": true,
-      "msg": "Microsoft Official Blog 직접 연결 · 1회 확인"
-    },
-    {
-      "step": "official:catalog-broadcom-ai",
-      "ok": true,
-      "msg": "Broadcom AI Infrastructure 직접 연결 · 1회 확인"
-    },
-    {
-      "step": "official:catalog-marvell-custom-asic",
-      "ok": true,
-      "msg": "Marvell Custom ASIC 직접 연결 · 1회 확인"
+      "msg": "SK hynix DTF 2026 직접 연결 · 1회 확인"
     },
     {
       "step": "official:catalog-nvidia-newsroom",
@@ -89938,19 +89877,9 @@
       "msg": "NVIDIA Vera Rubin Platform 직접 연결 · 1회 확인"
     },
     {
-      "step": "official:catalog-skhynix-dtf-2026",
+      "step": "official:catalog-marvell-custom-hbm",
       "ok": true,
-      "msg": "SK hynix DTF 2026 직접 연결 · 1회 확인"
-    },
-    {
-      "step": "official:catalog-marvell-skhynix-cmmax-2026",
-      "ok": true,
-      "msg": "Marvell × SK hynix CMM-Ax 직접 연결 · 1회 확인"
-    },
-    {
-      "step": "official:catalog-google-marvell-custom-silicon-2026",
-      "ok": true,
-      "msg": "Google–Marvell Custom Silicon Commercial Agreement 직접 연결 · 1회 확인"
+      "msg": "Marvell Custom HBM Compute 직접 연결 · 1회 확인"
     },
     {
       "step": "official:catalog-oracle-ai-infrastructure",
@@ -89958,9 +89887,24 @@
       "msg": "Oracle Cloud Infrastructure AI 직접 연결 · 1회 확인"
     },
     {
+      "step": "official:catalog-skhynix-newsroom",
+      "ok": true,
+      "msg": "SK hynix Newsroom 직접 연결 · 1회 확인"
+    },
+    {
+      "step": "official:catalog-google-marvell-custom-silicon-2026",
+      "ok": true,
+      "msg": "Google–Marvell Custom Silicon Commercial Agreement 직접 연결 · 1회 확인"
+    },
+    {
       "step": "official:catalog-nvidia-marvell-investment-2026",
       "ok": true,
       "msg": "NVIDIA–Marvell Strategic Partnership and Investment 직접 연결 · 1회 확인"
+    },
+    {
+      "step": "official:catalog-marvell-skhynix-cmmax-2026",
+      "ok": true,
+      "msg": "Marvell × SK hynix CMM-Ax 직접 연결 · 1회 확인"
     },
     {
       "step": "official:catalog-spacex-ai-compute",
@@ -89968,109 +89912,9 @@
       "msg": "SpaceX STARMIND 직접 연결 · 1회 확인"
     },
     {
-      "step": "official:catalog-skhynix-nvidia-partnership-2026",
+      "step": "official:catalog-marvell-custom-asic",
       "ok": true,
-      "msg": "SK hynix × NVIDIA Multi-year Technology Partnership 직접 연결 · 1회 확인"
-    },
-    {
-      "step": "official:catalog-marvell-custom-hbm",
-      "ok": true,
-      "msg": "Marvell Custom HBM Compute 직접 연결 · 1회 확인"
-    },
-    {
-      "step": "official:catalog-skhynix-nvidia-ai-cloud-2026",
-      "ok": true,
-      "msg": "SK Group × NVIDIA · AI Factories and Next-generation Memory 직접 연결 · 1회 확인"
-    },
-    {
-      "step": "official:sia",
-      "ok": true,
-      "msg": "SIA monthly sales 공식 대체 경로 · 13회 확인"
-    },
-    {
-      "step": "official:catalog-skhynix-broadcom-partnership-2026",
-      "ok": true,
-      "msg": "SK hynix × Broadcom AI Chip Co-design 직접 연결 · 1회 확인"
-    },
-    {
-      "step": "official:catalog-skhynix-meta-partnership-2026",
-      "ok": true,
-      "msg": "SK hynix × Meta AI Memory Roadmap 직접 연결 · 1회 확인"
-    },
-    {
-      "step": "official:catalog-skhynix-tsmc-partnership-2026",
-      "ok": true,
-      "msg": "SK hynix × TSMC HBM and Advanced Packaging 직접 연결 · 1회 확인"
-    },
-    {
-      "step": "official:catalog-skhynix-hpe-partnership-2026",
-      "ok": true,
-      "msg": "SK hynix × HPE Certified Server Memory 직접 연결 · 1회 확인"
-    },
-    {
-      "step": "official:catalog-skhynix-foxconn-exploration-2026",
-      "ok": true,
-      "msg": "SK Group × Foxconn AI Infrastructure Exploration 직접 연결 · 1회 확인"
-    },
-    {
-      "step": "official:catalog-spacex-ai-prospectus-2026",
-      "ok": false,
-      "msg": "HTTP 200 또는 본문 표식 불일치"
-    },
-    {
-      "step": "official:catalog-skhynix-microsoft-partnership-2026",
-      "ok": true,
-      "msg": "SK hynix × Microsoft Maia 200 Collaboration Review 직접 연결 · 1회 확인"
-    },
-    {
-      "step": "official:catalog-skhynix-vlsi-3d-dram-2025",
-      "ok": true,
-      "msg": "SK hynix Future DRAM Roadmap · 4F² VG and 3D DRAM 직접 연결 · 1회 확인"
-    },
-    {
-      "step": "official:catalog-openai-amd-6gw-2025",
-      "ok": true,
-      "msg": "AMD × OpenAI 6GW Strategic Partnership 직접 연결 · 1회 확인"
-    },
-    {
-      "step": "official:catalog-skhynix-supermicro-aimx-2025",
-      "ok": true,
-      "msg": "SK hynix AiMX × Supermicro System Validation 직접 연결 · 1회 확인"
-    },
-    {
-      "step": "official:catalog-microsoft-fy26-q4-capacity",
-      "ok": true,
-      "msg": "Microsoft FY2026 Q4 Earnings 직접 연결 · 1회 확인"
-    },
-    {
-      "step": "official:catalog-openai-stargate-korea-memory-2025",
-      "ok": true,
-      "msg": "OpenAI × SK hynix × Samsung Electronics · Stargate Korea Memory 직접 연결 · 1회 확인"
-    },
-    {
-      "step": "official:catalog-openai-broadcom-10gw-2025",
-      "ok": true,
-      "msg": "OpenAI × Broadcom 10GW Collaboration 직접 연결 · 1회 확인"
-    },
-    {
-      "step": "official:catalog-openai-infrastructure",
-      "ok": true,
-      "msg": "OpenAI Infrastructure 직접 연결 · 1회 확인"
-    },
-    {
-      "step": "official:catalog-wiwynn-nvidia-rubin-2026",
-      "ok": true,
-      "msg": "Wiwynn × NVIDIA · Vera Rubin NVL72 Readiness 직접 연결 · 1회 확인"
-    },
-    {
-      "step": "official:catalog-openai-oracle-stargate-2025",
-      "ok": true,
-      "msg": "OpenAI × Oracle · Stargate 4.5GW Partnership 직접 연결 · 1회 확인"
-    },
-    {
-      "step": "official:catalog-skhynix-sandisk-hbf-2026",
-      "ok": true,
-      "msg": "SK hynix × Sandisk HBF Consortium 직접 연결 · 1회 확인"
+      "msg": "Marvell Custom ASIC 직접 연결 · 1회 확인"
     },
     {
       "step": "official:catalog-google-cloud-tpu",
@@ -90078,9 +89922,89 @@
       "msg": "Google Cloud TPU 직접 연결 · 1회 확인"
     },
     {
-      "step": "official:catalog-nvidia-openai-investment",
+      "step": "official:xmc-company-profile",
+      "ok": true,
+      "msg": "XMC official company classification 직접 연결 · 1회 확인"
+    },
+    {
+      "step": "official:catalog-skhynix-nvidia-ai-cloud-2026",
+      "ok": true,
+      "msg": "SK Group × NVIDIA · AI Factories and Next-generation Memory 직접 연결 · 1회 확인"
+    },
+    {
+      "step": "official:catalog-skhynix-nvidia-partnership-2026",
+      "ok": true,
+      "msg": "SK hynix × NVIDIA Multi-year Technology Partnership 직접 연결 · 1회 확인"
+    },
+    {
+      "step": "official:catalog-skhynix-tsmc-partnership-2026",
+      "ok": true,
+      "msg": "SK hynix × TSMC HBM and Advanced Packaging 직접 연결 · 1회 확인"
+    },
+    {
+      "step": "official:catalog-skhynix-broadcom-partnership-2026",
+      "ok": true,
+      "msg": "SK hynix × Broadcom AI Chip Co-design 직접 연결 · 1회 확인"
+    },
+    {
+      "step": "official:catalog-microsoft-fy26-q4-capacity",
+      "ok": true,
+      "msg": "Microsoft FY2026 Q4 Earnings 직접 연결 · 1회 확인"
+    },
+    {
+      "step": "official:catalog-skhynix-foxconn-exploration-2026",
+      "ok": true,
+      "msg": "SK Group × Foxconn AI Infrastructure Exploration 직접 연결 · 1회 확인"
+    },
+    {
+      "step": "official:catalog-skhynix-microsoft-partnership-2026",
+      "ok": true,
+      "msg": "SK hynix × Microsoft Maia 200 Collaboration Review 직접 연결 · 1회 확인"
+    },
+    {
+      "step": "official:catalog-openai-amd-6gw-2025",
+      "ok": true,
+      "msg": "AMD × OpenAI 6GW Strategic Partnership 직접 연결 · 1회 확인"
+    },
+    {
+      "step": "official:catalog-skhynix-meta-partnership-2026",
+      "ok": true,
+      "msg": "SK hynix × Meta AI Memory Roadmap 직접 연결 · 1회 확인"
+    },
+    {
+      "step": "official:catalog-spacex-ai-prospectus-2026",
       "ok": false,
       "msg": "HTTP 200 또는 본문 표식 불일치"
+    },
+    {
+      "step": "official:catalog-skhynix-hpe-partnership-2026",
+      "ok": true,
+      "msg": "SK hynix × HPE Certified Server Memory 직접 연결 · 1회 확인"
+    },
+    {
+      "step": "official:catalog-skhynix-supermicro-aimx-2025",
+      "ok": true,
+      "msg": "SK hynix AiMX × Supermicro System Validation 직접 연결 · 1회 확인"
+    },
+    {
+      "step": "official:catalog-openai-broadcom-10gw-2025",
+      "ok": true,
+      "msg": "OpenAI × Broadcom 10GW Collaboration 직접 연결 · 1회 확인"
+    },
+    {
+      "step": "official:catalog-openai-oracle-stargate-2025",
+      "ok": true,
+      "msg": "OpenAI × Oracle · Stargate 4.5GW Partnership 직접 연결 · 1회 확인"
+    },
+    {
+      "step": "official:catalog-wiwynn-nvidia-rubin-2026",
+      "ok": true,
+      "msg": "Wiwynn × NVIDIA · Vera Rubin NVL72 Readiness 직접 연결 · 1회 확인"
+    },
+    {
+      "step": "official:catalog-openai-stargate-korea-memory-2025",
+      "ok": true,
+      "msg": "OpenAI × SK hynix × Samsung Electronics · Stargate Korea Memory 직접 연결 · 1회 확인"
     },
     {
       "step": "official:catalog-anthropic-trainium",
@@ -90088,49 +90012,14 @@
       "msg": "Anthropic × AWS Trainium 직접 연결 · 1회 확인"
     },
     {
-      "step": "official:catalog-anthropic-funding-2026",
-      "ok": true,
-      "msg": "Anthropic Series G 2026 직접 연결 · 1회 확인"
-    },
-    {
-      "step": "official:catalog-anthropic-compute",
-      "ok": true,
-      "msg": "Anthropic Compute Infrastructure 직접 연결 · 1회 확인"
-    },
-    {
       "step": "official:catalog-microsoft-openai-2026",
       "ok": true,
       "msg": "Microsoft × OpenAI Partnership 2026 직접 연결 · 1회 확인"
     },
     {
-      "step": "official:catalog-skhynix-ai-infra-org",
+      "step": "official:catalog-anthropic-funding-2026",
       "ok": true,
-      "msg": "SK hynix AI Infra Organization 직접 연결 · 1회 확인"
-    },
-    {
-      "step": "official:catalog-amazon-anthropic-2026",
-      "ok": true,
-      "msg": "Amazon × Anthropic Strategic Collaboration 직접 연결 · 1회 확인"
-    },
-    {
-      "step": "official:catalog-amazon-openai-2026",
-      "ok": true,
-      "msg": "Amazon × OpenAI Strategic Partnership 직접 연결 · 1회 확인"
-    },
-    {
-      "step": "official:catalog-nvidia-coherent-2026",
-      "ok": true,
-      "msg": "NVIDIA × Coherent Optics Partnership 직접 연결 · 1회 확인"
-    },
-    {
-      "step": "official:catalog-nvidia-coreweave-2026",
-      "ok": true,
-      "msg": "NVIDIA × CoreWeave AI Factories 직접 연결 · 1회 확인"
-    },
-    {
-      "step": "official:catalog-anthropic-spacex-compute-2026",
-      "ok": true,
-      "msg": "Anthropic × SpaceX Compute Partnership 직접 연결 · 1회 확인"
+      "msg": "Anthropic Series G 2026 직접 연결 · 1회 확인"
     },
     {
       "step": "official:catalog-alchip-aws-cloud-silicon-2026",
@@ -90138,24 +90027,79 @@
       "msg": "Alchip × AWS · Cloud-based Silicon Execution 직접 연결 · 1회 확인"
     },
     {
+      "step": "official:catalog-google-cloud-next26-tpu8",
+      "ok": true,
+      "msg": "Google Cloud Next 2026 TPU 8t and 8i 직접 연결 · 1회 확인"
+    },
+    {
+      "step": "official:company-naura-profile",
+      "ok": true,
+      "msg": "NAURA official company profile 직접 연결 · 1회 확인"
+    },
+    {
+      "step": "official:catalog-asus-nvidia-rubin-validation-2026",
+      "ok": true,
+      "msg": "ASUS × NVIDIA · Vera Rubin NVL72 Rack Validation 직접 연결 · 1회 확인"
+    },
+    {
+      "step": "official:catalog-guc-tsmc-apt-hbm4-2025",
+      "ok": true,
+      "msg": "GUC × TSMC · 2.5D/3D APT and HBM4 Platform 직접 연결 · 1회 확인"
+    },
+    {
+      "step": "official:sia",
+      "ok": true,
+      "msg": "SIA monthly sales 공식 대체 경로 · 13회 확인"
+    },
+    {
+      "step": "official:catalog-inventec-nvidia-rubin-2026",
+      "ok": true,
+      "msg": "Inventec × NVIDIA · Vera Rubin NVL72 Rack Platform 직접 연결 · 1회 확인"
+    },
+    {
+      "step": "official:catalog-amazon-anthropic-2026",
+      "ok": true,
+      "msg": "Amazon × Anthropic Strategic Collaboration 직접 연결 · 1회 확인"
+    },
+    {
+      "step": "official:catalog-nvidia-coreweave-2026",
+      "ok": true,
+      "msg": "NVIDIA × CoreWeave AI Factories 직접 연결 · 1회 확인"
+    },
+    {
+      "step": "official:catalog-nvidia-coherent-2026",
+      "ok": true,
+      "msg": "NVIDIA × Coherent Optics Partnership 직접 연결 · 1회 확인"
+    },
+    {
       "step": "official:catalog-llm-serving-systems-research",
       "ok": true,
       "msg": "LLM Serving Systems Research 직접 연결 · 1회 확인"
     },
     {
-      "step": "official:catalog-nvidia-dynamo",
+      "step": "official:catalog-anthropic-spacex-compute-2026",
       "ok": true,
-      "msg": "NVIDIA Dynamo 직접 연결 · 1회 확인"
+      "msg": "Anthropic × SpaceX Compute Partnership 직접 연결 · 1회 확인"
     },
     {
-      "step": "official:catalog-anthropic-context-engineering",
+      "step": "official:catalog-vllm-kv-offloading",
       "ok": true,
-      "msg": "Anthropic Context Engineering 직접 연결 · 1회 확인"
+      "msg": "vLLM KV Offloading 직접 연결 · 1회 확인"
+    },
+    {
+      "step": "official:catalog-amazon-openai-2026",
+      "ok": true,
+      "msg": "Amazon × OpenAI Strategic Partnership 직접 연결 · 1회 확인"
     },
     {
       "step": "official:catalog-kubernetes-kueue",
       "ok": true,
       "msg": "Kubernetes Kueue 직접 연결 · 1회 확인"
+    },
+    {
+      "step": "official:catalog-hbs-inference-research",
+      "ok": true,
+      "msg": "High Bandwidth Storage Research 직접 연결 · 1회 확인"
     },
     {
       "step": "official:catalog-sia-market-data",
@@ -90166,11 +90110,6 @@
       "step": "official:catalog-cxl-consortium",
       "ok": true,
       "msg": "CXL Consortium 직접 연결 · 1회 확인"
-    },
-    {
-      "step": "official:catalog-hbs-inference-research",
-      "ok": true,
-      "msg": "High Bandwidth Storage Research 직접 연결 · 1회 확인"
     },
     {
       "step": "official:catalog-ucie-consortium",
@@ -90188,49 +90127,9 @@
       "msg": "NVIDIA AI Factory Networking 직접 연결 · 1회 확인"
     },
     {
-      "step": "official:catalog-ibm-quantum-roadmap",
-      "ok": true,
-      "msg": "IBM Quantum Roadmap 직접 연결 · 1회 확인"
-    },
-    {
-      "step": "official:company-nvidia-leadership",
-      "ok": true,
-      "msg": "NVIDIA official leadership 공식 대체 경로 · 3회 확인"
-    },
-    {
       "step": "official:catalog-samsung-amd-ai-memory-2026",
       "ok": true,
       "msg": "Samsung · AMD 차세대 AI 메모리 전략 협력 직접 연결 · 1회 확인"
-    },
-    {
-      "step": "official:catalog-micron-tsmc-hbm4e-base-die",
-      "ok": true,
-      "msg": "Micron · TSMC 3DFabric HBM3E CoWoS 에코시스템 직접 연결 · 1회 확인"
-    },
-    {
-      "step": "official:catalog-micron-meta-lpddr5x-2026",
-      "ok": true,
-      "msg": "Micron · Meta LPDDR5X 데이터센터 워크로드 검증 직접 연결 · 1회 확인"
-    },
-    {
-      "step": "official:catalog-micron-broadcom-pcie6-2025",
-      "ok": true,
-      "msg": "Micron · Broadcom PCIe Gen6 상호운용성 직접 연결 · 1회 확인"
-    },
-    {
-      "step": "official:catalog-asus-nvidia-rubin-validation-2026",
-      "ok": true,
-      "msg": "ASUS × NVIDIA · Vera Rubin NVL72 Rack Validation 직접 연결 · 1회 확인"
-    },
-    {
-      "step": "official:catalog-samsung-dell-cxl-2025",
-      "ok": true,
-      "msg": "Samsung · Dell CXL 메모리 솔루션 검증 직접 연결 · 1회 확인"
-    },
-    {
-      "step": "official:company-jcet-profile",
-      "ok": true,
-      "msg": "JCET official company and governance profile 공식 대체 경로 · 4회 확인"
     },
     {
       "step": "official:catalog-samsung-broadcom-ai-memory-2026",
@@ -90238,9 +90137,39 @@
       "msg": "Samsung · Broadcom 메모리·파운드리 전략 협력 직접 연결 · 1회 확인"
     },
     {
+      "step": "official:catalog-ibm-quantum-roadmap",
+      "ok": true,
+      "msg": "IBM Quantum Roadmap 직접 연결 · 1회 확인"
+    },
+    {
+      "step": "official:catalog-samsung-qct-cxl-2024",
+      "ok": true,
+      "msg": "Samsung · QCT CXL 공동 정의 MOU 직접 연결 · 1회 확인"
+    },
+    {
       "step": "official:micron-sixteen-sca",
       "ok": false,
       "msg": "HTTP 403 또는 본문 표식 불일치"
+    },
+    {
+      "step": "official:catalog-micron-broadcom-pcie6-2025",
+      "ok": true,
+      "msg": "Micron · Broadcom PCIe Gen6 상호운용성 직접 연결 · 1회 확인"
+    },
+    {
+      "step": "official:catalog-micron-meta-lpddr5x-2026",
+      "ok": true,
+      "msg": "Micron · Meta LPDDR5X 데이터센터 워크로드 검증 직접 연결 · 1회 확인"
+    },
+    {
+      "step": "official:catalog-marvell-structera-interop",
+      "ok": true,
+      "msg": "Marvell Structera CXL 상호운용성 검증 직접 연결 · 1회 확인"
+    },
+    {
+      "step": "official:catalog-micron-tsmc-hbm4e-base-die",
+      "ok": true,
+      "msg": "Micron · TSMC 3DFabric HBM3E CoWoS 에코시스템 직접 연결 · 1회 확인"
     },
     {
       "step": "official:catalog-dell-xe9712-rack",
@@ -90253,24 +90182,19 @@
       "msg": "HTTP 403 또는 본문 표식 불일치"
     },
     {
+      "step": "official:catalog-imec-silicon-photonics",
+      "ok": true,
+      "msg": "imec Silicon Photonics 직접 연결 · 1회 확인"
+    },
+    {
       "step": "official:catalog-gigabyte-nvidia-rubin-2026",
       "ok": false,
       "msg": "HTTP 403 또는 본문 표식 불일치"
     },
     {
-      "step": "official:skhynix-ces-2026-ai-memory",
+      "step": "official:company-jcet-profile",
       "ok": true,
-      "msg": "SK hynix CES 2026 AI memory portfolio 직접 연결 · 1회 확인"
-    },
-    {
-      "step": "official:catalog-purestorage-skhynix-qlc",
-      "ok": true,
-      "msg": "Pure Storage × SK hynix QLC Collaboration 직접 연결 · 1회 확인"
-    },
-    {
-      "step": "official:company-skhynix-leadership",
-      "ok": true,
-      "msg": "SK hynix official leadership 공식 대체 경로 · 2회 확인"
+      "msg": "JCET official company and governance profile 공식 대체 경로 · 4회 확인"
     },
     {
       "step": "official:catalog-ashrae-ai-data-center",
@@ -90283,24 +90207,14 @@
       "msg": "HTTP 403 또는 본문 표식 불일치"
     },
     {
-      "step": "official:catalog-vllm-kv-offloading",
-      "ok": false,
-      "msg": "HTTP 429 또는 본문 표식 불일치"
+      "step": "official:catalog-samsung-dell-cxl-2025",
+      "ok": true,
+      "msg": "Samsung · Dell CXL 메모리 솔루션 검증 직접 연결 · 1회 확인"
     },
     {
-      "step": "official:catalog-guc-tsmc-apt-hbm4-2025",
+      "step": "official:catalog-anthropic-context-engineering",
       "ok": true,
-      "msg": "GUC × TSMC · 2.5D/3D APT and HBM4 Platform 직접 연결 · 1회 확인"
-    },
-    {
-      "step": "official:catalog-marvell-structera-interop",
-      "ok": true,
-      "msg": "Marvell Structera CXL 상호운용성 검증 직접 연결 · 1회 확인"
-    },
-    {
-      "step": "official:catalog-samsung-smrc",
-      "ok": true,
-      "msg": "Samsung Memory Research Center 직접 연결 · 1회 확인"
+      "msg": "Anthropic Context Engineering 직접 연결 · 1회 확인"
     },
     {
       "step": "official:catalog-samsung-supermicro-cxl-2025",
@@ -90308,19 +90222,9 @@
       "msg": "Samsung · Supermicro CMM-B CXL 검증 직접 연결 · 1회 확인"
     },
     {
-      "step": "official:catalog-imec-silicon-photonics",
+      "step": "official:catalog-purestorage-skhynix-qlc",
       "ok": true,
-      "msg": "imec Silicon Photonics 직접 연결 · 1회 확인"
-    },
-    {
-      "step": "official:catalog-samsung-qct-cxl-2024",
-      "ok": true,
-      "msg": "Samsung · QCT CXL 공동 정의 MOU 직접 연결 · 1회 확인"
-    },
-    {
-      "step": "official:catalog-nvidia-nvl72-architecture",
-      "ok": true,
-      "msg": "NVIDIA NVL72 AI Factory Reference Architecture 직접 연결 · 1회 확인"
+      "msg": "Pure Storage × SK hynix QLC Collaboration 직접 연결 · 1회 확인"
     },
     {
       "step": "official:catalog-kubernetes-dra",
@@ -90328,17 +90232,12 @@
       "msg": "Kubernetes Dynamic Resource Allocation 직접 연결 · 1회 확인"
     },
     {
+      "step": "official:catalog-samsung-nvidia-gtc-2026",
+      "ok": true,
+      "msg": "Samsung · NVIDIA GTC 2026 AI 메모리 협력 직접 연결 · 1회 확인"
+    },
+    {
       "step": "official:catalog-micron-amd-mi350-2025",
-      "ok": false,
-      "msg": "HTTP 403 또는 본문 표식 불일치"
-    },
-    {
-      "step": "official:catalog-micron-ssd-ecosystem-2025",
-      "ok": false,
-      "msg": "HTTP 403 또는 본문 표식 불일치"
-    },
-    {
-      "step": "official:catalog-micron-nvidia-hbm4-2026",
       "ok": false,
       "msg": "HTTP 403 또는 본문 표식 불일치"
     },
@@ -90348,14 +90247,29 @@
       "msg": "HTTP 403 또는 본문 표식 불일치"
     },
     {
-      "step": "official:catalog-samsung-nvidia-gtc-2026",
-      "ok": true,
-      "msg": "Samsung · NVIDIA GTC 2026 AI 메모리 협력 직접 연결 · 1회 확인"
+      "step": "official:catalog-micron-nvidia-hbm4-2026",
+      "ok": false,
+      "msg": "HTTP 403 또는 본문 표식 불일치"
     },
     {
-      "step": "official:catalog-inventec-nvidia-rubin-2026",
+      "step": "official:catalog-micron-ssd-ecosystem-2025",
+      "ok": false,
+      "msg": "HTTP 403 또는 본문 표식 불일치"
+    },
+    {
+      "step": "official:company-nvidia-leadership",
       "ok": true,
-      "msg": "Inventec × NVIDIA · Vera Rubin NVL72 Rack Platform 직접 연결 · 1회 확인"
+      "msg": "NVIDIA official leadership 공식 대체 경로 · 3회 확인"
+    },
+    {
+      "step": "official:catalog-samsung-semiconductor",
+      "ok": true,
+      "msg": "Samsung Semiconductor 직접 연결 · 1회 확인"
+    },
+    {
+      "step": "official:catalog-samsung-smrc",
+      "ok": true,
+      "msg": "Samsung Memory Research Center 직접 연결 · 1회 확인"
     },
     {
       "step": "official:catalog-neuromorphic-computing-research",
@@ -90363,14 +90277,9 @@
       "msg": "HTTP 200 또는 본문 표식 불일치"
     },
     {
-      "step": "official:catalog-intel-glass-substrate",
-      "ok": false,
-      "msg": "HTTP 403 또는 본문 표식 불일치"
-    },
-    {
-      "step": "official:catalog-intel-advanced-packaging",
-      "ok": false,
-      "msg": "HTTP 403 또는 본문 표식 불일치"
+      "step": "official:catalog-nvidia-nvl72-architecture",
+      "ok": true,
+      "msg": "NVIDIA NVL72 AI Factory Reference Architecture 직접 연결 · 1회 확인"
     },
     {
       "step": "official:catalog-google-context-caching",
@@ -90378,14 +90287,24 @@
       "msg": "Google Gemini Context Caching 직접 연결 · 1회 확인"
     },
     {
-      "step": "official:micron-fq3-2026",
+      "step": "official:catalog-intel-advanced-packaging",
+      "ok": false,
+      "msg": "HTTP 403 또는 본문 표식 불일치"
+    },
+    {
+      "step": "official:catalog-intel-glass-substrate",
       "ok": false,
       "msg": "HTTP 403 또는 본문 표식 불일치"
     },
     {
       "step": "official:sse-cxmt-final-offering",
       "ok": true,
-      "msg": "SSE / China Daily CXMT final offering 공식 대체 경로 · 3회 확인"
+      "msg": "SSE / China Daily CXMT final offering 직접 연결 · 2회 확인"
+    },
+    {
+      "step": "official:micron-fq3-2026",
+      "ok": false,
+      "msg": "HTTP 403 또는 본문 표식 불일치"
     },
     {
       "step": "official:catalog-photonic-computing-research",
@@ -90398,19 +90317,9 @@
       "msg": "HTTP 403 또는 본문 표식 불일치"
     },
     {
-      "step": "official:catalog-samsung-semiconductor",
-      "ok": true,
-      "msg": "Samsung Semiconductor 직접 연결 · 1회 확인"
-    },
-    {
       "step": "official:sse-cxmt-financials",
       "ok": true,
-      "msg": "SSE / Global Times CXMT prospectus financials 직접 연결 · 2회 확인"
-    },
-    {
-      "step": "official:samsung-hbm4-roadmap",
-      "ok": true,
-      "msg": "Samsung HBM4 and Custom HBM roadmap 공식 대체 경로 · 2회 확인"
+      "msg": "SSE / Global Times CXMT prospectus financials 공식 대체 경로 · 4회 확인"
     },
     {
       "step": "official:company-tsmc-leadership",
@@ -90418,19 +90327,19 @@
       "msg": "TSMC official executives 공식 대체 경로 · 10회 확인"
     },
     {
+      "step": "official:samsung-hbm4-roadmap",
+      "ok": true,
+      "msg": "Samsung HBM4 and Custom HBM roadmap 공식 대체 경로 · 3회 확인"
+    },
+    {
       "step": "official:company-smic-profile",
       "ok": true,
-      "msg": "SMIC official company profile 공식 대체 경로 · 9회 확인"
+      "msg": "SMIC official company profile 공식 대체 경로 · 12회 확인"
     },
     {
       "step": "official:catalog-broadcom-meta-mtia",
       "ok": false,
       "msg": "The operation was aborted due to timeout"
-    },
-    {
-      "step": "official:company-naura-profile",
-      "ok": true,
-      "msg": "NAURA official company profile 공식 대체 경로 · 4회 확인"
     },
     {
       "step": "official:company-broadcom-leadership",
@@ -90450,7 +90359,7 @@
   ],
   "quality": {
     "status": "verified",
-    "verifiedAt": "2026-12-12T02:26:51.936Z",
+    "verifiedAt": "2026-12-12T08:33:26.854Z",
     "methodologyVersion": "4.0-source-provenance",
     "checks": [
       {
@@ -90464,21 +90373,21 @@
         "id": "news_total",
         "critical": true,
         "passed": true,
-        "observed": 44,
+        "observed": 41,
         "threshold": 24
       },
       {
         "id": "news_english",
         "critical": true,
         "passed": true,
-        "observed": 26,
+        "observed": 24,
         "threshold": 6
       },
       {
         "id": "news_chinese",
         "critical": false,
         "passed": true,
-        "observed": 7,
+        "observed": 6,
         "threshold": 4
       },
       {
@@ -90506,35 +90415,35 @@
         "id": "news_live_only",
         "critical": true,
         "passed": true,
-        "observed": 44,
-        "threshold": 44
+        "observed": 41,
+        "threshold": 41
       },
       {
         "id": "news_current",
         "critical": true,
         "passed": true,
-        "observed": 44,
+        "observed": 41,
         "threshold": 12
       },
       {
         "id": "news_observed_this_run",
         "critical": true,
         "passed": true,
-        "observed": 44,
+        "observed": 41,
         "threshold": 12
       },
       {
         "id": "news_observed_english",
         "critical": true,
         "passed": true,
-        "observed": 26,
+        "observed": 24,
         "threshold": 6
       },
       {
         "id": "news_observed_chinese",
         "critical": false,
         "passed": true,
-        "observed": 7,
+        "observed": 6,
         "threshold": 2
       },
       {
@@ -90562,8 +90471,8 @@
         "id": "benchmark_live_only",
         "critical": true,
         "passed": true,
-        "observed": 7,
-        "threshold": 7
+        "observed": 9,
+        "threshold": 9
       },
       {
         "id": "decision_briefs",
@@ -90640,24 +90549,24 @@
     "failedChecks": [],
     "metrics": {
       "priceRows": 41,
-      "newsItems": 44,
-      "englishNews": 26,
-      "chineseNews": 7,
+      "newsItems": 41,
+      "englishNews": 24,
+      "chineseNews": 6,
       "directSourceRatio": 1,
       "summaryRatio": 1,
       "provenanceCoverage": 1,
-      "liveOnlyNews": 44,
-      "currentNews": 44,
-      "observedThisRunNews": 44,
-      "observedThisRunEnglish": 26,
-      "observedThisRunChinese": 7,
-      "quarantinedNews": 7,
+      "liveOnlyNews": 41,
+      "currentNews": 41,
+      "observedThisRunNews": 41,
+      "observedThisRunEnglish": 24,
+      "observedThisRunChinese": 6,
+      "quarantinedNews": 8,
       "duplicateCount": 0,
       "communitySignals": 6,
       "communityReferenceSignals": 65,
-      "benchmarkSignals": 7,
+      "benchmarkSignals": 9,
       "benchmarkReferenceSignals": 8,
-      "benchmarkDiscoverySignals": 3,
+      "benchmarkDiscoverySignals": 2,
       "decisionBriefs": 5,
       "factEvents": 0,
       "sourceChannels": 9,
@@ -90674,11 +90583,11 @@
       "peerStocks": 3
     },
     "channels": {
-      "prices": "2026-12-12T02:18:35.805Z",
-      "news": "2026-12-12T02:26:51.936Z",
-      "community": "2026-12-12T02:18:47.629Z",
-      "brokerResearch": "2026-12-12T02:24:04.564Z",
-      "markets": "2026-12-12T02:23:07.800Z"
+      "prices": "2026-12-12T08:25:19.860Z",
+      "news": "2026-12-12T08:33:26.854Z",
+      "community": "2026-12-12T08:25:30.788Z",
+      "brokerResearch": "2026-12-12T08:30:50.752Z",
+      "markets": "2026-12-12T08:29:54.946Z"
     }
   },
   "clientArtifact": true
