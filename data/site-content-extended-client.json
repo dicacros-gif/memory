@@ -1,14 +1,14 @@
 {
   "schemaVersion": "1.1",
-  "runId": "48868447851",
-  "generatedAt": "2026-12-11T20:39:56.506Z",
-  "expiresAt": "2026-12-12T22:39:55.089Z",
+  "runId": "48917602341",
+  "generatedAt": "2026-12-12T02:26:51.936Z",
+  "expiresAt": "2026-12-13T04:26:50.245Z",
   "clientArtifact": true,
   "decisionIntelligence": {
     "schemaVersion": "1.3",
     "status": "pass",
-    "generatedAt": "2026-12-11T20:38:32.662Z",
-    "runId": "48868447851",
+    "generatedAt": "2026-12-12T02:25:27.290Z",
+    "runId": "48917602341",
     "refreshTrigger": "full",
     "metrics": [
       {
@@ -121,6 +121,19 @@
       }
     ],
     "eventTriggers": [
+      {
+        "id": "385b5b41ab6e4924c46c",
+        "ruleId": "capacity-commitment",
+        "label": "CapEx·Capacity·장기 물량",
+        "priority": "quarterly",
+        "sourceId": "sandisk-newsroom",
+        "source": "sandisk.com",
+        "sourceClass": "official",
+        "title": "메모리 벽 확장: AI용 Sandisk의 고대역폭 플래시 뒤에 ...",
+        "url": "https://www.sandisk.com/company/newsroom/blogs/2025/scaling-beyond-the-wall-inside-sandisks-high-bandwidth-flash-for-ai",
+        "publishedAt": "2026-12-11",
+        "changed": false
+      },
       {
         "id": "6cf3cf44c472c11749b3",
         "ruleId": "capacity-commitment",
@@ -263,30 +276,17 @@
         "url": "https://news.skhynix.com/en/hbf-at-fms-2026",
         "publishedAt": "2026-08-04",
         "changed": false
-      },
-      {
-        "id": "d560ced482923f14dbc0",
-        "ruleId": "partner-codesign",
-        "label": "Customer·Foundry Co-Design",
-        "priority": "immediate",
-        "sourceId": "skhynix-newsroom",
-        "source": "SK hynix Newsroom",
-        "sourceClass": "official",
-        "title": "SK hynix Unveils First HBF Standard Specifications with Sandisk, Presenting AI Memory Solutions at ‘FMS 2026’",
-        "url": "https://news.skhynix.com/en/hbf-at-fms-2026",
-        "publishedAt": "2026-08-04",
-        "changed": false
       }
     ],
     "claimEvents": {
       "schemaVersion": "1.1",
-      "generatedAt": "2026-12-11T20:38:32.662Z",
+      "generatedAt": "2026-12-12T02:25:27.290Z",
       "stats": {
-        "eligibleDocuments": 47,
+        "eligibleDocuments": 46,
         "structuredEvents": 43,
         "verifiedEvents": 38,
         "currentStages": 33,
-        "newEvents": 0,
+        "newEvents": 1,
         "contradictionReviews": 0
       },
       "events": [
@@ -637,6 +637,39 @@
           "isCurrentStage": true
         },
         {
+          "id": "4ddf5e1cd41672568417",
+          "ruleId": "capacity-commitment",
+          "eventType": "commercial-commitment",
+          "label": "CapEx·Capacity·장기 물량",
+          "entity": {
+            "id": "industry",
+            "label": "Memory industry"
+          },
+          "product": {
+            "id": "hbf",
+            "label": "HBF"
+          },
+          "stage": {
+            "id": "DISCLOSED",
+            "rank": 25
+          },
+          "metrics": [
+            "2.2%"
+          ],
+          "evidenceSpan": "High Bandwidth Flash (HBF)—a new form of NAND—delivers performance within 2.2% of unlimited-capacity HBM, while offering a significant increase in memory capacity—unlocking AI services that traditional HBM simply can’t support",
+          "source": "sandisk.com",
+          "sourceId": "sandisk-newsroom",
+          "sourceClass": "official",
+          "sourceUrl": "https://www.sandisk.com/company/newsroom/blogs/2025/scaling-beyond-the-wall-inside-sandisks-high-bandwidth-flash-for-ai",
+          "publishedAt": "2026-12-11",
+          "confidence": "confirmed-primary",
+          "claimType": "verified-fact",
+          "asOf": "2026-12-11",
+          "promotionStatus": "verified-primary",
+          "contradictionStatus": "clear",
+          "isCurrentStage": true
+        },
+        {
           "id": "31aaf477ab2c38aa4a80",
           "ruleId": "full-stack-memory-portfolio",
           "eventType": "strategy-portfolio",
@@ -762,37 +795,6 @@
           "promotionStatus": "verified-primary",
           "contradictionStatus": "clear",
           "isCurrentStage": true
-        },
-        {
-          "id": "db477cbb5d5638205591",
-          "ruleId": "customer-silicon-roadmap",
-          "eventType": "customer-roadmap",
-          "label": "Customer Silicon · Memory Requirement",
-          "entity": {
-            "id": "nvidia",
-            "label": "NVIDIA"
-          },
-          "product": {
-            "id": "trainium",
-            "label": "Trainium"
-          },
-          "stage": {
-            "id": "DISCLOSED",
-            "rank": 25
-          },
-          "metrics": [],
-          "evidenceSpan": "Combined with NVLink Fusion, Annapurna Labs can now tap NVIDIA&rsquo;s custom memory technology and scale-up architecture to enhance performance and efficiency for AI workloads while seamlessly integrating Trainium and GPUs within a common rack-scale architecture",
-          "source": "AWS × NVIDIA Trainium4 and NVHBM",
-          "sourceId": "aws-nvidia-trainium4-nvhbm-2026",
-          "sourceClass": "official",
-          "sourceUrl": "https://nvidianews.nvidia.com/news/aws-and-nvidia-to-deliver-2-million-additional-gpus-and-next-generation-infrastructure-for-agentic-and-physical-ai",
-          "publishedAt": "2026-05-20",
-          "confidence": "confirmed-primary",
-          "claimType": "verified-fact",
-          "asOf": "2026-05-20",
-          "promotionStatus": "verified-primary",
-          "contradictionStatus": "clear",
-          "isCurrentStage": true
         }
       ]
     },
@@ -834,10 +836,10 @@
       },
       "sourceOperations": {
         "configured": 41,
-        "observed": 36,
+        "observed": 35,
         "useful": 30,
-        "observationRatePct": 87.8,
-        "usefulYieldPct": 83.3,
+        "observationRatePct": 85.4,
+        "usefulYieldPct": 85.7,
         "sources": [
           {
             "id": "counterpoint-hbm-quarterly-share",
@@ -856,8 +858,8 @@
             "refreshMode": "poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-11T20:38:22.614Z",
-            "lastUsefulObservationAt": "2026-12-11T20:38:22.614Z",
+            "lastSuccessAt": "2026-12-12T02:25:18.439Z",
+            "lastUsefulObservationAt": "2026-12-12T02:25:18.439Z",
             "usefulObservation": true,
             "eventYield": 4
           },
@@ -868,8 +870,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-11T20:38:22.614Z",
-            "lastUsefulObservationAt": "2026-12-11T20:38:22.614Z",
+            "lastSuccessAt": "2026-12-12T02:25:18.439Z",
+            "lastUsefulObservationAt": "2026-12-12T02:25:18.439Z",
             "usefulObservation": true,
             "eventYield": 0
           },
@@ -880,7 +882,7 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-11T20:38:22.614Z",
+            "lastSuccessAt": "2026-12-12T02:25:18.439Z",
             "usefulObservation": false,
             "eventYield": 0
           },
@@ -891,8 +893,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-11T20:38:22.614Z",
-            "lastUsefulObservationAt": "2026-12-11T20:38:22.614Z",
+            "lastSuccessAt": "2026-12-12T02:25:18.439Z",
+            "lastUsefulObservationAt": "2026-12-12T02:25:18.439Z",
             "usefulObservation": true,
             "eventYield": 1
           },
@@ -903,8 +905,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-11T20:38:22.614Z",
-            "lastUsefulObservationAt": "2026-12-11T20:38:22.614Z",
+            "lastSuccessAt": "2026-12-12T02:25:18.439Z",
+            "lastUsefulObservationAt": "2026-12-12T02:25:18.439Z",
             "usefulObservation": true,
             "eventYield": 2
           },
@@ -915,8 +917,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-11T20:38:22.614Z",
-            "lastUsefulObservationAt": "2026-12-11T20:38:22.614Z",
+            "lastSuccessAt": "2026-12-12T02:25:18.439Z",
+            "lastUsefulObservationAt": "2026-12-12T02:25:18.439Z",
             "usefulObservation": true,
             "eventYield": 1
           },
@@ -927,7 +929,7 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-11T20:38:22.614Z",
+            "lastSuccessAt": "2026-12-12T02:25:18.439Z",
             "usefulObservation": false,
             "eventYield": 0
           },
@@ -938,8 +940,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-11T20:38:22.614Z",
-            "lastUsefulObservationAt": "2026-12-11T20:38:22.614Z",
+            "lastSuccessAt": "2026-12-12T02:25:18.439Z",
+            "lastUsefulObservationAt": "2026-12-12T02:25:18.439Z",
             "usefulObservation": true,
             "eventYield": 3
           },
@@ -950,8 +952,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-11T20:38:22.614Z",
-            "lastUsefulObservationAt": "2026-12-11T20:38:22.614Z",
+            "lastSuccessAt": "2026-12-12T02:25:18.439Z",
+            "lastUsefulObservationAt": "2026-12-12T02:25:18.439Z",
             "usefulObservation": true,
             "eventYield": 1
           },
@@ -962,8 +964,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-11T20:38:22.614Z",
-            "lastUsefulObservationAt": "2026-12-11T20:38:22.614Z",
+            "lastSuccessAt": "2026-12-12T02:25:18.439Z",
+            "lastUsefulObservationAt": "2026-12-12T02:25:18.439Z",
             "usefulObservation": true,
             "eventYield": 1
           },
@@ -974,8 +976,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-11T20:38:22.614Z",
-            "lastUsefulObservationAt": "2026-12-11T20:38:22.614Z",
+            "lastSuccessAt": "2026-12-12T02:25:18.439Z",
+            "lastUsefulObservationAt": "2026-12-12T02:25:18.439Z",
             "usefulObservation": true,
             "eventYield": 2
           },
@@ -986,8 +988,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-11T20:38:22.614Z",
-            "lastUsefulObservationAt": "2026-12-11T20:38:22.614Z",
+            "lastSuccessAt": "2026-12-12T02:25:18.439Z",
+            "lastUsefulObservationAt": "2026-12-12T02:25:18.439Z",
             "usefulObservation": true,
             "eventYield": 2
           },
@@ -998,8 +1000,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-11T20:38:22.614Z",
-            "lastUsefulObservationAt": "2026-12-11T20:38:22.614Z",
+            "lastSuccessAt": "2026-12-12T02:25:18.439Z",
+            "lastUsefulObservationAt": "2026-12-12T02:25:18.439Z",
             "usefulObservation": true,
             "eventYield": 3
           },
@@ -1010,8 +1012,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-11T20:38:22.614Z",
-            "lastUsefulObservationAt": "2026-12-11T20:38:22.614Z",
+            "lastSuccessAt": "2026-12-12T02:25:18.439Z",
+            "lastUsefulObservationAt": "2026-12-12T02:25:18.439Z",
             "usefulObservation": true,
             "eventYield": 1
           },
@@ -1022,8 +1024,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-11T20:38:22.614Z",
-            "lastUsefulObservationAt": "2026-12-11T20:38:22.614Z",
+            "lastSuccessAt": "2026-12-12T02:25:18.439Z",
+            "lastUsefulObservationAt": "2026-12-12T02:25:18.439Z",
             "usefulObservation": true,
             "eventYield": 1
           },
@@ -1034,7 +1036,7 @@
             "refreshMode": "poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-11T20:38:22.614Z",
+            "lastSuccessAt": "2026-12-12T02:25:18.439Z",
             "usefulObservation": false,
             "eventYield": 0
           },
@@ -1045,8 +1047,8 @@
             "refreshMode": "poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-11T20:38:22.614Z",
-            "lastUsefulObservationAt": "2026-12-11T20:38:22.614Z",
+            "lastSuccessAt": "2026-12-12T02:25:18.439Z",
+            "lastUsefulObservationAt": "2026-12-12T02:25:18.439Z",
             "usefulObservation": true,
             "eventYield": 2
           },
@@ -1055,12 +1057,11 @@
             "sourceId": "vllm-kv-offloading",
             "latencyClass": "knowledge",
             "refreshMode": "poll",
-            "transportStatus": "fetched",
-            "attempts": 1,
-            "lastSuccessAt": "2026-12-11T20:38:22.614Z",
-            "lastUsefulObservationAt": "2026-12-11T20:38:22.614Z",
+            "transportStatus": "unavailable",
+            "attempts": 0,
+            "lastUsefulObservationAt": "2026-12-12T02:25:27.290Z",
             "usefulObservation": true,
-            "eventYield": 1
+            "eventYield": 0
           },
           {
             "id": "llm-serving-systems-research",
@@ -1069,8 +1070,8 @@
             "refreshMode": "poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-11T20:38:22.614Z",
-            "lastUsefulObservationAt": "2026-12-11T20:38:22.614Z",
+            "lastSuccessAt": "2026-12-12T02:25:18.439Z",
+            "lastUsefulObservationAt": "2026-12-12T02:25:18.439Z",
             "usefulObservation": true,
             "eventYield": 0
           },
@@ -1081,8 +1082,8 @@
             "refreshMode": "poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-11T20:38:22.614Z",
-            "lastUsefulObservationAt": "2026-12-11T20:38:22.614Z",
+            "lastSuccessAt": "2026-12-12T02:25:18.439Z",
+            "lastUsefulObservationAt": "2026-12-12T02:25:18.439Z",
             "usefulObservation": true,
             "eventYield": 0
           },
@@ -1093,8 +1094,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-11T20:38:22.614Z",
-            "lastUsefulObservationAt": "2026-12-11T20:38:22.614Z",
+            "lastSuccessAt": "2026-12-12T02:25:18.439Z",
+            "lastUsefulObservationAt": "2026-12-12T02:25:18.439Z",
             "usefulObservation": true,
             "eventYield": 1
           },
@@ -1105,8 +1106,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-11T20:38:22.614Z",
-            "lastUsefulObservationAt": "2026-12-11T20:38:22.614Z",
+            "lastSuccessAt": "2026-12-12T02:25:18.439Z",
+            "lastUsefulObservationAt": "2026-12-12T02:25:18.439Z",
             "usefulObservation": true,
             "eventYield": 1
           },
@@ -1117,7 +1118,7 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-11T20:38:22.614Z",
+            "lastSuccessAt": "2026-12-12T02:25:18.439Z",
             "usefulObservation": false,
             "eventYield": 0
           },
@@ -1128,8 +1129,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-11T20:38:22.614Z",
-            "lastUsefulObservationAt": "2026-12-11T20:38:22.614Z",
+            "lastSuccessAt": "2026-12-12T02:25:18.439Z",
+            "lastUsefulObservationAt": "2026-12-12T02:25:18.439Z",
             "usefulObservation": true,
             "eventYield": 1
           },
@@ -1140,8 +1141,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-11T20:38:22.614Z",
-            "lastUsefulObservationAt": "2026-12-11T20:38:22.614Z",
+            "lastSuccessAt": "2026-12-12T02:25:18.439Z",
+            "lastUsefulObservationAt": "2026-12-12T02:25:18.439Z",
             "usefulObservation": true,
             "eventYield": 1
           },
@@ -1162,8 +1163,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-11T20:38:22.614Z",
-            "lastUsefulObservationAt": "2026-12-11T20:38:22.614Z",
+            "lastSuccessAt": "2026-12-12T02:25:18.439Z",
+            "lastUsefulObservationAt": "2026-12-12T02:25:18.439Z",
             "usefulObservation": true,
             "eventYield": 1
           },
@@ -1174,7 +1175,7 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched-metadata",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-11T20:38:22.614Z",
+            "lastSuccessAt": "2026-12-12T02:25:18.439Z",
             "usefulObservation": false,
             "eventYield": 0
           },
@@ -1185,8 +1186,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-11T20:38:22.614Z",
-            "lastUsefulObservationAt": "2026-12-11T20:38:22.614Z",
+            "lastSuccessAt": "2026-12-12T02:25:18.439Z",
+            "lastUsefulObservationAt": "2026-12-12T02:25:18.439Z",
             "usefulObservation": true,
             "eventYield": 1
           },
@@ -1197,7 +1198,7 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-11T20:38:22.614Z",
+            "lastSuccessAt": "2026-12-12T02:25:18.439Z",
             "usefulObservation": false,
             "eventYield": 0
           },
@@ -1208,8 +1209,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-11T20:38:22.614Z",
-            "lastUsefulObservationAt": "2026-12-11T20:38:22.614Z",
+            "lastSuccessAt": "2026-12-12T02:25:18.439Z",
+            "lastUsefulObservationAt": "2026-12-12T02:25:18.439Z",
             "usefulObservation": true,
             "eventYield": 1
           },
@@ -1220,8 +1221,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-11T20:38:22.614Z",
-            "lastUsefulObservationAt": "2026-12-11T20:38:22.614Z",
+            "lastSuccessAt": "2026-12-12T02:25:18.439Z",
+            "lastUsefulObservationAt": "2026-12-12T02:25:18.439Z",
             "usefulObservation": true,
             "eventYield": 1
           },
@@ -1232,8 +1233,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-11T20:38:22.614Z",
-            "lastUsefulObservationAt": "2026-12-11T20:38:22.614Z",
+            "lastSuccessAt": "2026-12-12T02:25:18.439Z",
+            "lastUsefulObservationAt": "2026-12-12T02:25:18.439Z",
             "usefulObservation": true,
             "eventYield": 0
           },
@@ -1244,8 +1245,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-11T20:38:22.614Z",
-            "lastUsefulObservationAt": "2026-12-11T20:38:22.614Z",
+            "lastSuccessAt": "2026-12-12T02:25:18.439Z",
+            "lastUsefulObservationAt": "2026-12-12T02:25:18.439Z",
             "usefulObservation": true,
             "eventYield": 1
           },
@@ -1256,8 +1257,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-11T20:38:22.614Z",
-            "lastUsefulObservationAt": "2026-12-11T20:38:22.614Z",
+            "lastSuccessAt": "2026-12-12T02:25:18.439Z",
+            "lastUsefulObservationAt": "2026-12-12T02:25:18.439Z",
             "usefulObservation": true,
             "eventYield": 0
           },
@@ -1268,8 +1269,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-11T20:38:22.614Z",
-            "lastUsefulObservationAt": "2026-12-11T20:38:22.614Z",
+            "lastSuccessAt": "2026-12-12T02:25:18.439Z",
+            "lastUsefulObservationAt": "2026-12-12T02:25:18.439Z",
             "usefulObservation": true,
             "eventYield": 1
           },
@@ -1280,8 +1281,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-11T20:38:22.614Z",
-            "lastUsefulObservationAt": "2026-12-11T20:38:22.614Z",
+            "lastSuccessAt": "2026-12-12T02:25:18.439Z",
+            "lastUsefulObservationAt": "2026-12-12T02:25:18.439Z",
             "usefulObservation": true,
             "eventYield": 2
           },
@@ -1292,7 +1293,7 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-11T20:38:22.614Z",
+            "lastSuccessAt": "2026-12-12T02:25:18.439Z",
             "usefulObservation": false,
             "eventYield": 0
           },
@@ -1327,12 +1328,12 @@
           "decisionStage": "CUSTOMER_QUALIFICATION",
           "deliverable": "Customer Fact Base · Pain Map · Requirement Matrix · Memory Proposal",
           "status": "DECISION_READY",
-          "updatedAt": "2026-12-11T20:38:32.662Z",
+          "updatedAt": "2026-12-12T02:25:27.290Z",
           "whatChanged": "HBM4 상업화 신호를 고객별 Custom Qualification·계약 Gate로 전환할 것인가",
-          "latestSignal": "Memory industry · AI Memory · ROADMAP",
-          "sourceStage": "ROADMAP",
+          "latestSignal": "Memory industry · HBF · DISCLOSED",
+          "sourceStage": "DISCLOSED",
           "stage": "CUSTOMER_QUALIFICATION",
-          "confidence": "research-observed",
+          "confidence": "confirmed-primary",
           "customerPain": "HBM4 Ramp·HBM4E 준비·고객 인증·TSMC Base-Die·패키징·확정 물량을 같은 일정으로 잠금",
           "factBoundary": "공식 원문·제품 Stage·날짜가 확인된 내용만 사실로 승격 · 전망 수치는 시장 추정치로 분리",
           "hypothesisStatus": "strategy-hypothesis",
@@ -1364,10 +1365,25 @@
           "evidenceCount": 8,
           "officialFactCount": 3,
           "marketEstimateCount": 5,
-          "independentSources": 5,
+          "independentSources": 6,
           "primaryEvidence": 3,
-          "verifiedClaims": 16,
+          "verifiedClaims": 17,
           "evidence": [
+            {
+              "id": "4ddf5e1cd41672568417",
+              "ruleId": "capacity-commitment",
+              "title": "Memory industry · HBF · DISCLOSED",
+              "source": "sandisk.com",
+              "sourceId": "sandisk-newsroom",
+              "sourceClass": "official",
+              "url": "https://www.sandisk.com/company/newsroom/blogs/2025/scaling-beyond-the-wall-inside-sandisks-high-bandwidth-flash-for-ai",
+              "publishedAt": "2026-12-11",
+              "stage": "DISCLOSED",
+              "confidence": "confirmed-primary",
+              "claimType": "verified-fact",
+              "asOf": "2026-12-11",
+              "excerpt": "High Bandwidth Flash (HBF)—a new form of NAND—delivers performance within 2.2% of unlimited-capacity HBM, while offering a significant increase in memory capacity—unlocking AI services that traditional HBM simply can’t support"
+            },
             {
               "id": "667d89c1d134b15d8557",
               "ruleId": "capacity-commitment",
@@ -1427,21 +1443,6 @@
               "claimType": "market-estimate",
               "asOf": "2026-12-08",
               "excerpt": "SKHY는 점유율 전망보다 고객 인증, HBM4 수율, 베이스 다이와 패키징 병목의 실제 개선 속도를 우선 확인필요"
-            },
-            {
-              "score": 3.5,
-              "chunkId": "d7f64e9d77146b39d4c7",
-              "title": "NVIDIA’s Supply Commitments Soar to $279B as Memory Costs Surge; New NVHBM Boosts Bandwidth 30%",
-              "excerpt": "NVIDIA’s Supply Commitments Soar to $279B as Memory Costs Surge; New NVHBM Boosts Bandwidth 30% As NVIDIA forecasts a 70% surge in FY28 revenue, signaling that AI investment remains robust, the chipmaker is ramping up commitments to secure critical memory supply. According to Investopedia , NVIDIA’s supply and capacit…",
-              "sourceId": "trendforce",
-              "source": "TrendForce",
-              "sourceClass": "research",
-              "url": "https://www.trendforce.com/news/2026/08/27/news-nvidias-supply-commitments-soar-to-279b-as-memory-costs-surge-new-nvhbm-boosts-bandwidth-30-cuts-power-15",
-              "publishedAt": "2026-08-27",
-              "indexedAt": "2026-08-27T13:10:52.568Z",
-              "sourceChangeDetectedAt": "2026-08-27T13:09:12.774Z",
-              "freshnessDays": 180,
-              "documentStatus": "retained-last-verified"
             }
           ]
         },
@@ -1453,12 +1454,12 @@
           "decisionStage": "ARCHITECTURE_BENCHMARK",
           "deliverable": "Workload Trace · Bottleneck Tree · Architecture Benchmark · TCO",
           "status": "DECISION_READY",
-          "updatedAt": "2026-12-11T20:38:32.662Z",
+          "updatedAt": "2026-12-12T02:25:27.290Z",
           "whatChanged": "KV Cache 지배 병목을 HBM·Host DRAM/CXL·eSSD 계층화로 낮출 것인가",
-          "latestSignal": "Memory industry · AI Memory · ROADMAP",
-          "sourceStage": "ROADMAP",
+          "latestSignal": "Memory industry · HBF · DISCLOSED",
+          "sourceStage": "DISCLOSED",
           "stage": "ARCHITECTURE_BENCHMARK",
-          "confidence": "research-observed",
+          "confidence": "confirmed-primary",
           "customerPain": "긴 Context·동시 실행·KV 이동으로 TTFT/TPOT와 Cost per Successful Task가 악화",
           "factBoundary": "공식 원문·제품 Stage·날짜가 확인된 내용만 사실로 승격 · 전망 수치는 시장 추정치로 분리",
           "hypothesisStatus": "strategy-hypothesis",
@@ -1493,8 +1494,23 @@
           "marketEstimateCount": 5,
           "independentSources": 7,
           "primaryEvidence": 3,
-          "verifiedClaims": 11,
+          "verifiedClaims": 12,
           "evidence": [
+            {
+              "id": "4ddf5e1cd41672568417",
+              "ruleId": "capacity-commitment",
+              "title": "Memory industry · HBF · DISCLOSED",
+              "source": "sandisk.com",
+              "sourceId": "sandisk-newsroom",
+              "sourceClass": "official",
+              "url": "https://www.sandisk.com/company/newsroom/blogs/2025/scaling-beyond-the-wall-inside-sandisks-high-bandwidth-flash-for-ai",
+              "publishedAt": "2026-12-11",
+              "stage": "DISCLOSED",
+              "confidence": "confirmed-primary",
+              "claimType": "verified-fact",
+              "asOf": "2026-12-11",
+              "excerpt": "High Bandwidth Flash (HBF)—a new form of NAND—delivers performance within 2.2% of unlimited-capacity HBM, while offering a significant increase in memory capacity—unlocking AI services that traditional HBM simply can’t support"
+            },
             {
               "id": "667d89c1d134b15d8557",
               "ruleId": "capacity-commitment",
@@ -1554,21 +1570,6 @@
               "claimType": "market-estimate",
               "asOf": "2026-12-08",
               "excerpt": "SKHY는 점유율 전망보다 고객 인증, HBM4 수율, 베이스 다이와 패키징 병목의 실제 개선 속도를 우선 확인필요"
-            },
-            {
-              "score": 1.75,
-              "chunkId": "a0e6463c36f708d6eb6e",
-              "title": "뉴스 아카이브 | 솔리다임 뉴스룸",
-              "excerpt": "News archive | Solidigm Newsroom Co-CEO Xin Guo talks NAND supply dynamics, the rise of the KV cache, and why storage has become a day-zero design decision for AI infrastructure",
-              "sourceId": "solidigm-newsroom",
-              "source": "news.solidigm.com",
-              "sourceClass": "official",
-              "url": "https://news.solidigm.com/en-WW/releases",
-              "publishedAt": "2026-12-08",
-              "indexedAt": "2026-11-16T14:52:11.037Z",
-              "sourceChangeDetectedAt": "2026-11-16T14:50:11.426Z",
-              "freshnessDays": 180,
-              "documentStatus": "retained-last-verified"
             }
           ]
         },
@@ -1580,12 +1581,12 @@
           "decisionStage": "BUSINESS_CASE",
           "deliverable": "Tech/Market Insight · Opportunity Thesis · Partner Screen · Business Case",
           "status": "DECISION_READY",
-          "updatedAt": "2026-12-11T20:38:32.662Z",
+          "updatedAt": "2026-12-12T02:25:27.290Z",
           "whatChanged": "RAG·Agentic AI의 Memory Tier를 CXL Pool·AI-N/HBF 서비스로 확장할 것인가",
-          "latestSignal": "Solidigm, 새로운 공동 CEO Xin Guo와 Richard Chin 발표",
+          "latestSignal": "Memory industry · HBF · DISCLOSED",
           "sourceStage": "DISCLOSED",
           "stage": "BUSINESS_CASE",
-          "confidence": "verified-primary",
+          "confidence": "confirmed-primary",
           "customerPain": "검색 품질·P99를 유지하면서 서버별 유휴 Memory와 Peak 증설 비용을 함께 통제",
           "factBoundary": "공식 근거는 CXL 용량 확장·Memory Pooling·MaaS 기술 방향까지 · 구독 과금·SLA는 미검증",
           "hypothesisStatus": "strategy-hypothesis",
@@ -1616,10 +1617,25 @@
           "evidenceCount": 8,
           "officialFactCount": 6,
           "marketEstimateCount": 2,
-          "independentSources": 6,
+          "independentSources": 7,
           "primaryEvidence": 6,
-          "verifiedClaims": 11,
+          "verifiedClaims": 12,
           "evidence": [
+            {
+              "id": "4ddf5e1cd41672568417",
+              "ruleId": "capacity-commitment",
+              "title": "Memory industry · HBF · DISCLOSED",
+              "source": "sandisk.com",
+              "sourceId": "sandisk-newsroom",
+              "sourceClass": "official",
+              "url": "https://www.sandisk.com/company/newsroom/blogs/2025/scaling-beyond-the-wall-inside-sandisks-high-bandwidth-flash-for-ai",
+              "publishedAt": "2026-12-11",
+              "stage": "DISCLOSED",
+              "confidence": "confirmed-primary",
+              "claimType": "verified-fact",
+              "asOf": "2026-12-11",
+              "excerpt": "High Bandwidth Flash (HBF)—a new form of NAND—delivers performance within 2.2% of unlimited-capacity HBM, while offering a significant increase in memory capacity—unlocking AI services that traditional HBM simply can’t support"
+            },
             {
               "score": 1.75,
               "chunkId": "ac6a8a33909268274891",
@@ -1633,7 +1649,7 @@
               "indexedAt": "2026-11-25T01:56:51.140Z",
               "sourceChangeDetectedAt": "2026-11-25T01:55:27.573Z",
               "freshnessDays": 180,
-              "documentStatus": "current"
+              "documentStatus": "retained-last-verified"
             },
             {
               "id": "667d89c1d134b15d8557",
@@ -1681,21 +1697,6 @@
               "claimType": "verified-fact",
               "asOf": "2026-08-26",
               "excerpt": "SK hynix stated, “By participating in this DTF, we further strengthened our collaboration with our key partner, Dell, and widely showcased SK hynix’s technological capabilities as a full-stack AI memory creator.” The company added, “We will continue to expand our strategic partnerships in various ways with the major g…"
-            },
-            {
-              "id": "7196f7790653c9406e26",
-              "ruleId": "hbf-standardization-stage",
-              "title": "Sandisk · HBF · STANDARDIZATION",
-              "source": "Trendforce",
-              "sourceId": "trendforce.com",
-              "sourceClass": "research",
-              "url": "https://www.trendforce.com/news/2026/08/14/news-sandisk-reportedly-tapes-out-first-hbf-product-targets-2027-samples-and-2028-production",
-              "publishedAt": "2026-08-14",
-              "stage": "STANDARDIZATION",
-              "confidence": "research-observed",
-              "claimType": "market-estimate",
-              "asOf": "2026-08-14",
-              "excerpt": "지난 8월 초 SKHY와 함께 최초의 고대역폭 플래시(HBF) 표준 사양을 공개한 지 불과 며칠 만에 샌디스크는 8월 13일 투자자의 날에서 더 자세한 내용을 공개"
             }
           ]
         },
@@ -1707,12 +1708,12 @@
           "decisionStage": "SCALE_GATE",
           "deliverable": "Partner Model · Execution Roadmap · RACI · KPI/Trigger/Kill Dashboard",
           "status": "DECISION_READY",
-          "updatedAt": "2026-12-11T20:38:32.662Z",
+          "updatedAt": "2026-12-12T02:25:27.290Z",
           "whatChanged": "전력·냉각·Fabric·Storage Gate를 통과한 Rack Cell만 파트너와 확장할 것인가",
-          "latestSignal": "Memory industry · AI Memory · ROADMAP",
-          "sourceStage": "ROADMAP",
+          "latestSignal": "Memory industry · HBF · DISCLOSED",
+          "sourceStage": "DISCLOSED",
           "stage": "SCALE_GATE",
-          "confidence": "research-observed",
+          "confidence": "confirmed-primary",
           "customerPain": "가속기·Fabric·Storage·전력·냉각의 병목이 Rack/POD 단위 확장을 제한",
           "factBoundary": "공식 원문·제품 Stage·날짜가 확인된 내용만 사실로 승격 · 전망 수치는 시장 추정치로 분리",
           "hypothesisStatus": "strategy-hypothesis",
@@ -1742,12 +1743,27 @@
           "trigger": "실제 로그와 업무 성공 기준·가동 가능 전력이 함께 확정",
           "killCriteria": "전력 인입·열 제거·복구 SLO·수요 기준선 중 하나라도 검증되지 않으면 대규모 CAPEX를 승인하지 않음",
           "evidenceCount": 8,
-          "officialFactCount": 6,
-          "marketEstimateCount": 2,
+          "officialFactCount": 7,
+          "marketEstimateCount": 1,
           "independentSources": 4,
-          "primaryEvidence": 6,
-          "verifiedClaims": 14,
+          "primaryEvidence": 7,
+          "verifiedClaims": 15,
           "evidence": [
+            {
+              "id": "4ddf5e1cd41672568417",
+              "ruleId": "capacity-commitment",
+              "title": "Memory industry · HBF · DISCLOSED",
+              "source": "sandisk.com",
+              "sourceId": "sandisk-newsroom",
+              "sourceClass": "official",
+              "url": "https://www.sandisk.com/company/newsroom/blogs/2025/scaling-beyond-the-wall-inside-sandisks-high-bandwidth-flash-for-ai",
+              "publishedAt": "2026-12-11",
+              "stage": "DISCLOSED",
+              "confidence": "confirmed-primary",
+              "claimType": "verified-fact",
+              "asOf": "2026-12-11",
+              "excerpt": "High Bandwidth Flash (HBF)—a new form of NAND—delivers performance within 2.2% of unlimited-capacity HBM, while offering a significant increase in memory capacity—unlocking AI services that traditional HBM simply can’t support"
+            },
             {
               "id": "667d89c1d134b15d8557",
               "ruleId": "capacity-commitment",
@@ -1810,34 +1826,18 @@
               "claimType": "verified-fact",
               "asOf": "2026-08-07",
               "excerpt": "SK hynix plans to proactively secure production infrastructure based on mid-to-long-term demand discussed with customers, while expanding actual production capacity in alignment with the timing of customer needs"
-            },
-            {
-              "id": "23573c07e31f7af6e053",
-              "ruleId": "partner-codesign",
-              "feedId": "skhynix-hbf-open-standard",
-              "title": "SK hynix · HBF · ANNOUNCED",
-              "source": "SK hynix Newsroom",
-              "sourceId": "skhynix-newsroom",
-              "sourceClass": "official",
-              "url": "https://news.skhynix.com/en/hbf-at-fms-2026",
-              "publishedAt": "2026-08-04",
-              "stage": "ANNOUNCED",
-              "confidence": "confirmed-primary",
-              "claimType": "verified-fact",
-              "asOf": "2026-08-04",
-              "excerpt": "(or “the company”, www.skhynix.com ) announced today in collaboration with Sandisk that it has unveiled the first standard specifications for High Bandwidth Flash (HBF), a next-generation storage technology"
             }
           ]
         }
       ],
       "catalogCoverage": {
         "configured": 147,
-        "observed": 8,
-        "fresh": 7,
-        "observationRatePct": 5.4,
+        "observed": 9,
+        "fresh": 3,
+        "observationRatePct": 6.1,
         "officialConfigured": 123,
-        "officialObserved": 1,
-        "officialFresh": 1,
+        "officialObserved": 2,
+        "officialFresh": 2,
         "targetPct": 90
       }
     },
@@ -1954,7 +1954,7 @@
         "id": "vllm-kv-offloading",
         "sourceId": "vllm-kv-offloading",
         "kind": "knowledge",
-        "status": "fetched"
+        "status": "unavailable"
       },
       {
         "id": "llm-serving-systems-research",
@@ -2094,11 +2094,11 @@
       "stats": {
         "documents": 167,
         "chunks": 612,
-        "added": 1,
-        "changed": 1,
-        "unchanged": 45,
-        "retained": 120,
-        "reindexed": 2
+        "added": 0,
+        "changed": 0,
+        "unchanged": 46,
+        "retained": 121,
+        "reindexed": 0
       },
       "packs": [
         {
@@ -2315,7 +2315,7 @@
               "publishedAt": "2026-01-08",
               "indexedAt": "2026-12-09T22:18:56.179Z",
               "sourceChangeDetectedAt": "2026-12-09T22:18:50.305Z",
-              "stale": false
+              "stale": true
             },
             {
               "title": "Overview | NVIDIA Reference Architectures",
@@ -2334,7 +2334,7 @@
               "publishedAt": "2026-12-11",
               "indexedAt": "2026-11-25T01:56:51.140Z",
               "sourceChangeDetectedAt": "2026-11-25T01:55:27.573Z",
-              "stale": false
+              "stale": true
             }
           ]
         },
@@ -2450,7 +2450,7 @@
               "publishedAt": "2026-01-08",
               "indexedAt": "2026-12-09T22:18:56.179Z",
               "sourceChangeDetectedAt": "2026-12-09T22:18:50.305Z",
-              "stale": false
+              "stale": true
             }
           ]
         }
@@ -2458,7 +2458,7 @@
     },
     "freshness": {
       "framework": "evidence-freshness-v1",
-      "score": 92.5,
+      "score": 90.8,
       "status": "current",
       "label": "최신",
       "revalidationRequired": false,
@@ -2475,26 +2475,26 @@
       "components": {
         "contentAge": 96.5,
         "embeddingLag": 100,
-        "staleRetrievalRate": 75,
-        "coverageDrift": 100
+        "staleRetrievalRate": 69.2,
+        "coverageDrift": 98.4
       },
       "diagnostics": {
-        "staleRetrievalRatePct": 25,
-        "feedCoveragePct": 87.8,
+        "staleRetrievalRatePct": 30.8,
+        "feedCoveragePct": 85.4,
         "trackCoveragePct": 100,
         "metricCoveragePct": 100,
-        "coverageDropPctPoint": 0,
+        "coverageDropPctPoint": 0.8,
         "activeDocumentCount": 24
       },
       "coverage": {
-        "currentPct": 95.9,
+        "currentPct": 95.1,
         "previousPct": 95.9
       },
       "timestamps": {
         "sourceChangeDetectedAt": "2026-12-11T20:38:22.614Z",
         "indexedAt": "2026-12-11T20:38:32.662Z"
       },
-      "generatedAt": "2026-12-11T20:38:32.662Z"
+      "generatedAt": "2026-12-12T02:25:27.290Z"
     },
     "evaluation": {
       "framework": "grounded-retrieval-quality-loop",
@@ -2513,7 +2513,7 @@
   },
   "strategyBoard": {
     "schemaVersion": "1.0",
-    "generatedAt": "2026-12-11T20:39:56.506Z",
+    "generatedAt": "2026-12-12T02:26:51.936Z",
     "status": "evidence-connected",
     "tech": {
       "eyebrow": "TECH & MARKET INSIGHTS",
@@ -4241,12 +4241,10 @@
               "Annapurna Labs custom memory"
             ],
             "evidence": {
-              "status": "official-fact",
-              "label": "공식 확인",
-              "stage": "공개",
+              "status": "official-monitoring",
+              "label": "OFFICIAL",
               "source": "AWS × NVIDIA Trainium4 and NVHBM",
-              "url": "https://nvidianews.nvidia.com/news/aws-and-nvidia-to-deliver-2-million-additional-gpus-and-next-generation-infrastructure-for-agentic-and-physical-ai",
-              "asOf": "2026-05-20"
+              "url": "https://nvidianews.nvidia.com/news/aws-and-nvidia-to-deliver-2-million-additional-gpus-and-next-generation-infrastructure-for-agentic-and-physical-ai"
             },
             "servesAccounts": [],
             "buyingCriteria": [],
@@ -13472,12 +13470,10 @@
             "Annapurna Labs custom memory"
           ],
           "evidence": {
-            "status": "official-fact",
-            "label": "공식 확인",
-            "stage": "공개",
+            "status": "official-monitoring",
+            "label": "OFFICIAL",
             "source": "AWS × NVIDIA Trainium4 and NVHBM",
-            "url": "https://nvidianews.nvidia.com/news/aws-and-nvidia-to-deliver-2-million-additional-gpus-and-next-generation-infrastructure-for-agentic-and-physical-ai",
-            "asOf": "2026-05-20"
+            "url": "https://nvidianews.nvidia.com/news/aws-and-nvidia-to-deliver-2-million-additional-gpus-and-next-generation-infrastructure-for-agentic-and-physical-ai"
           },
           "servesAccounts": [],
           "buyingCriteria": [],
@@ -22355,7 +22351,7 @@
       "competitiveDynamics": {
         "eyebrow": "COMPETITIVE DYNAMICS · VALUE CHAIN",
         "description": "AI 수요 → 가속기 → ASIC → 파운드리·패키징 → 네트워크 → 메모리 → OEM/ODM · 공식 원문 관계만",
-        "updatedAt": "2026-12-11T20:39:56.506Z",
+        "updatedAt": "2026-12-12T02:26:51.936Z",
         "defaultView": "skhynixVerified",
         "views": {
           "skhynixVerified": {
@@ -26922,7 +26918,7 @@
             "sourceClass": "official",
             "evidenceGrade": "OFFICIAL",
             "effectiveAt": "2025-06-12",
-            "ageMonths": 17,
+            "ageMonths": 18,
             "freshnessBand": "recent",
             "status": "공식 플랫폼 통합",
             "source": {
@@ -28002,7 +27998,7 @@
           "evidence": []
         }
       ],
-      "verifiedAccounts": 4,
+      "verifiedAccounts": 3,
       "monitoredAccounts": 20,
       "focusAccounts": [
         {
@@ -30534,12 +30530,10 @@
             "Annapurna Labs custom memory"
           ],
           "evidence": {
-            "status": "official-fact",
-            "label": "공식 확인",
-            "stage": "공개",
+            "status": "official-monitoring",
+            "label": "OFFICIAL",
             "source": "AWS × NVIDIA Trainium4 and NVHBM",
-            "url": "https://nvidianews.nvidia.com/news/aws-and-nvidia-to-deliver-2-million-additional-gpus-and-next-generation-infrastructure-for-agentic-and-physical-ai",
-            "asOf": "2026-05-20"
+            "url": "https://nvidianews.nvidia.com/news/aws-and-nvidia-to-deliver-2-million-additional-gpus-and-next-generation-infrastructure-for-agentic-and-physical-ai"
           },
           "servesAccounts": [],
           "buyingCriteria": [],
@@ -38210,8 +38204,8 @@
             "minMentions": 2,
             "minSources": 2
           },
-          "mentions": 0,
-          "sourceCount": 0,
+          "mentions": 1,
+          "sourceCount": 1,
           "weekly": [
             {
               "week": "2026-10-19",
@@ -38243,9 +38237,20 @@
             },
             {
               "week": "2026-12-07",
-              "count": 0
+              "count": 1
             }
           ],
+          "latest": {
+            "id": "265af9ba5e1220b53072",
+            "title": "메모리 벽 확장: AI용 Sandisk의 고대역폭 플래시 뒤에 ...",
+            "summary": "새로운 형태의 NAND인 고대역폭 플래시(HBF)는 무제한 용량 HBM의 2.2% 이내의 성능을 제공하는 동시에 메모리 용량을 크게 늘려 기존 HBM이 지원할 수 없는 AI 서비스를 제공 · Sandisk의 CBA(CMOS direct Bonded to Array) 기술로 구동되는 HBF는 단일 아키텍처에 탁월한 속도, 밀도 및 에너지 효율성을 결합하여 고대역폭 메모리의 새로운 표준을 설정",
+            "text": "sandisk.com nand scaling the memory wall: behind sandisk’s high bandwidth flash for ai ... high bandwidth flash (hbf)—a new form of nand—delivers performance within 2.2% of unlimited-capacity hbm, while offering a significant increase in memory capacity—unlocking ai services that traditional hbm simply can’t support. powered by sandisk’s cba (cmos directly bonded to array) technology, hbf sets a new standard for high-bandwidth memory, combining exceptional speed, density, and energy efficiency in a single architecture. 메모리 벽 확장: ai용 sandisk의 고대역폭 플래시 뒤에 ... 새로운 형태의 nand인 고대역폭 플래시(hbf)는 무제한 용량 hbm의 2.2% 이내의 성능을 제공하는 동시에 메모리 용량을 크게 늘려 기존 hbm이 지원할 수 없는 ai 서비스를 제공 · sandisk의 cba(cmos direct bonded to array) 기술로 구동되는 hbf는 단일 아키텍처에 탁월한 속도, 밀도 및 에너지 효율성을 결합하여 고대역폭 메모리의 새로운 표준을 설정",
+            "source": "sandisk.com",
+            "sourceClass": "official",
+            "origin": "live-crawl",
+            "url": "https://www.sandisk.com/company/newsroom/blogs/2025/scaling-beyond-the-wall-inside-sandisks-high-bandwidth-flash-for-ai",
+            "date": "2026-12-11"
+          },
           "status": "monitoring",
           "evidenceStatus": "insufficient",
           "evidenceLabel": "MONITORING",
@@ -39299,7 +39304,7 @@
       ],
       "whatChanged": {
         "windowDays": 7,
-        "generatedAt": "2026-12-11T20:38:32.968Z",
+        "generatedAt": "2026-12-12T02:25:27.588Z",
         "items": [],
         "newItems": [],
         "newCount": 0,
@@ -39382,10 +39387,10 @@
         "evidence": {
           "status": "official-fact",
           "label": "공식 확인",
-          "stage": "상업 출하",
-          "source": "SK hynix Newsroom",
-          "url": "https://news.skhynix.com/en/q2-2026-business-results",
-          "asOf": "2026-07-29"
+          "stage": "공개",
+          "source": "sandisk.com",
+          "url": "https://www.sandisk.com/company/newsroom/blogs/2025/scaling-beyond-the-wall-inside-sandisks-high-bandwidth-flash-for-ai",
+          "asOf": "2026-12-11"
         }
       },
       {
@@ -39417,10 +39422,10 @@
     "disclosure": "전략 플레이북 · 실제 고객 성과가 아닌 공개 근거 기반 검증 가설",
     "reports": [
       {
-        "title": "Solidigm 리더십 & 엔지니어링 팀을 만나보세요",
-        "summary": "Solidigm의 리더십 팀은 노련한 엔지니어, 비즈니스 혁신가, 수십 년간의 NAND 및 데이터 인프라 경험을 갖춘 전략적 문제 해결사로 구성되어 글로벌 규모로 비즈니스를 확장한 실적을 보유하고 있음 · 세계적 수준의 팀과 기술을 구축하는 데 중점을 두는 것은 AI 데이터 인프라 시장을 형성하는 데 중요한 역할을 합니다",
-        "url": "https://www.solidigm.com/our-team.html",
-        "source": "solidigm.com",
+        "title": "메모리 벽 확장: AI용 Sandisk의 고대역폭 플래시 뒤에 ...",
+        "summary": "새로운 형태의 NAND인 고대역폭 플래시(HBF)는 무제한 용량 HBM의 2.2% 이내의 성능을 제공하는 동시에 메모리 용량을 크게 늘려 기존 HBM이 지원할 수 없는 AI 서비스를 제공 · Sandisk의 CBA(CMOS direct Bonded to Array) 기술로 구동되는 HBF는 단일 아키텍처에 탁월한 속도,…",
+        "url": "https://www.sandisk.com/company/newsroom/blogs/2025/scaling-beyond-the-wall-inside-sandisks-high-bandwidth-flash-for-ai",
+        "source": "sandisk.com",
         "publishedAt": "2026-12-11",
         "sourceClass": "official",
         "evidenceLevel": "Watch",
@@ -39432,6 +39437,23 @@
         ],
         "freshness": "fresh",
         "ageDays": 1
+      },
+      {
+        "title": "Introducing Solidigm - A Market Leader in NAND Flash Technology",
+        "summary": "캘리포니아주 새너제이 – Solidigm은 오늘 한국 반도체 공급업체 SK hynix Inc.의 독립 미국 자회사로 출범",
+        "url": "https://news.solidigm.com/en-WW/212941-introducing-solidigm-a-market-leader-in-nand-flash-technology/",
+        "source": "news.solidigm.com",
+        "publishedAt": "2026-12-08",
+        "sourceClass": "official",
+        "evidenceLevel": "Watch",
+        "topics": [
+          {
+            "id": "accelerator",
+            "label": "ACCELERATOR / MEMORY"
+          }
+        ],
+        "freshness": "fresh",
+        "ageDays": 4
       },
       {
         "title": "AI 부족에서 과잉까지: 2030년까지 NAND의 고위험 여정",
@@ -39509,23 +39531,6 @@
             "id": "rag",
             "label": "RAG / VECTOR"
           },
-          {
-            "id": "accelerator",
-            "label": "ACCELERATOR / MEMORY"
-          }
-        ],
-        "freshness": "fresh",
-        "ageDays": 1
-      },
-      {
-        "title": "플래시 가격이 떨어지면서 SSD는 더 저렴해질 준비가 되어 있음 · 현물 가격의 급격한 하락은 온라인에서 더 많은 용량을 제공하는 것과 충돌할 것",
-        "summary": "2028년은 더 많은 플래시와 (희망적으로) 더 저렴한 SSD를 볼 수 있는 시기인 것 같음",
-        "url": "https://www.tomshardware.com/pc-components/ssds/with-flash-prices-dropping-ssds-are-primed-to-get-cheaper-steep-declines-in-spot-pricing-are-set-to-collide-with-more-capacity-coming-online",
-        "source": "tomshardware.com",
-        "publishedAt": "2026-12-11",
-        "sourceClass": "authoritative-media",
-        "evidenceLevel": "Watch",
-        "topics": [
           {
             "id": "accelerator",
             "label": "ACCELERATOR / MEMORY"
@@ -39724,11 +39729,11 @@
           "marvell-custom-hbm"
         ],
         "currentSignal": {
-          "title": "플래시 가격이 떨어지면서 SSD는 더 저렴해질 준비가 되어 있음 · 현물 가격의 급격한 하락은 온라인에서 더 많은 용량을 제공하는 것과 충돌할 것",
+          "title": "Introducing Solidigm - A Market Leader in NAND Flash Technology",
           "decision": "NAND 계약가·웨이퍼 가격·eSSD 고객 신호를 분리해 Dalian/Solidigm의 제품 믹스와 가격 방어를 결정",
-          "source": "tomshardware.com",
-          "url": "https://www.tomshardware.com/pc-components/ssds/with-flash-prices-dropping-ssds-are-primed-to-get-cheaper-steep-declines-in-spot-pricing-are-set-to-collide-with-more-capacity-coming-online",
-          "publishedAt": "2026-12-11",
+          "source": "news.solidigm.com",
+          "url": "https://news.solidigm.com/en-WW/212941-introducing-solidigm-a-market-leader-in-nand-flash-technology/",
+          "publishedAt": "2026-12-08",
           "evidenceLevel": "Watch"
         }
       },
@@ -39819,8 +39824,8 @@
       },
       "enabled": true
     },
-    "runId": "48868447851",
-    "generatedAt": "2026-12-11T20:39:56.506Z",
+    "runId": "48917602341",
+    "generatedAt": "2026-12-12T02:26:51.936Z",
     "liveEvidenceCount": 3,
     "automation": {
       "taxonomy": "three-pillar-mece",
@@ -40158,8 +40163,8 @@
         "gate": "Thermal · Reliability · Density · Supply · Commercial Ramp"
       }
     ],
-    "runId": "48868447851",
-    "generatedAt": "2026-12-11T20:39:56.506Z",
+    "runId": "48917602341",
+    "generatedAt": "2026-12-12T02:26:51.936Z",
     "sources": [
       {
         "id": "skhynix-dtf-2026",
@@ -40858,10 +40863,24 @@
           "enterprise-ssd",
           "partnership"
         ],
-        "status": "monitoring"
+        "status": "fresh"
       }
     ],
-    "signals": [],
+    "signals": [
+      {
+        "id": "sandisk-newsroom-data-2026-12-11",
+        "pillar": "data",
+        "pillarLabel": "DATA / STORAGE",
+        "title": "메모리 벽 확장: AI용 Sandisk의 고대역폭 플래시 뒤에 ...",
+        "summary": "새로운 형태의 NAND인 고대역폭 플래시(HBF)는 무제한 용량 HBM의 2.2% 이내의 성능을 제공하는 동시에 메모리 용량을 크게 늘려 기존 HBM이 지원할 수 없는 AI 서비스를 제공 · Sandisk의 CBA(CMOS direct Bonded to Array) 기술로 구동되는 HBF는 단일 아키텍처에 탁월한 속도, 밀도 및 에너지 효율성을 결합하여 고대역폭 메모리의 새로운 표준을 설정",
+        "source": "Sandisk Newsroom",
+        "sourceId": "sandisk-newsroom",
+        "url": "https://www.sandisk.com/company/newsroom/blogs/2025/scaling-beyond-the-wall-inside-sandisks-high-bandwidth-flash-for-ai",
+        "publishedAt": "2026-12-11",
+        "evidenceLevel": "Watch",
+        "sourceClass": "official"
+      }
+    ],
     "pillarCoverage": [
       {
         "id": "facility",
@@ -40883,9 +40902,9 @@
         "id": "data",
         "label": "DATA / STORAGE",
         "configured": 6,
-        "observed": 0,
-        "fresh": 0,
-        "status": "coverage-gap"
+        "observed": 1,
+        "fresh": 1,
+        "status": "fresh"
       },
       {
         "id": "orchestration",
@@ -40922,7 +40941,7 @@
     ],
     "automation": {
       "status": "SOURCE-CONNECTED",
-      "activePillars": 0,
+      "activePillars": 1,
       "totalPillars": 7,
       "activeWorkloads": 6,
       "promotedWorkloads": 0,
@@ -40931,8 +40950,8 @@
       "scheduleHours": 6,
       "failClosed": true
     },
-    "generatedAt": "2026-12-11T20:39:56.506Z",
-    "runId": "48868447851"
+    "generatedAt": "2026-12-12T02:26:51.936Z",
+    "runId": "48917602341"
   },
   "workloadOptimization": {
     "title": "Data Center Workload Optimization · Bottleneck-to-PoC",
@@ -41173,7 +41192,7 @@
         "근거 없는 답변율"
       ],
       "liveControl": {
-        "freshnessScore": 92.5,
+        "freshnessScore": 90.8,
         "freshnessStatus": "current",
         "retrievalStatus": "pass",
         "citationCoveragePct": 100,
@@ -41311,12 +41330,12 @@
           "enterprise-ssd",
           "partnership"
         ],
-        "status": "monitoring"
+        "status": "fresh"
       }
     ],
     "currentSignals": [],
-    "generatedAt": "2026-12-11T20:39:56.506Z",
-    "runId": "48868447851"
+    "generatedAt": "2026-12-12T02:26:51.936Z",
+    "runId": "48917602341"
   },
   "agentCouncil": {
     "title": "AI Infra Planning Agent Council",
@@ -41351,7 +41370,7 @@
           "evidenceLevel": "Watch",
           "sourceClass": "authoritative-media"
         },
-        "evidenceCount": 2,
+        "evidenceCount": 3,
         "signals": [
           [
             "Watch · AUTHORITATIVE-MEDIA",
@@ -41619,7 +41638,7 @@
           "pending": true,
           "title": "eSSD를 AI 추론의 독립 성장축으로 운영",
           "summary": "RAG의 Index·Cache·Document 경로에서 DRAM/CXL과 TLC/QLC eSSD를 어떻게 배치해야 P99 · 신뢰성·Cost/Query가 개선되는가?",
-          "publishedAt": "2026-12-11T20:39:56.506Z"
+          "publishedAt": "2026-12-12T02:26:51.936Z"
         },
         "evidenceCount": 15,
         "signals": [
@@ -41742,7 +41761,7 @@
           "pending": true,
           "title": "AI 경험·Memory Footprint·BOM을 SKU별로 재설계",
           "summary": "AI 서버 수요와 공급 제약이 모바일·PC 메모리 원가로 전이될 때 어떤 고객·SKU·용량 구간을 우선 방어할 것인가?",
-          "publishedAt": "2026-12-11T20:39:56.506Z",
+          "publishedAt": "2026-12-12T02:26:51.936Z",
           "evidenceLevel": "Watch",
           "sourceClass": "unclassified"
         },
@@ -42004,7 +42023,7 @@
           "pending": true,
           "title": "검증 결과를 반복 가능한 공동사업 패키지로 전환",
           "summary": "AI 개발사·데이터센터·OEM·컨설팅 파트너를 어떤 RACI로 묶어 Pain 진단부터 Qualification·반복주문까지 연결할 것인가?",
-          "publishedAt": "2026-12-11T20:39:56.506Z"
+          "publishedAt": "2026-12-12T02:26:51.936Z"
         },
         "evidenceCount": 7,
         "signals": [
