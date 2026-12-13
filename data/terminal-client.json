@@ -1,9 +1,9 @@
 {
   "schemaVersion": "1.0",
   "clientArtifact": true,
-  "runId": "49020853374",
-  "generatedAt": "2026-12-12T20:31:08.989Z",
-  "expiresAt": "2026-12-13T22:31:06.671Z",
+  "runId": "49054227963",
+  "generatedAt": "2026-12-13T02:20:38.220Z",
+  "expiresAt": "2026-12-14T04:20:36.402Z",
   "collectedAt": "2026-12-02T02:45:24Z",
   "providers": {
     "openbb": {
@@ -67,7 +67,7 @@
     }
   ],
   "memo": {
-    "asOf": "2026-12-12",
+    "asOf": "2026-12-13",
     "verdict": {
       "sector": "글로벌 메모리 업종",
       "stance": {
@@ -75,14 +75,14 @@
         "label": "비중축소",
         "labelEn": "Underweight"
       },
-      "composite": 0.05,
+      "composite": -0.05,
       "conviction": {
         "id": "low",
         "label": "낮음"
       },
       "coverage": 100,
       "headline": "글로벌 메모리 업종 비중축소",
-      "summary": "우호 이익 모멘텀, AI 수요, 중국·환율 위험 / 부담 메모리 가격 사이클, 주가 위치·기대 반영 / 점검 지표 경고 2개 · 폐기 조건 2개",
+      "summary": "우호 이익 모멘텀, AI 수요 / 부담 메모리 가격 사이클, 주가 위치·기대 반영 / 점검 지표 경고 2개 · 폐기 조건 2개",
       "tactic": "비중 축소 · 재고와 가격 반등 확인 전 신규 매수 자제",
       "override": "논지 폐기 조건 2개 충족 → 중립에서 한 단계 하향",
       "keyMessages": [
@@ -109,18 +109,18 @@
         }
       ],
       "change": {
-        "direction": "up",
+        "direction": "down",
         "prior": {
-          "asOf": "2026-12-11",
-          "composite": -0.05,
+          "asOf": "2026-12-12",
+          "composite": 0.05,
           "stance": "underweight",
           "conviction": "low",
           "kills": 2,
           "warns": 2
         },
         "items": [
-          "종합 점수 −0.05 → +0.05",
-          "중국·환율 위험 0 → +1"
+          "종합 점수 +0.05 → −0.05",
+          "중국·환율 위험 +1 → 0"
         ]
       }
     },
@@ -175,9 +175,9 @@
         "id": "risk",
         "label": "중국·환율 위험",
         "weight": 0.1,
-        "score": 1,
-        "weighted": 0.1,
-        "verdict": "중국 신호 13 · 환율 위험 제한적",
+        "score": 0,
+        "weighted": 0,
+        "verdict": "중국 신호 17 · 환율 위험 제한적",
         "soWhat": "외생 위험이 판단을 바꿀 수준 아님"
       }
     ],
@@ -192,7 +192,7 @@
         "status": "kill",
         "statusLabel": "폐기 조건",
         "rationale": "현물가 하락 전환은 계약가 둔화의 선행 신호",
-        "asOf": "2026-12-12",
+        "asOf": "2026-12-13",
         "source": "TrendForce 공개 테이블 자체 축적 히스토리"
       },
       {
@@ -205,7 +205,7 @@
         "status": "ok",
         "statusLabel": "정상",
         "rationale": "NAND 레버리지 종목 이익 추정 하향 경로",
-        "asOf": "2026-12-12",
+        "asOf": "2026-12-13",
         "source": "TrendForce 공개 테이블 자체 축적 히스토리"
       },
       {
@@ -310,7 +310,7 @@
         "id": "bull",
         "label": "Bull",
         "title": "공급 제약이 이익으로 추가 전이",
-        "probability": 12,
+        "probability": 10,
         "reference": "바스켓 52주 고점 대비 −59.3% · 1년 +187%",
         "watch": [
           {
@@ -377,7 +377,7 @@
         "id": "bear",
         "label": "Bear",
         "title": "재고 증가와 가격 하락이 동시 진행",
-        "probability": 38,
+        "probability": 40,
         "reference": "바스켓 가용 이력 최대 낙폭 중앙값 −64.7% · 하방 크기 참고",
         "watch": [
           {
@@ -405,15 +405,6 @@
       }
     ],
     "catalysts": [
-      {
-        "date": "2026-12-11",
-        "label": "CapEx·Capacity·장기 물량",
-        "title": "메모리 벽 확장: AI용 Sandisk의 고대역폭 플래시 뒤에 ...",
-        "source": "sandisk.com",
-        "sourceClass": "official",
-        "url": "https://www.sandisk.com/company/newsroom/blogs/2025/scaling-beyond-the-wall-inside-sandisks-high-bandwidth-flash-for-ai",
-        "priority": "분기 점검"
-      },
       {
         "date": "2026-12-10",
         "label": "CapEx·Capacity·장기 물량",
@@ -476,6 +467,15 @@
         "sourceClass": "official",
         "url": "https://news.skhynix.com/en/fab-facility-investment-2026",
         "priority": "분기 점검"
+      },
+      {
+        "date": "2026-08-05",
+        "label": "Customer Silicon · Memory Requirement",
+        "title": "Accelerating AI Infrastructure with Marvell Structera A and SK hynix CXL Memory: Enabling Efficient Near-Memory Processing",
+        "source": "Marvell Custom HBM Compute",
+        "sourceClass": "official",
+        "url": "https://www.marvell.com/blogs/accelerating-ai-infrastructure-marvell-structera-sk-hynix-cxl-memory.html",
+        "priority": "즉시 반영"
       }
     ],
     "basket": {
@@ -908,6 +908,14 @@
       {
         "asOf": "2026-12-12",
         "composite": 0.05,
+        "stance": "underweight",
+        "conviction": "low",
+        "kills": 2,
+        "warns": 2
+      },
+      {
+        "asOf": "2026-12-13",
+        "composite": -0.05,
         "stance": "underweight",
         "conviction": "low",
         "kills": 2,
@@ -1450,7 +1458,7 @@
         "yearHigh": 2987000,
         "yearLow": 525000,
         "spark": [
-          2505928.75,
+          2505928.5,
           2860976,
           2577526.5,
           2510832.5,
@@ -1459,8 +1467,8 @@
           2144015.5,
           1809564.88,
           2042013,
-          1730120.5,
-          1794853,
+          1730120.63,
+          1794852.88,
           1725216.5,
           1520230.63,
           1296609.63,
@@ -1469,10 +1477,10 @@
           1394689,
           1397631.38,
           1562404.75,
-          1630079.5,
-          1658522.63,
+          1630079.63,
+          1658522.5,
           1638906.75,
-          1655580.13,
+          1655580.25,
           1621604,
           1660844.25,
           1565686.63,
@@ -1745,7 +1753,7 @@
         "yearLow": 101000,
         "spark": [
           304381.69,
-          352002.69,
+          352002.72,
           317495.84,
           309140.69,
           304225.91,
@@ -39879,7 +39887,7 @@
       "kind": "현물",
       "last": 54.833,
       "asOf": "2026-12-11",
-      "ageDays": 1,
+      "ageDays": 2,
       "chg30": -8.97,
       "chg90": 0.92,
       "chg365": 101.59,
@@ -39954,7 +39962,7 @@
       "kind": "현물",
       "last": 70.625,
       "asOf": "2026-12-11",
-      "ageDays": 1,
+      "ageDays": 2,
       "chg30": -11.57,
       "chg90": -21.96,
       "chg365": 55.22,
@@ -40029,7 +40037,7 @@
       "kind": "현물",
       "last": 40.321,
       "asOf": "2026-12-11",
-      "ageDays": 1,
+      "ageDays": 2,
       "chg30": -10.18,
       "chg90": -10.95,
       "chg365": 141.02,
@@ -44792,6 +44800,17 @@
         "url": "https://www.digitimes.com/news/a20261207VL216/hbm3e-cxmt-sk-hynix-hbm-samsung.html"
       },
       {
+        "date": "2026-11-17",
+        "institution": "BofA Securities",
+        "label": "CHINA COMPETITION",
+        "title": "NAND Spot Prices Reverse Course, Sliding 20% in 2 Weeks amid ...",
+        "summary": "After rising alongside DRAM amid the AI boom, NAND prices are showing signs of a reversal. According to Seoul Economic Daily , citing Bank of America, NAND is particularly vulnerable to a correction in the current memory upcycle, with 512Gb wafer prices plu...",
+        "insight": "SKHY는 중국 업체의 매출·캐파 전망을 범용 DRAM과 NAND 가격 방어, 고객 승인 변화에 연결해 봐야 합니다.",
+        "reversalKpi": "공식 캐파, 고객 인증, contract 가격",
+        "source": "trendforce.com",
+        "url": "https://www.trendforce.com/news/2026/11/17/news-nand-spot-prices-reverse-course-sliding-20-in-2-weeks-amid-weak-consumer-demand-ymtc-competition/"
+      },
+      {
         "date": "2026-08-14",
         "institution": "Goldman Sachs",
         "label": "NAND & eSSD",
@@ -44825,7 +44844,7 @@
         "url": "https://www.cnbc.com/video/2026/07/20/weakness-in-memory-has-created-an-interesting-entry-point-says-morgan-stanleys-joseph-moore.html"
       }
     ],
-    "institutions": 7
+    "institutions": 8
   },
   "screener": {
     "asOf": "2026-12-02T02:45:24Z",
@@ -47988,6 +48007,22 @@
     "verified": [
       {
         "date": "2026-12-12",
+        "title": "Solidigm, 새로운 공동 CEO Xin Guo와 Richard Chin 발표",
+        "source": "news.solidigm.com",
+        "url": "https://news.solidigm.com/en-WW/266116-solidigm-announces-new-co-ceos-xin-guo-and-richard-chin/",
+        "category": "nand",
+        "lang": "ko"
+      },
+      {
+        "date": "2026-12-12",
+        "title": "CXMT DDR5 RAM: 가격, 전체 라인업, 내역 및 구매처",
+        "source": "originalpricing.com",
+        "url": "https://originalpricing.com/cxmt-ddr5-ram-price/",
+        "category": "dram",
+        "lang": "ko"
+      },
+      {
+        "date": "2026-12-12",
         "title": "Corsair는 구겨진 종이에 1,000달러짜리 64GB 메모리 키트를 포장하여 우편함에 보관함",
         "source": "tomshardware.com",
         "url": "https://www.tomshardware.com/pc-components/ram/corsair-packs-usd1-000-64gb-memory-kit-in-crumpled-paper-and-leaves-it-in-mailbox-carrier-drops-ddr5-in-mailbox-despite-absolutely-required-mandatory-in-person-signature",
@@ -48024,14 +48059,6 @@
         "source": "technews.tw",
         "url": "https://technews.tw/2026/12/12/aiyo-holdings-fpim-series/",
         "category": "aidemand",
-        "lang": "ko"
-      },
-      {
-        "date": "2026-12-11",
-        "title": "메모리 벽 확장: AI용 Sandisk의 고대역폭 플래시 뒤에 ..",
-        "source": "sandisk.com",
-        "url": "https://www.sandisk.com/company/newsroom/blogs/2025/scaling-beyond-the-wall-inside-sandisks-high-bandwidth-flash-for-ai",
-        "category": "nand",
         "lang": "ko"
       },
       {
@@ -48115,19 +48142,27 @@
         "lang": "ko"
       },
       {
-        "date": "2026-12-10",
-        "title": "뉴스 아카이브 | 솔리다임 뉴스룸",
-        "source": "news.solidigm.com",
-        "url": "https://news.solidigm.com/en-WW/releases/",
-        "category": "nand",
-        "lang": "ko"
-      },
-      {
         "date": "2026-12-09",
         "title": "NAND 가격이 치솟으면서 2025년 글로벌 소매 SSD 출하량이 19% 감소했음",
         "source": "tomshardware.com",
         "url": "https://www.tomshardware.com/pc-components/ssds/global-retail-ssd-shipments-fell-19-percent-in-2025-amid-sky-high-nand-prices-seven-of-the-top-10-brands-are-now-chinese-as-smaller-firms-get-pushed-out",
         "category": "nand",
+        "lang": "ko"
+      },
+      {
+        "date": "2026-12-09",
+        "title": "오늘 마이크론의 환매 창이 열립니다: 왜 현금 장벽이 ..",
+        "source": "fool.com",
+        "url": "https://www.fool.com/investing/2026/12/09/micron-s-buyback-window-opens-today-why-a-wall-of-cash-could-put-a-floor-under-the-stock/",
+        "category": "hbm",
+        "lang": "ko"
+      },
+      {
+        "date": "2026-12-09",
+        "title": "오늘 마이크론 주식이 갑자기 터진 이유 | 가지각색의 바보",
+        "source": "fool.com",
+        "url": "https://www.fool.com/investing/2026/12/09/why-micron-stock-suddenly-popped-today/",
+        "category": "hbm",
         "lang": "ko"
       },
       {
@@ -48155,11 +48190,27 @@
         "lang": "ko"
       },
       {
+        "date": "2026-11-25",
+        "title": "The state of China's memory industry in 2026 — CXMT and YMTC are ...",
+        "source": "tomshardware.com",
+        "url": "https://www.tomshardware.com/tech-industry/semiconductors/the-state-of-chinas-memory-industry-in-2026-cxmt-and-ymtc-are-booming-but-hbm-remains-a-headache",
+        "category": "nand",
+        "lang": "ko"
+      },
+      {
         "date": "2026-11-23",
         "title": "Memory supercycle boom could become supercycle bust",
         "source": "blocksandfiles.com",
         "url": "https://www.blocksandfiles.com/ai-ml/2026/11/23/memory-supercycle-boom-could-become-supercycle-bust/5311568",
         "category": "aidemand",
+        "lang": "ko"
+      },
+      {
+        "date": "2026-11-17",
+        "title": "NAND Spot Prices Reverse Course, Sliding 20% in 2 Weeks amid ...",
+        "source": "trendforce.com",
+        "url": "https://www.trendforce.com/news/2026/11/17/news-nand-spot-prices-reverse-course-sliding-20-in-2-weeks-amid-weak-consumer-demand-ymtc-competition/",
+        "category": "nand",
         "lang": "ko"
       }
     ],
