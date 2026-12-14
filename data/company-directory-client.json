@@ -1,8 +1,8 @@
 {
   "schemaVersion": "1.0",
   "clientArtifact": true,
-  "runId": "49148569863",
-  "generatedAt": "2026-12-13T18:58:51.595Z",
+  "runId": "49185484695",
+  "generatedAt": "2026-12-14T00:44:28.421Z",
   "automation": {
     "registry": "data/accounts.json",
     "companyFacts": "data/company-intelligence.json",
@@ -619,7 +619,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-07-31",
-        "ageDays": 135
+        "ageDays": 136
       }
     },
     {
@@ -937,7 +937,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-08-29",
-        "ageDays": 106
+        "ageDays": 107
       }
     },
     {
@@ -1724,7 +1724,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-09-02",
-        "ageDays": 102
+        "ageDays": 103
       }
     },
     {
@@ -2008,7 +2008,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-08-29",
-        "ageDays": 106
+        "ageDays": 107
       }
     },
     {
@@ -2842,7 +2842,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-08-27",
-        "ageDays": 108
+        "ageDays": 109
       }
     },
     {
@@ -3436,7 +3436,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-08-29",
-        "ageDays": 106
+        "ageDays": 107
       }
     },
     {
@@ -4537,7 +4537,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-08-27",
-        "ageDays": 108
+        "ageDays": 109
       }
     },
     {
@@ -5099,7 +5099,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-08-27",
-        "ageDays": 108
+        "ageDays": 109
       }
     },
     {
@@ -5544,7 +5544,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-07-08",
-        "ageDays": 158
+        "ageDays": 159
       }
     },
     {
@@ -5780,7 +5780,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-08-29",
-        "ageDays": 106
+        "ageDays": 107
       }
     },
     {
@@ -5898,7 +5898,17 @@
             "sourceId": "google-cloud-next26-tpu8"
           }
         ],
-        "painAxes": [],
+        "painAxes": [
+          {
+            "id": "package-foundry",
+            "label": "패키징·파운드리",
+            "mentions": 1,
+            "trend": "down",
+            "productIds": [
+              "custom-hbm"
+            ]
+          }
+        ],
         "supplierRelations": [
           {
             "supplierId": "samsung",
@@ -6048,9 +6058,13 @@
       },
       "executiveLens": {
         "question": "칩당 HBM × 인증 물량 × 공급 배분으로 기회 산정 · v10 Compute KGD·I/O·HBM·패키징의 책임과 수율 확정",
-        "painSignals": [],
+        "painSignals": [
+          "패키징·파운드리"
+        ],
         "riskSignals": [],
-        "recommendedProducts": [],
+        "recommendedProducts": [
+          "custom-hbm"
+        ],
         "actions": [
           {
             "phase": "DIAGNOSE",
@@ -6329,13 +6343,13 @@
           {
             "key": "tech:TPU",
             "label": "TPU",
-            "headline": "Google은 맞춤형 HBM5 디자인을 위해 MediaTek을 활용할 수 있습니다.",
-            "url": "https://www.digitimes.com/news/a20261130VL209/google-design-mediatek-hbm-accelerator.html",
+            "headline": "DIGITIMES Insight: Nvidia 폭풍이 TSMC가 아니라 대만을 강타했습니다",
+            "url": "https://www.digitimes.com/news/a20261211PD229/nvidia-taiwan-digitimes-tsmc-supply-chain.html",
             "source": "digitimes.com",
-            "asOf": "2026-11-30",
+            "asOf": "2026-12-13",
             "firstSeen": "2026-10-14",
-            "lastSeen": "2026-11-30",
-            "seenCount": 7
+            "lastSeen": "2026-12-13",
+            "seenCount": 8
           },
           {
             "key": "tech:HBM5",
@@ -6394,8 +6408,8 @@
           "gate": "세대별 물량 동기화율",
           "hold": "지속",
           "firstSeen": "2026-10-14",
-          "lastSeen": "2026-11-30",
-          "evidenceCount": 7,
+          "lastSeen": "2026-12-13",
+          "evidenceCount": 8,
           "evidenceIds": [
             "0oaaau5",
             "1ukcxli",
@@ -6403,11 +6417,12 @@
             "0hbrljh",
             "14d5tdv",
             "0wqlyun",
-            "01me2ud"
+            "01me2ud",
+            "1e7prdm"
           ],
-          "evidence": "Google은 맞춤형 HBM5 디자인을 위해 MediaTek을 활용할 수 있습니다.",
+          "evidence": "DIGITIMES Insight: Nvidia 폭풍이 TSMC가 아니라 대만을 강타했습니다",
           "source": "digitimes.com",
-          "url": "https://www.digitimes.com/news/a20261130VL209/google-design-mediatek-hbm-accelerator.html"
+          "url": "https://www.digitimes.com/news/a20261211PD229/nvidia-taiwan-digitimes-tsmc-supply-chain.html"
         },
         {
           "technology": "HBM5",
@@ -6494,11 +6509,11 @@
             "family": "Google TPU",
             "memoryProfile": "세대 Ramp가 HBM 물량의 선행 지표",
             "relation": "자체 설계",
-            "seenCount": 7,
+            "seenCount": 8,
             "firstSeen": "2026-10-14",
-            "lastSeen": "2026-11-30",
-            "headline": "Google은 맞춤형 HBM5 디자인을 위해 MediaTek을 활용할 수 있습니다.",
-            "url": "https://www.digitimes.com/news/a20261130VL209/google-design-mediatek-hbm-accelerator.html"
+            "lastSeen": "2026-12-13",
+            "headline": "DIGITIMES Insight: Nvidia 폭풍이 TSMC가 아니라 대만을 강타했습니다",
+            "url": "https://www.digitimes.com/news/a20261211PD229/nvidia-taiwan-digitimes-tsmc-supply-chain.html"
           }
         ],
         "coversTraining": true,
@@ -6576,11 +6591,11 @@
           "executionGate": "세대별 물량 동기화율",
           "stage": "SCALE",
           "evidence": {
-            "title": "Google은 맞춤형 HBM5 디자인을 위해 MediaTek을 활용할 수 있습니다.",
+            "title": "DIGITIMES Insight: Nvidia 폭풍이 TSMC가 아니라 대만을 강타했습니다",
             "source": "digitimes.com",
-            "url": "https://www.digitimes.com/news/a20261130VL209/google-design-mediatek-hbm-accelerator.html",
-            "asOf": "2026-11-30",
-            "count": 7
+            "url": "https://www.digitimes.com/news/a20261211PD229/nvidia-taiwan-digitimes-tsmc-supply-chain.html",
+            "asOf": "2026-12-13",
+            "count": 8
           }
         },
         {
@@ -6784,7 +6799,15 @@
           }
         ]
       },
-      "evidence": [],
+      "evidence": [
+        {
+          "title": "DIGITIMES Insight: Nvidia 폭풍이 TSMC가 아니라 대만을 강타",
+          "source": "digitimes.com",
+          "sourceClass": "authoritative-media",
+          "url": "https://www.digitimes.com/news/a20261211pd229/nvidia-taiwan-digitimes-tsmc-supply-chain.html",
+          "date": "2026-12-13"
+        }
+      ],
       "sources": [
         {
           "id": "google-cloud-tpu",
@@ -6863,7 +6886,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-08-27",
-        "ageDays": 108
+        "ageDays": 109
       }
     },
     {
@@ -7384,7 +7407,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-08-27",
-        "ageDays": 108
+        "ageDays": 109
       }
     },
     {
@@ -7982,7 +8005,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-08-27",
-        "ageDays": 108
+        "ageDays": 109
       }
     },
     {
@@ -8101,7 +8124,37 @@
             "sourceId": "nvidia-newsroom"
           }
         ],
-        "painAxes": [],
+        "painAxes": [
+          {
+            "id": "bandwidth",
+            "label": "대역폭",
+            "mentions": 1,
+            "trend": "flat",
+            "productIds": [
+              "custom-hbm",
+              "ai-n-b"
+            ]
+          },
+          {
+            "id": "capacity",
+            "label": "용량",
+            "mentions": 1,
+            "trend": "flat",
+            "productIds": [
+              "ai-d-b",
+              "ai-n-d"
+            ]
+          },
+          {
+            "id": "package-foundry",
+            "label": "패키징·파운드리",
+            "mentions": 1,
+            "trend": "down",
+            "productIds": [
+              "custom-hbm"
+            ]
+          }
+        ],
         "supplierRelations": [
           {
             "supplierId": "skhynix",
@@ -8201,9 +8254,18 @@
       },
       "executiveLens": {
         "question": "Qualification · Ramp · Package Capacity",
-        "painSignals": [],
+        "painSignals": [
+          "대역폭",
+          "용량",
+          "패키징·파운드리"
+        ],
         "riskSignals": [],
-        "recommendedProducts": [],
+        "recommendedProducts": [
+          "custom-hbm",
+          "ai-n-b",
+          "ai-d-b",
+          "ai-n-d"
+        ],
         "actions": [
           {
             "phase": "DIAGNOSE",
@@ -9542,6 +9604,15 @@
         ],
         "statements": [
           {
+            "key": "s:south korea is urging public institutions to buy domestically develope",
+            "text": "South Korea is urging public institutions to buy domestically developed AI chips and plans to give local semiconductors priority in critical infrastructure projects, seeking to help chip designers such as Rebellions and FuriosaAI compete in a market dominated by Nvidia.",
+            "kind": "보도",
+            "attributionVersion": 1,
+            "date": "2026-12-13",
+            "url": "https://www.digitimes.com/news/a20261211VL221/chips-semiconductors-government-data-infrastructure.html",
+            "source": "digitimes.com"
+          },
+          {
             "key": "s:nvidia is expanding its us manufacturing footprint through a network o",
             "text": "Nvidia is expanding its US manufacturing footprint through a network of Taiwanese and international suppliers, with plans to produce up to US$500 billion worth of advanced AI infrastructure in the country, as demand for AI computing capacity drives investment across the semiconductor and data center supply chains.",
             "kind": "보도",
@@ -9575,15 +9646,6 @@
             "attributionVersion": 1,
             "date": "2026-11-19",
             "url": "https://www.digitimes.com/news/a20261119PD210/cooling-demand-ai-chip-development-roadmap.html",
-            "source": "digitimes.com"
-          },
-          {
-            "key": "s:amid nvidia founder jensen huang’s resignation as ceo, taiwan's nstc m",
-            "text": "Amid Nvidia founder Jensen Huang’s resignation as CEO, Taiwan's NSTC Minister Cheng-wen Wu stated that Taiwan must focus on AI hardware standards and developing affordable AI products.",
-            "kind": "보도",
-            "attributionVersion": 1,
-            "date": "2026-11-17",
-            "url": "https://www.digitimes.com/news/a20261116PD238/taiwan-nvidia-jensen-huang-affordable-edge-ai-hardware.html",
             "source": "digitimes.com"
           }
         ]
@@ -9658,6 +9720,27 @@
           "sourceClass": "public",
           "url": "https://news.skhynix.com/en/skhynix-nvidia-partnership-2026",
           "date": "2026-07-25"
+        },
+        {
+          "title": "DIGITIMES Insight: Nvidia 폭풍이 TSMC가 아니라 대만을 강타",
+          "source": "digitimes.com",
+          "sourceClass": "authoritative-media",
+          "url": "https://www.digitimes.com/news/a20261211pd229/nvidia-taiwan-digitimes-tsmc-supply-chain.html",
+          "date": "2026-12-13"
+        },
+        {
+          "title": "정부, 공공기관에 국산 AI 칩 구매 촉구",
+          "source": "digitimes.com",
+          "sourceClass": "authoritative-media",
+          "url": "https://www.digitimes.com/news/a20261211vl221/chips-semiconductors-government-data-infrastructure.html",
+          "date": "2026-12-13"
+        },
+        {
+          "title": "High-band memory capacity bottleneck avoidance by Kioxia and Nvidia",
+          "source": "blocksandfiles.com",
+          "sourceClass": "authoritative-media",
+          "url": "https://www.blocksandfiles.com/flash/2026/11/30/high-band-memory-capacity-bottleneck-avoidance-by-kioxia-and-nvidia/5313350",
+          "date": "2026-11-30"
         }
       ],
       "sources": [
@@ -9812,7 +9895,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-10-13",
-        "ageDays": 61
+        "ageDays": 62
       }
     },
     {
@@ -10503,7 +10586,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-08-27",
-        "ageDays": 108
+        "ageDays": 109
       }
     },
     {
@@ -10781,7 +10864,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-09-10",
-        "ageDays": 94
+        "ageDays": 95
       }
     },
     {
@@ -11194,7 +11277,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-08-27",
-        "ageDays": 108
+        "ageDays": 109
       }
     },
     {
@@ -11543,7 +11626,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-08-27",
-        "ageDays": 108
+        "ageDays": 109
       }
     },
     {
@@ -11983,7 +12066,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-08-29",
-        "ageDays": 106
+        "ageDays": 107
       }
     },
     {
@@ -12104,7 +12187,17 @@
             "sourceId": "tsmc-3dfabric"
           }
         ],
-        "painAxes": [],
+        "painAxes": [
+          {
+            "id": "package-foundry",
+            "label": "패키징·파운드리",
+            "mentions": 1,
+            "trend": "down",
+            "productIds": [
+              "custom-hbm"
+            ]
+          }
+        ],
         "supplierRelations": [],
         "decisionFocus": [
           "선단 노드 양산 램프와 고객 제품 전환",
@@ -12143,7 +12236,9 @@
       },
       "executiveLens": {
         "question": "Node Slot · Yield · Package Allocation",
-        "painSignals": [],
+        "painSignals": [
+          "패키징·파운드리"
+        ],
         "riskSignals": [],
         "recommendedProducts": [],
         "actions": [
@@ -12945,6 +13040,13 @@
       },
       "evidence": [
         {
+          "title": "DIGITIMES Insight: Nvidia 폭풍이 TSMC가 아니라 대만을 강타",
+          "source": "digitimes.com",
+          "sourceClass": "authoritative-media",
+          "url": "https://www.digitimes.com/news/a20261211pd229/nvidia-taiwan-digitimes-tsmc-supply-chain.html",
+          "date": "2026-12-13"
+        },
+        {
           "title": "삼성, TSMC, 테슬라, 텍사스에서 엔지니어 경쟁",
           "source": "digitimes.com",
           "sourceClass": "authoritative-media",
@@ -12988,7 +13090,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-10-13",
-        "ageDays": 61
+        "ageDays": 62
       }
     },
     {
@@ -13528,7 +13630,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-08-29",
-        "ageDays": 106
+        "ageDays": 107
       }
     },
     {
@@ -14458,7 +14560,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-10-13",
-        "ageDays": 61
+        "ageDays": 62
       }
     },
     {
@@ -15508,7 +15610,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-10-08",
-        "ageDays": 66
+        "ageDays": 67
       }
     },
     {
@@ -16864,7 +16966,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-10-13",
-        "ageDays": 61
+        "ageDays": 62
       }
     },
     {
@@ -17334,7 +17436,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-09-09",
-        "ageDays": 95
+        "ageDays": 96
       }
     },
     {
@@ -17630,7 +17732,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-09-02",
-        "ageDays": 102
+        "ageDays": 103
       }
     },
     {
@@ -17874,7 +17976,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-08-29",
-        "ageDays": 106
+        "ageDays": 107
       }
     },
     {
@@ -18193,7 +18295,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-08-11",
-        "ageDays": 124
+        "ageDays": 125
       }
     },
     {
@@ -18450,7 +18552,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-08-29",
-        "ageDays": 106
+        "ageDays": 107
       }
     },
     {
@@ -18678,7 +18780,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-05-26",
-        "ageDays": 201
+        "ageDays": 202
       }
     },
     {
@@ -18888,7 +18990,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-03-16",
-        "ageDays": 272
+        "ageDays": 273
       }
     },
     {
@@ -19141,7 +19243,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-08-24",
-        "ageDays": 111
+        "ageDays": 112
       }
     },
     {
@@ -19464,7 +19566,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-06-01",
-        "ageDays": 195
+        "ageDays": 196
       }
     },
     {
@@ -19687,7 +19789,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-07-31",
-        "ageDays": 135
+        "ageDays": 136
       }
     },
     {
@@ -19989,7 +20091,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-10-13",
-        "ageDays": 61
+        "ageDays": 62
       }
     },
     {
@@ -20264,7 +20366,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-07-31",
-        "ageDays": 135
+        "ageDays": 136
       }
     },
     {
@@ -20473,7 +20575,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-07-31",
-        "ageDays": 135
+        "ageDays": 136
       }
     },
     {
@@ -20736,7 +20838,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-07-31",
-        "ageDays": 135
+        "ageDays": 136
       }
     }
   ],

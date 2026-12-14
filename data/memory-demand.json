@@ -1,12 +1,12 @@
 {
   "schemaVersion": "1.0",
   "clientArtifact": true,
-  "runId": "49148569863",
-  "generatedAt": "2026-12-13T18:58:51.595Z",
+  "runId": "49185484695",
+  "generatedAt": "2026-12-14T00:44:28.421Z",
   "coverage": {
     "companiesObserved": 37,
     "companiesWithDerivedDemand": 31,
-    "derivedRequirements": 124,
+    "derivedRequirements": 125,
     "rules": 40,
     "unmappedTechnologies": []
   },
@@ -1546,6 +1546,24 @@
           "url": "https://technews.tw/2026/12/10/mediatek-integrates-tsmcs-cowos-l-and-intels-emib-technologies/"
         },
         {
+          "technology": "TPU",
+          "systemShift": "자체 실리콘 세대 Ramp가 외부 조달과 병행",
+          "memoryNeed": "세대 일정에 동기화된 Capacity와 Package",
+          "productAxis": "HBM",
+          "stage": "SCALE",
+          "gate": "세대별 물량 동기화율",
+          "hold": "관측",
+          "firstSeen": "2026-12-13",
+          "lastSeen": "2026-12-13",
+          "evidenceCount": 1,
+          "evidenceIds": [
+            "1e7prdm"
+          ],
+          "evidence": "DIGITIMES Insight: Nvidia 폭풍이 TSMC가 아니라 대만을 강타했습니다",
+          "source": "digitimes.com",
+          "url": "https://www.digitimes.com/news/a20261211PD229/nvidia-taiwan-digitimes-tsmc-supply-chain.html"
+        },
+        {
           "technology": "Silicon Photonics",
           "systemShift": "데이터 이동 방식이 전기에서 광으로 이동",
           "memoryNeed": "이동 비용이 낮아진 만큼 용량 계층의 위치가 재조정",
@@ -2074,8 +2092,8 @@
           "gate": "세대별 물량 동기화율",
           "hold": "지속",
           "firstSeen": "2026-10-14",
-          "lastSeen": "2026-11-30",
-          "evidenceCount": 7,
+          "lastSeen": "2026-12-13",
+          "evidenceCount": 8,
           "evidenceIds": [
             "0oaaau5",
             "1ukcxli",
@@ -2083,11 +2101,12 @@
             "0hbrljh",
             "14d5tdv",
             "0wqlyun",
-            "01me2ud"
+            "01me2ud",
+            "1e7prdm"
           ],
-          "evidence": "Google은 맞춤형 HBM5 디자인을 위해 MediaTek을 활용할 수 있습니다.",
+          "evidence": "DIGITIMES Insight: Nvidia 폭풍이 TSMC가 아니라 대만을 강타했습니다",
           "source": "digitimes.com",
-          "url": "https://www.digitimes.com/news/a20261130VL209/google-design-mediatek-hbm-accelerator.html"
+          "url": "https://www.digitimes.com/news/a20261211PD229/nvidia-taiwan-digitimes-tsmc-supply-chain.html"
         },
         {
           "technology": "HBM5",
@@ -2753,6 +2772,25 @@
       "weight": 31
     },
     {
+      "memoryNeed": "세대 일정에 동기화된 Capacity와 Package",
+      "productAxis": "HBM",
+      "stage": "SCALE",
+      "gate": "세대별 물량 동기화율",
+      "technologies": [
+        "TPU"
+      ],
+      "accountCount": 6,
+      "accounts": [
+        "amd",
+        "google",
+        "intel",
+        "mediatek",
+        "nvidia",
+        "tsmc"
+      ],
+      "weight": 17
+    },
+    {
       "memoryNeed": "풀링 가능한 공유 용량 계층과 낮은 지연",
       "productAxis": "AI-DRAM · CXL",
       "stage": "POC",
@@ -2788,24 +2826,6 @@
         "tsmc"
       ],
       "weight": 19
-    },
-    {
-      "memoryNeed": "세대 일정에 동기화된 Capacity와 Package",
-      "productAxis": "HBM",
-      "stage": "SCALE",
-      "gate": "세대별 물량 동기화율",
-      "technologies": [
-        "TPU"
-      ],
-      "accountCount": 5,
-      "accounts": [
-        "amd",
-        "google",
-        "mediatek",
-        "nvidia",
-        "tsmc"
-      ],
-      "weight": 15
     },
     {
       "memoryNeed": "저전력 우선의 메모리 구성",
