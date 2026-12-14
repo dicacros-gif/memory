@@ -1,9 +1,9 @@
 {
   "schemaVersion": "1.0",
   "clientArtifact": true,
-  "runId": "49225582852",
-  "generatedAt": "2026-12-14T06:33:30.805Z",
-  "expiresAt": "2026-12-15T08:33:28.515Z",
+  "runId": "49282119058",
+  "generatedAt": "2026-12-14T12:21:30.070Z",
+  "expiresAt": "2026-12-15T14:21:28.333Z",
   "collectedAt": "2026-12-02T02:45:24Z",
   "providers": {
     "openbb": {
@@ -90,14 +90,14 @@
           "id": "price",
           "label": "메모리 가격 사이클",
           "score": -1,
-          "verdict": "현물가 90일 +0.1% · 30일 −4.0% → 보합 지속 · 속도 둔화",
+          "verdict": "현물가 90일 +0.1% · 30일 −4.2% → 보합 지속 · 속도 둔화",
           "soWhat": "가격 하락 전환 · 이익 추정 하향 경로"
         },
         {
           "id": "positioning",
           "label": "주가 위치·기대 반영",
           "score": -1,
-          "verdict": "메모리 바스켓 52주 고점 대비 −58.2% · 200일선 대비 −26.5% → 고점 대비 급락 지속 · 사이클 정점 선반영 패턴",
+          "verdict": "메모리 바스켓 52주 고점 대비 −58.4% · 200일선 대비 −26.8% → 고점 대비 급락 지속 · 사이클 정점 선반영 패턴",
           "soWhat": "주가가 가격 지표보다 먼저 하락 · 가격 지표 유지 시 괴리 해소 여지, 가격 하락 전환 시 추가 하락 위험"
         },
         {
@@ -128,7 +128,7 @@
         "weight": 0.25,
         "score": -1,
         "weighted": -0.25,
-        "verdict": "현물가 90일 +0.1% · 30일 −4.0% → 보합 지속 · 속도 둔화",
+        "verdict": "현물가 90일 +0.1% · 30일 −4.2% → 보합 지속 · 속도 둔화",
         "soWhat": "가격 하락 전환 · 이익 추정 하향 경로"
       },
       {
@@ -155,7 +155,7 @@
         "weight": 0.15,
         "score": 0,
         "weighted": 0,
-        "verdict": "EPS 추정치 90일 +1.9% · 목표가 상승여력 +150%",
+        "verdict": "EPS 추정치 90일 +1.9% · 목표가 상승여력 +151%",
         "soWhat": "추정치 정체 · 실적 발표에서 방향 확인 필요"
       },
       {
@@ -164,7 +164,7 @@
         "weight": 0.15,
         "score": -1,
         "weighted": -0.15,
-        "verdict": "메모리 바스켓 52주 고점 대비 −58.2% · 200일선 대비 −26.5% → 고점 대비 급락 지속 · 사이클 정점 선반영 패턴",
+        "verdict": "메모리 바스켓 52주 고점 대비 −58.4% · 200일선 대비 −26.8% → 고점 대비 급락 지속 · 사이클 정점 선반영 패턴",
         "soWhat": "주가가 가격 지표보다 먼저 하락 · 가격 지표 유지 시 괴리 해소 여지, 가격 하락 전환 시 추가 하락 위험",
         "note": "배수는 터미널 참고 지표 (N.M.·추정치 지연이 잦아 점수 미반영) · 가격 위치를 기대 반영의 대용 지표로 사용"
       },
@@ -174,7 +174,7 @@
         "weight": 0.1,
         "score": 0,
         "weighted": 0,
-        "verdict": "중국 신호 22 · 환율 위험 제한적",
+        "verdict": "중국 신호 21 · 환율 위험 제한적",
         "soWhat": "외생 위험이 판단을 바꿀 수준 아님"
       }
     ],
@@ -182,8 +182,8 @@
       {
         "id": "dram-spot-30d",
         "label": "DRAM 현물가 30일 변화",
-        "value": -10.12,
-        "display": "−10.1%",
+        "value": -10.4,
+        "display": "−10.4%",
         "warn": "< 0%",
         "kill": "≤ −5%",
         "status": "kill",
@@ -291,8 +291,8 @@
       {
         "id": "basket-drawdown",
         "label": "메모리 바스켓 52주 고점 대비",
-        "value": -58.2,
-        "display": "−58.2%",
+        "value": -58.4,
+        "display": "−58.4%",
         "warn": "< −15%",
         "kill": "≤ −30%",
         "status": "kill",
@@ -308,7 +308,7 @@
         "label": "Bull",
         "title": "공급 제약이 이익으로 추가 전이",
         "probability": 10,
-        "reference": "바스켓 52주 고점 대비 −58.2% · 1년 +183%",
+        "reference": "바스켓 52주 고점 대비 −58.4% · 1년 +182%",
         "watch": [
           {
             "id": "dram-contract-mom",
@@ -345,12 +345,12 @@
         "label": "Base",
         "title": "가격 상승 속도 둔화 · 이익 레벨 유지",
         "probability": 50,
-        "reference": "현물가 30일 DRAM −10.1% · NAND +2.1%",
+        "reference": "현물가 30일 DRAM −10.4% · NAND +2.1%",
         "watch": [
           {
             "id": "dram-spot-30d",
             "label": "DRAM 현물가 30일 변화",
-            "display": "−10.1%",
+            "display": "−10.4%",
             "status": "kill",
             "statusLabel": "폐기 조건"
           },
@@ -387,14 +387,14 @@
           {
             "id": "dram-spot-30d",
             "label": "DRAM 현물가 30일 변화",
-            "display": "−10.1%",
+            "display": "−10.4%",
             "status": "kill",
             "statusLabel": "폐기 조건"
           },
           {
             "id": "basket-drawdown",
             "label": "메모리 바스켓 52주 고점 대비",
-            "display": "−58.2%",
+            "display": "−58.4%",
             "status": "kill",
             "statusLabel": "폐기 조건"
           }
@@ -485,11 +485,11 @@
         "Kioxia"
       ],
       "asOf": "2026-12-14",
-      "vsMa200": -26.5,
-      "ret1y": 182.9,
-      "ret3m": -34.2,
+      "vsMa200": -26.8,
+      "ret1y": 181.8,
+      "ret3m": -34.5,
       "ret1m": -6.7,
-      "fromHigh52": -58.2,
+      "fromHigh52": -58.4,
       "volatility": 94.8,
       "maxDrawdown": -64.7
     },
@@ -937,7 +937,7 @@
   },
   "estimates": {
     "count": 5,
-    "upsideMedian": 150.4,
+    "upsideMedian": 151.3,
     "upsideCount": 4,
     "targetsWithheld": [
       {
@@ -953,7 +953,7 @@
     "rows": [
       {
         "symbol": "000660.KS",
-        "upside": 150.84,
+        "upside": 151.89,
         "targetStatus": "ok",
         "targetNote": null,
         "rev90": 1.88,
@@ -964,7 +964,7 @@
       },
       {
         "symbol": "005930.KS",
-        "upside": 150,
+        "upside": 150.71,
         "targetStatus": "ok",
         "targetNote": null,
         "rev90": -2.04,
@@ -1017,7 +1017,7 @@
       "같은 세션 OpenBB 시세가 크롤 종가와 5% 넘게 다르면 경고"
     ],
     "counts": {
-      "target-stale": 25,
+      "target-stale": 24,
       "target-thin": 7,
       "multiple-nm": 6
     },
@@ -1193,12 +1193,6 @@
       {
         "kind": "target-stale",
         "symbol": "300476.SZ",
-        "date": null,
-        "detail": "목표가 상승여력 미표시 · 현재가가 최저 목표가보다 20% 넘게 낮음 · 목표가가 주가 하락 이전 기준일 가능성"
-      },
-      {
-        "kind": "target-stale",
-        "symbol": "600183.SS",
         "date": null,
         "detail": "목표가 상승여력 미표시 · 현재가가 최저 목표가보다 20% 넘게 낮음 · 목표가가 주가 하락 이전 기준일 가능성"
       },
@@ -1444,18 +1438,18 @@
         "status": "unchecked"
       },
       "price": {
-        "last": 1196000,
+        "last": 1191000,
         "asOf": "2026-12-14",
         "status": "ok",
-        "ret1d": 2.66,
-        "ret1w": -3.08,
-        "ytd": 87.69,
-        "ret1m": 0.3,
-        "ret3m": -34.2,
-        "ret6m": -42,
-        "ret1y": 119,
-        "fromHigh52": -58.2,
-        "vsMa200": -21.7,
+        "ret1d": 2.23,
+        "ret1w": -3.48,
+        "ytd": 86.91,
+        "ret1m": -0.2,
+        "ret3m": -34.5,
+        "ret6m": -42.2,
+        "ret1y": 118.1,
+        "fromHigh52": -58.4,
+        "vsMa200": -22,
         "volatility": 83.8,
         "maxDrawdown": -64.7,
         "volume": 1858556,
@@ -1463,7 +1457,7 @@
         "yearHigh": 2987000,
         "yearLow": 525000,
         "spark": [
-          2570661,
+          2570660.75,
           2621662.25,
           2599104,
           2144996.5,
@@ -1471,18 +1465,18 @@
           2036128.25,
           2138131,
           1876258.75,
-          1806622.38,
-          1800737.75,
+          1806622.5,
+          1800737.63,
           1882143.63,
-          1781121.88,
+          1781121.75,
           1374092.25,
-          1685004.13,
-          1546712,
-          1466286.88,
+          1685004,
+          1546712.13,
+          1466287,
           1392727.38,
           1475114.13,
           1613406,
-          1471191,
+          1471190.88,
           1696773.63,
           1645772.25,
           1696773.63,
@@ -1522,7 +1516,7 @@
           1234000,
           1229000,
           1165000,
-          1196000
+          1191000
         ]
       },
       "signal": {
@@ -1561,8 +1555,8 @@
         "targetMedian": 3000000,
         "targetHigh": 4700000,
         "targetLow": 1350000,
-        "upside": 150.84,
-        "rawUpside": 150.84,
+        "upside": 151.89,
+        "rawUpside": 151.89,
         "quality": "ok",
         "qualityNote": null,
         "rating": "strong_buy",
@@ -1596,7 +1590,7 @@
       },
       "earnings": {
         "date": "2027-01-27",
-        "days": 44,
+        "days": 43,
         "epsAverage": 118318.305,
         "epsLow": 109775.58,
         "epsHigh": 133655,
@@ -1667,7 +1661,7 @@
         "institutions": 739
       },
       "scan": {
-        "rsi": 47.7,
+        "rsi": 47.4,
         "flags": []
       },
       "backtest": {
@@ -1683,9 +1677,9 @@
           "exposure": 67
         },
         "buyHold": {
-          "totalReturn": 1046.9,
-          "cagr": 73,
-          "sharpe": 1.22,
+          "totalReturn": 1042.1,
+          "cagr": 72.8,
+          "sharpe": 1.21,
           "maxDrawdown": -64.7
         },
         "position": "현금",
@@ -1732,18 +1726,18 @@
         "status": "unchecked"
       },
       "price": {
-        "last": 176000,
+        "last": 175500,
         "asOf": "2026-12-14",
         "status": "ok",
-        "ret1d": 0.06,
-        "ret1w": -5.12,
-        "ytd": 49.81,
-        "ret1m": -14.6,
-        "ret3m": -33.4,
-        "ret6m": -40.1,
-        "ret1y": 74.6,
-        "fromHigh52": -50.6,
-        "vsMa200": -26.5,
+        "ret1d": -0.23,
+        "ret1w": -5.39,
+        "ytd": 49.38,
+        "ret1m": -14.8,
+        "ret3m": -33.6,
+        "ret6m": -40.2,
+        "ret1y": 74.1,
+        "fromHigh52": -50.7,
+        "vsMa200": -26.8,
         "volatility": 65.5,
         "maxDrawdown": -52,
         "volume": 7491329,
@@ -1810,7 +1804,7 @@
           185500,
           182400,
           175900,
-          176000
+          175500
         ]
       },
       "signal": {
@@ -1849,8 +1843,8 @@
         "targetMedian": 440000,
         "targetHigh": 690000,
         "targetLow": 213000,
-        "upside": 150,
-        "rawUpside": 150,
+        "upside": 150.71,
+        "rawUpside": 150.71,
         "quality": "ok",
         "qualityNote": null,
         "rating": "strong_buy",
@@ -1884,7 +1878,7 @@
       },
       "earnings": {
         "date": "2027-01-27",
-        "days": 44,
+        "days": 43,
         "epsAverage": 16616.555,
         "epsLow": 15008.783,
         "epsHigh": 18498.37,
@@ -1955,7 +1949,7 @@
         "institutions": 757
       },
       "scan": {
-        "rsi": 39.8,
+        "rsi": 39.5,
         "flags": []
       },
       "backtest": {
@@ -1971,8 +1965,8 @@
           "exposure": 62
         },
         "buyHold": {
-          "totalReturn": 196.9,
-          "cagr": 27.7,
+          "totalReturn": 196.1,
+          "cagr": 27.6,
           "sharpe": 0.76,
           "maxDrawdown": -52
         },
@@ -2172,7 +2166,7 @@
       },
       "earnings": {
         "date": "2026-12-17",
-        "days": 3,
+        "days": 2,
         "epsAverage": 38.25305,
         "epsLow": 35.85,
         "epsHigh": 40.2,
@@ -2812,7 +2806,7 @@
       },
       "earnings": {
         "date": "2027-02-10",
-        "days": 58,
+        "days": 57,
         "epsAverage": 7.14154,
         "epsLow": 7,
         "epsHigh": 7.51,
@@ -3441,7 +3435,7 @@
       },
       "earnings": {
         "date": "2027-01-28",
-        "days": 45,
+        "days": 44,
         "epsAverage": 5.87291,
         "epsLow": 5.76,
         "epsHigh": 6.26963,
@@ -3918,18 +3912,18 @@
         "status": "unchecked"
       },
       "price": {
-        "last": 8854,
+        "last": 8820,
         "asOf": "2026-12-14",
         "status": "ok",
-        "ret1d": 1.19,
-        "ret1w": -12.68,
-        "ytd": 154.98,
-        "ret1m": -4.8,
-        "ret3m": -53.7,
-        "ret6m": -65.2,
-        "ret1y": 182.9,
-        "fromHigh52": -75.5,
-        "vsMa200": -42.8,
+        "ret1d": 0.8,
+        "ret1w": -13.02,
+        "ytd": 154,
+        "ret1m": -5.2,
+        "ret3m": -53.8,
+        "ret6m": -65.3,
+        "ret1y": 181.8,
+        "fromHigh52": -75.6,
+        "vsMa200": -43,
         "volatility": 106.1,
         "maxDrawdown": -80.9,
         "volume": 61772400,
@@ -3996,7 +3990,7 @@
           10140,
           9377,
           8750,
-          8854
+          8820
         ]
       },
       "signal": {
@@ -4036,7 +4030,7 @@
         "targetHigh": 52000,
         "targetLow": 15600,
         "upside": null,
-        "rawUpside": 264.24,
+        "rawUpside": 265.65,
         "quality": "stale",
         "qualityNote": "현재가가 최저 목표가보다 20% 넘게 낮음 · 목표가가 주가 하락 이전 기준일 가능성",
         "rating": "buy",
@@ -4070,7 +4064,7 @@
       },
       "earnings": {
         "date": "2027-01-28",
-        "days": 45,
+        "days": 44,
         "epsAverage": null,
         "epsLow": null,
         "epsHigh": null,
@@ -4135,7 +4129,7 @@
         "institutions": 493
       },
       "scan": {
-        "rsi": 43.1,
+        "rsi": 42.9,
         "flags": []
       },
       "backtest": {
@@ -4151,8 +4145,8 @@
           "exposure": 85
         },
         "buyHold": {
-          "totalReturn": 321,
-          "cagr": 261.3,
+          "totalReturn": 319.4,
+          "cagr": 260.1,
           "sharpe": 1.7,
           "maxDrawdown": -80.9
         },
@@ -4200,18 +4194,18 @@
         "status": "unchecked"
       },
       "price": {
-        "last": 517.24,
+        "last": 517.01,
         "asOf": "2026-12-14",
         "status": "ok",
-        "ret1d": -0.91,
-        "ret1w": -3.14,
-        "ytd": 12.77,
+        "ret1d": -0.95,
+        "ret1w": -3.18,
+        "ytd": 12.72,
         "ret1m": -6.5,
         "ret3m": -20.2,
         "ret6m": -16.4,
-        "ret1y": 21,
+        "ret1y": 20.9,
         "fromHigh52": -44.7,
-        "vsMa200": -14.3,
+        "vsMa200": -14.4,
         "volatility": 57.6,
         "maxDrawdown": -53.5,
         "volume": 4439777,
@@ -4278,7 +4272,7 @@
           534,
           530.98,
           521.99,
-          517.24
+          517.01
         ]
       },
       "signal": {
@@ -4317,8 +4311,8 @@
         "targetMedian": 783.2,
         "targetHigh": 1380,
         "targetLow": 450,
-        "upside": 51.42,
-        "rawUpside": 51.42,
+        "upside": 51.49,
+        "rawUpside": 51.49,
         "quality": "ok",
         "qualityNote": null,
         "rating": "strong_buy",
@@ -4342,7 +4336,7 @@
       },
       "shareStats": null,
       "scan": {
-        "rsi": 43.8,
+        "rsi": 43.7,
         "flags": []
       },
       "backtest": {
@@ -4358,7 +4352,7 @@
           "exposure": 69
         },
         "buyHold": {
-          "totalReturn": 167.5,
+          "totalReturn": 167.3,
           "cagr": 25,
           "sharpe": 0.72,
           "maxDrawdown": -48.8
@@ -4397,18 +4391,18 @@
         "status": "unchecked"
       },
       "price": {
-        "last": 259.96,
+        "last": 262.83,
         "asOf": "2026-12-14",
         "status": "ok",
-        "ret1d": -0.66,
-        "ret1w": -4.43,
-        "ytd": 42.19,
-        "ret1m": 5.7,
-        "ret3m": -22.6,
-        "ret6m": -10.1,
-        "ret1y": 44.6,
-        "fromHigh52": -44.9,
-        "vsMa200": -12.2,
+        "ret1d": 0.44,
+        "ret1w": -3.37,
+        "ytd": 43.76,
+        "ret1m": 6.9,
+        "ret3m": -21.8,
+        "ret6m": -9.1,
+        "ret1y": 46.2,
+        "fromHigh52": -44.3,
+        "vsMa200": -11.2,
         "volatility": 70.8,
         "maxDrawdown": -65.1,
         "volume": 8178105,
@@ -4475,7 +4469,7 @@
           272,
           267.49,
           261.68,
-          259.96
+          262.83
         ]
       },
       "signal": {
@@ -4514,8 +4508,8 @@
         "targetMedian": 428,
         "targetHigh": 660,
         "targetLow": 300,
-        "upside": 64.64,
-        "rawUpside": 64.64,
+        "upside": 62.84,
+        "rawUpside": 62.84,
         "quality": "ok",
         "qualityNote": null,
         "rating": "strong_buy",
@@ -4539,7 +4533,7 @@
       },
       "shareStats": null,
       "scan": {
-        "rsi": 47.8,
+        "rsi": 49,
         "flags": []
       },
       "backtest": {
@@ -4555,9 +4549,9 @@
           "exposure": 63
         },
         "buyHold": {
-          "totalReturn": 252.7,
-          "cagr": 33.1,
-          "sharpe": 0.79,
+          "totalReturn": 256.6,
+          "cagr": 33.4,
+          "sharpe": 0.8,
           "maxDrawdown": -56.4
         },
         "position": "현금",
@@ -4594,19 +4588,19 @@
         "status": "unchecked"
       },
       "price": {
-        "last": 247.52,
+        "last": 251.31,
         "asOf": "2026-12-14",
         "status": "ok",
-        "ret1d": -4.28,
-        "ret1w": -1.26,
-        "ytd": 40.93,
-        "ret1m": 17.1,
-        "ret3m": -11.9,
-        "ret6m": -6.4,
-        "ret1y": 57.1,
-        "fromHigh52": -44.6,
-        "vsMa200": 1.1,
-        "volatility": 89.6,
+        "ret1d": -2.82,
+        "ret1w": 0.25,
+        "ytd": 43.09,
+        "ret1m": 18.9,
+        "ret3m": -10.5,
+        "ret6m": -4.9,
+        "ret1y": 59.6,
+        "fromHigh52": -43.8,
+        "vsMa200": 2.7,
+        "volatility": 89.4,
         "maxDrawdown": -64.3,
         "volume": 2512425,
         "volumeAverage": 4949413,
@@ -4672,7 +4666,7 @@
           250.68,
           267.77,
           258.6,
-          247.52
+          251.31
         ]
       },
       "signal": {
@@ -4711,8 +4705,8 @@
         "targetMedian": 350,
         "targetHigh": 376,
         "targetLow": 250,
-        "upside": 41.4,
-        "rawUpside": 41.4,
+        "upside": 39.27,
+        "rawUpside": 39.27,
         "quality": "ok",
         "qualityNote": null,
         "rating": "none",
@@ -4736,30 +4730,30 @@
       },
       "shareStats": null,
       "scan": {
-        "rsi": 51.9,
+        "rsi": 53.3,
         "flags": []
       },
       "backtest": {
         "rule": "200일 이동평균 위 보유 · 아래 현금 · 신호 다음 세션 종가 체결 · 왕복 비용 20bp",
         "years": 4.1,
         "strategy": {
-          "totalReturn": -20.4,
-          "cagr": -5.4,
-          "sharpe": 0.14,
+          "totalReturn": -19.2,
+          "cagr": -5.1,
+          "sharpe": 0.15,
           "maxDrawdown": -57.7,
           "trades": 17,
           "winRate": 41,
           "exposure": 65
         },
         "buyHold": {
-          "totalReturn": 131.6,
-          "cagr": 22.8,
+          "totalReturn": 135.2,
+          "cagr": 23.3,
           "sharpe": 0.64,
           "maxDrawdown": -64.3
         },
         "position": "보유",
         "pending": null,
-        "openReturn": -10.9
+        "openReturn": -9.6
       },
       "holders": [],
       "insiders": [],
@@ -4791,18 +4785,18 @@
         "status": "unchecked"
       },
       "price": {
-        "last": 55.2,
+        "last": 55.4,
         "asOf": "2026-12-14",
         "status": "ok",
-        "ret1d": -1.15,
-        "ret1w": -2.92,
-        "ytd": 50.37,
-        "ret1m": 4.7,
-        "ret3m": -19.5,
-        "ret6m": -25.3,
-        "ret1y": 54,
-        "fromHigh52": -48.2,
-        "vsMa200": -13.3,
+        "ret1d": -0.79,
+        "ret1w": -2.57,
+        "ytd": 50.91,
+        "ret1m": 5.1,
+        "ret3m": -19.2,
+        "ret6m": -25.1,
+        "ret1y": 54.5,
+        "fromHigh52": -48,
+        "vsMa200": -13,
         "volatility": 64.7,
         "maxDrawdown": -55.9,
         "volume": 46631524,
@@ -4869,7 +4863,7 @@
           56.86,
           56.55,
           55.84,
-          55.2
+          55.4
         ]
       },
       "signal": {
@@ -4909,7 +4903,7 @@
         "targetHigh": 119.5,
         "targetLow": 76.7,
         "upside": null,
-        "rawUpside": 77.54,
+        "rawUpside": 76.9,
         "quality": "stale",
         "qualityNote": "현재가가 최저 목표가보다 20% 넘게 낮음 · 목표가가 주가 하락 이전 기준일 가능성",
         "rating": "strong_buy",
@@ -4933,7 +4927,7 @@
       },
       "shareStats": null,
       "scan": {
-        "rsi": 48.7,
+        "rsi": 49.1,
         "flags": []
       },
       "backtest": {
@@ -4949,9 +4943,9 @@
           "exposure": 60
         },
         "buyHold": {
-          "totalReturn": 135.8,
-          "cagr": 21.5,
-          "sharpe": 0.64,
+          "totalReturn": 136.7,
+          "cagr": 21.6,
+          "sharpe": 0.65,
           "maxDrawdown": -55.9
         },
         "position": "현금",
@@ -4993,18 +4987,18 @@
         "status": "unchecked"
       },
       "price": {
-        "last": 216.63,
+        "last": 217.26,
         "asOf": "2026-12-14",
         "status": "ok",
-        "ret1d": -0.83,
-        "ret1w": -0.86,
-        "ytd": 1.26,
-        "ret1m": -11.9,
-        "ret3m": -43.9,
-        "ret6m": -54.9,
-        "ret1y": 6.9,
-        "fromHigh52": -74.2,
-        "vsMa200": -41.6,
+        "ret1d": -0.54,
+        "ret1w": -0.57,
+        "ytd": 1.55,
+        "ret1m": -11.7,
+        "ret3m": -43.7,
+        "ret6m": -54.8,
+        "ret1y": 7.2,
+        "fromHigh52": -74.1,
+        "vsMa200": -41.4,
         "volatility": 69.5,
         "maxDrawdown": -76.5,
         "volume": 17478703,
@@ -5071,7 +5065,7 @@
           218.5,
           222.38,
           218.44,
-          216.63
+          217.26
         ]
       },
       "signal": {
@@ -5110,8 +5104,8 @@
         "targetMedian": 467.35,
         "targetHigh": 711.6,
         "targetLow": 175,
-        "upside": 115.74,
-        "rawUpside": 115.74,
+        "upside": 115.11,
+        "rawUpside": 115.11,
         "quality": "ok",
         "qualityNote": null,
         "rating": "buy",
@@ -5135,7 +5129,7 @@
       },
       "shareStats": null,
       "scan": {
-        "rsi": 41.4,
+        "rsi": 41.7,
         "flags": []
       },
       "backtest": {
@@ -5151,8 +5145,8 @@
           "exposure": 54
         },
         "buyHold": {
-          "totalReturn": 63.4,
-          "cagr": 11.8,
+          "totalReturn": 63.9,
+          "cagr": 11.9,
           "sharpe": 0.48,
           "maxDrawdown": -76.5
         },
@@ -5195,19 +5189,19 @@
         "status": "unchecked"
       },
       "price": {
-        "last": 119.41,
+        "last": 120.75,
         "asOf": "2026-12-14",
         "status": "ok",
-        "ret1d": 0.06,
-        "ret1w": -6.18,
-        "ytd": -2.78,
-        "ret1m": 8.1,
-        "ret3m": -1.7,
-        "ret6m": -4.7,
-        "ret1y": 5.1,
-        "fromHigh52": -31,
-        "vsMa200": -1.7,
-        "volatility": 54.3,
+        "ret1d": 1.18,
+        "ret1w": -5.13,
+        "ytd": -1.69,
+        "ret1m": 9.3,
+        "ret3m": -0.6,
+        "ret6m": -3.7,
+        "ret1y": 6.3,
+        "fromHigh52": -30.2,
+        "vsMa200": -0.6,
+        "volatility": 54.4,
         "maxDrawdown": -45.4,
         "volume": 16772663,
         "volumeAverage": 39880251,
@@ -5273,7 +5267,7 @@
           127.28,
           130.5,
           119.34,
-          119.41
+          120.75
         ]
       },
       "signal": {
@@ -5312,8 +5306,8 @@
         "targetMedian": 160,
         "targetHigh": 263,
         "targetLow": 124.3,
-        "upside": 33.99,
-        "rawUpside": 33.99,
+        "upside": 32.51,
+        "rawUpside": 32.51,
         "quality": "ok",
         "qualityNote": null,
         "rating": "buy",
@@ -5337,24 +5331,24 @@
       },
       "shareStats": null,
       "scan": {
-        "rsi": 47.2,
+        "rsi": 48.6,
         "flags": []
       },
       "backtest": {
         "rule": "200일 이동평균 위 보유 · 아래 현금 · 신호 다음 세션 종가 체결 · 왕복 비용 20bp",
         "years": 4.4,
         "strategy": {
-          "totalReturn": 43.1,
-          "cagr": 8.5,
-          "sharpe": 0.43,
+          "totalReturn": 44.7,
+          "cagr": 8.7,
+          "sharpe": 0.44,
           "maxDrawdown": -36.4,
           "trades": 32,
           "winRate": 44,
           "exposure": 58
         },
         "buyHold": {
-          "totalReturn": 182.6,
-          "cagr": 26.6,
+          "totalReturn": 185.7,
+          "cagr": 26.9,
           "sharpe": 0.73,
           "maxDrawdown": -44.1
         },
@@ -5549,7 +5543,7 @@
       },
       "earnings": {
         "date": "2027-02-24",
-        "days": 72,
+        "days": 71,
         "epsAverage": 2.87956,
         "epsLow": 2.8,
         "epsHigh": 3.11,
@@ -6184,7 +6178,7 @@
       },
       "earnings": {
         "date": "2027-02-02",
-        "days": 50,
+        "days": 49,
         "epsAverage": 2.93078,
         "epsLow": 2.72,
         "epsHigh": 3.05,
@@ -8069,7 +8063,7 @@
       },
       "earnings": {
         "date": "2027-02-03",
-        "days": 51,
+        "days": 50,
         "epsAverage": 2.25456,
         "epsLow": 2.2,
         "epsHigh": 2.31,
@@ -8704,7 +8698,7 @@
       },
       "earnings": {
         "date": "2027-01-14",
-        "days": 31,
+        "days": 30,
         "epsAverage": 5.1641,
         "epsLow": 5.102,
         "epsHigh": 5.28,
@@ -9294,7 +9288,7 @@
       },
       "earnings": {
         "date": "2027-01-27",
-        "days": 44,
+        "days": 43,
         "epsAverage": 0.21269,
         "epsLow": 0.21269,
         "epsHigh": 0.21269,
@@ -9820,7 +9814,7 @@
       },
       "earnings": {
         "date": "2027-02-10",
-        "days": 58,
+        "days": 57,
         "epsAverage": 0.59094,
         "epsLow": 0.58068,
         "epsHigh": 0.61,
@@ -10449,7 +10443,7 @@
       },
       "earnings": {
         "date": "2027-01-27",
-        "days": 44,
+        "days": 43,
         "epsAverage": 15.38838,
         "epsLow": 14.84,
         "epsHigh": 16.11,
@@ -10980,7 +10974,7 @@
       },
       "earnings": {
         "date": "2027-02-11",
-        "days": 59,
+        "days": 58,
         "epsAverage": 4.37039,
         "epsLow": 4.24,
         "epsHigh": 4.52,
@@ -11604,7 +11598,7 @@
       },
       "earnings": {
         "date": "2027-01-27",
-        "days": 44,
+        "days": 43,
         "epsAverage": 2.34941,
         "epsLow": 2.326,
         "epsHigh": 2.55,
@@ -12228,7 +12222,7 @@
       },
       "earnings": {
         "date": "2027-01-28",
-        "days": 45,
+        "days": 44,
         "epsAverage": 1.4492,
         "epsLow": 1.38,
         "epsHigh": 1.49,
@@ -12705,19 +12699,19 @@
         "status": "unchecked"
       },
       "price": {
-        "last": 7860,
+        "last": 7821,
         "asOf": "2026-12-14",
         "status": "ok",
-        "ret1d": 2.18,
-        "ret1w": -5.7,
-        "ytd": 16.44,
-        "ret1m": -15.5,
-        "ret3m": -26.7,
-        "ret6m": -33.9,
-        "ret1y": 25.7,
-        "fromHigh52": -49.8,
-        "vsMa200": -24.4,
-        "volatility": 71.7,
+        "ret1d": 1.68,
+        "ret1w": -6.17,
+        "ytd": 15.86,
+        "ret1m": -15.9,
+        "ret3m": -27,
+        "ret6m": -34.3,
+        "ret1y": 25,
+        "fromHigh52": -50,
+        "vsMa200": -24.8,
+        "volatility": 71.6,
         "maxDrawdown": -55.8,
         "volume": 9658600,
         "volumeAverage": 17725364,
@@ -12783,7 +12777,7 @@
           8335,
           8078,
           7692,
-          7860
+          7821
         ]
       },
       "signal": {
@@ -12823,7 +12817,7 @@
         "targetHigh": 20400,
         "targetLow": 10800,
         "upside": null,
-        "rawUpside": 95.93,
+        "rawUpside": 96.91,
         "quality": "stale",
         "qualityNote": "현재가가 최저 목표가보다 20% 넘게 낮음 · 목표가가 주가 하락 이전 기준일 가능성",
         "rating": "buy",
@@ -12857,7 +12851,7 @@
       },
       "earnings": {
         "date": "2027-02-05",
-        "days": 53,
+        "days": 52,
         "epsAverage": null,
         "epsLow": null,
         "epsHigh": null,
@@ -12928,7 +12922,7 @@
         "institutions": 672
       },
       "scan": {
-        "rsi": 41.1,
+        "rsi": 40.6,
         "flags": []
       },
       "backtest": {
@@ -12944,8 +12938,8 @@
           "exposure": 63
         },
         "buyHold": {
-          "totalReturn": 168.3,
-          "cagr": 26.4,
+          "totalReturn": 167,
+          "cagr": 26.2,
           "sharpe": 0.72,
           "maxDrawdown": -55.8
         },
@@ -13135,7 +13129,7 @@
       },
       "earnings": {
         "date": "2027-02-04",
-        "days": 52,
+        "days": 51,
         "epsAverage": 0.38506,
         "epsLow": 0.38506,
         "epsHigh": 0.38506,
@@ -13599,7 +13593,7 @@
       },
       "earnings": {
         "date": "2027-02-08",
-        "days": 56,
+        "days": 55,
         "epsAverage": 0.7202,
         "epsLow": 0.7,
         "epsHigh": 0.78328,
@@ -14234,7 +14228,7 @@
       },
       "earnings": {
         "date": "2027-02-09",
-        "days": 57,
+        "days": 56,
         "epsAverage": 1.28747,
         "epsLow": 1.26,
         "epsHigh": 1.37,
@@ -14858,7 +14852,7 @@
       },
       "earnings": {
         "date": "2027-02-10",
-        "days": 58,
+        "days": 57,
         "epsAverage": 2.28763,
         "epsLow": 2.23,
         "epsHigh": 2.42,
@@ -15335,17 +15329,17 @@
         "status": "unchecked"
       },
       "price": {
-        "last": 40.11,
+        "last": 40.3,
         "asOf": "2026-12-14",
         "status": "short-history",
-        "ret1d": 0.85,
-        "ret1w": 2.85,
+        "ret1d": 1.33,
+        "ret1w": 3.33,
         "ytd": null,
-        "ret1m": 0.3,
-        "ret3m": -31.3,
+        "ret1m": 0.8,
+        "ret3m": -31,
         "ret6m": null,
         "ret1y": null,
-        "fromHigh52": -35.1,
+        "fromHigh52": -34.8,
         "vsMa200": null,
         "volatility": 67.3,
         "maxDrawdown": -47.1,
@@ -15413,7 +15407,7 @@
           40.9,
           41.75,
           39.77,
-          40.11
+          40.3
         ]
       },
       "signal": {
@@ -15452,8 +15446,8 @@
         "targetMedian": 67.5,
         "targetHigh": 116,
         "targetLow": 22,
-        "upside": 68.29,
-        "rawUpside": 68.29,
+        "upside": 67.49,
+        "rawUpside": 67.49,
         "quality": "ok",
         "qualityNote": null,
         "rating": "buy",
@@ -15477,7 +15471,7 @@
       },
       "shareStats": null,
       "scan": {
-        "rsi": 51,
+        "rsi": 51.6,
         "flags": []
       },
       "backtest": null,
@@ -15521,18 +15515,18 @@
         "status": "unchecked"
       },
       "price": {
-        "last": 140.82,
+        "last": 142.11,
         "asOf": "2026-12-14",
         "status": "ok",
-        "ret1d": -2.75,
-        "ret1w": 5.07,
-        "ytd": 23.01,
-        "ret1m": 3.8,
-        "ret3m": -36.3,
-        "ret6m": -55.5,
-        "ret1y": 29.5,
-        "fromHigh52": -72.2,
-        "vsMa200": -41.2,
+        "ret1d": -1.86,
+        "ret1w": 6.03,
+        "ytd": 24.14,
+        "ret1m": 4.8,
+        "ret3m": -35.7,
+        "ret6m": -55.1,
+        "ret1y": 30.7,
+        "fromHigh52": -71.9,
+        "vsMa200": -40.7,
         "volatility": 80,
         "maxDrawdown": -77.6,
         "volume": 9627522,
@@ -15599,7 +15593,7 @@
           134.03,
           140.61,
           144.8,
-          140.82
+          142.11
         ]
       },
       "signal": {
@@ -15663,7 +15657,7 @@
       },
       "shareStats": null,
       "scan": {
-        "rsi": 50.4,
+        "rsi": 51.3,
         "flags": []
       },
       "backtest": {
@@ -15679,8 +15673,8 @@
           "exposure": 64
         },
         "buyHold": {
-          "totalReturn": 145.8,
-          "cagr": 34.9,
+          "totalReturn": 148,
+          "cagr": 35.3,
           "sharpe": 0.77,
           "maxDrawdown": -77.6
         },
@@ -15718,19 +15712,19 @@
         "status": "unchecked"
       },
       "price": {
-        "last": 188.22,
+        "last": 192,
         "asOf": "2026-12-14",
         "status": "ok",
-        "ret1d": -6.37,
-        "ret1w": -9.67,
-        "ytd": 74.49,
-        "ret1m": 12.7,
-        "ret3m": -16.3,
-        "ret6m": -15.1,
-        "ret1y": 73.5,
-        "fromHigh52": -53,
-        "vsMa200": -7.5,
-        "volatility": 91.2,
+        "ret1d": -4.49,
+        "ret1w": -7.86,
+        "ytd": 77.99,
+        "ret1m": 14.9,
+        "ret3m": -14.6,
+        "ret6m": -13.4,
+        "ret1y": 77,
+        "fromHigh52": -52.1,
+        "vsMa200": -5.6,
+        "volatility": 90.7,
         "maxDrawdown": -67.1,
         "volume": 14027856,
         "volumeAverage": 20539600,
@@ -15796,7 +15790,7 @@
           208.38,
           219.1,
           201.03,
-          188.22
+          192
         ]
       },
       "signal": {
@@ -15835,8 +15829,8 @@
         "targetMedian": 229.38,
         "targetHigh": 369.55,
         "targetLow": 116.86,
-        "upside": 21.87,
-        "rawUpside": 21.87,
+        "upside": 19.47,
+        "rawUpside": 19.47,
         "quality": "ok",
         "qualityNote": null,
         "rating": "none",
@@ -15860,31 +15854,25 @@
       },
       "shareStats": null,
       "scan": {
-        "rsi": 46.5,
-        "flags": [
-          {
-            "id": "drop",
-            "label": "일간 급락 -6.4%",
-            "tone": "negative"
-          }
-        ]
+        "rsi": 47.9,
+        "flags": []
       },
       "backtest": {
         "rule": "200일 이동평균 위 보유 · 아래 현금 · 신호 다음 세션 종가 체결 · 왕복 비용 20bp",
         "years": 2.4,
         "strategy": {
-          "totalReturn": 174.1,
-          "cagr": 51.4,
-          "sharpe": 0.95,
-          "maxDrawdown": -62.6,
+          "totalReturn": 179.6,
+          "cagr": 52.6,
+          "sharpe": 0.96,
+          "maxDrawdown": -61.9,
           "trades": 8,
           "winRate": 38,
           "exposure": 80
         },
         "buyHold": {
-          "totalReturn": 439.2,
-          "cagr": 99.9,
-          "sharpe": 1.28,
+          "totalReturn": 450,
+          "cagr": 101.5,
+          "sharpe": 1.29,
           "maxDrawdown": -67.1
         },
         "position": "현금",
@@ -15926,19 +15914,19 @@
         "status": "unchecked"
       },
       "price": {
-        "last": 617.62,
+        "last": 622.99,
         "asOf": "2026-12-14",
         "status": "ok",
-        "ret1d": -5.99,
-        "ret1w": 3.18,
-        "ytd": 87.36,
-        "ret1m": 25.1,
-        "ret3m": -2.2,
-        "ret6m": 0,
-        "ret1y": 103.9,
-        "fromHigh52": -27.3,
-        "vsMa200": 7.6,
-        "volatility": 86.3,
+        "ret1d": -5.18,
+        "ret1w": 4.07,
+        "ytd": 88.99,
+        "ret1m": 26.2,
+        "ret3m": -1.4,
+        "ret6m": 0.9,
+        "ret1y": 105.6,
+        "fromHigh52": -26.7,
+        "vsMa200": 8.5,
+        "volatility": 86,
         "maxDrawdown": -66.3,
         "volume": 2758485,
         "volumeAverage": 5961380,
@@ -16004,7 +15992,7 @@
           598.6,
           622,
           657,
-          617.62
+          622.99
         ]
       },
       "signal": {
@@ -16043,8 +16031,8 @@
         "targetMedian": 900,
         "targetHigh": 1200,
         "targetLow": 424.5,
-        "upside": 45.72,
-        "rawUpside": 45.72,
+        "upside": 44.46,
+        "rawUpside": 44.46,
         "quality": "ok",
         "qualityNote": null,
         "rating": "none",
@@ -16068,7 +16056,7 @@
       },
       "shareStats": null,
       "scan": {
-        "rsi": 57.8,
+        "rsi": 58.9,
         "flags": [
           {
             "id": "death",
@@ -16077,7 +16065,7 @@
           },
           {
             "id": "drop",
-            "label": "일간 급락 -6.0%",
+            "label": "일간 급락 -5.2%",
             "tone": "negative"
           }
         ]
@@ -16086,23 +16074,23 @@
         "rule": "200일 이동평균 위 보유 · 아래 현금 · 신호 다음 세션 종가 체결 · 왕복 비용 20bp",
         "years": 3.7,
         "strategy": {
-          "totalReturn": 163,
-          "cagr": 30,
-          "sharpe": 0.77,
+          "totalReturn": 165.3,
+          "cagr": 30.3,
+          "sharpe": 0.78,
           "maxDrawdown": -53.3,
           "trades": 13,
           "winRate": 46,
           "exposure": 67
         },
         "buyHold": {
-          "totalReturn": 230.5,
-          "cagr": 38.3,
+          "totalReturn": 233.4,
+          "cagr": 38.6,
           "sharpe": 0.82,
           "maxDrawdown": -66.3
         },
         "position": "보유",
         "pending": null,
-        "openReturn": 5.1
+        "openReturn": 6.1
       },
       "holders": [],
       "insiders": [],
@@ -16139,18 +16127,18 @@
         "status": "unchecked"
       },
       "price": {
-        "last": 292.01,
+        "last": 295.26,
         "asOf": "2026-12-14",
         "status": "ok",
-        "ret1d": -1.01,
-        "ret1w": -0.58,
-        "ytd": 96.65,
-        "ret1m": 25.4,
-        "ret3m": -11.7,
-        "ret6m": 19.6,
-        "ret1y": 133.5,
-        "fromHigh52": -33.5,
-        "vsMa200": 7.2,
+        "ret1d": 0.09,
+        "ret1w": 0.53,
+        "ytd": 98.84,
+        "ret1m": 26.8,
+        "ret3m": -10.7,
+        "ret6m": 21,
+        "ret1y": 136.1,
+        "fromHigh52": -32.7,
+        "vsMa200": 8.4,
         "volatility": 92.5,
         "maxDrawdown": -66.8,
         "volume": 2150565,
@@ -16217,7 +16205,7 @@
           293.71,
           315.3,
           295,
-          292.01
+          295.26
         ]
       },
       "signal": {
@@ -16257,7 +16245,7 @@
         "targetHigh": 402,
         "targetLow": 402,
         "upside": null,
-        "rawUpside": 37.67,
+        "rawUpside": 36.15,
         "quality": "thin",
         "qualityNote": "애널리스트 1명 · 표본 부족",
         "rating": "none",
@@ -16281,7 +16269,7 @@
       },
       "shareStats": null,
       "scan": {
-        "rsi": 55.3,
+        "rsi": 56.4,
         "flags": [
           {
             "id": "death",
@@ -16294,8 +16282,8 @@
         "rule": "200일 이동평균 위 보유 · 아래 현금 · 신호 다음 세션 종가 체결 · 왕복 비용 20bp",
         "years": 4.4,
         "strategy": {
-          "totalReturn": 110.9,
-          "cagr": 18.6,
+          "totalReturn": 113.3,
+          "cagr": 18.9,
           "sharpe": 0.59,
           "maxDrawdown": -53,
           "trades": 9,
@@ -16303,14 +16291,14 @@
           "exposure": 66
         },
         "buyHold": {
-          "totalReturn": 400.1,
-          "cagr": 44.4,
+          "totalReturn": 405.7,
+          "cagr": 44.8,
           "sharpe": 0.87,
           "maxDrawdown": -61.5
         },
         "position": "보유",
         "pending": null,
-        "openReturn": -7.2
+        "openReturn": -6.1
       },
       "holders": [],
       "insiders": [],
@@ -16342,19 +16330,19 @@
         "status": "unchecked"
       },
       "price": {
-        "last": 204.06,
+        "last": 206.82,
         "asOf": "2026-12-14",
         "status": "ok",
-        "ret1d": -7.91,
-        "ret1w": -9.43,
-        "ytd": 90.78,
-        "ret1m": 2,
-        "ret3m": -15.7,
-        "ret6m": 12,
-        "ret1y": 112.1,
-        "fromHigh52": -40.7,
-        "vsMa200": -0.9,
-        "volatility": 81.6,
+        "ret1d": -6.66,
+        "ret1w": -8.2,
+        "ytd": 93.36,
+        "ret1m": 3.4,
+        "ret3m": -14.5,
+        "ret6m": 13.5,
+        "ret1y": 114.9,
+        "fromHigh52": -39.9,
+        "vsMa200": 0.4,
+        "volatility": 81.1,
         "maxDrawdown": -52.5,
         "volume": 4374287,
         "volumeAverage": 10023177,
@@ -16420,14 +16408,14 @@
           225.3,
           236.01,
           221.58,
-          204.06
+          206.82
         ]
       },
       "signal": {
-        "id": "weakening",
-        "label": "추세 약화",
-        "action": "관찰",
-        "tone": "caution"
+        "id": "pullback",
+        "label": "추세 내 조정",
+        "action": "분할 매수 후보",
+        "tone": "positive"
       },
       "valuation": {
         "marketCap": 116032012288,
@@ -16459,8 +16447,8 @@
         "targetMedian": 254.33,
         "targetHigh": 275,
         "targetLow": 225,
-        "upside": 24.64,
-        "rawUpside": 24.64,
+        "upside": 22.97,
+        "rawUpside": 22.97,
         "quality": "ok",
         "qualityNote": null,
         "rating": "buy",
@@ -16484,11 +16472,11 @@
       },
       "shareStats": null,
       "scan": {
-        "rsi": 44.3,
+        "rsi": 45.3,
         "flags": [
           {
             "id": "drop",
-            "label": "일간 급락 -7.9%",
+            "label": "일간 급락 -6.7%",
             "tone": "negative"
           }
         ]
@@ -16497,23 +16485,23 @@
         "rule": "200일 이동평균 위 보유 · 아래 현금 · 신호 다음 세션 종가 체결 · 왕복 비용 20bp",
         "years": 3.6,
         "strategy": {
-          "totalReturn": -20.5,
-          "cagr": -6.2,
-          "sharpe": 0.13,
-          "maxDrawdown": -60.9,
+          "totalReturn": -19.4,
+          "cagr": -5.9,
+          "sharpe": 0.14,
+          "maxDrawdown": -60.4,
           "trades": 25,
           "winRate": 20,
           "exposure": 73
         },
         "buyHold": {
-          "totalReturn": 218.8,
-          "cagr": 38.5,
-          "sharpe": 0.85,
+          "totalReturn": 223.2,
+          "cagr": 39,
+          "sharpe": 0.86,
           "maxDrawdown": -52.5
         },
         "position": "보유",
-        "pending": "다음 세션 청산",
-        "openReturn": -15.9
+        "pending": null,
+        "openReturn": -14.7
       },
       "holders": [],
       "insiders": [],
@@ -16550,18 +16538,18 @@
         "status": "unchecked"
       },
       "price": {
-        "last": 42.17,
+        "last": 42.31,
         "asOf": "2026-12-14",
         "status": "ok",
-        "ret1d": -1.17,
-        "ret1w": 0.64,
-        "ytd": 11.98,
-        "ret1m": -9.3,
-        "ret3m": -27.7,
-        "ret6m": -31.4,
-        "ret1y": 15.3,
-        "fromHigh52": -46.4,
-        "vsMa200": -23.8,
+        "ret1d": -0.84,
+        "ret1w": 0.98,
+        "ytd": 12.35,
+        "ret1m": -9,
+        "ret3m": -27.5,
+        "ret6m": -31.1,
+        "ret1y": 15.7,
+        "fromHigh52": -46.2,
+        "vsMa200": -23.6,
         "volatility": 67.1,
         "maxDrawdown": -54.2,
         "volume": 38767470,
@@ -16628,7 +16616,7 @@
           41.9,
           43.54,
           42.67,
-          42.17
+          42.31
         ]
       },
       "signal": {
@@ -16667,8 +16655,8 @@
         "targetMedian": 60.1,
         "targetHigh": 80,
         "targetLow": 25.14,
-        "upside": 42.52,
-        "rawUpside": 42.52,
+        "upside": 42.05,
+        "rawUpside": 42.05,
         "quality": "ok",
         "qualityNote": null,
         "rating": "buy",
@@ -16692,7 +16680,7 @@
       },
       "shareStats": null,
       "scan": {
-        "rsi": 46.4,
+        "rsi": 46.7,
         "flags": []
       },
       "backtest": {
@@ -16708,8 +16696,8 @@
           "exposure": 67
         },
         "buyHold": {
-          "totalReturn": 206,
-          "cagr": 29.1,
+          "totalReturn": 207,
+          "cagr": 29.2,
           "sharpe": 0.74,
           "maxDrawdown": -54.2
         },
@@ -16752,18 +16740,18 @@
         "status": "unchecked"
       },
       "price": {
-        "last": 13.72,
+        "last": 13.75,
         "asOf": "2026-12-14",
         "status": "ok",
-        "ret1d": -1.22,
-        "ret1w": 0.07,
-        "ytd": 25.18,
-        "ret1m": -4.4,
-        "ret3m": -14.1,
-        "ret6m": -19.8,
-        "ret1y": 25.9,
-        "fromHigh52": -46.6,
-        "vsMa200": -13.9,
+        "ret1d": -1.01,
+        "ret1w": 0.29,
+        "ytd": 25.46,
+        "ret1m": -4.2,
+        "ret3m": -13.9,
+        "ret6m": -19.6,
+        "ret1y": 26.1,
+        "fromHigh52": -46.5,
+        "vsMa200": -13.7,
         "volatility": 62.4,
         "maxDrawdown": -59.4,
         "volume": 68360190,
@@ -16830,7 +16818,7 @@
           13.71,
           14.02,
           13.89,
-          13.72
+          13.75
         ]
       },
       "signal": {
@@ -16870,7 +16858,7 @@
         "targetHigh": 23.5,
         "targetLow": 12.7,
         "upside": null,
-        "rawUpside": 31.92,
+        "rawUpside": 31.64,
         "quality": "thin",
         "qualityNote": "애널리스트 2명 · 표본 부족",
         "rating": "none",
@@ -16894,7 +16882,7 @@
       },
       "shareStats": null,
       "scan": {
-        "rsi": 44.9,
+        "rsi": 45.1,
         "flags": []
       },
       "backtest": {
@@ -16910,7 +16898,7 @@
           "exposure": 46
         },
         "buyHold": {
-          "totalReturn": 64.7,
+          "totalReturn": 65.1,
           "cagr": 12.1,
           "sharpe": 0.48,
           "maxDrawdown": -50.8
@@ -16954,19 +16942,19 @@
         "status": "unchecked"
       },
       "price": {
-        "last": 138.95,
+        "last": 139.96,
         "asOf": "2026-12-14",
         "status": "ok",
-        "ret1d": -3.3,
-        "ret1w": 0.09,
-        "ytd": 18.32,
-        "ret1m": -8,
-        "ret3m": -28.9,
-        "ret6m": -39.7,
-        "ret1y": 17.6,
-        "fromHigh52": -55.9,
-        "vsMa200": -27.9,
-        "volatility": 76.7,
+        "ret1d": -2.6,
+        "ret1w": 0.81,
+        "ytd": 19.18,
+        "ret1m": -7.3,
+        "ret3m": -28.4,
+        "ret6m": -39.2,
+        "ret1y": 18.5,
+        "fromHigh52": -55.6,
+        "vsMa200": -27.3,
+        "volatility": 76.6,
         "maxDrawdown": -60.3,
         "volume": 12946656,
         "volumeAverage": 33866873,
@@ -17032,7 +17020,7 @@
           138.83,
           145.9,
           143.69,
-          138.95
+          139.96
         ]
       },
       "signal": {
@@ -17072,7 +17060,7 @@
         "targetHigh": 410,
         "targetLow": 180,
         "upside": null,
-        "rawUpside": 115.91,
+        "rawUpside": 114.35,
         "quality": "stale",
         "qualityNote": "현재가가 최저 목표가보다 20% 넘게 낮음 · 목표가가 주가 하락 이전 기준일 가능성",
         "rating": "none",
@@ -17096,7 +17084,7 @@
       },
       "shareStats": null,
       "scan": {
-        "rsi": 43.6,
+        "rsi": 44.2,
         "flags": []
       },
       "backtest": {
@@ -17112,8 +17100,8 @@
           "exposure": 61
         },
         "buyHold": {
-          "totalReturn": 137.6,
-          "cagr": 21.8,
+          "totalReturn": 139.3,
+          "cagr": 22,
           "sharpe": 0.63,
           "maxDrawdown": -60.3
         },
@@ -17156,18 +17144,18 @@
         "status": "unchecked"
       },
       "price": {
-        "last": 88.85,
+        "last": 90,
         "asOf": "2026-12-14",
         "status": "ok",
-        "ret1d": -1.75,
-        "ret1w": -2.84,
-        "ytd": -35.13,
-        "ret1m": -20.3,
-        "ret3m": -53.5,
-        "ret6m": -61.1,
-        "ret1y": -43.1,
-        "fromHigh52": -76.1,
-        "vsMa200": -56.5,
+        "ret1d": -0.48,
+        "ret1w": -1.59,
+        "ytd": -34.29,
+        "ret1m": -19.2,
+        "ret3m": -52.8,
+        "ret6m": -60.6,
+        "ret1y": -42.3,
+        "fromHigh52": -75.8,
+        "vsMa200": -56,
         "volatility": 94.4,
         "maxDrawdown": -79.8,
         "volume": 9900336,
@@ -17234,7 +17222,7 @@
           91.45,
           94.3,
           90.43,
-          88.85
+          90
         ]
       },
       "signal": {
@@ -17274,7 +17262,7 @@
         "targetHigh": 309,
         "targetLow": 231,
         "upside": null,
-        "rawUpside": 178.56,
+        "rawUpside": 175,
         "quality": "stale",
         "qualityNote": "현재가가 최저 목표가보다 20% 넘게 낮음 · 목표가가 주가 하락 이전 기준일 가능성",
         "rating": "none",
@@ -17298,7 +17286,7 @@
       },
       "shareStats": null,
       "scan": {
-        "rsi": 41.8,
+        "rsi": 42.6,
         "flags": []
       },
       "backtest": {
@@ -17314,9 +17302,9 @@
           "exposure": 55
         },
         "buyHold": {
-          "totalReturn": 108.3,
-          "cagr": 18.2,
-          "sharpe": 0.58,
+          "totalReturn": 111,
+          "cagr": 18.6,
+          "sharpe": 0.59,
           "maxDrawdown": -79.8
         },
         "position": "현금",
@@ -17358,18 +17346,18 @@
         "status": "unchecked"
       },
       "price": {
-        "last": 97.03,
+        "last": 97.18,
         "asOf": "2026-12-14",
         "status": "ok",
-        "ret1d": -2.38,
-        "ret1w": -1.6,
-        "ytd": -8.63,
-        "ret1m": 5.8,
-        "ret3m": 7.4,
-        "ret6m": 0.2,
-        "ret1y": -7.1,
-        "fromHigh52": -28,
-        "vsMa200": 1,
+        "ret1d": -2.23,
+        "ret1w": -1.45,
+        "ytd": -8.48,
+        "ret1m": 6,
+        "ret3m": 7.5,
+        "ret6m": 0.3,
+        "ret1y": -7,
+        "fromHigh52": -27.9,
+        "vsMa200": 1.1,
         "volatility": 66.3,
         "maxDrawdown": -49.1,
         "volume": 4938698,
@@ -17436,7 +17424,7 @@
           98.61,
           98.34,
           99.4,
-          97.03
+          97.18
         ]
       },
       "signal": {
@@ -17475,8 +17463,8 @@
         "targetMedian": 122.5,
         "targetHigh": 139.33,
         "targetLow": 93.39,
-        "upside": 26.25,
-        "rawUpside": 26.25,
+        "upside": 26.05,
+        "rawUpside": 26.05,
         "quality": "ok",
         "qualityNote": null,
         "rating": "none",
@@ -17500,30 +17488,30 @@
       },
       "shareStats": null,
       "scan": {
-        "rsi": 49.6,
+        "rsi": 49.7,
         "flags": []
       },
       "backtest": {
         "rule": "200일 이동평균 위 보유 · 아래 현금 · 신호 다음 세션 종가 체결 · 왕복 비용 20bp",
         "years": 3.4,
         "strategy": {
-          "totalReturn": -61.8,
-          "cagr": -24.6,
+          "totalReturn": -61.7,
+          "cagr": -24.5,
           "sharpe": -0.51,
-          "maxDrawdown": -65.5,
+          "maxDrawdown": -65.4,
           "trades": 18,
           "winRate": 28,
           "exposure": 36
         },
         "buyHold": {
-          "totalReturn": -10.5,
-          "cagr": -3.2,
+          "totalReturn": -10.3,
+          "cagr": -3.1,
           "sharpe": 0.2,
           "maxDrawdown": -45.7
         },
         "position": "보유",
         "pending": null,
-        "openReturn": -11.8
+        "openReturn": -11.7
       },
       "holders": [],
       "insiders": [],
@@ -17555,19 +17543,19 @@
         "status": "unchecked"
       },
       "price": {
-        "last": 27.71,
+        "last": 27.61,
         "asOf": "2026-12-14",
         "status": "ok",
-        "ret1d": -2.77,
-        "ret1w": 3.94,
-        "ytd": -20.4,
-        "ret1m": -14.8,
-        "ret3m": -30.2,
-        "ret6m": -28.8,
-        "ret1y": -23.2,
-        "fromHigh52": -47.7,
-        "vsMa200": -22.5,
-        "volatility": 78.3,
+        "ret1d": -3.12,
+        "ret1w": 3.56,
+        "ytd": -20.68,
+        "ret1m": -15.2,
+        "ret3m": -30.5,
+        "ret6m": -29,
+        "ret1y": -23.5,
+        "fromHigh52": -47.9,
+        "vsMa200": -22.8,
+        "volatility": 78.4,
         "maxDrawdown": -73.5,
         "volume": 2341258,
         "volumeAverage": 6517600,
@@ -17633,7 +17621,7 @@
           26.66,
           29.11,
           28.5,
-          27.71
+          27.61
         ]
       },
       "signal": {
@@ -17673,7 +17661,7 @@
         "targetHigh": 43,
         "targetLow": 43,
         "upside": null,
-        "rawUpside": 55.18,
+        "rawUpside": 55.74,
         "quality": "thin",
         "qualityNote": "애널리스트 1명 · 표본 부족",
         "rating": "none",
@@ -17697,7 +17685,7 @@
       },
       "shareStats": null,
       "scan": {
-        "rsi": 43.2,
+        "rsi": 43,
         "flags": []
       },
       "backtest": {
@@ -17713,8 +17701,8 @@
           "exposure": 46
         },
         "buyHold": {
-          "totalReturn": -20.6,
-          "cagr": -5.6,
+          "totalReturn": -20.9,
+          "cagr": -5.7,
           "sharpe": 0.19,
           "maxDrawdown": -67.1
         },
@@ -17752,18 +17740,18 @@
         "status": "unchecked"
       },
       "price": {
-        "last": 73.4,
+        "last": 73.68,
         "asOf": "2026-12-14",
         "status": "ok",
-        "ret1d": -0.23,
-        "ret1w": -5.08,
-        "ytd": -41.64,
-        "ret1m": -15.5,
-        "ret3m": -8.8,
-        "ret6m": -18.6,
-        "ret1y": -38.5,
-        "fromHigh52": -45,
-        "vsMa200": -20.5,
+        "ret1d": 0.15,
+        "ret1w": -4.72,
+        "ytd": -41.42,
+        "ret1m": -15.2,
+        "ret3m": -8.4,
+        "ret6m": -18.3,
+        "ret1y": -38.3,
+        "fromHigh52": -44.8,
+        "vsMa200": -20.2,
         "volatility": 41.4,
         "maxDrawdown": -69.7,
         "volume": 4040810,
@@ -17830,7 +17818,7 @@
           77.33,
           74.92,
           73.57,
-          73.4
+          73.68
         ]
       },
       "signal": {
@@ -17869,8 +17857,8 @@
         "targetMedian": 112,
         "targetHigh": 170,
         "targetLow": 72,
-        "upside": 52.59,
-        "rawUpside": 52.59,
+        "upside": 52.01,
+        "rawUpside": 52.01,
         "quality": "ok",
         "qualityNote": null,
         "rating": "buy",
@@ -17894,7 +17882,7 @@
       },
       "shareStats": null,
       "scan": {
-        "rsi": 34.4,
+        "rsi": 34.9,
         "flags": [
           {
             "id": "near-low",
@@ -17916,8 +17904,8 @@
           "exposure": 44
         },
         "buyHold": {
-          "totalReturn": -32.6,
-          "cagr": -8.6,
+          "totalReturn": -32.3,
+          "cagr": -8.5,
           "sharpe": -0.04,
           "maxDrawdown": -54.4
         },
@@ -17960,18 +17948,18 @@
         "status": "unchecked"
       },
       "price": {
-        "last": 212.53,
+        "last": 213.37,
         "asOf": "2026-12-14",
         "status": "ok",
-        "ret1d": 0.57,
-        "ret1w": -3.82,
-        "ytd": 20.1,
-        "ret1m": -2.4,
-        "ret3m": 12.7,
-        "ret6m": 30.7,
-        "ret1y": 17,
-        "fromHigh52": -12.6,
-        "vsMa200": 12.8,
+        "ret1d": 0.97,
+        "ret1w": -3.44,
+        "ytd": 20.58,
+        "ret1m": -2,
+        "ret3m": 13.1,
+        "ret6m": 31.2,
+        "ret1y": 17.5,
+        "fromHigh52": -12.2,
+        "vsMa200": 13.3,
         "volatility": 83.5,
         "maxDrawdown": -75.2,
         "volume": 9440320,
@@ -18038,7 +18026,7 @@
           220.96,
           221.02,
           211.33,
-          212.53
+          213.37
         ]
       },
       "signal": {
@@ -18077,8 +18065,8 @@
         "targetMedian": 235.08,
         "targetHigh": 270,
         "targetLow": 219,
-        "upside": 10.61,
-        "rawUpside": 10.61,
+        "upside": 10.17,
+        "rawUpside": 10.17,
         "quality": "ok",
         "qualityNote": null,
         "rating": "none",
@@ -18102,15 +18090,15 @@
       },
       "shareStats": null,
       "scan": {
-        "rsi": 49.5,
+        "rsi": 49.8,
         "flags": []
       },
       "backtest": {
         "rule": "200일 이동평균 위 보유 · 아래 현금 · 신호 다음 세션 종가 체결 · 왕복 비용 20bp",
         "years": 4.4,
         "strategy": {
-          "totalReturn": -34.1,
-          "cagr": -9.1,
+          "totalReturn": -33.8,
+          "cagr": -9,
           "sharpe": 0.02,
           "maxDrawdown": -70.1,
           "trades": 32,
@@ -18118,14 +18106,14 @@
           "exposure": 49
         },
         "buyHold": {
-          "totalReturn": 199.5,
-          "cagr": 28.4,
+          "totalReturn": 200.6,
+          "cagr": 28.6,
           "sharpe": 0.73,
           "maxDrawdown": -60.4
         },
         "position": "보유",
         "pending": null,
-        "openReturn": 2.4
+        "openReturn": 2.8
       },
       "holders": [],
       "insiders": [],
@@ -18162,19 +18150,19 @@
         "status": "unchecked"
       },
       "price": {
-        "last": 84.6,
+        "last": 85.19,
         "asOf": "2026-12-14",
         "status": "ok",
-        "ret1d": -3.31,
-        "ret1w": -9.66,
-        "ytd": -35.96,
-        "ret1m": -9.7,
-        "ret3m": -17.4,
-        "ret6m": -37.1,
-        "ret1y": -36,
-        "fromHigh52": -56.3,
-        "vsMa200": -31.5,
-        "volatility": 54.1,
+        "ret1d": -2.64,
+        "ret1w": -9.03,
+        "ytd": -35.52,
+        "ret1m": -9.1,
+        "ret3m": -16.8,
+        "ret6m": -36.7,
+        "ret1y": -35.6,
+        "fromHigh52": -55.9,
+        "vsMa200": -31,
+        "volatility": 53.9,
         "maxDrawdown": -59.2,
         "volume": 1368736,
         "volumeAverage": 3655065,
@@ -18240,7 +18228,7 @@
           93.65,
           97.01,
           87.5,
-          84.6
+          85.19
         ]
       },
       "signal": {
@@ -18304,7 +18292,7 @@
       },
       "shareStats": null,
       "scan": {
-        "rsi": 38.9,
+        "rsi": 39.4,
         "flags": [
           {
             "id": "near-low",
@@ -18326,9 +18314,9 @@
           "exposure": 47
         },
         "buyHold": {
-          "totalReturn": -44.4,
-          "cagr": -15.4,
-          "sharpe": -0.02,
+          "totalReturn": -44,
+          "cagr": -15.2,
+          "sharpe": -0.01,
           "maxDrawdown": -59.2
         },
         "position": "현금",
@@ -18365,18 +18353,18 @@
         "status": "unchecked"
       },
       "price": {
-        "last": 972.09,
+        "last": 973.77,
         "asOf": "2026-12-14",
         "status": "ok",
-        "ret1d": -2.94,
-        "ret1w": -3.27,
-        "ytd": 6.94,
-        "ret1m": -0.7,
-        "ret3m": -8.2,
-        "ret6m": -21,
-        "ret1y": 8.9,
-        "fromHigh52": -39.1,
-        "vsMa200": -7.5,
+        "ret1d": -2.77,
+        "ret1w": -3.11,
+        "ytd": 7.12,
+        "ret1m": -0.5,
+        "ret3m": -8,
+        "ret6m": -20.9,
+        "ret1y": 9.1,
+        "fromHigh52": -39,
+        "vsMa200": -7.3,
         "volatility": 73.6,
         "maxDrawdown": -61.4,
         "volume": 5170468,
@@ -18443,7 +18431,7 @@
           1005,
           1033.99,
           1001.55,
-          972.09
+          973.77
         ]
       },
       "signal": {
@@ -18483,7 +18471,7 @@
         "targetHigh": 2020,
         "targetLow": 1340,
         "upside": null,
-        "rawUpside": 62.48,
+        "rawUpside": 62.2,
         "quality": "stale",
         "qualityNote": "현재가가 최저 목표가보다 20% 넘게 낮음 · 목표가가 주가 하락 이전 기준일 가능성",
         "rating": "strong_buy",
@@ -18507,7 +18495,7 @@
       },
       "shareStats": null,
       "scan": {
-        "rsi": 48.3,
+        "rsi": 48.4,
         "flags": []
       },
       "backtest": {
@@ -18523,9 +18511,9 @@
           "exposure": 70
         },
         "buyHold": {
-          "totalReturn": 2635.2,
-          "cagr": 112.8,
-          "sharpe": 1.37,
+          "totalReturn": 2639.9,
+          "cagr": 112.9,
+          "sharpe": 1.38,
           "maxDrawdown": -61.4
         },
         "position": "현금",
@@ -18567,19 +18555,19 @@
         "status": "unchecked"
       },
       "price": {
-        "last": 238.56,
+        "last": 236.19,
         "asOf": "2026-12-14",
         "status": "ok",
-        "ret1d": -1.86,
-        "ret1w": 4.59,
-        "ytd": 42.65,
-        "ret1m": 9.4,
-        "ret3m": 4.2,
-        "ret6m": 10.2,
-        "ret1y": 54,
-        "fromHigh52": -30.6,
-        "vsMa200": 7.4,
-        "volatility": 74.3,
+        "ret1d": -2.83,
+        "ret1w": 3.55,
+        "ytd": 41.23,
+        "ret1m": 8.3,
+        "ret3m": 3.1,
+        "ret6m": 9.1,
+        "ret1y": 52.5,
+        "fromHigh52": -31.3,
+        "vsMa200": 6.3,
+        "volatility": 74.5,
         "maxDrawdown": -54.1,
         "volume": 2756681,
         "volumeAverage": 5924602,
@@ -18645,7 +18633,7 @@
           228.1,
           243.19,
           243.07,
-          238.56
+          236.19
         ]
       },
       "signal": {
@@ -18684,8 +18672,8 @@
         "targetMedian": 360,
         "targetHigh": 440,
         "targetLow": 260.59,
-        "upside": 50.91,
-        "rawUpside": 50.91,
+        "upside": 52.42,
+        "rawUpside": 52.42,
         "quality": "ok",
         "qualityNote": null,
         "rating": "strong_buy",
@@ -18709,30 +18697,30 @@
       },
       "shareStats": null,
       "scan": {
-        "rsi": 56.9,
+        "rsi": 55.6,
         "flags": []
       },
       "backtest": {
         "rule": "200일 이동평균 위 보유 · 아래 현금 · 신호 다음 세션 종가 체결 · 왕복 비용 20bp",
         "years": 4.4,
         "strategy": {
-          "totalReturn": 38.1,
-          "cagr": 7.7,
-          "sharpe": 0.41,
+          "totalReturn": 36.8,
+          "cagr": 7.4,
+          "sharpe": 0.4,
           "maxDrawdown": -58.8,
           "trades": 15,
           "winRate": 27,
           "exposure": 70
         },
         "buyHold": {
-          "totalReturn": 251.2,
-          "cagr": 33.2,
+          "totalReturn": 247.7,
+          "cagr": 32.9,
           "sharpe": 0.78,
           "maxDrawdown": -54.1
         },
         "position": "보유",
         "pending": null,
-        "openReturn": -3
+        "openReturn": -4
       },
       "holders": [],
       "insiders": [],
@@ -18764,19 +18752,19 @@
         "status": "unchecked"
       },
       "price": {
-        "last": 25.73,
+        "last": 25.68,
         "asOf": "2026-12-14",
         "status": "ok",
-        "ret1d": 3.5,
-        "ret1w": 15.02,
-        "ytd": 18.9,
-        "ret1m": 25.1,
-        "ret3m": 12.8,
-        "ret6m": -21.2,
-        "ret1y": 21.4,
-        "fromHigh52": -37.3,
-        "vsMa200": 8,
-        "volatility": 65.1,
+        "ret1d": 3.3,
+        "ret1w": 14.8,
+        "ytd": 18.67,
+        "ret1m": 24.8,
+        "ret3m": 12.5,
+        "ret6m": -21.3,
+        "ret1y": 21.2,
+        "fromHigh52": -37.5,
+        "vsMa200": 7.8,
+        "volatility": 65,
         "maxDrawdown": -67.2,
         "volume": 19964122,
         "volumeAverage": 53462686,
@@ -18842,7 +18830,7 @@
           22.37,
           24.1,
           24.86,
-          25.73
+          25.68
         ]
       },
       "signal": {
@@ -18881,8 +18869,8 @@
         "targetMedian": 21.1,
         "targetHigh": 36.2,
         "targetLow": 6.6,
-        "upside": -17.99,
-        "rawUpside": -17.99,
+        "upside": -17.83,
+        "rawUpside": -17.83,
         "quality": "ok",
         "qualityNote": null,
         "rating": "none",
@@ -18906,7 +18894,7 @@
       },
       "shareStats": null,
       "scan": {
-        "rsi": 68.7,
+        "rsi": 68.5,
         "flags": [
           {
             "id": "breakout",
@@ -18919,7 +18907,7 @@
         "rule": "200일 이동평균 위 보유 · 아래 현금 · 신호 다음 세션 종가 체결 · 왕복 비용 20bp",
         "years": 4.4,
         "strategy": {
-          "totalReturn": -30,
+          "totalReturn": -30.1,
           "cagr": -7.8,
           "sharpe": 0.03,
           "maxDrawdown": -50.6,
@@ -18928,14 +18916,14 @@
           "exposure": 40
         },
         "buyHold": {
-          "totalReturn": 20.6,
-          "cagr": 4.4,
+          "totalReturn": 20.3,
+          "cagr": 4.3,
           "sharpe": 0.33,
           "maxDrawdown": -60.4
         },
         "position": "보유",
         "pending": null,
-        "openReturn": 6.8
+        "openReturn": 6.6
       },
       "holders": [],
       "insiders": [],
@@ -18972,19 +18960,19 @@
         "status": "unchecked"
       },
       "price": {
-        "last": 231.59,
+        "last": 232.88,
         "asOf": "2026-12-14",
         "status": "ok",
-        "ret1d": -4.7,
-        "ret1w": 5.36,
-        "ytd": 152.25,
-        "ret1m": 10.8,
-        "ret3m": -1.3,
-        "ret6m": -5,
-        "ret1y": 172.1,
-        "fromHigh52": -41.3,
-        "vsMa200": 9.3,
-        "volatility": 85.5,
+        "ret1d": -4.16,
+        "ret1w": 5.95,
+        "ytd": 153.65,
+        "ret1m": 11.4,
+        "ret3m": -0.8,
+        "ret6m": -4.4,
+        "ret1y": 173.6,
+        "fromHigh52": -40.9,
+        "vsMa200": 9.9,
+        "volatility": 85.3,
         "maxDrawdown": -67.5,
         "volume": 5175856,
         "volumeAverage": 11787278,
@@ -19050,7 +19038,7 @@
           219.8,
           229.69,
           243,
-          231.59
+          232.88
         ]
       },
       "signal": {
@@ -19090,7 +19078,7 @@
         "targetHigh": 62.5,
         "targetLow": 62.5,
         "upside": null,
-        "rawUpside": -73.01,
+        "rawUpside": -73.16,
         "quality": "thin",
         "qualityNote": "애널리스트 1명 · 표본 부족",
         "rating": "strong_buy",
@@ -19114,15 +19102,15 @@
       },
       "shareStats": null,
       "scan": {
-        "rsi": 57.2,
+        "rsi": 57.8,
         "flags": []
       },
       "backtest": {
         "rule": "200일 이동평균 위 보유 · 아래 현금 · 신호 다음 세션 종가 체결 · 왕복 비용 20bp",
         "years": 4.4,
         "strategy": {
-          "totalReturn": 120,
-          "cagr": 19.7,
+          "totalReturn": 121.2,
+          "cagr": 19.9,
           "sharpe": 0.62,
           "maxDrawdown": -61,
           "trades": 22,
@@ -19130,14 +19118,14 @@
           "exposure": 62
         },
         "buyHold": {
-          "totalReturn": 340,
-          "cagr": 40.2,
+          "totalReturn": 342.5,
+          "cagr": 40.4,
           "sharpe": 0.86,
           "maxDrawdown": -67.5
         },
         "position": "보유",
         "pending": null,
-        "openReturn": -2
+        "openReturn": -1.5
       },
       "holders": [],
       "insiders": [],
@@ -19174,19 +19162,19 @@
         "status": "unchecked"
       },
       "price": {
-        "last": 220.91,
+        "last": 222.79,
         "asOf": "2026-12-14",
         "status": "ok",
-        "ret1d": -0.32,
-        "ret1w": -0.72,
-        "ytd": -4.32,
-        "ret1m": 6.1,
-        "ret3m": -42.2,
-        "ret6m": -42.3,
-        "ret1y": 13.7,
-        "fromHigh52": -51.8,
-        "vsMa200": -30.5,
-        "volatility": 81.5,
+        "ret1d": 0.52,
+        "ret1w": 0.12,
+        "ytd": -3.51,
+        "ret1m": 7,
+        "ret3m": -41.8,
+        "ret6m": -41.8,
+        "ret1y": 14.6,
+        "fromHigh52": -51.3,
+        "vsMa200": -29.9,
+        "volatility": 81.6,
         "maxDrawdown": -60.1,
         "volume": 9703057,
         "volumeAverage": 11227867,
@@ -19252,7 +19240,7 @@
           222.52,
           220.5,
           221.63,
-          220.91
+          222.79
         ]
       },
       "signal": {
@@ -19292,7 +19280,7 @@
         "targetHigh": 518,
         "targetLow": 355,
         "upside": null,
-        "rawUpside": 97.37,
+        "rawUpside": 95.7,
         "quality": "stale",
         "qualityNote": "현재가가 최저 목표가보다 20% 넘게 낮음 · 목표가가 주가 하락 이전 기준일 가능성",
         "rating": "none",
@@ -19316,7 +19304,7 @@
       },
       "shareStats": null,
       "scan": {
-        "rsi": 45.3,
+        "rsi": 46,
         "flags": []
       },
       "backtest": {
@@ -19332,8 +19320,8 @@
           "exposure": 59
         },
         "buyHold": {
-          "totalReturn": 237.9,
-          "cagr": 32,
+          "totalReturn": 240.8,
+          "cagr": 32.3,
           "sharpe": 0.78,
           "maxDrawdown": -60.1
         },
@@ -19523,7 +19511,7 @@
       },
       "earnings": {
         "date": "2027-02-03",
-        "days": 51,
+        "days": 50,
         "epsAverage": 0.56353,
         "epsLow": 0.53,
         "epsHigh": 0.58517,
@@ -20769,7 +20757,7 @@
       },
       "earnings": {
         "date": "2027-02-18",
-        "days": 66,
+        "days": 65,
         "epsAverage": 2.22907,
         "epsLow": 2.21513,
         "epsHigh": 2.27906,
@@ -21241,19 +21229,19 @@
         "status": "unchecked"
       },
       "price": {
-        "last": 4827,
+        "last": 4793,
         "asOf": "2026-12-14",
         "status": "ok",
-        "ret1d": 2.92,
-        "ret1w": -3.92,
-        "ytd": -11.54,
-        "ret1m": -19.4,
-        "ret3m": -44.8,
-        "ret6m": -38.1,
-        "ret1y": 13.2,
-        "fromHigh52": -59.6,
-        "vsMa200": -35.2,
-        "volatility": 106.4,
+        "ret1d": 2.2,
+        "ret1w": -4.6,
+        "ytd": -12.16,
+        "ret1m": -19.9,
+        "ret3m": -45.2,
+        "ret6m": -38.5,
+        "ret1y": 12.4,
+        "fromHigh52": -59.9,
+        "vsMa200": -35.7,
+        "volatility": 106.3,
         "maxDrawdown": -69.9,
         "volume": 5582200,
         "volumeAverage": 8797222,
@@ -21319,7 +21307,7 @@
           5024,
           5072,
           4690,
-          4827
+          4793
         ]
       },
       "signal": {
@@ -21358,8 +21346,8 @@
         "targetMedian": 9300,
         "targetHigh": 14000,
         "targetLow": 5500,
-        "upside": 92.67,
-        "rawUpside": 92.67,
+        "upside": 94.03,
+        "rawUpside": 94.03,
         "quality": "ok",
         "qualityNote": null,
         "rating": "buy",
@@ -21393,7 +21381,7 @@
       },
       "earnings": {
         "date": "2027-02-09",
-        "days": 57,
+        "days": 56,
         "epsAverage": null,
         "epsLow": null,
         "epsHigh": null,
@@ -21464,7 +21452,7 @@
         "institutions": 266
       },
       "scan": {
-        "rsi": 41.6,
+        "rsi": 41.2,
         "flags": []
       },
       "backtest": {
@@ -21480,8 +21468,8 @@
           "exposure": 63
         },
         "buyHold": {
-          "totalReturn": 22.9,
-          "cagr": 9.7,
+          "totalReturn": 22,
+          "cagr": 9.3,
           "sharpe": 0.51,
           "maxDrawdown": -61.3
         },
@@ -21519,85 +21507,85 @@
         "status": "unchecked"
       },
       "price": {
-        "last": 616.4,
-        "asOf": "2026-12-11",
+        "last": 615.2,
+        "asOf": "2026-12-14",
         "status": "ok",
-        "ret1d": 1.52,
-        "ret1w": -2.62,
-        "ytd": 19.55,
-        "ret1m": -14.9,
-        "ret3m": -17.8,
-        "ret6m": -42.4,
-        "ret1y": 19.8,
-        "fromHigh52": -42.9,
-        "vsMa200": -23.5,
-        "volatility": 60.8,
+        "ret1d": -0.19,
+        "ret1w": -1.5,
+        "ytd": 19.32,
+        "ret1m": -11.4,
+        "ret3m": -20.3,
+        "ret6m": -42.3,
+        "ret1y": 21.5,
+        "fromHigh52": -43,
+        "vsMa200": -23.6,
+        "volatility": 60.5,
         "maxDrawdown": -53.9,
         "volume": 191880,
         "volumeAverage": 184450,
         "yearHigh": 1092.5,
         "yearLow": 467.5,
         "spark": [
-          993,
-          975.6,
-          896.6,
-          926.8,
-          889.6,
-          923.4,
-          869.4,
-          902.6,
-          873.6,
-          798.4,
+          937.2,
+          964.4,
+          889.8,
+          910.4,
+          927.6,
+          906,
+          856.8,
+          895.4,
+          859.4,
+          756,
+          788.6,
+          795.2,
+          820.2,
+          854,
+          880,
+          907.8,
+          903,
+          822.2,
+          830.4,
+          828.2,
+          827.4,
+          808,
+          797.6,
+          825.2,
+          841.2,
+          820.6,
+          759.2,
+          771.6,
+          813.8,
+          860.8,
+          833.2,
+          848.8,
+          888,
+          944.8,
+          947.4,
+          898.4,
+          876.4,
+          824.8,
+          753,
+          739.8,
+          709.2,
+          707.8,
+          773.6,
+          729.8,
           720,
-          801.2,
-          810.8,
-          833,
-          859.6,
-          897.8,
-          893.8,
-          842.4,
-          824.6,
-          822.4,
-          822.6,
-          825.8,
-          786,
-          777,
-          862.2,
-          838.2,
-          830.2,
-          750,
-          790.8,
-          826,
-          851.4,
-          844.6,
-          884.8,
-          896,
-          947.8,
-          898.6,
-          883.6,
-          821.2,
-          765.6,
-          760.2,
-          760,
-          699.8,
-          743.2,
-          789.6,
-          718.2,
-          683.6,
-          651,
-          680.2,
-          724.2,
-          669.8,
-          670,
-          639.6,
-          637.4,
-          606.6,
-          633.4,
-          640.2,
-          633,
-          626.2,
-          607.2,
-          616.4
+          635.8,
+          673,
+          727.6,
+          694.6,
+          653,
+          689.2,
+          692.6,
+          587.6,
+          618.6,
+          640.8,
+          663,
+          624.6,
+          611.6,
+          616.4,
+          615.2
         ]
       },
       "signal": {
@@ -21636,8 +21624,8 @@
         "targetMedian": 1162,
         "targetHigh": 1400,
         "targetLow": 690,
-        "upside": 88.51,
-        "rawUpside": 88.51,
+        "upside": 88.88,
+        "rawUpside": 88.88,
         "quality": "ok",
         "qualityNote": null,
         "rating": "buy",
@@ -21671,7 +21659,7 @@
       },
       "earnings": {
         "date": "2027-02-23",
-        "days": 71,
+        "days": 70,
         "epsAverage": 7.26467,
         "epsLow": 7.06256,
         "epsHigh": 7.47424,
@@ -21742,7 +21730,7 @@
         "institutions": 682
       },
       "scan": {
-        "rsi": 42,
+        "rsi": 41.8,
         "flags": []
       },
       "backtest": {
@@ -21758,8 +21746,8 @@
           "exposure": 63
         },
         "buyHold": {
-          "totalReturn": 124.5,
-          "cagr": 18.9,
+          "totalReturn": 124.1,
+          "cagr": 18.8,
           "sharpe": 0.61,
           "maxDrawdown": -52.1
         },
@@ -21949,7 +21937,7 @@
       },
       "earnings": {
         "date": "2027-02-16",
-        "days": 64,
+        "days": 63,
         "epsAverage": 1.504,
         "epsLow": 1.49,
         "epsHigh": 1.53,
@@ -22573,7 +22561,7 @@
       },
       "earnings": {
         "date": "2027-02-18",
-        "days": 66,
+        "days": 65,
         "epsAverage": 2.30202,
         "epsLow": 2.28,
         "epsHigh": 2.38,
@@ -23197,7 +23185,7 @@
       },
       "earnings": {
         "date": "2027-02-04",
-        "days": 52,
+        "days": 51,
         "epsAverage": 1.36747,
         "epsLow": 1.35,
         "epsHigh": 1.40172,
@@ -23675,18 +23663,18 @@
         "status": "unchecked"
       },
       "price": {
-        "last": 5480,
+        "last": 5456,
         "asOf": "2026-12-14",
         "status": "ok",
-        "ret1d": 0.26,
-        "ret1w": -3.98,
-        "ytd": 13.83,
-        "ret1m": -5.4,
-        "ret3m": -3.6,
-        "ret6m": -19.6,
-        "ret1y": 18,
-        "fromHigh52": -29.6,
-        "vsMa200": -14,
+        "ret1d": -0.18,
+        "ret1w": -4.4,
+        "ytd": 13.33,
+        "ret1m": -5.8,
+        "ret3m": -4,
+        "ret6m": -19.9,
+        "ret1y": 17.5,
+        "fromHigh52": -29.9,
+        "vsMa200": -14.4,
         "volatility": 35.2,
         "maxDrawdown": -47.1,
         "volume": 2435500,
@@ -23753,7 +23741,7 @@
           5707,
           5749,
           5466,
-          5480
+          5456
         ]
       },
       "signal": {
@@ -23792,8 +23780,8 @@
         "targetMedian": 7400,
         "targetHigh": 9700,
         "targetLow": 6200,
-        "upside": 35.04,
-        "rawUpside": 35.04,
+        "upside": 35.63,
+        "rawUpside": 35.63,
         "quality": "ok",
         "qualityNote": null,
         "rating": "strong_buy",
@@ -23827,7 +23815,7 @@
       },
       "earnings": {
         "date": "2027-01-26",
-        "days": 43,
+        "days": 42,
         "epsAverage": null,
         "epsLow": null,
         "epsHigh": null,
@@ -23898,7 +23886,7 @@
         "institutions": 524
       },
       "scan": {
-        "rsi": 41.3,
+        "rsi": 40.5,
         "flags": []
       },
       "backtest": {
@@ -23914,9 +23902,9 @@
           "exposure": 59
         },
         "buyHold": {
-          "totalReturn": 69.5,
-          "cagr": 12.7,
-          "sharpe": 0.52,
+          "totalReturn": 68.8,
+          "cagr": 12.6,
+          "sharpe": 0.51,
           "maxDrawdown": -47.1
         },
         "position": "현금",
@@ -23953,18 +23941,18 @@
         "status": "unchecked"
       },
       "price": {
-        "last": 2150,
+        "last": 2143.5,
         "asOf": "2026-12-14",
         "status": "ok",
-        "ret1d": 2.6,
-        "ret1w": -3.15,
-        "ytd": 50.22,
-        "ret1m": -0.9,
-        "ret3m": -30.3,
-        "ret6m": -38.4,
-        "ret1y": 76.1,
-        "fromHigh52": -59.5,
-        "vsMa200": -26.1,
+        "ret1d": 2.29,
+        "ret1w": -3.45,
+        "ytd": 49.77,
+        "ret1m": -1.2,
+        "ret3m": -30.5,
+        "ret6m": -38.6,
+        "ret1y": 75.5,
+        "fromHigh52": -59.6,
+        "vsMa200": -26.3,
         "volatility": 94.7,
         "maxDrawdown": -71.8,
         "volume": 8194500,
@@ -24031,7 +24019,7 @@
           2220,
           2211,
           2095.5,
-          2150
+          2143.5
         ]
       },
       "signal": {
@@ -24070,8 +24058,8 @@
         "targetMedian": 2900,
         "targetHigh": 5500,
         "targetLow": 1440,
-        "upside": 34.88,
-        "rawUpside": 34.88,
+        "upside": 35.29,
+        "rawUpside": 35.29,
         "quality": "ok",
         "qualityNote": null,
         "rating": "buy",
@@ -24105,7 +24093,7 @@
       },
       "earnings": {
         "date": "2027-02-10",
-        "days": 58,
+        "days": 57,
         "epsAverage": null,
         "epsLow": null,
         "epsHigh": null,
@@ -24176,7 +24164,7 @@
         "institutions": 183
       },
       "scan": {
-        "rsi": 47.8,
+        "rsi": 47.6,
         "flags": []
       },
       "backtest": {
@@ -24192,8 +24180,8 @@
           "exposure": 61
         },
         "buyHold": {
-          "totalReturn": 21.4,
-          "cagr": 4.5,
+          "totalReturn": 21,
+          "cagr": 4.4,
           "sharpe": 0.36,
           "maxDrawdown": -71.8
         },
@@ -24660,7 +24648,7 @@
       },
       "earnings": {
         "date": "2027-01-27",
-        "days": 44,
+        "days": 43,
         "epsAverage": 2.12654,
         "epsLow": 2.08062,
         "epsHigh": 2.24,
@@ -25143,19 +25131,19 @@
         "status": "unchecked"
       },
       "price": {
-        "last": 26680,
+        "last": 26585,
         "asOf": "2026-12-14",
         "status": "ok",
-        "ret1d": 4.63,
-        "ret1w": -3.96,
-        "ytd": 36.26,
-        "ret1m": -11,
-        "ret3m": -21,
-        "ret6m": 1.5,
-        "ret1y": 30,
-        "fromHigh52": -36.2,
-        "vsMa200": -9.6,
-        "volatility": 90.3,
+        "ret1d": 4.25,
+        "ret1w": -4.3,
+        "ytd": 35.78,
+        "ret1m": -11.3,
+        "ret3m": -21.2,
+        "ret6m": 1.1,
+        "ret1y": 29.6,
+        "fromHigh52": -36.5,
+        "vsMa200": -10,
+        "volatility": 90.2,
         "maxDrawdown": -51.4,
         "volume": 9436000,
         "volumeAverage": 16866135,
@@ -25221,7 +25209,7 @@
           27780,
           26760,
           25500,
-          26680
+          26585
         ]
       },
       "signal": {
@@ -25260,8 +25248,8 @@
         "targetMedian": 47700,
         "targetHigh": 55700,
         "targetLow": 23000,
-        "upside": 78.79,
-        "rawUpside": 78.79,
+        "upside": 79.42,
+        "rawUpside": 79.42,
         "quality": "ok",
         "qualityNote": null,
         "rating": "strong_buy",
@@ -25295,7 +25283,7 @@
       },
       "earnings": {
         "date": "2027-01-27",
-        "days": 44,
+        "days": 43,
         "epsAverage": null,
         "epsLow": null,
         "epsHigh": null,
@@ -25366,7 +25354,7 @@
         "institutions": 637
       },
       "scan": {
-        "rsi": 45,
+        "rsi": 44.7,
         "flags": []
       },
       "backtest": {
@@ -25382,9 +25370,9 @@
           "exposure": 82
         },
         "buyHold": {
-          "totalReturn": 1190.5,
-          "cagr": 78.3,
-          "sharpe": 1.26,
+          "totalReturn": 1186,
+          "cagr": 78.1,
+          "sharpe": 1.25,
           "maxDrawdown": -51.4
         },
         "position": "현금",
@@ -25421,18 +25409,18 @@
         "status": "unchecked"
       },
       "price": {
-        "last": 44470,
+        "last": 44390,
         "asOf": "2026-12-14",
         "status": "ok",
-        "ret1d": 2.68,
-        "ret1w": -1.55,
-        "ytd": -6.84,
-        "ret1m": -6.1,
-        "ret3m": -17.2,
-        "ret6m": -37.6,
-        "ret1y": 2.6,
-        "fromHigh52": -49.6,
-        "vsMa200": -29.2,
+        "ret1d": 2.49,
+        "ret1w": -1.73,
+        "ytd": -7.01,
+        "ret1m": -6.3,
+        "ret3m": -17.3,
+        "ret6m": -37.7,
+        "ret1y": 2.4,
+        "fromHigh52": -49.7,
+        "vsMa200": -29.3,
         "volatility": 68.8,
         "maxDrawdown": -65.2,
         "volume": 985800,
@@ -25499,7 +25487,7 @@
           45170,
           44910,
           43310,
-          44470
+          44390
         ]
       },
       "signal": {
@@ -25538,8 +25526,8 @@
         "targetMedian": 72500,
         "targetHigh": 105000,
         "targetLow": 54900,
-        "upside": 63.03,
-        "rawUpside": 63.03,
+        "upside": 63.33,
+        "rawUpside": 63.33,
         "quality": "ok",
         "qualityNote": null,
         "rating": "buy",
@@ -25573,7 +25561,7 @@
       },
       "earnings": {
         "date": "2027-01-28",
-        "days": 45,
+        "days": 44,
         "epsAverage": null,
         "epsLow": null,
         "epsHigh": null,
@@ -25644,7 +25632,7 @@
         "institutions": 466
       },
       "scan": {
-        "rsi": 46.6,
+        "rsi": 46.4,
         "flags": []
       },
       "backtest": {
@@ -25660,8 +25648,8 @@
           "exposure": 69
         },
         "buyHold": {
-          "totalReturn": 326.5,
-          "cagr": 38.8,
+          "totalReturn": 325.7,
+          "cagr": 38.7,
           "sharpe": 0.87,
           "maxDrawdown": -65.2
         },
@@ -25699,85 +25687,85 @@
         "status": "unchecked"
       },
       "price": {
-        "last": 136.2,
-        "asOf": "2026-12-11",
+        "last": 136.75,
+        "asOf": "2026-12-14",
         "status": "ok",
-        "ret1d": 1.11,
-        "ret1w": -4.39,
-        "ytd": 2.48,
-        "ret1m": -13.8,
-        "ret3m": -22.8,
-        "ret6m": -57.1,
-        "ret1y": 2.6,
-        "fromHigh52": -57.5,
-        "vsMa200": -35.1,
-        "volatility": 62.5,
+        "ret1d": 0.4,
+        "ret1w": -2.22,
+        "ytd": 2.89,
+        "ret1m": -11.3,
+        "ret3m": -23.5,
+        "ret6m": -55.9,
+        "ret1y": 6.4,
+        "fromHigh52": -57.3,
+        "vsMa200": -34.8,
+        "volatility": 62.4,
         "maxDrawdown": -58.1,
         "volume": 494033,
         "volumeAverage": 550750,
         "yearHigh": 328.4,
         "yearLow": 128.45,
         "spark": [
-          281.6,
-          273.1,
-          241.9,
-          254.8,
-          247,
-          244,
-          225.5,
-          239.5,
-          229.9,
-          205.1,
-          189.5,
-          198.25,
-          217.7,
-          217.2,
-          219.8,
-          231.8,
-          233.5,
-          222.3,
-          210.8,
-          208,
-          192.1,
+          262,
+          258.1,
+          241.3,
+          255.3,
+          251.6,
+          236.2,
+          223.5,
+          248.1,
+          227,
+          197.8,
           197.5,
-          189.15,
-          191.4,
-          202.5,
-          188.95,
-          189.25,
-          176.35,
-          181.5,
-          188.65,
-          189.5,
-          187.6,
+          201.4,
+          215.5,
+          221.4,
+          225,
+          235.2,
+          237.8,
+          212.2,
+          212.8,
+          199.2,
+          195,
+          195.5,
           192.5,
-          191.4,
-          203,
-          175.75,
-          179.45,
-          172.5,
-          163.4,
-          160.85,
-          162.45,
-          145.1,
-          163.05,
-          163.35,
-          153.5,
-          152,
-          143.4,
-          150.8,
-          158.05,
-          150.8,
-          149.2,
-          142.7,
-          142.2,
-          138.35,
-          143.3,
-          144.8,
-          142.45,
-          139.95,
-          134.7,
-          136.2
+          196.65,
+          195.2,
+          184.1,
+          175.95,
+          178.85,
+          186.65,
+          191.9,
+          187.4,
+          184.35,
+          191.8,
+          204.8,
+          192.05,
+          179.9,
+          175.6,
+          174.55,
+          155.55,
+          155.6,
+          157.25,
+          146.35,
+          161.55,
+          154,
+          156.1,
+          140.9,
+          147,
+          159.75,
+          154.1,
+          146.2,
+          151.2,
+          155.9,
+          134.3,
+          140.4,
+          146.65,
+          146.65,
+          139.85,
+          135.1,
+          136.2,
+          136.75
         ]
       },
       "signal": {
@@ -25816,8 +25804,8 @@
         "targetMedian": 221,
         "targetHigh": 325,
         "targetLow": 148,
-        "upside": 62.26,
-        "rawUpside": 62.26,
+        "upside": 61.61,
+        "rawUpside": 61.61,
         "quality": "ok",
         "qualityNote": null,
         "rating": "buy",
@@ -25851,7 +25839,7 @@
       },
       "earnings": {
         "date": "2027-02-25",
-        "days": 73,
+        "days": 72,
         "epsAverage": 1.30086,
         "epsLow": 1.25895,
         "epsHigh": 1.32,
@@ -25922,7 +25910,7 @@
         "institutions": 531
       },
       "scan": {
-        "rsi": 40.6,
+        "rsi": 41.3,
         "flags": []
       },
       "backtest": {
@@ -25938,8 +25926,8 @@
           "exposure": 64
         },
         "buyHold": {
-          "totalReturn": 191.4,
-          "cagr": 25.7,
+          "totalReturn": 192.6,
+          "cagr": 25.8,
           "sharpe": 0.71,
           "maxDrawdown": -58.1
         },
@@ -26129,7 +26117,7 @@
       },
       "earnings": {
         "date": "2027-02-03",
-        "days": 51,
+        "days": 50,
         "epsAverage": 2.40301,
         "epsLow": 2.31,
         "epsHigh": 2.52,
@@ -26764,7 +26752,7 @@
       },
       "earnings": {
         "date": "2027-02-02",
-        "days": 50,
+        "days": 49,
         "epsAverage": 6.03349,
         "epsLow": 5.56,
         "epsHigh": 6.18,
@@ -27388,7 +27376,7 @@
       },
       "earnings": {
         "date": "2027-02-09",
-        "days": 57,
+        "days": 56,
         "epsAverage": 1.64548,
         "epsLow": 1.62,
         "epsHigh": 1.72971,
@@ -28651,7 +28639,7 @@
       },
       "earnings": {
         "date": "2027-02-02",
-        "days": 50,
+        "days": 49,
         "epsAverage": 4.15155,
         "epsLow": 4.08,
         "epsHigh": 4.3,
@@ -29281,7 +29269,7 @@
       },
       "earnings": {
         "date": "2027-02-02",
-        "days": 50,
+        "days": 49,
         "epsAverage": 1.78109,
         "epsLow": 1.7,
         "epsHigh": 1.92,
@@ -29911,7 +29899,7 @@
       },
       "earnings": {
         "date": "2027-02-25",
-        "days": 73,
+        "days": 72,
         "epsAverage": 8.57343,
         "epsLow": 8.39855,
         "epsHigh": 9.72,
@@ -30541,7 +30529,7 @@
       },
       "earnings": {
         "date": "2027-01-27",
-        "days": 44,
+        "days": 43,
         "epsAverage": 3.54266,
         "epsLow": 3.43,
         "epsHigh": 3.9,
@@ -31165,7 +31153,7 @@
       },
       "earnings": {
         "date": "2027-03-16",
-        "days": 92,
+        "days": 91,
         "epsAverage": 6.142,
         "epsLow": 5.63,
         "epsHigh": 6.81,
@@ -31449,7 +31437,7 @@
       },
       "earnings": {
         "date": "2027-02-25",
-        "days": 73,
+        "days": 72,
         "epsAverage": 7.14568,
         "epsLow": 6.45317,
         "epsHigh": 7.95,
@@ -32009,7 +31997,7 @@
       },
       "earnings": {
         "date": "2027-02-04",
-        "days": 52,
+        "days": 51,
         "epsAverage": 9.41935,
         "epsLow": 9.37,
         "epsHigh": 9.56,
@@ -32644,7 +32632,7 @@
       },
       "earnings": {
         "date": "2027-02-01",
-        "days": 49,
+        "days": 48,
         "epsAverage": 0.87429,
         "epsLow": 0.82,
         "epsHigh": 0.89,
@@ -33279,7 +33267,7 @@
       },
       "earnings": {
         "date": "2027-01-26",
-        "days": 43,
+        "days": 42,
         "epsAverage": 9.27172,
         "epsLow": 9.16,
         "epsHigh": 9.55042,
@@ -33908,7 +33896,7 @@
       },
       "earnings": {
         "date": "2027-02-02",
-        "days": 50,
+        "days": 49,
         "epsAverage": 5.16621,
         "epsLow": 4.69,
         "epsHigh": 5.5,
@@ -34299,18 +34287,18 @@
         "status": "unchecked"
       },
       "price": {
-        "last": 195.61,
+        "last": 196.25,
         "asOf": "2026-12-14",
         "status": "ok",
-        "ret1d": -1.78,
-        "ret1w": -0.93,
-        "ytd": -19.01,
-        "ret1m": -9.2,
-        "ret3m": -44.9,
-        "ret6m": -61,
-        "ret1y": -20.4,
-        "fromHigh52": -72.6,
-        "vsMa200": -47.1,
+        "ret1d": -1.46,
+        "ret1w": -0.6,
+        "ytd": -18.75,
+        "ret1m": -8.9,
+        "ret3m": -44.7,
+        "ret6m": -60.8,
+        "ret1y": -20.2,
+        "fromHigh52": -72.5,
+        "vsMa200": -46.9,
         "volatility": 65.4,
         "maxDrawdown": -75,
         "volume": 6122578,
@@ -34377,7 +34365,7 @@
           197.44,
           199.83,
           199.15,
-          195.61
+          196.25
         ]
       },
       "signal": {
@@ -34417,7 +34405,7 @@
         "targetHigh": 494.5,
         "targetLow": 290,
         "upside": null,
-        "rawUpside": 100.53,
+        "rawUpside": 99.87,
         "quality": "thin",
         "qualityNote": "애널리스트 2명 · 표본 부족",
         "rating": "none",
@@ -34441,7 +34429,7 @@
       },
       "shareStats": null,
       "scan": {
-        "rsi": 42.4,
+        "rsi": 42.6,
         "flags": []
       },
       "backtest": {
@@ -34457,8 +34445,8 @@
           "exposure": 61
         },
         "buyHold": {
-          "totalReturn": 76.3,
-          "cagr": 18.2,
+          "totalReturn": 76.8,
+          "cagr": 18.3,
           "sharpe": 0.58,
           "maxDrawdown": -75
         },
@@ -34501,19 +34489,19 @@
         "status": "unchecked"
       },
       "price": {
-        "last": 196.37,
+        "last": 199.68,
         "asOf": "2026-12-14",
         "status": "ok",
-        "ret1d": -2.58,
-        "ret1w": 1.75,
-        "ytd": -12.42,
-        "ret1m": -3.4,
-        "ret3m": -17.1,
-        "ret6m": -31,
-        "ret1y": -9.6,
-        "fromHigh52": -47,
-        "vsMa200": -23.2,
-        "volatility": 67.9,
+        "ret1d": -0.94,
+        "ret1w": 3.46,
+        "ytd": -10.95,
+        "ret1m": -1.8,
+        "ret3m": -15.7,
+        "ret6m": -29.9,
+        "ret1y": -8,
+        "fromHigh52": -46.1,
+        "vsMa200": -22,
+        "volatility": 67.7,
         "maxDrawdown": -57.4,
         "volume": 10487099,
         "volumeAverage": 22397864,
@@ -34579,7 +34567,7 @@
           193,
           216.17,
           201.57,
-          196.37
+          199.68
         ]
       },
       "signal": {
@@ -34618,8 +34606,8 @@
         "targetMedian": 339,
         "targetHigh": 500,
         "targetLow": 138,
-        "upside": 72.63,
-        "rawUpside": 72.63,
+        "upside": 69.77,
+        "rawUpside": 69.77,
         "quality": "ok",
         "qualityNote": null,
         "rating": "buy",
@@ -34643,7 +34631,7 @@
       },
       "shareStats": null,
       "scan": {
-        "rsi": 50.7,
+        "rsi": 52.4,
         "flags": []
       },
       "backtest": {
@@ -34659,9 +34647,9 @@
           "exposure": 79
         },
         "buyHold": {
-          "totalReturn": 153.4,
-          "cagr": 31.7,
-          "sharpe": 0.75,
+          "totalReturn": 157.7,
+          "cagr": 32.3,
+          "sharpe": 0.76,
           "maxDrawdown": -57.4
         },
         "position": "현금",
@@ -34698,19 +34686,19 @@
         "status": "unchecked"
       },
       "price": {
-        "last": 10.21,
+        "last": 10.29,
         "asOf": "2026-12-14",
         "status": "ok",
-        "ret1d": 0.69,
-        "ret1w": 2.92,
-        "ytd": -72.61,
-        "ret1m": -9.5,
-        "ret3m": -42,
-        "ret6m": -45.9,
-        "ret1y": -75,
-        "fromHigh52": -75,
-        "vsMa200": -48.3,
-        "volatility": 67.7,
+        "ret1d": 1.48,
+        "ret1w": 3.73,
+        "ytd": -72.4,
+        "ret1m": -8.8,
+        "ret3m": -41.5,
+        "ret6m": -45.5,
+        "ret1y": -74.9,
+        "fromHigh52": -74.8,
+        "vsMa200": -47.9,
+        "volatility": 67.8,
         "maxDrawdown": -93.5,
         "volume": 13096953,
         "volumeAverage": 36065090,
@@ -34776,7 +34764,7 @@
           9.92,
           10.36,
           10.14,
-          10.21
+          10.29
         ]
       },
       "signal": {
@@ -34816,7 +34804,7 @@
         "targetHigh": 88,
         "targetLow": 15,
         "upside": null,
-        "rawUpside": 294.71,
+        "rawUpside": 291.64,
         "quality": "stale",
         "qualityNote": "현재가가 최저 목표가보다 20% 넘게 낮음 · 목표가가 주가 하락 이전 기준일 가능성",
         "rating": "none",
@@ -34840,7 +34828,7 @@
       },
       "shareStats": null,
       "scan": {
-        "rsi": 45.4,
+        "rsi": 46.3,
         "flags": []
       },
       "backtest": {
@@ -34856,8 +34844,8 @@
           "exposure": 24
         },
         "buyHold": {
-          "totalReturn": -83.3,
-          "cagr": -33.6,
+          "totalReturn": -83.2,
+          "cagr": -33.5,
           "sharpe": -0.61,
           "maxDrawdown": -89.3
         },
@@ -34895,18 +34883,18 @@
         "status": "unchecked"
       },
       "price": {
-        "last": 23.01,
+        "last": 23.11,
         "asOf": "2026-12-14",
         "status": "ok",
-        "ret1d": -0.73,
-        "ret1w": 3.37,
-        "ytd": -18.81,
-        "ret1m": -1.2,
-        "ret3m": -24.2,
-        "ret6m": -31.2,
-        "ret1y": -17.4,
-        "fromHigh52": -57.8,
-        "vsMa200": -25.1,
+        "ret1d": -0.3,
+        "ret1w": 3.82,
+        "ytd": -18.45,
+        "ret1m": -0.8,
+        "ret3m": -23.9,
+        "ret6m": -30.9,
+        "ret1y": -17,
+        "fromHigh52": -57.6,
+        "vsMa200": -24.8,
         "volatility": 54.1,
         "maxDrawdown": -76.5,
         "volume": 17853300,
@@ -34973,7 +34961,7 @@
           22.26,
           24.36,
           23.18,
-          23.01
+          23.11
         ]
       },
       "signal": {
@@ -35012,8 +35000,8 @@
         "targetMedian": 27.96,
         "targetHigh": 54,
         "targetLow": 21.5,
-        "upside": 21.53,
-        "rawUpside": 21.53,
+        "upside": 21.01,
+        "rawUpside": 21.01,
         "quality": "ok",
         "qualityNote": null,
         "rating": "buy",
@@ -35037,7 +35025,7 @@
       },
       "shareStats": null,
       "scan": {
-        "rsi": 46.5,
+        "rsi": 47,
         "flags": []
       },
       "backtest": {
@@ -35053,8 +35041,8 @@
           "exposure": 36
         },
         "buyHold": {
-          "totalReturn": -47,
-          "cagr": -13.5,
+          "totalReturn": -46.8,
+          "cagr": -13.4,
           "sharpe": -0.11,
           "maxDrawdown": -68.5
         },
@@ -35097,18 +35085,18 @@
         "status": "unchecked"
       },
       "price": {
-        "last": 126.53,
+        "last": 128.35,
         "asOf": "2026-12-14",
         "status": "ok",
-        "ret1d": -0.76,
-        "ret1w": 2.45,
-        "ytd": -55.72,
-        "ret1m": 2.7,
-        "ret3m": -44.7,
-        "ret6m": -61.7,
-        "ret1y": -53,
-        "fromHigh52": -67.8,
-        "vsMa200": -50,
+        "ret1d": 0.67,
+        "ret1w": 3.93,
+        "ytd": -55.08,
+        "ret1m": 4.1,
+        "ret3m": -44,
+        "ret6m": -61.1,
+        "ret1y": -52.3,
+        "fromHigh52": -67.3,
+        "vsMa200": -49.3,
         "volatility": 87.7,
         "maxDrawdown": -72.8,
         "volume": 22449121,
@@ -35175,7 +35163,7 @@
           123.5,
           124.55,
           127.5,
-          126.53
+          128.35
         ]
       },
       "signal": {
@@ -35215,7 +35203,7 @@
         "targetHigh": 540,
         "targetLow": 164,
         "upside": null,
-        "rawUpside": 91.26,
+        "rawUpside": 88.55,
         "quality": "stale",
         "qualityNote": "현재가가 최저 목표가보다 20% 넘게 낮음 · 목표가가 주가 하락 이전 기준일 가능성",
         "rating": "strong_buy",
@@ -35239,7 +35227,7 @@
       },
       "shareStats": null,
       "scan": {
-        "rsi": 44.3,
+        "rsi": 45.5,
         "flags": []
       },
       "backtest": {
@@ -35255,9 +35243,9 @@
           "exposure": 67
         },
         "buyHold": {
-          "totalReturn": 724.3,
-          "cagr": 61.8,
-          "sharpe": 1.02,
+          "totalReturn": 736.2,
+          "cagr": 62.4,
+          "sharpe": 1.03,
           "maxDrawdown": -72.8
         },
         "position": "현금",
@@ -35294,18 +35282,18 @@
         "status": "unchecked"
       },
       "price": {
-        "last": 63.63,
+        "last": 64.02,
         "asOf": "2026-12-14",
         "status": "ok",
-        "ret1d": -0.84,
-        "ret1w": -2.85,
-        "ytd": -10.39,
-        "ret1m": -6.6,
-        "ret3m": -56.5,
-        "ret6m": -56.7,
-        "ret1y": 10.9,
-        "fromHigh52": -66,
-        "vsMa200": -40.1,
+        "ret1d": -0.23,
+        "ret1w": -2.26,
+        "ytd": -9.84,
+        "ret1m": -6.1,
+        "ret3m": -56.2,
+        "ret6m": -56.4,
+        "ret1y": 11.6,
+        "fromHigh52": -65.8,
+        "vsMa200": -39.8,
         "volatility": 78.4,
         "maxDrawdown": -68.8,
         "volume": 43303959,
@@ -35372,7 +35360,7 @@
           65.5,
           64.68,
           64.17,
-          63.63
+          64.02
         ]
       },
       "signal": {
@@ -35411,10 +35399,10 @@
         "targetMedian": 190.75,
         "targetHigh": 255,
         "targetLow": 80,
-        "upside": null,
-        "rawUpside": 199.78,
-        "quality": "stale",
-        "qualityNote": "현재가가 최저 목표가보다 20% 넘게 낮음 · 목표가가 주가 하락 이전 기준일 가능성",
+        "upside": 197.95,
+        "rawUpside": 197.95,
+        "quality": "ok",
+        "qualityNote": null,
         "rating": "strong_buy",
         "recommendationMean": 1.47,
         "analysts": 12,
@@ -35436,7 +35424,7 @@
       },
       "shareStats": null,
       "scan": {
-        "rsi": 38.8,
+        "rsi": 39.2,
         "flags": []
       },
       "backtest": {
@@ -35452,8 +35440,8 @@
           "exposure": 69
         },
         "buyHold": {
-          "totalReturn": 340.7,
-          "cagr": 40.3,
+          "totalReturn": 343.4,
+          "cagr": 40.5,
           "sharpe": 0.9,
           "maxDrawdown": -68.8
         },
@@ -35491,19 +35479,19 @@
         "status": "unchecked"
       },
       "price": {
-        "last": 182.22,
+        "last": 183.83,
         "asOf": "2026-12-14",
         "status": "ok",
-        "ret1d": 1.23,
-        "ret1w": 0.88,
-        "ytd": -40.72,
-        "ret1m": -2.9,
-        "ret3m": -56.2,
-        "ret6m": -66.9,
-        "ret1y": -26.6,
-        "fromHigh52": -70.2,
-        "vsMa200": -51.5,
-        "volatility": 102,
+        "ret1d": 2.13,
+        "ret1w": 1.77,
+        "ytd": -40.19,
+        "ret1m": -2,
+        "ret3m": -55.9,
+        "ret6m": -66.6,
+        "ret1y": -25.9,
+        "fromHigh52": -69.9,
+        "vsMa200": -51.1,
+        "volatility": 102.1,
         "maxDrawdown": -74.1,
         "volume": 36910724,
         "volumeAverage": 63623342,
@@ -35569,7 +35557,7 @@
           180.63,
           177.4,
           180,
-          182.22
+          183.83
         ]
       },
       "signal": {
@@ -35609,7 +35597,7 @@
         "targetHigh": 1033,
         "targetLow": 322.25,
         "upside": null,
-        "rawUpside": 151.66,
+        "rawUpside": 149.45,
         "quality": "stale",
         "qualityNote": "현재가가 최저 목표가보다 20% 넘게 낮음 · 목표가가 주가 하락 이전 기준일 가능성",
         "rating": "strong_buy",
@@ -35633,7 +35621,7 @@
       },
       "shareStats": null,
       "scan": {
-        "rsi": 42.2,
+        "rsi": 42.9,
         "flags": []
       },
       "backtest": {
@@ -35649,9 +35637,9 @@
           "exposure": 73
         },
         "buyHold": {
-          "totalReturn": 1959,
-          "cagr": 99.5,
-          "sharpe": 1.28,
+          "totalReturn": 1977.2,
+          "cagr": 99.9,
+          "sharpe": 1.29,
           "maxDrawdown": -74.1
         },
         "position": "현금",
@@ -35688,18 +35676,18 @@
         "status": "unchecked"
       },
       "price": {
-        "last": 415.94,
+        "last": 418.63,
         "asOf": "2026-12-14",
         "status": "ok",
-        "ret1d": -0.19,
-        "ret1w": 1.55,
-        "ytd": -31.63,
-        "ret1m": -10.8,
-        "ret3m": -53.8,
-        "ret6m": -63.7,
-        "ret1y": -18.9,
-        "fromHigh52": -69.9,
-        "vsMa200": -49.1,
+        "ret1d": 0.45,
+        "ret1w": 2.2,
+        "ytd": -31.18,
+        "ret1m": -10.2,
+        "ret3m": -53.5,
+        "ret6m": -63.4,
+        "ret1y": -18.4,
+        "fromHigh52": -69.7,
+        "vsMa200": -48.8,
         "volatility": 93.8,
         "maxDrawdown": -71.5,
         "volume": 16125236,
@@ -35766,7 +35754,7 @@
           409.6,
           404.52,
           416.75,
-          415.94
+          418.63
         ]
       },
       "signal": {
@@ -35805,8 +35793,8 @@
         "targetMedian": 1200.5,
         "targetHigh": 2405,
         "targetLow": 430,
-        "upside": 188.62,
-        "rawUpside": 188.62,
+        "upside": 186.77,
+        "rawUpside": 186.77,
         "quality": "ok",
         "qualityNote": null,
         "rating": "strong_buy",
@@ -35830,7 +35818,7 @@
       },
       "shareStats": null,
       "scan": {
-        "rsi": 40.3,
+        "rsi": 40.8,
         "flags": []
       },
       "backtest": {
@@ -35846,9 +35834,9 @@
           "exposure": 62
         },
         "buyHold": {
-          "totalReturn": 1292,
-          "cagr": 82.4,
-          "sharpe": 1.19,
+          "totalReturn": 1301,
+          "cagr": 82.7,
+          "sharpe": 1.2,
           "maxDrawdown": -71.5
         },
         "position": "현금",
@@ -35890,18 +35878,18 @@
         "status": "unchecked"
       },
       "price": {
-        "last": 101.31,
+        "last": 101.78,
         "asOf": "2026-12-14",
         "status": "ok",
-        "ret1d": -0.29,
-        "ret1w": -4.87,
-        "ytd": 45.46,
-        "ret1m": 7.6,
-        "ret3m": -43.4,
-        "ret6m": -49.8,
-        "ret1y": 67.8,
-        "fromHigh52": -63.1,
-        "vsMa200": -33.3,
+        "ret1d": 0.18,
+        "ret1w": -4.43,
+        "ytd": 46.13,
+        "ret1m": 8.1,
+        "ret3m": -43.2,
+        "ret6m": -49.5,
+        "ret1y": 68.6,
+        "fromHigh52": -63,
+        "vsMa200": -33,
         "volatility": 84.5,
         "maxDrawdown": -71.6,
         "volume": 34229185,
@@ -35968,7 +35956,7 @@
           106.5,
           107.45,
           101.6,
-          101.31
+          101.78
         ]
       },
       "signal": {
@@ -36008,7 +35996,7 @@
         "targetHigh": 298,
         "targetLow": 134,
         "upside": null,
-        "rawUpside": 85.57,
+        "rawUpside": 84.71,
         "quality": "stale",
         "qualityNote": "현재가가 최저 목표가보다 20% 넘게 낮음 · 목표가가 주가 하락 이전 기준일 가능성",
         "rating": "buy",
@@ -36032,7 +36020,7 @@
       },
       "shareStats": null,
       "scan": {
-        "rsi": 47.9,
+        "rsi": 48.3,
         "flags": []
       },
       "backtest": {
@@ -36048,8 +36036,8 @@
           "exposure": 72
         },
         "buyHold": {
-          "totalReturn": 552.8,
-          "cagr": 53.5,
+          "totalReturn": 555.8,
+          "cagr": 53.6,
           "sharpe": 1,
           "maxDrawdown": -71.6
         },
@@ -36087,18 +36075,18 @@
         "status": "unchecked"
       },
       "price": {
-        "last": 46.88,
+        "last": 47.01,
         "asOf": "2026-12-14",
         "status": "ok",
-        "ret1d": -0.93,
-        "ret1w": -1.92,
-        "ytd": -29.57,
-        "ret1m": -13.3,
-        "ret3m": -35.2,
-        "ret6m": -21.1,
-        "ret1y": -23.8,
-        "fromHigh52": -48.2,
-        "vsMa200": -28.8,
+        "ret1d": -0.66,
+        "ret1w": -1.65,
+        "ytd": -29.37,
+        "ret1m": -13.1,
+        "ret3m": -35,
+        "ret6m": -20.8,
+        "ret1y": -23.6,
+        "fromHigh52": -48,
+        "vsMa200": -28.6,
         "volatility": 50.6,
         "maxDrawdown": -57.6,
         "volume": 27237835,
@@ -36165,7 +36153,7 @@
           47.8,
           49.05,
           47.32,
-          46.88
+          47.01
         ]
       },
       "signal": {
@@ -36204,8 +36192,8 @@
         "targetMedian": 85,
         "targetHigh": 138.28,
         "targetLow": 56.2,
-        "upside": 81.31,
-        "rawUpside": 81.31,
+        "upside": 80.81,
+        "rawUpside": 80.81,
         "quality": "ok",
         "qualityNote": null,
         "rating": "buy",
@@ -36229,7 +36217,7 @@
       },
       "shareStats": null,
       "scan": {
-        "rsi": 40.9,
+        "rsi": 41.2,
         "flags": []
       },
       "backtest": {
@@ -36245,8 +36233,8 @@
           "exposure": 63
         },
         "buyHold": {
-          "totalReturn": 94,
-          "cagr": 16.3,
+          "totalReturn": 94.5,
+          "cagr": 16.4,
           "sharpe": 0.55,
           "maxDrawdown": -57.6
         },
@@ -36437,7 +36425,7 @@
       },
       "earnings": {
         "date": "2027-02-05",
-        "days": 53,
+        "days": 52,
         "epsAverage": 919.1453,
         "epsLow": 877.67,
         "epsHigh": 979.5494,
@@ -39091,7 +39079,7 @@
       },
       "earnings": {
         "date": "2027-01-21",
-        "days": 38,
+        "days": 37,
         "epsAverage": 8741.258,
         "epsLow": 8280.89,
         "epsHigh": 9059.145,
@@ -39219,7 +39207,7 @@
       "name": "Micron",
       "valueChainLabel": "메모리",
       "date": "2026-12-17",
-      "days": 3,
+      "days": 2,
       "epsAverage": 38.25305,
       "epsLow": 35.85,
       "epsHigh": 40.2,
@@ -39231,7 +39219,7 @@
       "name": "TSMC",
       "valueChainLabel": "파운드리",
       "date": "2027-01-14",
-      "days": 31,
+      "days": 30,
       "epsAverage": 5.1641,
       "epsLow": 5.102,
       "epsHigh": 5.28,
@@ -39243,7 +39231,7 @@
       "name": "Samsung Electro-Mechanics",
       "valueChainLabel": "기판",
       "date": "2027-01-21",
-      "days": 38,
+      "days": 37,
       "epsAverage": 8741.258,
       "epsLow": 8280.89,
       "epsHigh": 9059.145,
@@ -39255,7 +39243,7 @@
       "name": "Shin-Etsu",
       "valueChainLabel": "소재",
       "date": "2027-01-26",
-      "days": 43,
+      "days": 42,
       "epsAverage": null,
       "epsLow": null,
       "epsHigh": null,
@@ -39267,7 +39255,7 @@
       "name": "Seagate",
       "valueChainLabel": "메모리",
       "date": "2027-01-26",
-      "days": 43,
+      "days": 42,
       "epsAverage": 9.27172,
       "epsLow": 9.16,
       "epsHigh": 9.55042,
@@ -39279,7 +39267,7 @@
       "name": "SK hynix",
       "valueChainLabel": "메모리",
       "date": "2027-01-27",
-      "days": 44,
+      "days": 43,
       "epsAverage": 118318.305,
       "epsLow": 109775.58,
       "epsHigh": 133655,
@@ -39291,7 +39279,7 @@
       "name": "Samsung",
       "valueChainLabel": "메모리",
       "date": "2027-01-27",
-      "days": 44,
+      "days": 43,
       "epsAverage": 16616.555,
       "epsLow": 15008.783,
       "epsHigh": 18498.37,
@@ -39303,7 +39291,7 @@
       "name": "UMC",
       "valueChainLabel": "파운드리",
       "date": "2027-01-27",
-      "days": 44,
+      "days": 43,
       "epsAverage": 0.21269,
       "epsLow": 0.21269,
       "epsHigh": 0.21269,
@@ -39315,7 +39303,7 @@
       "name": "ASML",
       "valueChainLabel": "장비",
       "date": "2027-01-27",
-      "days": 44,
+      "days": 43,
       "epsAverage": 15.38838,
       "epsLow": 14.84,
       "epsHigh": 16.11,
@@ -39327,7 +39315,7 @@
       "name": "Lam Research",
       "valueChainLabel": "장비",
       "date": "2027-01-27",
-      "days": 44,
+      "days": 43,
       "epsAverage": 2.34941,
       "epsLow": 2.326,
       "epsHigh": 2.55,
@@ -39339,7 +39327,7 @@
       "name": "Teradyne",
       "valueChainLabel": "패키징·테스트",
       "date": "2027-01-27",
-      "days": 44,
+      "days": 43,
       "epsAverage": 2.12654,
       "epsLow": 2.08062,
       "epsHigh": 2.24,
@@ -39351,7 +39339,7 @@
       "name": "Advantest",
       "valueChainLabel": "패키징·테스트",
       "date": "2027-01-27",
-      "days": 44,
+      "days": 43,
       "epsAverage": null,
       "epsLow": null,
       "epsHigh": null,
@@ -39363,7 +39351,7 @@
       "name": "Celestica",
       "valueChainLabel": "AI 인프라",
       "date": "2027-01-27",
-      "days": 44,
+      "days": 43,
       "epsAverage": 3.54266,
       "epsLow": 3.43,
       "epsHigh": 3.9,
@@ -39375,7 +39363,7 @@
       "name": "Western Digital",
       "valueChainLabel": "메모리",
       "date": "2027-01-28",
-      "days": 45,
+      "days": 44,
       "epsAverage": 5.87291,
       "epsLow": 5.76,
       "epsHigh": 6.26963,
@@ -39387,7 +39375,7 @@
       "name": "Kioxia",
       "valueChainLabel": "메모리",
       "date": "2027-01-28",
-      "days": 45,
+      "days": 44,
       "epsAverage": null,
       "epsLow": null,
       "epsHigh": null,
@@ -39399,7 +39387,7 @@
       "name": "KLA",
       "valueChainLabel": "장비",
       "date": "2027-01-28",
-      "days": 45,
+      "days": 44,
       "epsAverage": 1.4492,
       "epsLow": 1.38,
       "epsHigh": 1.49,
@@ -39411,7 +39399,7 @@
       "name": "DISCO",
       "valueChainLabel": "패키징·테스트",
       "date": "2027-01-28",
-      "days": 45,
+      "days": 44,
       "epsAverage": null,
       "epsLow": null,
       "epsHigh": null,
@@ -39423,7 +39411,7 @@
       "name": "Rambus",
       "valueChainLabel": "메모리",
       "date": "2027-02-01",
-      "days": 49,
+      "days": 48,
       "epsAverage": 0.87429,
       "epsLow": 0.82,
       "epsHigh": 0.89,
@@ -39435,7 +39423,7 @@
       "name": "AMD",
       "valueChainLabel": "AI 칩",
       "date": "2027-02-02",
-      "days": 50,
+      "days": 49,
       "epsAverage": 2.93078,
       "epsLow": 2.72,
       "epsHigh": 3.05,
@@ -39447,7 +39435,7 @@
       "name": "Lumentum",
       "valueChainLabel": "인터커넥트",
       "date": "2027-02-02",
-      "days": 50,
+      "days": 49,
       "epsAverage": 6.03349,
       "epsLow": 5.56,
       "epsHigh": 6.18,
@@ -39459,7 +39447,7 @@
       "name": "Eaton",
       "valueChainLabel": "AI 인프라",
       "date": "2027-02-02",
-      "days": 50,
+      "days": 49,
       "epsAverage": 4.15155,
       "epsLow": 4.08,
       "epsHigh": 4.3,
@@ -39471,7 +39459,7 @@
       "name": "Supermicro",
       "valueChainLabel": "AI 인프라",
       "date": "2027-02-02",
-      "days": 50,
+      "days": 49,
       "epsAverage": 1.78109,
       "epsLow": 1.7,
       "epsHigh": 1.92,
@@ -39483,7 +39471,7 @@
       "name": "Silicon Motion",
       "valueChainLabel": "메모리",
       "date": "2027-02-02",
-      "days": 50,
+      "days": 49,
       "epsAverage": 5.16621,
       "epsLow": 4.69,
       "epsHigh": 5.5,
@@ -39495,7 +39483,7 @@
       "name": "Qualcomm",
       "valueChainLabel": "AI 칩",
       "date": "2027-02-03",
-      "days": 51,
+      "days": 50,
       "epsAverage": 2.25456,
       "epsLow": 2.2,
       "epsHigh": 2.31,
@@ -39507,7 +39495,7 @@
       "name": "Arm",
       "valueChainLabel": "설계·IP",
       "date": "2027-02-03",
-      "days": 51,
+      "days": 50,
       "epsAverage": 0.56353,
       "epsLow": 0.53,
       "epsHigh": 0.58517,
@@ -39519,7 +39507,7 @@
       "name": "Coherent",
       "valueChainLabel": "인터커넥트",
       "date": "2027-02-03",
-      "days": 51,
+      "days": 50,
       "epsAverage": 2.40301,
       "epsLow": 2.31,
       "epsHigh": 2.52,
@@ -39531,7 +39519,7 @@
       "name": "ASE",
       "valueChainLabel": "패키징·테스트",
       "date": "2027-02-04",
-      "days": 52,
+      "days": 51,
       "epsAverage": 0.38506,
       "epsLow": 0.38506,
       "epsHigh": 0.38506,
@@ -39543,7 +39531,7 @@
       "name": "Entegris",
       "valueChainLabel": "소재",
       "date": "2027-02-04",
-      "days": 52,
+      "days": 51,
       "epsAverage": 1.36747,
       "epsLow": 1.35,
       "epsHigh": 1.40172,
@@ -39555,7 +39543,7 @@
       "name": "Monolithic Power",
       "valueChainLabel": "AI 인프라",
       "date": "2027-02-04",
-      "days": 52,
+      "days": 51,
       "epsAverage": 9.41935,
       "epsLow": 9.37,
       "epsHigh": 9.56,
@@ -39567,7 +39555,7 @@
       "name": "Tokyo Electron",
       "valueChainLabel": "장비",
       "date": "2027-02-05",
-      "days": 53,
+      "days": 52,
       "epsAverage": null,
       "epsLow": null,
       "epsHigh": null,
@@ -39579,7 +39567,7 @@
       "name": "Hanmi Semiconductor",
       "valueChainLabel": "패키징·테스트",
       "date": "2027-02-05",
-      "days": 53,
+      "days": 52,
       "epsAverage": 919.1453,
       "epsLow": 877.67,
       "epsHigh": 979.5494,
@@ -39591,7 +39579,7 @@
       "name": "Amkor",
       "valueChainLabel": "패키징·테스트",
       "date": "2027-02-08",
-      "days": 56,
+      "days": 55,
       "epsAverage": 0.7202,
       "epsLow": 0.7,
       "epsHigh": 0.78328,
@@ -39603,7 +39591,7 @@
       "name": "Arista",
       "valueChainLabel": "인터커넥트",
       "date": "2027-02-09",
-      "days": 57,
+      "days": 56,
       "epsAverage": 1.28747,
       "epsLow": 1.26,
       "epsHigh": 1.37,
@@ -39615,7 +39603,7 @@
       "name": "Kokusai Electric",
       "valueChainLabel": "장비",
       "date": "2027-02-09",
-      "days": 57,
+      "days": 56,
       "epsAverage": null,
       "epsLow": null,
       "epsHigh": null,
@@ -39627,7 +39615,7 @@
       "name": "Astera Labs",
       "valueChainLabel": "인터커넥트",
       "date": "2027-02-09",
-      "days": 57,
+      "days": 56,
       "epsAverage": 1.64548,
       "epsLow": 1.62,
       "epsHigh": 1.72971,
@@ -39639,7 +39627,7 @@
       "name": "SanDisk",
       "valueChainLabel": "메모리",
       "date": "2027-02-10",
-      "days": 58,
+      "days": 57,
       "epsAverage": 7.14154,
       "epsLow": 7,
       "epsHigh": 7.51,
@@ -39651,7 +39639,7 @@
       "name": "GlobalFoundries",
       "valueChainLabel": "파운드리",
       "date": "2027-02-10",
-      "days": 58,
+      "days": 57,
       "epsAverage": 0.59094,
       "epsLow": 0.58068,
       "epsHigh": 0.61,
@@ -39663,7 +39651,7 @@
       "name": "Vertiv",
       "valueChainLabel": "AI 인프라",
       "date": "2027-02-10",
-      "days": 58,
+      "days": 57,
       "epsAverage": 2.28763,
       "epsLow": 2.23,
       "epsHigh": 2.42,
@@ -39675,7 +39663,7 @@
       "name": "SUMCO",
       "valueChainLabel": "소재",
       "date": "2027-02-10",
-      "days": 58,
+      "days": 57,
       "epsAverage": null,
       "epsLow": null,
       "epsHigh": null,
@@ -39687,7 +39675,7 @@
       "name": "Applied Materials",
       "valueChainLabel": "장비",
       "date": "2027-02-11",
-      "days": 59,
+      "days": 58,
       "epsAverage": 4.37039,
       "epsLow": 4.24,
       "epsHigh": 4.52,
@@ -39699,7 +39687,7 @@
       "name": "Axcelis",
       "valueChainLabel": "장비",
       "date": "2027-02-16",
-      "days": 64,
+      "days": 63,
       "epsAverage": 1.504,
       "epsLow": 1.49,
       "epsHigh": 1.53,
@@ -39711,7 +39699,7 @@
       "name": "Cadence",
       "valueChainLabel": "설계·IP",
       "date": "2027-02-18",
-      "days": 66,
+      "days": 65,
       "epsAverage": 2.22907,
       "epsLow": 2.21513,
       "epsHigh": 2.27906,
@@ -39723,7 +39711,7 @@
       "name": "Onto Innovation",
       "valueChainLabel": "장비",
       "date": "2027-02-18",
-      "days": 66,
+      "days": 65,
       "epsAverage": 2.30202,
       "epsLow": 2.28,
       "epsHigh": 2.38,
@@ -39735,7 +39723,7 @@
       "name": "ASM International",
       "valueChainLabel": "장비",
       "date": "2027-02-23",
-      "days": 71,
+      "days": 70,
       "epsAverage": 7.26467,
       "epsLow": 7.06256,
       "epsHigh": 7.47424,
@@ -39747,7 +39735,7 @@
       "name": "NVIDIA",
       "valueChainLabel": "AI 칩",
       "date": "2027-02-24",
-      "days": 72,
+      "days": 71,
       "epsAverage": 2.87956,
       "epsLow": 2.8,
       "epsHigh": 3.11,
@@ -39759,7 +39747,7 @@
       "name": "BESI",
       "valueChainLabel": "패키징·테스트",
       "date": "2027-02-25",
-      "days": 73,
+      "days": 72,
       "epsAverage": 1.30086,
       "epsLow": 1.25895,
       "epsHigh": 1.32,
@@ -39771,7 +39759,7 @@
       "name": "Dell",
       "valueChainLabel": "AI 인프라",
       "date": "2027-02-25",
-      "days": 73,
+      "days": 72,
       "epsAverage": 8.57343,
       "epsLow": 8.39855,
       "epsHigh": 9.72,
@@ -39783,7 +39771,7 @@
       "name": "Quanta",
       "valueChainLabel": "AI 인프라",
       "date": "2027-02-25",
-      "days": 73,
+      "days": 72,
       "epsAverage": 7.14568,
       "epsLow": 6.45317,
       "epsHigh": 7.95,
@@ -39795,7 +39783,7 @@
       "name": "Hon Hai",
       "valueChainLabel": "AI 인프라",
       "date": "2027-03-16",
-      "days": 92,
+      "days": 91,
       "epsAverage": 6.142,
       "epsLow": 5.63,
       "epsHigh": 6.81,
@@ -39808,12 +39796,12 @@
       "label": "DDR5 16Gb 현물",
       "group": "DRAM",
       "kind": "현물",
-      "last": 54.167,
+      "last": 54,
       "asOf": "2026-12-14",
       "ageDays": 0,
-      "chg30": -10.12,
-      "chg90": -0.31,
-      "chg365": 99.14,
+      "chg30": -10.4,
+      "chg90": -0.74,
+      "chg365": 98.53,
       "spark": [
         53.767,
         54.1,
@@ -39874,7 +39862,7 @@
         56.167,
         55.833,
         54.833,
-        54.167
+        54
       ],
       "sourceUrl": "https://www.trendforce.com/price/dram/dram_spot"
     },
@@ -39887,7 +39875,7 @@
       "asOf": "2026-12-14",
       "ageDays": 0,
       "chg30": -12.42,
-      "chg90": -23.07,
+      "chg90": -21.88,
       "chg365": 53.02,
       "spark": [
         90.585,
@@ -39962,7 +39950,7 @@
       "asOf": "2026-12-14",
       "ageDays": 0,
       "chg30": -9.66,
-      "chg90": -11.15,
+      "chg90": -11.65,
       "chg365": 140.49,
       "spark": [
         43.138,
@@ -41044,10 +41032,10 @@
       "id": "USDKRW",
       "label": "USD/KRW",
       "unit": "KRW",
-      "last": 1321.68,
+      "last": 1325.92,
       "asOf": "2026-12-14",
-      "chg1m": -0.91,
-      "chg1y": -10.27,
+      "chg1m": -0.59,
+      "chg1y": -9.98,
       "changeKind": "pct",
       "spark": [],
       "source": "환율 일별 (크롤러)",
@@ -41637,34 +41625,24 @@
       "ret1d": 1.9
     },
     {
-      "id": "drop",
-      "symbol": "688347.SS",
-      "name": "Hua Hong",
-      "valueChainLabel": "파운드리",
-      "label": "일간 급락 -6.4%",
-      "tone": "negative",
-      "rsi": 46.5,
-      "ret1d": -6.37
-    },
-    {
       "id": "death",
       "symbol": "688072.SS",
       "name": "Piotech",
       "valueChainLabel": "장비",
       "label": "데드크로스 (50/200일)",
       "tone": "negative",
-      "rsi": 57.8,
-      "ret1d": -5.99
+      "rsi": 58.9,
+      "ret1d": -5.18
     },
     {
       "id": "drop",
       "symbol": "688072.SS",
       "name": "Piotech",
       "valueChainLabel": "장비",
-      "label": "일간 급락 -6.0%",
+      "label": "일간 급락 -5.2%",
       "tone": "negative",
-      "rsi": 57.8,
-      "ret1d": -5.99
+      "rsi": 58.9,
+      "ret1d": -5.18
     },
     {
       "id": "death",
@@ -41673,18 +41651,18 @@
       "valueChainLabel": "장비",
       "label": "데드크로스 (50/200일)",
       "tone": "negative",
-      "rsi": 55.3,
-      "ret1d": -1.01
+      "rsi": 56.4,
+      "ret1d": 0.09
     },
     {
       "id": "drop",
       "symbol": "688120.SS",
       "name": "Hwatsing",
       "valueChainLabel": "장비",
-      "label": "일간 급락 -7.9%",
+      "label": "일간 급락 -6.7%",
       "tone": "negative",
-      "rsi": 44.3,
-      "ret1d": -7.91
+      "rsi": 45.3,
+      "ret1d": -6.66
     },
     {
       "id": "near-low",
@@ -41693,8 +41671,8 @@
       "valueChainLabel": "아날로그·전력",
       "label": "52주 저점 근접",
       "tone": "negative",
-      "rsi": 34.4,
-      "ret1d": -0.23
+      "rsi": 34.9,
+      "ret1d": 0.15
     },
     {
       "id": "near-low",
@@ -41703,8 +41681,8 @@
       "valueChainLabel": "AI 칩",
       "label": "52주 저점 근접",
       "tone": "negative",
-      "rsi": 38.9,
-      "ret1d": -3.31
+      "rsi": 39.4,
+      "ret1d": -2.64
     },
     {
       "id": "breakout",
@@ -41713,8 +41691,8 @@
       "valueChainLabel": "소재",
       "label": "20일 신고가 돌파",
       "tone": "positive",
-      "rsi": 68.7,
-      "ret1d": 3.5
+      "rsi": 68.5,
+      "ret1d": 3.3
     },
     {
       "id": "jump",
@@ -41923,7 +41901,7 @@
       "valueChainLabel": "메모리",
       "kind": "earnings",
       "tone": "caution",
-      "label": "실적 발표 D-3 (2026-12-17)"
+      "label": "실적 발표 D-2 (2026-12-17)"
     }
   ],
   "etfs": [
@@ -44528,6 +44506,17 @@
       }
     ],
     "research": [
+      {
+        "date": "2026-12-14",
+        "institution": "Morgan Stanley",
+        "label": "CHINA COMPETITION",
+        "title": "중국의 HBM3E 부족으로 인해 AI 가속기가 LPDDR5로 향할 수 있음",
+        "summary": "중국 언론이 인용한 Morgan Stanley의 추정에 따르면 중국산 고대역폭 메모리(HBM)의 부족으로 인해 2027년 국내 GPU 출하량의 약 절반이 LPDDR5 기반 설계로 밀려날 수 있으며, ChangXin Memory Technologies(CXMT)가 HBM3E 생산량을 늘리는 것으로 알려졌습니다.",
+        "insight": "SKHY는 중국 업체의 매출·캐파 전망을 범용 DRAM과 NAND 가격 방어, 고객 승인 변화에 연결해 봐야 합니다.",
+        "reversalKpi": "공식 캐파, 고객 인증, contract 가격",
+        "source": "digitimes.com",
+        "url": "https://www.digitimes.com/news/a20261214VL212/hbm3e-hbm-lpddr5-cxmt-2027.html"
+      },
       {
         "date": "2026-12-10",
         "institution": "Barclays",
@@ -47791,9 +47780,89 @@
     "verified": [
       {
         "date": "2026-12-14",
+        "title": "Solidigm, 하이퍼스케일 SSD용 240단 PLC 3D NAND에 2.5Tb 탑재",
+        "source": "tomshardware.com",
+        "url": "https://www.tomshardware.com/pc-components/storage/solidigm-packs-2-5-tb-into-240-layer-plc-3d-nand-for-hyperscale-ssds-5-bit-per-cell-floating-gate-memory-targets-read-intensive-hyperscale-ssds",
+        "category": "nand",
+        "lang": "ko"
+      },
+      {
+        "date": "2026-12-14",
+        "title": "NAND 가격은 1Q27에 하락할 수 있고, 기존 DRAM은 2Q27에 하락할 수 있음",
+        "source": "digitimes.com",
+        "url": "https://www.digitimes.com/news/a20261214VL220/dram-2027-nand-nand-flash-demand.html",
+        "category": "nand",
+        "lang": "ko"
+      },
+      {
+        "date": "2026-12-14",
         "title": "미국은 칩 뒷면에 전원 공급 기술을 포함하도록 첨단 반도체 및 양자 컴퓨팅에 대한 수출 통제를 확대함",
         "source": "ithome.com.tw",
         "url": "https://www.ithome.com.tw/news/181267",
+        "category": "aidemand",
+        "lang": "ko"
+      },
+      {
+        "date": "2026-12-14",
+        "title": "Intel은 2027년 위험 생산을 앞두고 14A 프로세스 수율이 향상되고 있다고 밝혔음",
+        "source": "digitimes.com",
+        "url": "https://www.digitimes.com/news/a20261214PD236/intel-production-2027-capacity-manufacturing.html",
+        "category": "aidemand",
+        "lang": "ko"
+      },
+      {
+        "date": "2026-12-14",
+        "title": "Morris Chang은 대만의 전력 문제에 대해 지적함. 그리드 확장이 AI 칩 성장과 보조를 맞출 수 있을까요?",
+        "source": "digitimes.com",
+        "url": "https://www.digitimes.com/news/a20261214PD233/tsmc-morris-chang-taiwan-growth-expansion.html",
+        "category": "aidemand",
+        "lang": "ko"
+      },
+      {
+        "date": "2026-12-14",
+        "title": "삼성, SKHY HBM 선두 9점 차로 좁혀",
+        "source": "digitimes.com",
+        "url": "https://www.digitimes.com/news/a20261214VL216/samsung-sk-hynix-hbm-hbm4-revenue.html",
+        "category": "hbm",
+        "lang": "ko"
+      },
+      {
+        "date": "2026-12-14",
+        "title": "Realtek, Weltrend 날씨 PC 침체",
+        "source": "digitimes.com",
+        "url": "https://www.digitimes.com/news/a20261214PD219/pc-revenue-realtek-weltrend-cpu.html",
+        "category": "aidemand",
+        "lang": "ko"
+      },
+      {
+        "date": "2026-12-14",
+        "title": "삼성전자, 스마트글래스 규정 강화해 칩사업부 잠정 배제",
+        "source": "digitimes.com",
+        "url": "https://www.digitimes.com/news/a20261214PD232/samsung-smart-glasses-cybersecurity-security-policy.html",
+        "category": "aidemand",
+        "lang": "ko"
+      },
+      {
+        "date": "2026-12-14",
+        "title": "중국의 HBM3E 부족으로 인해 AI 가속기가 LPDDR5로 향할 수 있음",
+        "source": "digitimes.com",
+        "url": "https://www.digitimes.com/news/a20261214VL212/hbm3e-hbm-lpddr5-cxmt-2027.html",
+        "category": "hbm",
+        "lang": "ko"
+      },
+      {
+        "date": "2026-12-14",
+        "title": "대만-한국 스타트업 협업, AI 공급망을 컴퓨팅 파워, 스마트 제조로 확장",
+        "source": "digitimes.com",
+        "url": "https://www.digitimes.com/news/a20261214PD230/taiwan-startup-smart-manufacturing-supply-chain-market.html",
+        "category": "aidemand",
+        "lang": "ko"
+      },
+      {
+        "date": "2026-12-14",
+        "title": "일본의 주요 자동차 부품 제조업체인 DENSO는 디지털 아바타를 사용하여 제조 장비를 개선하며 리플로우로의 전력 소비가 절반으로 줄어들 것으로 예상됨",
+        "source": "ithome.com.tw",
+        "url": "https://www.ithome.com.tw/news/181293",
         "category": "aidemand",
         "lang": "ko"
       },
@@ -47839,22 +47908,6 @@
       },
       {
         "date": "2026-12-14",
-        "title": "Google AI 개발 도구인 Antigravity는 단일 사용자가 총 210TB까지 쓸 수 있는 SSD의 비정상적인 마모를 보고함",
-        "source": "technews.tw",
-        "url": "https://technews.tw/2026/12/14/developers-report-google-ai-antigravity-writes-massively-ssd/",
-        "category": "aidemand",
-        "lang": "ko"
-      },
-      {
-        "date": "2026-12-14",
-        "title": "삼성HBM 점유율 추격, SKHY와의 격차는 한 자릿수로 좁혀져",
-        "source": "technews.tw",
-        "url": "https://technews.tw/2026/12/14/samsung-narrows-hbm-market-share-gap-with-sk-hynix-to-single-digits/",
-        "category": "hbm",
-        "lang": "ko"
-      },
-      {
-        "date": "2026-12-14",
         "title": "메모리 비용이 스마트폰 판매를 압박함에 따라 Realme는 모바일 게임으로 전환함",
         "source": "digitimes.com",
         "url": "https://www.digitimes.com/news/a20261214PD212/realme-smartphone-mobile-gaming-brand-sales.html",
@@ -47895,7 +47948,7 @@
       },
       {
         "date": "2026-12-13",
-        "title": "삼성전자, HBM R&D 개편, 맞춤형 메모리 로직팀 추가",
+        "title": "Samsung Electronics reshapes HBM R&D, adds logic team for custom memory",
         "source": "digitimes.com",
         "url": "https://www.digitimes.com/news/a20261211PD237/samsung-hbm-development-dram-design.html",
         "category": "hbm",
@@ -47903,7 +47956,7 @@
       },
       {
         "date": "2026-12-13",
-        "title": "DIGITIMES Insight: Nvidia 폭풍이 TSMC가 아니라 대만을 강타했음",
+        "title": "DIGITIMES Insight: Nvidia storm hits Taiwan, not TSMC",
         "source": "digitimes.com",
         "url": "https://www.digitimes.com/news/a20261211PD229/nvidia-taiwan-digitimes-tsmc-supply-chain.html",
         "category": "aidemand",
@@ -47911,7 +47964,15 @@
       },
       {
         "date": "2026-12-13",
-        "title": "삼성전자, 자율주행 칩 팹 장비 표준 추진",
+        "title": "iST November 2026 revenue rises 19.54% MoM on AI verification and PCR sockets",
+        "source": "digitimes.com",
+        "url": "https://www.digitimes.com/news/a20261211PD240/revenue-2026-demand-development-ai-chip.html",
+        "category": "aidemand",
+        "lang": "ko"
+      },
+      {
+        "date": "2026-12-13",
+        "title": "Samsung pushes for equipment standards in autonomous chip fabs",
         "source": "digitimes.com",
         "url": "https://www.digitimes.com/news/a20261211VL223/equipment-samsung-manufacturing-component-2026.html",
         "category": "aidemand",
@@ -47919,7 +47980,7 @@
       },
       {
         "date": "2026-12-13",
-        "title": "인도 정리: 투자 장애물 속에서도 인도의 반도체 및 전자 공급망 확장",
+        "title": "India roundup: India's semiconductor and electronics supply chains expand amid investment hurdles",
         "source": "digitimes.com",
         "url": "https://www.digitimes.com/news/a20261212VL200/electronics-investment-manufacturing-hardware-materials.html",
         "category": "aidemand",
@@ -47927,7 +47988,7 @@
       },
       {
         "date": "2026-12-13",
-        "title": "산화갈륨의 첫 번째 구매자: 군용 및 10,000V 풍력",
+        "title": "Gallium oxide's first buyers: the military and 10,000V wind power",
         "source": "digitimes.com",
         "url": "https://www.digitimes.com/news/a20261210VL215/military-wind-power-gallium-oxide-market-silicon.html",
         "category": "aidemand",
@@ -47935,7 +47996,7 @@
       },
       {
         "date": "2026-12-13",
-        "title": "강력한 칩 수출에도 불구하고 대만 경제가 3배 이상 빠르게 성장하는 이유",
+        "title": "Why Taiwan's economy grows over 3x faster despite strong chip exports",
         "source": "digitimes.com",
         "url": "https://www.digitimes.com/news/a20261210PD206/taiwan-exports-economy-2026-semiconductors.html",
         "category": "aidemand",
@@ -47943,7 +48004,7 @@
       },
       {
         "date": "2026-12-13",
-        "title": "독점 Sony SSD로 인해 전자 제품이 좌초되어 자체 제작",
+        "title": "Electronics whiz stranded by proprietary Sony SSD, so they built their own",
         "source": "tomshardware.com",
         "url": "https://www.tomshardware.com/pc-components/ssds/electronics-whiz-stranded-by-proprietary-sony-ssd-built-their-own-open-source-replacement-drive-design-shared-on-github-sony-vaio-p-series-umpc-lives-again",
         "category": "nand",
@@ -47951,18 +48012,10 @@
       },
       {
         "date": "2026-12-13",
-        "title": "화웨이, 무역 박람회에서 새로운 64채널, 4,096비트 맞춤형 HBM 자세히 공개",
+        "title": "Huawei to detail new 64-channel, 4,096-bit custom HBM at trade show",
         "source": "tomshardware.com",
         "url": "https://www.tomshardware.com/pc-components/dram/huawei-to-detail-new-64-channel-4-096-bit-custom-hbm-at-trade-show-5-layer-hybrid-bonded-design-doubles-hbm4-width-to-bypass-chinas-process-limits",
         "category": "hbm",
-        "lang": "ko"
-      },
-      {
-        "date": "2026-12-13",
-        "title": "CXMT DDR5 RAM: Price, Full Lineup, History & Where to Buy",
-        "source": "originalpricing.com",
-        "url": "https://originalpricing.com/cxmt-ddr5-ram-price/",
-        "category": "dram",
         "lang": "ko"
       },
       {
@@ -47970,14 +48023,6 @@
         "title": "Corsair packs $1,000 64GB memory kit in crumpled paper and leaves it in mailbox",
         "source": "tomshardware.com",
         "url": "https://www.tomshardware.com/pc-components/ram/corsair-packs-usd1-000-64gb-memory-kit-in-crumpled-paper-and-leaves-it-in-mailbox-carrier-drops-ddr5-in-mailbox-despite-absolutely-required-mandatory-in-person-signature",
-        "category": "dram",
-        "lang": "ko"
-      },
-      {
-        "date": "2026-12-12",
-        "title": "Products - CXMT",
-        "source": "cxmt.com",
-        "url": "https://www.cxmt.com/en/product.html",
         "category": "dram",
         "lang": "ko"
       },
@@ -47991,18 +48036,10 @@
       },
       {
         "date": "2026-12-10",
-        "title": "Samsung Portable SSD P7 1TB review: A bursty, good first impression",
-        "source": "tomshardware.com",
-        "url": "https://www.tomshardware.com/pc-components/external-ssds/samsung-portable-ssd-p7-1tb-review",
-        "category": "aidemand",
-        "lang": "ko"
-      },
-      {
-        "date": "2026-12-09",
-        "title": "The Future Of Memory: Where HBM Goes Next - Semiconductor Engineering",
-        "source": "semiengineering.com",
-        "url": "https://semiengineering.com/the-future-of-memory-where-hbm-goes-next/",
-        "category": "hbm",
+        "title": "News archive | Solidigm Newsroom",
+        "source": "news.solidigm.com",
+        "url": "https://news.solidigm.com/en-WW/releases/",
+        "category": "nand",
         "lang": "ko"
       },
       {
@@ -48011,14 +48048,6 @@
         "source": "blocksandfiles.com",
         "url": "https://www.blocksandfiles.com/file/2026/12/07/reinventing-nasuni-scale-out-peer-to-peer-and-in-memory-1/5313379",
         "category": "aidemand",
-        "lang": "ko"
-      },
-      {
-        "date": "2026-12-05",
-        "title": "Solidigm pulls out of Marcy Nanocenter plans - Spectrum News",
-        "source": "spectrumlocalnews.com",
-        "url": "https://spectrumlocalnews.com/nys/central-ny/business/2026/12/04/solidigm-marcy-nanocenter-departure",
-        "category": "nand",
         "lang": "ko"
       },
       {
@@ -48043,14 +48072,6 @@
         "source": "blocksandfiles.com",
         "url": "https://www.blocksandfiles.com/ai-ml/2026/11/23/memory-supercycle-boom-could-become-supercycle-bust/5311568",
         "category": "aidemand",
-        "lang": "ko"
-      },
-      {
-        "date": "2026-11-17",
-        "title": "Micron Stock Is Down 41%, but the $35 Billion Buyback Could Change the ...",
-        "source": "finance.yahoo.com",
-        "url": "https://www.barchart.com/story/news/8884280/micron-stock-is-down-41-but-the-35-billion-buyback-could-change-the-game-here-s-how",
-        "category": "hbm",
         "lang": "ko"
       }
     ],
