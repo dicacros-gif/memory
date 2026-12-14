@@ -1,8 +1,8 @@
 {
   "schemaVersion": "1.0",
   "clientArtifact": true,
-  "runId": "49185484695",
-  "generatedAt": "2026-12-14T00:44:28.421Z",
+  "runId": "49225582852",
+  "generatedAt": "2026-12-14T06:33:30.805Z",
   "automation": {
     "registry": "data/accounts.json",
     "companyFacts": "data/company-intelligence.json",
@@ -6801,6 +6801,13 @@
       },
       "evidence": [
         {
+          "title": "Google AI 개발 도구인 Antigravity는 단일 사용자가 총 210TB까지 쓸 수 있는 SSD의 비정상적인 마모를 보고",
+          "source": "technews.tw",
+          "sourceClass": "authoritative-media",
+          "url": "https://technews.tw/2026/12/14/developers-report-google-ai-antigravity-writes-massively-ssd",
+          "date": "2026-12-14"
+        },
+        {
           "title": "DIGITIMES Insight: Nvidia 폭풍이 TSMC가 아니라 대만을 강타",
           "source": "digitimes.com",
           "sourceClass": "authoritative-media",
@@ -8126,6 +8133,16 @@
         ],
         "painAxes": [
           {
+            "id": "capacity",
+            "label": "용량",
+            "mentions": 2,
+            "trend": "up",
+            "productIds": [
+              "ai-d-b",
+              "ai-n-d"
+            ]
+          },
+          {
             "id": "bandwidth",
             "label": "대역폭",
             "mentions": 1,
@@ -8133,16 +8150,6 @@
             "productIds": [
               "custom-hbm",
               "ai-n-b"
-            ]
-          },
-          {
-            "id": "capacity",
-            "label": "용량",
-            "mentions": 1,
-            "trend": "flat",
-            "productIds": [
-              "ai-d-b",
-              "ai-n-d"
             ]
           },
           {
@@ -8255,16 +8262,18 @@
       "executiveLens": {
         "question": "Qualification · Ramp · Package Capacity",
         "painSignals": [
-          "대역폭",
           "용량",
+          "대역폭",
           "패키징·파운드리"
         ],
-        "riskSignals": [],
+        "riskSignals": [
+          "가격 정책"
+        ],
         "recommendedProducts": [
-          "custom-hbm",
-          "ai-n-b",
           "ai-d-b",
-          "ai-n-d"
+          "ai-n-d",
+          "custom-hbm",
+          "ai-n-b"
         ],
         "actions": [
           {
@@ -8868,7 +8877,14 @@
           }
         ],
         "capexBasis": "기준선",
-        "commentBasis": "기준선"
+        "commentBasis": "기준선",
+        "observed": {
+          "headline": "Weekly news roundup: Weekly news roundup: Arizona chips cost twice Taiwan's, CXMT ramps HBM3E, Seagate HDDs sold out a year ahead",
+          "url": "https://www.digitimes.com/news/a20261214VL200/weekly-news-roundup-nvidia-samsung-tsmc-competition.html",
+          "date": "2026-12-14",
+          "source": "digitimes.com",
+          "observedCount": 1
+        }
       },
       "signals": {
         "capex": [
@@ -9722,17 +9738,17 @@
           "date": "2026-07-25"
         },
         {
+          "title": "Weekly news roundup: Weekly news roundup: Arizona chips cost twice Taiwan's, CXMT ramps HBM3E, Seagate HDDs sold out a year ahead",
+          "source": "digitimes.com",
+          "sourceClass": "authoritative-media",
+          "url": "https://www.digitimes.com/news/a20261214vl200/weekly-news-roundup-nvidia-samsung-tsmc-competition.html",
+          "date": "2026-12-14"
+        },
+        {
           "title": "DIGITIMES Insight: Nvidia 폭풍이 TSMC가 아니라 대만을 강타",
           "source": "digitimes.com",
           "sourceClass": "authoritative-media",
           "url": "https://www.digitimes.com/news/a20261211pd229/nvidia-taiwan-digitimes-tsmc-supply-chain.html",
-          "date": "2026-12-13"
-        },
-        {
-          "title": "정부, 공공기관에 국산 AI 칩 구매 촉구",
-          "source": "digitimes.com",
-          "sourceClass": "authoritative-media",
-          "url": "https://www.digitimes.com/news/a20261211vl221/chips-semiconductors-government-data-infrastructure.html",
           "date": "2026-12-13"
         },
         {
@@ -11102,7 +11118,7 @@
       "organization": [],
       "priorities": [],
       "capitalPlan": {
-        "capex": "226억 달러",
+        "capex": "SpaceX AI Segment · Colossus I/II Compute Capacity 확장",
         "plan": "Grok-5 내부 학습과 Anthropic 외부 Capacity 판매를 동일 인프라에서 병행",
         "comment": "2026-02-02 xAI 인수 · SpaceX AI Segment로 통합",
         "memoryRead": "내부·외부 Workload 배분 → HBM·Host Memory·eSSD·Network Capacity를 계약 단위로 잠금",
@@ -11112,20 +11128,8 @@
           "converts": "약 32.5만 GPU의 외부 Capacity 계약이 Memory Attach·교체·증설 수요로 전환",
           "window": "Colossus 세대별 Internal/External Allocation · Goodput/W · 90일 해지 옵션"
         },
-        "capexBasis": "관측",
-        "capexHeadline": "삼성, TSMC, 테슬라, 텍사스에서 엔지니어 경쟁",
-        "capexUrl": "https://www.digitimes.com/news/a20261211VL214/texas-samsung-tsmc-tesla-production.html",
-        "capexAsOf": "2026-12-12",
-        "capexBaseline": "SpaceX AI Segment · Colossus I/II Compute Capacity 확장",
-        "commentBasis": "기준선",
-        "observed": {
-          "headline": "삼성, TSMC, 테슬라, 텍사스에서 엔지니어 경쟁",
-          "url": "https://www.digitimes.com/news/a20261211VL214/texas-samsung-tsmc-tesla-production.html",
-          "date": "2026-12-12",
-          "source": "digitimes.com",
-          "amount": "226억 달러",
-          "observedCount": 1
-        }
+        "capexBasis": "기준선",
+        "commentBasis": "기준선"
       },
       "signals": {
         "capex": [],
@@ -11241,15 +11245,7 @@
           }
         ]
       },
-      "evidence": [
-        {
-          "title": "삼성, TSMC, 테슬라, 텍사스에서 엔지니어 경쟁",
-          "source": "digitimes.com",
-          "sourceClass": "authoritative-media",
-          "url": "https://www.digitimes.com/news/a20261211vl214/texas-samsung-tsmc-tesla-production.html",
-          "date": "2026-12-12"
-        }
-      ],
+      "evidence": [],
       "sources": [
         {
           "id": "spacex-ai-prospectus-2026",
@@ -11453,7 +11449,7 @@
       "organization": [],
       "priorities": [],
       "capitalPlan": {
-        "capex": "226억 달러",
+        "capex": "자체 AI 학습·추론 인프라 투자",
         "plan": "AI5 등 자체 실리콘과 학습 클러스터 병행",
         "comment": "차량·로봇 추론까지 확장",
         "memoryRead": "엣지 저전력 메모리(AI-DRAM E) 선제 대상",
@@ -11463,20 +11459,8 @@
           "converts": "엣지 추론 비중이 커질수록 저전력 메모리 수요가 서버와 별도로 발생",
           "window": "차세대 자율주행 플랫폼의 메모리 구성 확정 전"
         },
-        "capexBasis": "관측",
-        "capexHeadline": "삼성, TSMC, 테슬라, 텍사스에서 엔지니어 경쟁",
-        "capexUrl": "https://www.digitimes.com/news/a20261211VL214/texas-samsung-tsmc-tesla-production.html",
-        "capexAsOf": "2026-12-12",
-        "capexBaseline": "자체 AI 학습·추론 인프라 투자",
-        "commentBasis": "기준선",
-        "observed": {
-          "headline": "삼성, TSMC, 테슬라, 텍사스에서 엔지니어 경쟁",
-          "url": "https://www.digitimes.com/news/a20261211VL214/texas-samsung-tsmc-tesla-production.html",
-          "date": "2026-12-12",
-          "source": "digitimes.com",
-          "amount": "226억 달러",
-          "observedCount": 1
-        }
+        "capexBasis": "기준선",
+        "commentBasis": "기준선"
       },
       "signals": {
         "capex": [],
@@ -11605,15 +11589,7 @@
           }
         ]
       },
-      "evidence": [
-        {
-          "title": "삼성, TSMC, 테슬라, 텍사스에서 엔지니어 경쟁",
-          "source": "digitimes.com",
-          "sourceClass": "authoritative-media",
-          "url": "https://www.digitimes.com/news/a20261211vl214/texas-samsung-tsmc-tesla-production.html",
-          "date": "2026-12-12"
-        }
-      ],
+      "evidence": [],
       "sources": [
         {
           "id": "tesla-ai",
@@ -12189,6 +12165,16 @@
         ],
         "painAxes": [
           {
+            "id": "capacity",
+            "label": "용량",
+            "mentions": 1,
+            "trend": "up",
+            "productIds": [
+              "ai-d-b",
+              "ai-n-d"
+            ]
+          },
+          {
             "id": "package-foundry",
             "label": "패키징·파운드리",
             "mentions": 1,
@@ -12237,6 +12223,7 @@
       "executiveLens": {
         "question": "Node Slot · Yield · Package Allocation",
         "painSignals": [
+          "용량",
           "패키징·파운드리"
         ],
         "riskSignals": [],
@@ -12402,7 +12389,7 @@
         }
       ],
       "capitalPlan": {
-        "capex": "226억 달러",
+        "capex": "선단 공정·CoWoS 캐파 대규모 증설",
         "plan": "로직·패키징 동시 확장",
         "comment": "AI 수요 대응 위한 대규모 투자 · TrendForce 추정 CoWoS 월 약 13만 장(2026년 말)→26만 장(2028년 말) · 3Q26 매출 가이던스 446억~458억$(7/16 공식)",
         "memoryRead": "베이스 다이·패키징 일정이 메모리 로드맵의 병목",
@@ -12425,18 +12412,13 @@
             "observedAt": "2026-09-14"
           }
         ],
-        "capexBasis": "관측",
-        "capexHeadline": "삼성, TSMC, 테슬라, 텍사스에서 엔지니어 경쟁",
-        "capexUrl": "https://www.digitimes.com/news/a20261211VL214/texas-samsung-tsmc-tesla-production.html",
-        "capexAsOf": "2026-12-12",
-        "capexBaseline": "선단 공정·CoWoS 캐파 대규모 증설",
+        "capexBasis": "기준선",
         "commentBasis": "기준선",
         "observed": {
-          "headline": "삼성, TSMC, 테슬라, 텍사스에서 엔지니어 경쟁",
-          "url": "https://www.digitimes.com/news/a20261211VL214/texas-samsung-tsmc-tesla-production.html",
-          "date": "2026-12-12",
+          "headline": "Weekly news roundup: Weekly news roundup: Arizona chips cost twice Taiwan's, CXMT ramps HBM3E, Seagate HDDs sold out a year ahead",
+          "url": "https://www.digitimes.com/news/a20261214VL200/weekly-news-roundup-nvidia-samsung-tsmc-competition.html",
+          "date": "2026-12-14",
           "source": "digitimes.com",
-          "amount": "226억 달러",
           "observedCount": 1
         }
       },
@@ -13040,18 +13022,18 @@
       },
       "evidence": [
         {
+          "title": "Weekly news roundup: Weekly news roundup: Arizona chips cost twice Taiwan's, CXMT ramps HBM3E, Seagate HDDs sold out a year ahead",
+          "source": "digitimes.com",
+          "sourceClass": "authoritative-media",
+          "url": "https://www.digitimes.com/news/a20261214vl200/weekly-news-roundup-nvidia-samsung-tsmc-competition.html",
+          "date": "2026-12-14"
+        },
+        {
           "title": "DIGITIMES Insight: Nvidia 폭풍이 TSMC가 아니라 대만을 강타",
           "source": "digitimes.com",
           "sourceClass": "authoritative-media",
           "url": "https://www.digitimes.com/news/a20261211pd229/nvidia-taiwan-digitimes-tsmc-supply-chain.html",
           "date": "2026-12-13"
-        },
-        {
-          "title": "삼성, TSMC, 테슬라, 텍사스에서 엔지니어 경쟁",
-          "source": "digitimes.com",
-          "sourceClass": "authoritative-media",
-          "url": "https://www.digitimes.com/news/a20261211vl214/texas-samsung-tsmc-tesla-production.html",
-          "date": "2026-12-12"
         }
       ],
       "sources": [
@@ -14172,6 +14154,18 @@
         ],
         "stances": [
           {
+            "key": "stance:마이크론의 재무 보고서 발표 전날, 도이체방크는 이러한 추세를 거스르고 2028년까지 연장되는 ai 메모리 슈퍼 사이클에 대해",
+            "statement": "마이크론의 재무 보고서 발표 전날, 도이체방크는 이러한 추세를 거스르고 2028년까지 연장되는 AI 메모리 슈퍼 사이클에 대해 낙관적이었습니다.",
+            "verb": "발표",
+            "headline": "마이크론의 재무 보고서 발표 전날, 도이체방크는 이러한 추세를 거스르고 2028년까지 연장되는 AI 메모리 슈퍼 사이클에 대해 낙관적이었습니다.",
+            "url": "https://finance.technews.tw/2026/12/14/bucking-the-trend-deutsche-bank-remains-bullish-predicting-the-ai-%e2%80%8b%e2%80%8bmemory-supercycle-will-extend-through-2028/",
+            "source": "finance.technews.tw",
+            "asOf": "2026-12-14",
+            "firstSeen": "2026-12-14",
+            "lastSeen": "2026-12-14",
+            "seenCount": 1
+          },
+          {
             "key": "stance:마이크론, 2027~2028년 메모리 공급 타이트해질 것 경고: nand 고정 가격 하락에도 불구하고 hbm과 장기 계약으로 ",
             "statement": "마이크론, 2027~2028년 메모리 공급 타이트해질 것 경고: NAND 고정 가격 하락에도 불구하고 HBM과 장기 계약으로 인해 DRAM 생산 능력은 여전히 고정",
             "verb": "경고",
@@ -15004,13 +14998,13 @@
           {
             "key": "tech:HBM4",
             "label": "HBM4",
-            "headline": "AWS, 삼성·SKHY와 차세대 HBM 논의 중",
-            "url": "https://www.digitimes.com/news/a20261204VL222/aws-amazon-hbm-sk-hynix-samsung.html",
-            "source": "digitimes.com",
-            "asOf": "2026-12-04",
+            "headline": "삼성HBM 점유율 추격, SKHY와의 격차는 한 자릿수로 좁혀져",
+            "url": "https://technews.tw/2026/12/14/samsung-narrows-hbm-market-share-gap-with-sk-hynix-to-single-digits/",
+            "source": "technews.tw",
+            "asOf": "2026-12-14",
             "firstSeen": "2026-08-26",
-            "lastSeen": "2026-12-04",
-            "seenCount": 17
+            "lastSeen": "2026-12-14",
+            "seenCount": 18
           },
           {
             "key": "tech:2nm",
@@ -15187,6 +15181,41 @@
       },
       "derivedDemand": [
         {
+          "technology": "HBM4",
+          "systemShift": "가속기 세대 전환으로 스택당 대역폭과 적층 높이가 함께 상승",
+          "memoryNeed": "대역폭·용량·열·수율을 같은 일정으로 동시 확보",
+          "productAxis": "HBM",
+          "stage": "SCALE",
+          "gate": "Time-to-qualification · Design Win",
+          "hold": "지속",
+          "firstSeen": "2026-08-26",
+          "lastSeen": "2026-12-14",
+          "evidenceCount": 18,
+          "evidenceIds": [
+            "0fyqwvp",
+            "1nzsr90",
+            "0ugn5gr",
+            "00jdp68",
+            "0u6njrs",
+            "1s4egs8",
+            "1kz6kxx",
+            "0ykarzn",
+            "0t4d89z",
+            "142i0pk",
+            "0kk6n1r",
+            "1ovbmhj",
+            "11ui1nt",
+            "11kifyu",
+            "11aforw",
+            "1jbhf4u",
+            "0ff1erm",
+            "1w1o6uw"
+          ],
+          "evidence": "삼성HBM 점유율 추격, SKHY와의 격차는 한 자릿수로 좁혀져",
+          "source": "technews.tw",
+          "url": "https://technews.tw/2026/12/14/samsung-narrows-hbm-market-share-gap-with-sk-hynix-to-single-digits/"
+        },
+        {
           "technology": "2nm",
           "systemShift": "선단 공정 전환으로 로직 측 전력·면적 예산이 변화",
           "memoryNeed": "Base Die 공정 선택과 메모리 인터페이스 전력의 재조정",
@@ -15209,40 +15238,6 @@
           "evidence": "삼성, TSMC, 테슬라, 텍사스에서 엔지니어 경쟁",
           "source": "digitimes.com",
           "url": "https://www.digitimes.com/news/a20261211VL214/texas-samsung-tsmc-tesla-production.html"
-        },
-        {
-          "technology": "HBM4",
-          "systemShift": "가속기 세대 전환으로 스택당 대역폭과 적층 높이가 함께 상승",
-          "memoryNeed": "대역폭·용량·열·수율을 같은 일정으로 동시 확보",
-          "productAxis": "HBM",
-          "stage": "SCALE",
-          "gate": "Time-to-qualification · Design Win",
-          "hold": "지속",
-          "firstSeen": "2026-08-26",
-          "lastSeen": "2026-12-04",
-          "evidenceCount": 17,
-          "evidenceIds": [
-            "0fyqwvp",
-            "1nzsr90",
-            "0ugn5gr",
-            "00jdp68",
-            "0u6njrs",
-            "1s4egs8",
-            "1kz6kxx",
-            "0ykarzn",
-            "0t4d89z",
-            "142i0pk",
-            "0kk6n1r",
-            "1ovbmhj",
-            "11ui1nt",
-            "11kifyu",
-            "11aforw",
-            "1jbhf4u",
-            "0ff1erm"
-          ],
-          "evidence": "AWS, 삼성·SKHY와 차세대 HBM 논의 중",
-          "source": "digitimes.com",
-          "url": "https://www.digitimes.com/news/a20261204VL222/aws-amazon-hbm-sk-hynix-samsung.html"
         },
         {
           "technology": "Custom HBM",
@@ -16305,13 +16300,13 @@
           {
             "key": "tech:HBM4",
             "label": "HBM4",
-            "headline": "AWS, 삼성·SKHY와 차세대 HBM 논의 중",
-            "url": "https://www.digitimes.com/news/a20261204VL222/aws-amazon-hbm-sk-hynix-samsung.html",
-            "source": "digitimes.com",
-            "asOf": "2026-12-04",
+            "headline": "삼성HBM 점유율 추격, SKHY와의 격차는 한 자릿수로 좁혀져",
+            "url": "https://technews.tw/2026/12/14/samsung-narrows-hbm-market-share-gap-with-sk-hynix-to-single-digits/",
+            "source": "technews.tw",
+            "asOf": "2026-12-14",
             "firstSeen": "2026-08-26",
-            "lastSeen": "2026-12-04",
-            "seenCount": 9
+            "lastSeen": "2026-12-14",
+            "seenCount": 10
           },
           {
             "key": "tech:HBM4E",
@@ -16489,6 +16484,33 @@
       },
       "derivedDemand": [
         {
+          "technology": "HBM4",
+          "systemShift": "가속기 세대 전환으로 스택당 대역폭과 적층 높이가 함께 상승",
+          "memoryNeed": "대역폭·용량·열·수율을 같은 일정으로 동시 확보",
+          "productAxis": "HBM",
+          "stage": "SCALE",
+          "gate": "Time-to-qualification · Design Win",
+          "hold": "지속",
+          "firstSeen": "2026-08-26",
+          "lastSeen": "2026-12-14",
+          "evidenceCount": 10,
+          "evidenceIds": [
+            "0fyqwvp",
+            "026p40z",
+            "1kz6kxx",
+            "0ykarzn",
+            "0t4d89z",
+            "0x1uyey",
+            "0m0c6m2",
+            "11j8bad",
+            "0ff1erm",
+            "1w1o6uw"
+          ],
+          "evidence": "삼성HBM 점유율 추격, SKHY와의 격차는 한 자릿수로 좁혀져",
+          "source": "technews.tw",
+          "url": "https://technews.tw/2026/12/14/samsung-narrows-hbm-market-share-gap-with-sk-hynix-to-single-digits/"
+        },
+        {
           "technology": "HBF",
           "systemShift": "Context 데이터가 HBM 용량을 넘어서며 별도 계층이 필요",
           "memoryNeed": "Hot·Warm·Cold 수명별 용량 계층",
@@ -16516,32 +16538,6 @@
           "evidence": "SK Hynix faces hurdles in bringing HBF to market",
           "source": "digitimes.com",
           "url": "https://www.digitimes.com/news/a20261204PD208/sk-hynix-nand-development-flash-data.html"
-        },
-        {
-          "technology": "HBM4",
-          "systemShift": "가속기 세대 전환으로 스택당 대역폭과 적층 높이가 함께 상승",
-          "memoryNeed": "대역폭·용량·열·수율을 같은 일정으로 동시 확보",
-          "productAxis": "HBM",
-          "stage": "SCALE",
-          "gate": "Time-to-qualification · Design Win",
-          "hold": "지속",
-          "firstSeen": "2026-08-26",
-          "lastSeen": "2026-12-04",
-          "evidenceCount": 9,
-          "evidenceIds": [
-            "0fyqwvp",
-            "026p40z",
-            "1kz6kxx",
-            "0ykarzn",
-            "0t4d89z",
-            "0x1uyey",
-            "0m0c6m2",
-            "11j8bad",
-            "0ff1erm"
-          ],
-          "evidence": "AWS, 삼성·SKHY와 차세대 HBM 논의 중",
-          "source": "digitimes.com",
-          "url": "https://www.digitimes.com/news/a20261204VL222/aws-amazon-hbm-sk-hynix-samsung.html"
         },
         {
           "technology": "HBM4E",
