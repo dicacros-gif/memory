@@ -1,8 +1,8 @@
 {
   "schemaVersion": "1.0",
   "clientArtifact": true,
-  "runId": "49471831229",
-  "generatedAt": "2026-12-15T05:49:30.213Z",
+  "runId": "49528349384",
+  "generatedAt": "2026-12-15T11:38:26.036Z",
   "automation": {
     "registry": "data/accounts.json",
     "companyFacts": "data/company-intelligence.json",
@@ -2979,7 +2979,17 @@
             "sourceId": "ms-google-asic-2026-08"
           }
         ],
-        "painAxes": [],
+        "painAxes": [
+          {
+            "id": "package-foundry",
+            "label": "패키징·파운드리",
+            "mentions": 1,
+            "trend": "up",
+            "productIds": [
+              "custom-hbm"
+            ]
+          }
+        ],
         "supplierRelations": [],
         "decisionFocus": []
       },
@@ -3009,7 +3019,9 @@
       },
       "executiveLens": {
         "question": "HBM 구매 주체·I/O 인터페이스·최종 패키징 책임 확인 · 매출 총액보다 부가가치·수율 부담·운전자본 검토",
-        "painSignals": [],
+        "painSignals": [
+          "패키징·파운드리"
+        ],
         "riskSignals": [],
         "recommendedProducts": [],
         "actions": [
@@ -3098,6 +3110,15 @@
       },
       "organization": [],
       "priorities": [],
+      "capitalPlan": {
+        "observed": {
+          "headline": "MediaTek은 잠재적인 테스트 사례인 TPU v10을 통해 하이브리드 TSMC-Intel 첨단 패키징을 탐색합니다.",
+          "url": "https://www.digitimes.com/news/a20261215PD211/tpu-mediatek-packaging-supply-chain-production.html",
+          "date": "2026-12-15",
+          "source": "digitimes.com",
+          "observedCount": 1
+        }
+      },
       "signals": {
         "capex": [],
         "quotes": [],
@@ -3105,13 +3126,13 @@
           {
             "key": "tech:TPU",
             "label": "TPU",
-            "headline": "Google은 맞춤형 HBM5 디자인을 위해 MediaTek을 활용할 수 있습니다.",
-            "url": "https://www.digitimes.com/news/a20261130VL209/google-design-mediatek-hbm-accelerator.html",
+            "headline": "MediaTek은 잠재적인 테스트 사례인 TPU v10을 통해 하이브리드 TSMC-Intel 첨단 패키징을 탐색합니다.",
+            "url": "https://www.digitimes.com/news/a20261215PD211/tpu-mediatek-packaging-supply-chain-production.html",
             "source": "digitimes.com",
-            "asOf": "2026-11-30",
+            "asOf": "2026-12-15",
             "firstSeen": "2026-10-20",
-            "lastSeen": "2026-11-30",
-            "seenCount": 5
+            "lastSeen": "2026-12-15",
+            "seenCount": 6
           },
           {
             "key": "tech:HBM5",
@@ -3183,18 +3204,19 @@
           "gate": "세대별 물량 동기화율",
           "hold": "지속",
           "firstSeen": "2026-10-20",
-          "lastSeen": "2026-11-30",
-          "evidenceCount": 5,
+          "lastSeen": "2026-12-15",
+          "evidenceCount": 6,
           "evidenceIds": [
             "1ukcxli",
             "0hbrljh",
             "14d5tdv",
             "0wqlyun",
-            "01me2ud"
+            "01me2ud",
+            "06bhi0f"
           ],
-          "evidence": "Google은 맞춤형 HBM5 디자인을 위해 MediaTek을 활용할 수 있습니다.",
+          "evidence": "MediaTek은 잠재적인 테스트 사례인 TPU v10을 통해 하이브리드 TSMC-Intel 첨단 패키징을 탐색합니다.",
           "source": "digitimes.com",
-          "url": "https://www.digitimes.com/news/a20261130VL209/google-design-mediatek-hbm-accelerator.html"
+          "url": "https://www.digitimes.com/news/a20261215PD211/tpu-mediatek-packaging-supply-chain-production.html"
         },
         {
           "technology": "CoWoS",
@@ -3282,6 +3304,34 @@
       ],
       "strategyOpportunities": [
         {
+          "id": "mediatek:tpu:asic-partner",
+          "accountId": "mediatek",
+          "account": "MediaTek",
+          "layer": "asic-partner",
+          "status": "watch",
+          "statusLabel": "추가 검증",
+          "signal": "TPU · 지속",
+          "systemShift": "자체 실리콘 세대 Ramp가 외부 조달과 병행",
+          "painPoint": "자체 실리콘 세대 Ramp가 외부 조달과 병행에 맞춰 XPU·Base Die·PHY와 메모리 사양을 동시에 확정해야 함",
+          "memoryRequirement": "세대 일정에 동기화된 Capacity와 Package",
+          "productAxis": "HBM",
+          "solution": "HBM 공동설계 · 인터페이스·전력·열 Requirement Lock",
+          "products": [
+            "HBM"
+          ],
+          "newBiz": "Custom Silicon·Memory 공동설계 Design Win",
+          "economics": "NRE 회수 · Qualification Lead Time · Design Win",
+          "executionGate": "세대별 물량 동기화율",
+          "stage": "SCALE",
+          "evidence": {
+            "title": "MediaTek은 잠재적인 테스트 사례인 TPU v10을 통해 하이브리드 TSMC-Intel 첨단 패키징을 탐색합니다.",
+            "source": "digitimes.com",
+            "url": "https://www.digitimes.com/news/a20261215PD211/tpu-mediatek-packaging-supply-chain-production.html",
+            "asOf": "2026-12-15",
+            "count": 6
+          }
+        },
+        {
           "id": "mediatek:cowos:asic-partner",
           "accountId": "mediatek",
           "account": "MediaTek",
@@ -3335,34 +3385,6 @@
             "url": "https://www.digitimes.com/news/a20261201PD203/mediatek-marvell-broadcom-asic-design.html",
             "asOf": "2026-12-01",
             "count": 2
-          }
-        },
-        {
-          "id": "mediatek:tpu:asic-partner",
-          "accountId": "mediatek",
-          "account": "MediaTek",
-          "layer": "asic-partner",
-          "status": "watch",
-          "statusLabel": "추가 검증",
-          "signal": "TPU · 지속",
-          "systemShift": "자체 실리콘 세대 Ramp가 외부 조달과 병행",
-          "painPoint": "자체 실리콘 세대 Ramp가 외부 조달과 병행에 맞춰 XPU·Base Die·PHY와 메모리 사양을 동시에 확정해야 함",
-          "memoryRequirement": "세대 일정에 동기화된 Capacity와 Package",
-          "productAxis": "HBM",
-          "solution": "HBM 공동설계 · 인터페이스·전력·열 Requirement Lock",
-          "products": [
-            "HBM"
-          ],
-          "newBiz": "Custom Silicon·Memory 공동설계 Design Win",
-          "economics": "NRE 회수 · Qualification Lead Time · Design Win",
-          "executionGate": "세대별 물량 동기화율",
-          "stage": "SCALE",
-          "evidence": {
-            "title": "Google은 맞춤형 HBM5 디자인을 위해 MediaTek을 활용할 수 있습니다.",
-            "source": "digitimes.com",
-            "url": "https://www.digitimes.com/news/a20261130VL209/google-design-mediatek-hbm-accelerator.html",
-            "asOf": "2026-11-30",
-            "count": 5
           }
         },
         {
@@ -3444,7 +3466,15 @@
         ],
         "basis": "기준선"
       },
-      "evidence": [],
+      "evidence": [
+        {
+          "title": "MediaTek은 잠재적인 테스트 사례인 TPU v10을 통해 하이브리드 TSMC-Intel 첨단 패키징을 탐색",
+          "source": "digitimes.com",
+          "sourceClass": "authoritative-media",
+          "url": "https://www.digitimes.com/news/a20261215pd211/tpu-mediatek-packaging-supply-chain-production.html",
+          "date": "2026-12-15"
+        }
+      ],
       "sources": [
         {
           "id": "ms-google-asic-2026-08",
@@ -5927,7 +5957,17 @@
             "sourceId": "google-cloud-next26-tpu8"
           }
         ],
-        "painAxes": [],
+        "painAxes": [
+          {
+            "id": "package-foundry",
+            "label": "패키징·파운드리",
+            "mentions": 1,
+            "trend": "up",
+            "productIds": [
+              "custom-hbm"
+            ]
+          }
+        ],
         "supplierRelations": [
           {
             "supplierId": "samsung",
@@ -6077,9 +6117,13 @@
       },
       "executiveLens": {
         "question": "칩당 HBM × 인증 물량 × 공급 배분으로 기회 산정 · v10 Compute KGD·I/O·HBM·패키징의 책임과 수율 확정",
-        "painSignals": [],
+        "painSignals": [
+          "패키징·파운드리"
+        ],
         "riskSignals": [],
-        "recommendedProducts": [],
+        "recommendedProducts": [
+          "custom-hbm"
+        ],
         "actions": [
           {
             "phase": "DIAGNOSE",
@@ -6349,7 +6393,14 @@
         },
         "asOf": "2026-08-27",
         "capexBasis": "기준선",
-        "commentBasis": "기준선"
+        "commentBasis": "기준선",
+        "observed": {
+          "headline": "MediaTek은 잠재적인 테스트 사례인 TPU v10을 통해 하이브리드 TSMC-Intel 첨단 패키징을 탐색합니다.",
+          "url": "https://www.digitimes.com/news/a20261215PD211/tpu-mediatek-packaging-supply-chain-production.html",
+          "date": "2026-12-15",
+          "source": "digitimes.com",
+          "observedCount": 1
+        }
       },
       "signals": {
         "capex": [],
@@ -6358,13 +6409,13 @@
           {
             "key": "tech:TPU",
             "label": "TPU",
-            "headline": "DIGITIMES Insight: Nvidia 폭풍이 TSMC가 아니라 대만을 강타했습니다",
-            "url": "https://www.digitimes.com/news/a20261211PD229/nvidia-taiwan-digitimes-tsmc-supply-chain.html",
+            "headline": "MediaTek은 잠재적인 테스트 사례인 TPU v10을 통해 하이브리드 TSMC-Intel 첨단 패키징을 탐색합니다.",
+            "url": "https://www.digitimes.com/news/a20261215PD211/tpu-mediatek-packaging-supply-chain-production.html",
             "source": "digitimes.com",
-            "asOf": "2026-12-13",
+            "asOf": "2026-12-15",
             "firstSeen": "2026-10-14",
-            "lastSeen": "2026-12-13",
-            "seenCount": 8
+            "lastSeen": "2026-12-15",
+            "seenCount": 9
           },
           {
             "key": "tech:HBM5",
@@ -6423,8 +6474,8 @@
           "gate": "세대별 물량 동기화율",
           "hold": "지속",
           "firstSeen": "2026-10-14",
-          "lastSeen": "2026-12-13",
-          "evidenceCount": 8,
+          "lastSeen": "2026-12-15",
+          "evidenceCount": 9,
           "evidenceIds": [
             "0oaaau5",
             "1ukcxli",
@@ -6433,11 +6484,12 @@
             "14d5tdv",
             "0wqlyun",
             "01me2ud",
-            "1e7prdm"
+            "1e7prdm",
+            "06bhi0f"
           ],
-          "evidence": "DIGITIMES Insight: Nvidia 폭풍이 TSMC가 아니라 대만을 강타했습니다",
+          "evidence": "MediaTek은 잠재적인 테스트 사례인 TPU v10을 통해 하이브리드 TSMC-Intel 첨단 패키징을 탐색합니다.",
           "source": "digitimes.com",
-          "url": "https://www.digitimes.com/news/a20261211PD229/nvidia-taiwan-digitimes-tsmc-supply-chain.html"
+          "url": "https://www.digitimes.com/news/a20261215PD211/tpu-mediatek-packaging-supply-chain-production.html"
         },
         {
           "technology": "HBM5",
@@ -6524,11 +6576,11 @@
             "family": "Google TPU",
             "memoryProfile": "세대 Ramp가 HBM 물량의 선행 지표",
             "relation": "자체 설계",
-            "seenCount": 8,
+            "seenCount": 9,
             "firstSeen": "2026-10-14",
-            "lastSeen": "2026-12-13",
-            "headline": "DIGITIMES Insight: Nvidia 폭풍이 TSMC가 아니라 대만을 강타했습니다",
-            "url": "https://www.digitimes.com/news/a20261211PD229/nvidia-taiwan-digitimes-tsmc-supply-chain.html"
+            "lastSeen": "2026-12-15",
+            "headline": "MediaTek은 잠재적인 테스트 사례인 TPU v10을 통해 하이브리드 TSMC-Intel 첨단 패키징을 탐색합니다.",
+            "url": "https://www.digitimes.com/news/a20261215PD211/tpu-mediatek-packaging-supply-chain-production.html"
           }
         ],
         "coversTraining": true,
@@ -6606,11 +6658,11 @@
           "executionGate": "세대별 물량 동기화율",
           "stage": "SCALE",
           "evidence": {
-            "title": "DIGITIMES Insight: Nvidia 폭풍이 TSMC가 아니라 대만을 강타했습니다",
+            "title": "MediaTek은 잠재적인 테스트 사례인 TPU v10을 통해 하이브리드 TSMC-Intel 첨단 패키징을 탐색합니다.",
             "source": "digitimes.com",
-            "url": "https://www.digitimes.com/news/a20261211PD229/nvidia-taiwan-digitimes-tsmc-supply-chain.html",
-            "asOf": "2026-12-13",
-            "count": 8
+            "url": "https://www.digitimes.com/news/a20261215PD211/tpu-mediatek-packaging-supply-chain-production.html",
+            "asOf": "2026-12-15",
+            "count": 9
           }
         },
         {
@@ -6814,7 +6866,15 @@
           }
         ]
       },
-      "evidence": [],
+      "evidence": [
+        {
+          "title": "MediaTek은 잠재적인 테스트 사례인 TPU v10을 통해 하이브리드 TSMC-Intel 첨단 패키징을 탐색",
+          "source": "digitimes.com",
+          "sourceClass": "authoritative-media",
+          "url": "https://www.digitimes.com/news/a20261215pd211/tpu-mediatek-packaging-supply-chain-production.html",
+          "date": "2026-12-15"
+        }
+      ],
       "sources": [
         {
           "id": "google-cloud-tpu",
@@ -11682,7 +11742,17 @@
             "sourceId": "nvidia-coherent-2026"
           }
         ],
-        "painAxes": [],
+        "painAxes": [
+          {
+            "id": "package-foundry",
+            "label": "패키징·파운드리",
+            "mentions": 1,
+            "trend": "up",
+            "productIds": [
+              "custom-hbm"
+            ]
+          }
+        ],
         "supplierRelations": [],
         "decisionFocus": []
       },
@@ -11706,7 +11776,9 @@
       },
       "executiveLens": {
         "question": "Bandwidth/W · Yield · US Capacity · Qualification",
-        "painSignals": [],
+        "painSignals": [
+          "패키징·파운드리"
+        ],
         "riskSignals": [],
         "recommendedProducts": [],
         "actions": [
@@ -11802,24 +11874,24 @@
           {
             "key": "tech:Silicon Photonics",
             "label": "Silicon Photonics",
-            "headline": "MA-tek shifts growth engine toward silicon photonics as Japan and US revenues surge",
-            "url": "https://www.digitimes.com/news/a20261202PD238/ma-tek-siph-cpo-revenue-growth-2026.html",
+            "headline": "Ma-tek, 키사이트의 200Gbps 플랫폼으로 실리콘 포토닉스 테스트 확장",
+            "url": "https://www.digitimes.com/news/a20261215PD202/silicon-photonics-testing-keysight-cpo.html",
             "source": "digitimes.com",
-            "asOf": "2026-12-03",
+            "asOf": "2026-12-15",
             "firstSeen": "2026-10-17",
-            "lastSeen": "2026-12-03",
-            "seenCount": 13
+            "lastSeen": "2026-12-15",
+            "seenCount": 14
           },
           {
             "key": "tech:CPO",
             "label": "CPO",
-            "headline": "Hiwin Mikrosystem's 3Q26 revenue jumps 77% as CPO test orders extend visibility to mid-2027",
-            "url": "https://www.digitimes.com/news/a20261126PD202/hiwin-technologies-cpo-profit-revenue-2026-testing.html",
+            "headline": "Ma-tek, 키사이트의 200Gbps 플랫폼으로 실리콘 포토닉스 테스트 확장",
+            "url": "https://www.digitimes.com/news/a20261215PD202/silicon-photonics-testing-keysight-cpo.html",
             "source": "digitimes.com",
-            "asOf": "2026-11-26",
+            "asOf": "2026-12-15",
             "firstSeen": "2026-11-16",
-            "lastSeen": "2026-11-26",
-            "seenCount": 2
+            "lastSeen": "2026-12-15",
+            "seenCount": 3
           }
         ],
         "stances": []
@@ -11834,8 +11906,8 @@
           "gate": "Energy/Task · 상호운용성",
           "hold": "지속",
           "firstSeen": "2026-10-17",
-          "lastSeen": "2026-12-03",
-          "evidenceCount": 13,
+          "lastSeen": "2026-12-15",
+          "evidenceCount": 14,
           "evidenceIds": [
             "0x8jxps",
             "0pap1z3",
@@ -11849,11 +11921,12 @@
             "12990h7",
             "1rc0vl8",
             "166se8l",
-            "1tjcze4"
+            "1tjcze4",
+            "00jqmbj"
           ],
-          "evidence": "MA-tek shifts growth engine toward silicon photonics as Japan and US revenues surge",
+          "evidence": "Ma-tek, 키사이트의 200Gbps 플랫폼으로 실리콘 포토닉스 테스트 확장",
           "source": "digitimes.com",
-          "url": "https://www.digitimes.com/news/a20261202PD238/ma-tek-siph-cpo-revenue-growth-2026.html"
+          "url": "https://www.digitimes.com/news/a20261215PD202/silicon-photonics-testing-keysight-cpo.html"
         },
         {
           "technology": "CPO",
@@ -11864,15 +11937,16 @@
           "gate": "Goodput/MW · Bytes/Task · 열관리 · 양산 복잡도 · 표준화",
           "hold": "반복",
           "firstSeen": "2026-11-16",
-          "lastSeen": "2026-11-26",
-          "evidenceCount": 2,
+          "lastSeen": "2026-12-15",
+          "evidenceCount": 3,
           "evidenceIds": [
             "0spazn2",
-            "1rc0vl8"
+            "1rc0vl8",
+            "00jqmbj"
           ],
-          "evidence": "Hiwin Mikrosystem's 3Q26 revenue jumps 77% as CPO test orders extend visibility to mid-2027",
+          "evidence": "Ma-tek, 키사이트의 200Gbps 플랫폼으로 실리콘 포토닉스 테스트 확장",
           "source": "digitimes.com",
-          "url": "https://www.digitimes.com/news/a20261126PD202/hiwin-technologies-cpo-profit-revenue-2026-testing.html"
+          "url": "https://www.digitimes.com/news/a20261215PD202/silicon-photonics-testing-keysight-cpo.html"
         }
       ],
       "painPoints": [
@@ -11904,11 +11978,11 @@
           "executionGate": "Energy/Task · 상호운용성",
           "stage": "EXPLORE",
           "evidence": {
-            "title": "MA-tek shifts growth engine toward silicon photonics as Japan and US revenues surge",
+            "title": "Ma-tek, 키사이트의 200Gbps 플랫폼으로 실리콘 포토닉스 테스트 확장",
             "source": "digitimes.com",
-            "url": "https://www.digitimes.com/news/a20261202PD238/ma-tek-siph-cpo-revenue-growth-2026.html",
-            "asOf": "2026-12-03",
-            "count": 13
+            "url": "https://www.digitimes.com/news/a20261215PD202/silicon-photonics-testing-keysight-cpo.html",
+            "asOf": "2026-12-15",
+            "count": 14
           }
         },
         {
@@ -11932,11 +12006,11 @@
           "executionGate": "Goodput/MW · Bytes/Task · 열관리 · 양산 복잡도 · 표준화",
           "stage": "SELECTIVE",
           "evidence": {
-            "title": "Hiwin Mikrosystem's 3Q26 revenue jumps 77% as CPO test orders extend visibility to mid-2027",
+            "title": "Ma-tek, 키사이트의 200Gbps 플랫폼으로 실리콘 포토닉스 테스트 확장",
             "source": "digitimes.com",
-            "url": "https://www.digitimes.com/news/a20261126PD202/hiwin-technologies-cpo-profit-revenue-2026-testing.html",
-            "asOf": "2026-11-26",
-            "count": 2
+            "url": "https://www.digitimes.com/news/a20261215PD202/silicon-photonics-testing-keysight-cpo.html",
+            "asOf": "2026-12-15",
+            "count": 3
           }
         }
       ],
@@ -11994,6 +12068,13 @@
           "sourceClass": "public",
           "url": "https://nvidianews.nvidia.com/news/nvidia-and-coherent-announce-strategic-partnership-to-develop-optics-technology-to-scale-next-generation-data-center-architecture",
           "date": "2026-03-02"
+        },
+        {
+          "title": "Ma-tek, 키사이트의 200Gbps 플랫폼으로 실리콘 포토닉스 테스트 확장",
+          "source": "digitimes.com",
+          "sourceClass": "authoritative-media",
+          "url": "https://www.digitimes.com/news/a20261215pd202/silicon-photonics-testing-keysight-cpo.html",
+          "date": "2026-12-15"
         }
       ],
       "sources": [
@@ -12143,7 +12224,7 @@
           {
             "id": "bandwidth",
             "label": "대역폭",
-            "mentions": 2,
+            "mentions": 1,
             "trend": "up",
             "productIds": [
               "custom-hbm",
@@ -12402,11 +12483,11 @@
         "capexBasis": "기준선",
         "commentBasis": "기준선",
         "observed": {
-          "headline": "TSMC 제한 및 SMIC 용량 위기로 인해 중국 칩 개편 가속화",
-          "url": "https://www.digitimes.com/news/a20261214PD229/ai-chip-capacity-tsmc-smic-huawei.html",
-          "date": "2026-12-14",
+          "headline": "MediaTek은 잠재적인 테스트 사례인 TPU v10을 통해 하이브리드 TSMC-Intel 첨단 패키징을 탐색합니다.",
+          "url": "https://www.digitimes.com/news/a20261215PD211/tpu-mediatek-packaging-supply-chain-production.html",
+          "date": "2026-12-15",
           "source": "digitimes.com",
-          "observedCount": 1
+          "observedCount": 2
         }
       },
       "signals": {
@@ -12458,6 +12539,17 @@
             "seenCount": 3
           },
           {
+            "key": "tech:TPU",
+            "label": "TPU",
+            "headline": "MediaTek은 잠재적인 테스트 사례인 TPU v10을 통해 하이브리드 TSMC-Intel 첨단 패키징을 탐색합니다.",
+            "url": "https://www.digitimes.com/news/a20261215PD211/tpu-mediatek-packaging-supply-chain-production.html",
+            "source": "digitimes.com",
+            "asOf": "2026-12-15",
+            "firstSeen": "2026-11-30",
+            "lastSeen": "2026-12-15",
+            "seenCount": 2
+          },
+          {
             "key": "tech:LPDDR",
             "label": "LPDDR",
             "headline": "Skymizer는 Egis와 협력하여 12nm 및 6nm AI 가속기 개발",
@@ -12493,17 +12585,6 @@
           {
             "key": "tech:HBM5",
             "label": "HBM5",
-            "headline": "Google은 맞춤형 HBM5 디자인을 위해 MediaTek을 활용할 수 있습니다.",
-            "url": "https://www.digitimes.com/news/a20261130VL209/google-design-mediatek-hbm-accelerator.html",
-            "source": "digitimes.com",
-            "asOf": "2026-11-30",
-            "firstSeen": "2026-11-30",
-            "lastSeen": "2026-11-30",
-            "seenCount": 1
-          },
-          {
-            "key": "tech:TPU",
-            "label": "TPU",
             "headline": "Google은 맞춤형 HBM5 디자인을 위해 MediaTek을 활용할 수 있습니다.",
             "url": "https://www.digitimes.com/news/a20261130VL209/google-design-mediatek-hbm-accelerator.html",
             "source": "digitimes.com",
@@ -12676,6 +12757,25 @@
           "url": "https://technews.tw/2026/12/15/tsmc-targets-830x-ai-memory-bandwidth-leap-by-2029-with-3d-stacked-sram/"
         },
         {
+          "technology": "TPU",
+          "systemShift": "자체 실리콘 세대 Ramp가 외부 조달과 병행",
+          "memoryNeed": "세대 일정에 동기화된 Capacity와 Package",
+          "productAxis": "HBM",
+          "stage": "SCALE",
+          "gate": "세대별 물량 동기화율",
+          "hold": "반복",
+          "firstSeen": "2026-11-30",
+          "lastSeen": "2026-12-15",
+          "evidenceCount": 2,
+          "evidenceIds": [
+            "01me2ud",
+            "06bhi0f"
+          ],
+          "evidence": "MediaTek은 잠재적인 테스트 사례인 TPU v10을 통해 하이브리드 TSMC-Intel 첨단 패키징을 탐색합니다.",
+          "source": "digitimes.com",
+          "url": "https://www.digitimes.com/news/a20261215PD211/tpu-mediatek-packaging-supply-chain-production.html"
+        },
+        {
           "technology": "LPDDR",
           "systemShift": "엣지와 온디바이스 추론이 별도 수요축으로 분리",
           "memoryNeed": "저전력 우선의 메모리 구성",
@@ -12747,24 +12847,6 @@
           "evidence": "Google은 맞춤형 HBM5 디자인을 위해 MediaTek을 활용할 수 있습니다.",
           "source": "digitimes.com",
           "url": "https://www.digitimes.com/news/a20261130VL209/google-design-mediatek-hbm-accelerator.html"
-        },
-        {
-          "technology": "TPU",
-          "systemShift": "자체 실리콘 세대 Ramp가 외부 조달과 병행",
-          "memoryNeed": "세대 일정에 동기화된 Capacity와 Package",
-          "productAxis": "HBM",
-          "stage": "SCALE",
-          "gate": "세대별 물량 동기화율",
-          "hold": "관측",
-          "firstSeen": "2026-11-30",
-          "lastSeen": "2026-11-30",
-          "evidenceCount": 1,
-          "evidenceIds": [
-            "01me2ud"
-          ],
-          "evidence": "Google은 맞춤형 HBM5 디자인을 위해 MediaTek을 활용할 수 있습니다.",
-          "source": "digitimes.com",
-          "url": "https://www.digitimes.com/news/a20261130VL209/google-design-mediatek-hbm-accelerator.html"
         }
       ],
       "painPoints": [
@@ -12801,6 +12883,34 @@
             "url": "https://technews.tw/2026/12/15/tsmc-targets-830x-ai-memory-bandwidth-leap-by-2029-with-3d-stacked-sram/",
             "asOf": "2026-12-15",
             "count": 3
+          }
+        },
+        {
+          "id": "tsmc:tpu:foundry-package",
+          "accountId": "tsmc",
+          "account": "TSMC",
+          "layer": "foundry-package",
+          "status": "watch",
+          "statusLabel": "추가 검증",
+          "signal": "TPU · 반복",
+          "systemShift": "자체 실리콘 세대 Ramp가 외부 조달과 병행",
+          "painPoint": "자체 실리콘 세대 Ramp가 외부 조달과 병행가 Package Yield·Capacity 일정과 동시에 걸림",
+          "memoryRequirement": "세대 일정에 동기화된 Capacity와 Package",
+          "productAxis": "HBM",
+          "solution": "HBM와 Logic·Package 공정의 공동 Ramp 계획",
+          "products": [
+            "HBM"
+          ],
+          "newBiz": "Known-good-die·Package Capacity 연동 공급",
+          "economics": "Package Throughput · Yield · Ramp Lead Time",
+          "executionGate": "세대별 물량 동기화율",
+          "stage": "SCALE",
+          "evidence": {
+            "title": "MediaTek은 잠재적인 테스트 사례인 TPU v10을 통해 하이브리드 TSMC-Intel 첨단 패키징을 탐색합니다.",
+            "source": "digitimes.com",
+            "url": "https://www.digitimes.com/news/a20261215PD211/tpu-mediatek-packaging-supply-chain-production.html",
+            "asOf": "2026-12-15",
+            "count": 2
           }
         },
         {
@@ -12857,34 +12967,6 @@
             "url": "https://www.digitimes.com/news/a20261207VL228/sk-hynix-hbm-tsmc-development-technology.html",
             "asOf": "2026-12-07",
             "count": 5
-          }
-        },
-        {
-          "id": "tsmc:3nm:foundry-package",
-          "accountId": "tsmc",
-          "account": "TSMC",
-          "layer": "foundry-package",
-          "status": "watch",
-          "statusLabel": "추가 검증",
-          "signal": "3nm · 지속",
-          "systemShift": "직전 세대 공정에서 대량 생산 구간이 형성",
-          "painPoint": "직전 세대 공정에서 대량 생산 구간이 형성가 Package Yield·Capacity 일정과 동시에 걸림",
-          "memoryRequirement": "현행 세대 물량의 안정 공급",
-          "productAxis": "HBM",
-          "solution": "HBM와 Logic·Package 공정의 공동 Ramp 계획",
-          "products": [
-            "HBM"
-          ],
-          "newBiz": "Known-good-die·Package Capacity 연동 공급",
-          "economics": "Package Throughput · Yield · Ramp Lead Time",
-          "executionGate": "공급 확실성 · 물량 약정",
-          "stage": "SCALE",
-          "evidence": {
-            "title": "TSMC, 170억 달러 투자로 구마모토 팹을 3nm로 업그레이드",
-            "source": "digitimes.com",
-            "url": "https://www.digitimes.com/news/a20261204PD210/tsmc-kumamoto-fab-investment-3nm.html",
-            "asOf": "2026-12-04",
-            "count": 14
           }
         }
       ],
@@ -13000,6 +13082,13 @@
       },
       "evidence": [
         {
+          "title": "MediaTek은 잠재적인 테스트 사례인 TPU v10을 통해 하이브리드 TSMC-Intel 첨단 패키징을 탐색",
+          "source": "digitimes.com",
+          "sourceClass": "authoritative-media",
+          "url": "https://www.digitimes.com/news/a20261215pd211/tpu-mediatek-packaging-supply-chain-production.html",
+          "date": "2026-12-15"
+        },
+        {
           "title": "TSMC 제한 및 SMIC 용량 위기로 인해 중국 칩 개편 가속화",
           "source": "digitimes.com",
           "sourceClass": "authoritative-media",
@@ -13011,13 +13100,6 @@
           "source": "tomshardware.com",
           "sourceClass": "authoritative-media",
           "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/tsmc-targets-830x-ai-memory-bandwidth-leap-by-2029-with-3d-stacked-sram-cowos-roadmap-scales-to-24-hbm5e-stacks-on-massive-interposers-over-12-000-mm2",
-          "date": "2026-12-14"
-        },
-        {
-          "title": "TSMC는 2030년 CoWoS-L이 77%, EMIB-T가 17%를 차지해 대규모 AI 칩의 최대 수혜자가 됐다",
-          "source": "finance.technews.tw",
-          "sourceClass": "authoritative-media",
-          "url": "https://finance.technews.tw/2026/12/14/tsmc-set-to-be-major-beneficiary-of-trend-toward-larger-ai-chips",
           "date": "2026-12-14"
         }
       ],
