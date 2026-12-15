@@ -1,8 +1,8 @@
 {
   "schemaVersion": "1.0",
   "clientArtifact": true,
-  "runId": "49422074870",
-  "generatedAt": "2026-12-15T00:00:48.326Z",
+  "runId": "49471831229",
+  "generatedAt": "2026-12-15T05:49:30.213Z",
   "automation": {
     "registry": "data/accounts.json",
     "companyFacts": "data/company-intelligence.json",
@@ -1055,7 +1055,17 @@
             "sourceId": "broadcom-ai"
           }
         ],
-        "painAxes": [],
+        "painAxes": [
+          {
+            "id": "package-foundry",
+            "label": "패키징·파운드리",
+            "mentions": 1,
+            "trend": "up",
+            "productIds": [
+              "custom-hbm"
+            ]
+          }
+        ],
         "supplierRelations": [
           {
             "supplierId": "samsung",
@@ -1133,7 +1143,9 @@
       },
       "executiveLens": {
         "question": "3자 Co-Design · Package Yield · NRE",
-        "painSignals": [],
+        "painSignals": [
+          "패키징·파운드리"
+        ],
         "riskSignals": [],
         "recommendedProducts": [],
         "actions": [
@@ -1572,6 +1584,15 @@
         "people": [],
         "statements": [
           {
+            "key": "s:broadcom and japanese materials manufacturer toppan reportedly plan to",
+            "text": "Broadcom and Japanese materials manufacturer Toppan reportedly plan to launch a semiconductor glass substrate pilot production line in Singapore in 2027, targeting growing demand for next-generation artificial intelligence (AI) chips.",
+            "kind": "보도",
+            "attributionVersion": 1,
+            "date": "2026-12-15",
+            "url": "https://www.digitimes.com/news/a20261215PD217/broadcom-glass-substrate-toppan-2027-ast.html",
+            "source": "digitimes.com"
+          },
+          {
             "key": "s:broadcom plans to pay suppliers in advance to lock in wafers and memor",
             "text": "Broadcom plans to pay suppliers in advance to lock in wafers and memory for 2027 and 2028, CFO Amie Thuener said, as demand for its custom AI chips continues to outrun supply.",
             "kind": "보도",
@@ -1647,7 +1668,15 @@
           }
         ]
       },
-      "evidence": [],
+      "evidence": [
+        {
+          "title": "Broadcom, Toppan, 2027년 싱가포르 유리 기판 파일럿 라인 계획",
+          "source": "digitimes.com",
+          "sourceClass": "authoritative-media",
+          "url": "https://www.digitimes.com/news/a20261215pd217/broadcom-glass-substrate-toppan-2027-ast.html",
+          "date": "2026-12-15"
+        }
+      ],
       "sources": [
         {
           "id": "broadcom-ai",
@@ -12420,13 +12449,13 @@
           {
             "key": "tech:CoWoS",
             "label": "CoWoS",
-            "headline": "TSMC는 3D 스택 SRAM을 통해 2029년까지 AI 메모리 대역폭을 830배 향상시키는 것을 목표로 하고 있습니다.",
-            "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/tsmc-targets-830x-ai-memory-bandwidth-leap-by-2029-with-3d-stacked-sram-cowos-roadmap-scales-to-24-hbm5e-stacks-on-massive-interposers-over-12-000-mm2",
-            "source": "tomshardware.com",
-            "asOf": "2026-12-14",
+            "headline": "TSMC는 AI 메모리 대역폭 청사진을 공개합니다. 3D 스택 SRAM 대역폭은 2024년에 비해 2029년에 830배 증가하고 CoWoS는 24세트의 HBM5E를 수용할 수 있습니다.",
+            "url": "https://technews.tw/2026/12/15/tsmc-targets-830x-ai-memory-bandwidth-leap-by-2029-with-3d-stacked-sram/",
+            "source": "technews.tw",
+            "asOf": "2026-12-15",
             "firstSeen": "2026-12-14",
-            "lastSeen": "2026-12-14",
-            "seenCount": 2
+            "lastSeen": "2026-12-15",
+            "seenCount": 3
           },
           {
             "key": "tech:LPDDR",
@@ -12635,15 +12664,16 @@
           "gate": "Package Capacity · Ramp 일정",
           "hold": "반복",
           "firstSeen": "2026-12-14",
-          "lastSeen": "2026-12-14",
-          "evidenceCount": 2,
+          "lastSeen": "2026-12-15",
+          "evidenceCount": 3,
           "evidenceIds": [
             "1my8r7h",
-            "1x4csoz"
+            "1x4csoz",
+            "0o73mr3"
           ],
-          "evidence": "TSMC는 3D 스택 SRAM을 통해 2029년까지 AI 메모리 대역폭을 830배 향상시키는 것을 목표로 하고 있습니다.",
-          "source": "tomshardware.com",
-          "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/tsmc-targets-830x-ai-memory-bandwidth-leap-by-2029-with-3d-stacked-sram-cowos-roadmap-scales-to-24-hbm5e-stacks-on-massive-interposers-over-12-000-mm2"
+          "evidence": "TSMC는 AI 메모리 대역폭 청사진을 공개합니다. 3D 스택 SRAM 대역폭은 2024년에 비해 2029년에 830배 증가하고 CoWoS는 24세트의 HBM5E를 수용할 수 있습니다.",
+          "source": "technews.tw",
+          "url": "https://technews.tw/2026/12/15/tsmc-targets-830x-ai-memory-bandwidth-leap-by-2029-with-3d-stacked-sram/"
         },
         {
           "technology": "LPDDR",
@@ -12766,11 +12796,11 @@
           "executionGate": "Package Capacity · Ramp 일정",
           "stage": "SCALE",
           "evidence": {
-            "title": "TSMC는 3D 스택 SRAM을 통해 2029년까지 AI 메모리 대역폭을 830배 향상시키는 것을 목표로 하고 있습니다.",
-            "source": "tomshardware.com",
-            "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/tsmc-targets-830x-ai-memory-bandwidth-leap-by-2029-with-3d-stacked-sram-cowos-roadmap-scales-to-24-hbm5e-stacks-on-massive-interposers-over-12-000-mm2",
-            "asOf": "2026-12-14",
-            "count": 2
+            "title": "TSMC는 AI 메모리 대역폭 청사진을 공개합니다. 3D 스택 SRAM 대역폭은 2024년에 비해 2029년에 830배 증가하고 CoWoS는 24세트의 HBM5E를 수용할 수 있습니다.",
+            "source": "technews.tw",
+            "url": "https://technews.tw/2026/12/15/tsmc-targets-830x-ai-memory-bandwidth-leap-by-2029-with-3d-stacked-sram/",
+            "asOf": "2026-12-15",
+            "count": 3
           }
         },
         {
@@ -14998,13 +15028,13 @@
           {
             "key": "tech:HBM4E",
             "label": "HBM4E",
-            "headline": "AWS, 삼성·SKHY와 차세대 HBM 논의 중",
-            "url": "https://www.digitimes.com/news/a20261204VL222/aws-amazon-hbm-sk-hynix-samsung.html",
+            "headline": "Samsung reportedly moves up HBM4E production to March 2027",
+            "url": "https://www.digitimes.com/news/a20261215VL216/samsung-hbm-hbm4-production-2027.html",
             "source": "digitimes.com",
-            "asOf": "2026-12-04",
+            "asOf": "2026-12-15",
             "firstSeen": "2026-08-24",
-            "lastSeen": "2026-12-04",
-            "seenCount": 4
+            "lastSeen": "2026-12-15",
+            "seenCount": 5
           },
           {
             "key": "tech:HBM5",
@@ -15136,6 +15166,28 @@
         ]
       },
       "derivedDemand": [
+        {
+          "technology": "HBM4E",
+          "systemShift": "세대 내 개선으로 사양 확정 시점이 앞당겨짐",
+          "memoryNeed": "Base Die·Bonding·Package Capacity를 사양과 동시에 잠금",
+          "productAxis": "HBM",
+          "stage": "SCALE",
+          "gate": "Thermal · Yield · Qualification Schedule",
+          "hold": "지속",
+          "firstSeen": "2026-08-24",
+          "lastSeen": "2026-12-15",
+          "evidenceCount": 5,
+          "evidenceIds": [
+            "0m4djqm",
+            "0fyqwvp",
+            "0ykarzn",
+            "0ff1erm",
+            "03uosok"
+          ],
+          "evidence": "Samsung reportedly moves up HBM4E production to March 2027",
+          "source": "digitimes.com",
+          "url": "https://www.digitimes.com/news/a20261215VL216/samsung-hbm-hbm4-production-2027.html"
+        },
         {
           "technology": "HBM4",
           "systemShift": "가속기 세대 전환으로 스택당 대역폭과 적층 높이가 함께 상승",
@@ -15280,27 +15332,6 @@
           "evidence": "삼성, 2027년 샘플링을 앞두고 MD310 CXL 메모리에 대한 규제 이정표 통과",
           "source": "digitimes.com",
           "url": "https://www.digitimes.com/news/a20261208PD206/samsung-cxl-2027-dram-2026.html"
-        },
-        {
-          "technology": "HBM4E",
-          "systemShift": "세대 내 개선으로 사양 확정 시점이 앞당겨짐",
-          "memoryNeed": "Base Die·Bonding·Package Capacity를 사양과 동시에 잠금",
-          "productAxis": "HBM",
-          "stage": "SCALE",
-          "gate": "Thermal · Yield · Qualification Schedule",
-          "hold": "반복",
-          "firstSeen": "2026-08-24",
-          "lastSeen": "2026-12-04",
-          "evidenceCount": 4,
-          "evidenceIds": [
-            "0m4djqm",
-            "0fyqwvp",
-            "0ykarzn",
-            "0ff1erm"
-          ],
-          "evidence": "AWS, 삼성·SKHY와 차세대 HBM 논의 중",
-          "source": "digitimes.com",
-          "url": "https://www.digitimes.com/news/a20261204VL222/aws-amazon-hbm-sk-hynix-samsung.html"
         },
         {
           "technology": "LPDDR",
