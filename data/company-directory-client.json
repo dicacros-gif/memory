@@ -1,8 +1,8 @@
 {
   "schemaVersion": "1.0",
   "clientArtifact": true,
-  "runId": "49668976093",
-  "generatedAt": "2026-12-15T23:18:48.236Z",
+  "runId": "49721511036",
+  "generatedAt": "2026-12-16T05:08:12.031Z",
   "automation": {
     "registry": "data/accounts.json",
     "companyFacts": "data/company-intelligence.json",
@@ -619,7 +619,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-07-31",
-        "ageDays": 137
+        "ageDays": 138
       }
     },
     {
@@ -937,7 +937,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-08-29",
-        "ageDays": 108
+        "ageDays": 109
       }
     },
     {
@@ -1057,6 +1057,16 @@
         ],
         "painAxes": [
           {
+            "id": "capacity",
+            "label": "용량",
+            "mentions": 1,
+            "trend": "up",
+            "productIds": [
+              "ai-d-b",
+              "ai-n-d"
+            ]
+          },
+          {
             "id": "package-foundry",
             "label": "패키징·파운드리",
             "mentions": 1,
@@ -1144,6 +1154,7 @@
       "executiveLens": {
         "question": "3자 Co-Design · Package Yield · NRE",
         "painSignals": [
+          "용량",
           "패키징·파운드리"
         ],
         "riskSignals": [],
@@ -1584,6 +1595,15 @@
         "people": [],
         "statements": [
           {
+            "key": "s:advanced substrate technologies (ast), a singapore-based joint venture",
+            "text": "Advanced Substrate Technologies (AST), a Singapore-based joint venture between Broadcom and Japan's Toppan, reportedly plans to establish a glass substrate pilot line in Singapore in 2027 with a monthly capacity of about 15,000 units, potentially broadening Broadcom's supply options for next-generation semiconductor packages.",
+            "kind": "보도",
+            "attributionVersion": 1,
+            "date": "2026-12-16",
+            "url": "https://www.digitimes.com/news/a20261216VL210/ast-glass-substrate-broadcom-toppan-joint-venture.html",
+            "source": "digitimes.com"
+          },
+          {
             "key": "s:broadcom and japanese materials manufacturer toppan reportedly plan to",
             "text": "Broadcom and Japanese materials manufacturer Toppan reportedly plan to launch a semiconductor glass substrate pilot production line in Singapore in 2027, targeting growing demand for next-generation artificial intelligence (AI) chips.",
             "kind": "보도",
@@ -1670,11 +1690,11 @@
       },
       "evidence": [
         {
-          "title": "Broadcom, Toppan, 2027년 싱가포르 유리 기판 파일럿 라인 계획",
+          "title": "Broadcom-Toppan JV가 싱가포르에서 유리 기판 파일럿 라인을 계획하고 있는 것으로 알려졌음",
           "source": "digitimes.com",
           "sourceClass": "authoritative-media",
-          "url": "https://www.digitimes.com/news/a20261215pd217/broadcom-glass-substrate-toppan-2027-ast.html",
-          "date": "2026-12-15"
+          "url": "https://www.digitimes.com/news/a20261216vl210/ast-glass-substrate-broadcom-toppan-joint-venture.html",
+          "date": "2026-12-16"
         }
       ],
       "sources": [
@@ -1753,7 +1773,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-09-02",
-        "ageDays": 104
+        "ageDays": 105
       }
     },
     {
@@ -2037,7 +2057,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-08-29",
-        "ageDays": 108
+        "ageDays": 109
       }
     },
     {
@@ -2871,7 +2891,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-08-27",
-        "ageDays": 110
+        "ageDays": 111
       }
     },
     {
@@ -2979,17 +2999,7 @@
             "sourceId": "ms-google-asic-2026-08"
           }
         ],
-        "painAxes": [
-          {
-            "id": "package-foundry",
-            "label": "패키징·파운드리",
-            "mentions": 1,
-            "trend": "up",
-            "productIds": [
-              "custom-hbm"
-            ]
-          }
-        ],
+        "painAxes": [],
         "supplierRelations": [],
         "decisionFocus": []
       },
@@ -3019,9 +3029,7 @@
       },
       "executiveLens": {
         "question": "HBM 구매 주체·I/O 인터페이스·최종 패키징 책임 확인 · 매출 총액보다 부가가치·수율 부담·운전자본 검토",
-        "painSignals": [
-          "패키징·파운드리"
-        ],
+        "painSignals": [],
         "riskSignals": [],
         "recommendedProducts": [],
         "actions": [
@@ -3110,15 +3118,6 @@
       },
       "organization": [],
       "priorities": [],
-      "capitalPlan": {
-        "observed": {
-          "headline": "MediaTek은 잠재적인 테스트 사례인 TPU v10을 통해 하이브리드 TSMC-Intel 첨단 패키징을 탐색합니다.",
-          "url": "https://www.digitimes.com/news/a20261215PD211/tpu-mediatek-packaging-supply-chain-production.html",
-          "date": "2026-12-15",
-          "source": "digitimes.com",
-          "observedCount": 1
-        }
-      },
       "signals": {
         "capex": [],
         "quotes": [],
@@ -3466,15 +3465,7 @@
         ],
         "basis": "기준선"
       },
-      "evidence": [
-        {
-          "title": "MediaTek은 잠재적인 테스트 사례인 TPU v10을 통해 하이브리드 TSMC-Intel 첨단 패키징을 탐색",
-          "source": "digitimes.com",
-          "sourceClass": "authoritative-media",
-          "url": "https://www.digitimes.com/news/a20261215pd211/tpu-mediatek-packaging-supply-chain-production.html",
-          "date": "2026-12-15"
-        }
-      ],
+      "evidence": [],
       "sources": [
         {
           "id": "ms-google-asic-2026-08",
@@ -3495,7 +3486,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-08-29",
-        "ageDays": 108
+        "ageDays": 109
       }
     },
     {
@@ -4514,7 +4505,15 @@
           }
         ]
       },
-      "evidence": [],
+      "evidence": [
+        {
+          "title": "공개 근거",
+          "source": "AWS × NVIDIA Trainium4 and NVHBM",
+          "sourceClass": "public",
+          "url": "https://nvidianews.nvidia.com/news/aws-and-nvidia-to-deliver-2-million-additional-gpus-and-next-generation-infrastructure-for-agentic-and-physical-ai",
+          "date": "2026-05-20"
+        }
+      ],
       "sources": [
         {
           "id": "aws-nvidia-trainium4-nvhbm-2026",
@@ -4588,7 +4587,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-08-27",
-        "ageDays": 110
+        "ageDays": 111
       }
     },
     {
@@ -5150,7 +5149,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-08-27",
-        "ageDays": 110
+        "ageDays": 111
       }
     },
     {
@@ -5595,7 +5594,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-07-08",
-        "ageDays": 160
+        "ageDays": 161
       }
     },
     {
@@ -5831,7 +5830,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-08-29",
-        "ageDays": 108
+        "ageDays": 109
       }
     },
     {
@@ -5949,17 +5948,7 @@
             "sourceId": "google-cloud-next26-tpu8"
           }
         ],
-        "painAxes": [
-          {
-            "id": "package-foundry",
-            "label": "패키징·파운드리",
-            "mentions": 1,
-            "trend": "up",
-            "productIds": [
-              "custom-hbm"
-            ]
-          }
-        ],
+        "painAxes": [],
         "supplierRelations": [
           {
             "supplierId": "samsung",
@@ -6109,13 +6098,9 @@
       },
       "executiveLens": {
         "question": "칩당 HBM × 인증 물량 × 공급 배분으로 기회 산정 · v10 Compute KGD·I/O·HBM·패키징의 책임과 수율 확정",
-        "painSignals": [
-          "패키징·파운드리"
-        ],
+        "painSignals": [],
         "riskSignals": [],
-        "recommendedProducts": [
-          "custom-hbm"
-        ],
+        "recommendedProducts": [],
         "actions": [
           {
             "phase": "DIAGNOSE",
@@ -6385,14 +6370,7 @@
         },
         "asOf": "2026-08-27",
         "capexBasis": "기준선",
-        "commentBasis": "기준선",
-        "observed": {
-          "headline": "MediaTek은 잠재적인 테스트 사례인 TPU v10을 통해 하이브리드 TSMC-Intel 첨단 패키징을 탐색합니다.",
-          "url": "https://www.digitimes.com/news/a20261215PD211/tpu-mediatek-packaging-supply-chain-production.html",
-          "date": "2026-12-15",
-          "source": "digitimes.com",
-          "observedCount": 1
-        }
+        "commentBasis": "기준선"
       },
       "signals": {
         "capex": [],
@@ -6865,13 +6843,6 @@
           "sourceClass": "authoritative-media",
           "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/googles-antigravity-ai-tool-patched-after-it-was-caught-writing-287gb-to-an-ssd-in-3-5-hours-ate-20-percent-of-a-drives-lifespan-excessive-writes-and-rewrites-attributed-to-background-task-tracking",
           "date": "2026-12-15"
-        },
-        {
-          "title": "MediaTek은 잠재적인 테스트 사례인 TPU v10을 통해 하이브리드 TSMC-Intel 첨단 패키징을 탐색",
-          "source": "digitimes.com",
-          "sourceClass": "authoritative-media",
-          "url": "https://www.digitimes.com/news/a20261215pd211/tpu-mediatek-packaging-supply-chain-production.html",
-          "date": "2026-12-15"
         }
       ],
       "sources": [
@@ -6952,7 +6923,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-08-27",
-        "ageDays": 110
+        "ageDays": 111
       }
     },
     {
@@ -7271,7 +7242,14 @@
           }
         ],
         "capexBasis": "기준선",
-        "commentBasis": "기준선"
+        "commentBasis": "기준선",
+        "observed": {
+          "headline": "Meta의 은밀한 도서 스캔 작업으로 수십억 달러 규모의 AI 베팅에 숨겨진 데이터 위기가 드러났습니다.",
+          "url": "https://www.digitimes.com/news/a20261215VL209/meta-data-infrastructure-training-acquisition.html",
+          "date": "2026-12-15",
+          "source": "digitimes.com",
+          "observedCount": 1
+        }
       },
       "signals": {
         "capex": [],
@@ -7415,7 +7393,15 @@
           }
         ]
       },
-      "evidence": [],
+      "evidence": [
+        {
+          "title": "Meta의 은밀한 도서 스캔 작업으로 수십억 달러 규모의 AI 베팅에 숨겨진 데이터 위기가 드러났음",
+          "source": "digitimes.com",
+          "sourceClass": "authoritative-media",
+          "url": "https://www.digitimes.com/news/a20261215vl209/meta-data-infrastructure-training-acquisition.html",
+          "date": "2026-12-15"
+        }
+      ],
       "sources": [
         {
           "id": "meta-engineering",
@@ -7473,7 +7459,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-08-27",
-        "ageDays": 110
+        "ageDays": 111
       }
     },
     {
@@ -8079,7 +8065,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-08-27",
-        "ageDays": 110
+        "ageDays": 111
       }
     },
     {
@@ -9945,7 +9931,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-10-13",
-        "ageDays": 63
+        "ageDays": 64
       }
     },
     {
@@ -10636,7 +10622,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-08-27",
-        "ageDays": 110
+        "ageDays": 111
       }
     },
     {
@@ -10914,7 +10900,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-09-10",
-        "ageDays": 96
+        "ageDays": 97
       }
     },
     {
@@ -11307,7 +11293,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-08-27",
-        "ageDays": 110
+        "ageDays": 111
       }
     },
     {
@@ -11636,7 +11622,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-08-27",
-        "ageDays": 110
+        "ageDays": 111
       }
     },
     {
@@ -11749,17 +11735,7 @@
             "sourceId": "nvidia-coherent-2026"
           }
         ],
-        "painAxes": [
-          {
-            "id": "package-foundry",
-            "label": "패키징·파운드리",
-            "mentions": 1,
-            "trend": "up",
-            "productIds": [
-              "custom-hbm"
-            ]
-          }
-        ],
+        "painAxes": [],
         "supplierRelations": [],
         "decisionFocus": []
       },
@@ -11783,9 +11759,7 @@
       },
       "executiveLens": {
         "question": "Bandwidth/W · Yield · US Capacity · Qualification",
-        "painSignals": [
-          "패키징·파운드리"
-        ],
+        "painSignals": [],
         "riskSignals": [],
         "recommendedProducts": [],
         "actions": [
@@ -12075,13 +12049,6 @@
           "sourceClass": "public",
           "url": "https://nvidianews.nvidia.com/news/nvidia-and-coherent-announce-strategic-partnership-to-develop-optics-technology-to-scale-next-generation-data-center-architecture",
           "date": "2026-03-02"
-        },
-        {
-          "title": "Ma-tek, 키사이트의 200Gbps 플랫폼으로 실리콘 포토닉스 테스트 확장",
-          "source": "digitimes.com",
-          "sourceClass": "authoritative-media",
-          "url": "https://www.digitimes.com/news/a20261215pd202/silicon-photonics-testing-keysight-cpo.html",
-          "date": "2026-12-15"
         }
       ],
       "sources": [
@@ -12097,7 +12064,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-08-29",
-        "ageDays": 108
+        "ageDays": 109
       }
     },
     {
@@ -12220,15 +12187,6 @@
         ],
         "painAxes": [
           {
-            "id": "package-foundry",
-            "label": "패키징·파운드리",
-            "mentions": 3,
-            "trend": "up",
-            "productIds": [
-              "custom-hbm"
-            ]
-          },
-          {
             "id": "bandwidth",
             "label": "대역폭",
             "mentions": 1,
@@ -12239,13 +12197,12 @@
             ]
           },
           {
-            "id": "capacity",
-            "label": "용량",
+            "id": "package-foundry",
+            "label": "패키징·파운드리",
             "mentions": 1,
             "trend": "up",
             "productIds": [
-              "ai-d-b",
-              "ai-n-d"
+              "custom-hbm"
             ]
           }
         ],
@@ -12288,9 +12245,8 @@
       "executiveLens": {
         "question": "Node Slot · Yield · Package Allocation",
         "painSignals": [
-          "패키징·파운드리",
           "대역폭",
-          "용량"
+          "패키징·파운드리"
         ],
         "riskSignals": [],
         "recommendedProducts": [],
@@ -12479,14 +12435,7 @@
           }
         ],
         "capexBasis": "기준선",
-        "commentBasis": "기준선",
-        "observed": {
-          "headline": "MediaTek은 잠재적인 테스트 사례인 TPU v10을 통해 하이브리드 TSMC-Intel 첨단 패키징을 탐색합니다.",
-          "url": "https://www.digitimes.com/news/a20261215PD211/tpu-mediatek-packaging-supply-chain-production.html",
-          "date": "2026-12-15",
-          "source": "digitimes.com",
-          "observedCount": 2
-        }
+        "commentBasis": "기준선"
       },
       "signals": {
         "capex": [],
@@ -13080,18 +13029,11 @@
       },
       "evidence": [
         {
-          "title": "MediaTek은 잠재적인 테스트 사례인 TPU v10을 통해 하이브리드 TSMC-Intel 첨단 패키징을 탐색",
+          "title": "TSMC, 226억 달러 규모의 칩 캠퍼스 건설을 위해 텍사스 부지 선택",
           "source": "digitimes.com",
           "sourceClass": "authoritative-media",
-          "url": "https://www.digitimes.com/news/a20261215pd211/tpu-mediatek-packaging-supply-chain-production.html",
-          "date": "2026-12-15"
-        },
-        {
-          "title": "TSMC 제한 및 SMIC 용량 위기로 인해 중국 칩 개편 가속화",
-          "source": "digitimes.com",
-          "sourceClass": "authoritative-media",
-          "url": "https://www.digitimes.com/news/a20261214pd229/ai-chip-capacity-tsmc-smic-huawei.html",
-          "date": "2026-12-14"
+          "url": "https://www.digitimes.com/news/a20261216vl213/tsmc-texas-taiwan-manufacturing-investment.html",
+          "date": "2026-12-16"
         },
         {
           "title": "TSMC targets 830x AI memory bandwidth leap by 2029 with 3D-stacked SRAM",
@@ -13137,7 +13079,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-10-13",
-        "ageDays": 63
+        "ageDays": 64
       }
     },
     {
@@ -13586,6 +13528,15 @@
         ],
         "statements": [
           {
+            "key": "s:analysts increasingly expect memory prices to peak in 2027, and china'",
+            "text": "Analysts increasingly expect memory prices to peak in 2027, and China's ChangXin Memory Technologies (CXMT) is expanding fast in the commodity DRAM market where the US chipmaker is most exposed.",
+            "kind": "보도",
+            "attributionVersion": 1,
+            "date": "2026-12-15",
+            "url": "https://www.digitimes.com/news/a20261215VL221/micron-2027-dram-price-cxmt.html",
+            "source": "digitimes.com"
+          },
+          {
             "key": "s:china's leading dram manufacturer cxmt expects revenue to continue gro",
             "text": "China's leading DRAM manufacturer CXMT expects revenue to continue growing through 2027, supported by tight memory supply, AI server demand and an expanding portfolio of higher-value DDR5 and LPDDR6 products.",
             "kind": "보도",
@@ -13620,15 +13571,6 @@
             "date": "2026-10-14",
             "url": "https://technews.tw/2026/10/14/changxin-memory-plans-to-launch-its-first-4f%c2%b2-server-ddr5-memory/",
             "source": "technews.tw"
-          },
-          {
-            "key": "s:cxmt president says company’s first 4f² dram will be a server ddr5 rdi",
-            "text": "CXMT president says company’s first 4F² DRAM will be a server DDR5 RDIMM due by year-end",
-            "kind": "보도",
-            "attributionVersion": 1,
-            "date": "2026-10-13",
-            "url": "https://www.tomshardware.com/pc-components/dram/cxmt-president-says-companys-first-4f2-dram-will-be-a-server-ddr5-rdimm-due-by-year-end-vertical-transistors-cut-each-memory-cells-footprint-by-a-third-on-paper-but-no-speeds-or-capacities-yet",
-            "source": "tomshardware.com"
           }
         ]
       },
@@ -13678,7 +13620,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-08-29",
-        "ageDays": 108
+        "ageDays": 109
       }
     },
     {
@@ -14620,7 +14562,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-10-13",
-        "ageDays": 63
+        "ageDays": 64
       }
     },
     {
@@ -15674,7 +15616,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-10-08",
-        "ageDays": 68
+        "ageDays": 69
       }
     },
     {
@@ -16818,6 +16760,15 @@
         "people": [],
         "statements": [
           {
+            "key": "s:sk hynix reportedly plans to build a back-end processing base for conv",
+            "text": "SK Hynix reportedly plans to build a back-end processing base for conventional memory in Malaysia, spotlighting a country that has spent more than 50 years building its semiconductor back-end industry.",
+            "kind": "보도",
+            "attributionVersion": 1,
+            "date": "2026-12-16",
+            "url": "https://www.digitimes.com/news/a20261216PD202/sk-hynix-osat-production-manufacturing-labor.html",
+            "source": "digitimes.com"
+          },
+          {
             "key": "s:sk hynix plans to suspend production of its 24gb lpddr5x mobile dram p",
             "text": "SK Hynix plans to suspend production of its 24GB LPDDR5X mobile DRAM package in 2027 after smartphone makers dropped plans for handsets with that much memory as component costs rose, South Korea's reported, citing industry sources.",
             "kind": "보도",
@@ -16852,15 +16803,6 @@
             "date": "2026-10-28",
             "url": "https://247wallst.com/investing/2026/10/28/sk-hynix-jumps-7-micron-rises-3-on-memory-shortage-call-through-2030-while-seagate-slips-despite-upbeat-guidance/",
             "source": "247wallst.com"
-          },
-          {
-            "key": "s:sk hynix reportedly ties us nand fab plan to approval for chip equipme",
-            "text": "SK Hynix reportedly ties US NAND fab plan to approval for chip equipment exports to China",
-            "kind": "보도",
-            "attributionVersion": 1,
-            "date": "2026-10-15",
-            "url": "https://www.digitimes.com/news/a20261015VL222/sk-hynix-equipment-nand-exports-solidigm.html",
-            "source": "digitimes.com"
           }
         ]
       },
@@ -17032,7 +16974,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-10-13",
-        "ageDays": 63
+        "ageDays": 64
       }
     },
     {
@@ -17502,7 +17444,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-09-09",
-        "ageDays": 97
+        "ageDays": 98
       }
     },
     {
@@ -17798,7 +17740,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-09-02",
-        "ageDays": 104
+        "ageDays": 105
       }
     },
     {
@@ -18042,7 +17984,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-08-29",
-        "ageDays": 108
+        "ageDays": 109
       }
     },
     {
@@ -18361,7 +18303,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-08-11",
-        "ageDays": 126
+        "ageDays": 127
       }
     },
     {
@@ -18618,7 +18560,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-08-29",
-        "ageDays": 108
+        "ageDays": 109
       }
     },
     {
@@ -18846,7 +18788,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-05-26",
-        "ageDays": 203
+        "ageDays": 204
       }
     },
     {
@@ -19056,7 +18998,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-03-16",
-        "ageDays": 274
+        "ageDays": 275
       }
     },
     {
@@ -19309,7 +19251,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-08-24",
-        "ageDays": 113
+        "ageDays": 114
       }
     },
     {
@@ -19632,7 +19574,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-06-01",
-        "ageDays": 197
+        "ageDays": 198
       }
     },
     {
@@ -19855,7 +19797,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-07-31",
-        "ageDays": 137
+        "ageDays": 138
       }
     },
     {
@@ -20157,7 +20099,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-10-13",
-        "ageDays": 63
+        "ageDays": 64
       }
     },
     {
@@ -20432,7 +20374,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-07-31",
-        "ageDays": 137
+        "ageDays": 138
       }
     },
     {
@@ -20641,7 +20583,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-07-31",
-        "ageDays": 137
+        "ageDays": 138
       }
     },
     {
@@ -20904,7 +20846,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-07-31",
-        "ageDays": 137
+        "ageDays": 138
       }
     }
   ],
