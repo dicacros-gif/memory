@@ -1,9 +1,9 @@
 {
   "schemaVersion": "1.1",
   "type": "executive-decision-snapshot",
-  "runId": "49919893155",
-  "generatedAt": "2026-12-16T22:42:44.443Z",
-  "expiresAt": "2026-12-18T00:42:42.043Z",
+  "runId": "49974067703",
+  "generatedAt": "2026-12-17T04:35:40.114Z",
+  "expiresAt": "2026-12-18T06:35:37.925Z",
   "state": "DECISION_READY",
   "freshness": {
     "score": 90.5,
@@ -63,18 +63,18 @@
       "killCriteria": "Trace 접근권·Qualification 경로·확정 물량·NRE 회수 중 2개 이상이 확인되지 않으면 Full-Custom 투자를 중단",
       "evidence": [
         {
-          "id": "528f3bd478503b784e99",
+          "id": "b2256d505fc2e7c1ee66",
           "ruleId": "capacity-commitment",
           "title": "Memory industry · HBF · DISCLOSED",
           "source": "sandisk.com",
           "sourceId": "sandisk-newsroom",
           "sourceClass": "official",
           "url": "https://www.sandisk.com/company/newsroom/blogs/2025/scaling-beyond-the-wall-inside-sandisks-high-bandwidth-flash-for-ai",
-          "publishedAt": "2026-12-14",
+          "publishedAt": "2026-12-15",
           "stage": "DISCLOSED",
           "confidence": "confirmed-primary",
           "claimType": "verified-fact",
-          "asOf": "2026-12-14",
+          "asOf": "2026-12-15",
           "excerpt": "High Bandwidth Flash (HBF)—a new form of NAND—delivers performance within 2.2% of unlimited-capacity HBM, while offering a significant increase in memory capacity—unlocking AI services that traditional HBM simply can’t support"
         },
         {
@@ -148,10 +148,10 @@
       "deliverable": "Workload Trace · Bottleneck Tree · Architecture Benchmark · TCO",
       "status": "DECISION_READY",
       "whatChanged": "KV Cache 지배 병목을 HBM·Host DRAM/CXL·eSSD 계층화로 낮출 것인가",
-      "latestSignal": "Samsung Semiconductor Global Newsroom - Samsung Semiconductor Global Newsroom",
-      "sourceStage": "COMMERCIAL_SHIPMENT",
+      "latestSignal": "Memory industry · HBF · DISCLOSED",
+      "sourceStage": "DISCLOSED",
       "stage": "ARCHITECTURE_BENCHMARK",
-      "confidence": "verified-primary",
+      "confidence": "confirmed-primary",
       "customerPain": "긴 Context·동시 실행·KV 이동으로 TTFT/TPOT와 Cost per Successful Task가 악화",
       "factBoundary": "공식 원문·제품 Stage·날짜가 확인된 내용만 사실로 승격 · 전망 수치는 시장 추정치로 분리",
       "hypothesisStatus": "strategy-hypothesis",
@@ -185,6 +185,21 @@
       "killCriteria": "동일 품질·SLO 조건에서 $/query와 Goodput/W 두 지표 모두 SW-only가 우위이면 HW 제안을 중단(2개 지표 기준)",
       "evidence": [
         {
+          "id": "b2256d505fc2e7c1ee66",
+          "ruleId": "capacity-commitment",
+          "title": "Memory industry · HBF · DISCLOSED",
+          "source": "sandisk.com",
+          "sourceId": "sandisk-newsroom",
+          "sourceClass": "official",
+          "url": "https://www.sandisk.com/company/newsroom/blogs/2025/scaling-beyond-the-wall-inside-sandisks-high-bandwidth-flash-for-ai",
+          "publishedAt": "2026-12-15",
+          "stage": "DISCLOSED",
+          "confidence": "confirmed-primary",
+          "claimType": "verified-fact",
+          "asOf": "2026-12-15",
+          "excerpt": "High Bandwidth Flash (HBF)—a new form of NAND—delivers performance within 2.2% of unlimited-capacity HBM, while offering a significant increase in memory capacity—unlocking AI services that traditional HBM simply can’t support"
+        },
+        {
           "score": 2.75,
           "chunkId": "252e0db5eab8fffc19e9",
           "title": "Samsung Semiconductor Global Newsroom - Samsung Semiconductor Global Newsroom",
@@ -199,21 +214,6 @@
           "sourceChangeDetectedAt": "2026-12-16T16:48:57.167Z",
           "freshnessDays": 365,
           "documentStatus": "current"
-        },
-        {
-          "id": "528f3bd478503b784e99",
-          "ruleId": "capacity-commitment",
-          "title": "Memory industry · HBF · DISCLOSED",
-          "source": "sandisk.com",
-          "sourceId": "sandisk-newsroom",
-          "sourceClass": "official",
-          "url": "https://www.sandisk.com/company/newsroom/blogs/2025/scaling-beyond-the-wall-inside-sandisks-high-bandwidth-flash-for-ai",
-          "publishedAt": "2026-12-14",
-          "stage": "DISCLOSED",
-          "confidence": "confirmed-primary",
-          "claimType": "verified-fact",
-          "asOf": "2026-12-14",
-          "excerpt": "High Bandwidth Flash (HBF)—a new form of NAND—delivers performance within 2.2% of unlimited-capacity HBM, while offering a significant increase in memory capacity—unlocking AI services that traditional HBM simply can’t support"
         },
         {
           "id": "667d89c1d134b15d8557",
@@ -271,10 +271,10 @@
       "deliverable": "Tech/Market Insight · Opportunity Thesis · Partner Screen · Business Case",
       "status": "DECISION_READY",
       "whatChanged": "RAG·Agentic AI의 Memory Tier를 CXL Pool·AI-N/HBF 서비스로 확장할 것인가",
-      "latestSignal": "Samsung Semiconductor Global Newsroom - Samsung Semiconductor Global Newsroom",
+      "latestSignal": "Memory industry · HBF · DISCLOSED",
       "sourceStage": "DISCLOSED",
       "stage": "BUSINESS_CASE",
-      "confidence": "verified-primary",
+      "confidence": "confirmed-primary",
       "customerPain": "검색 품질·P99를 유지하면서 서버별 유휴 Memory와 Peak 증설 비용을 함께 통제",
       "factBoundary": "공식 근거는 CXL 용량 확장·Memory Pooling·MaaS 기술 방향까지 · 구독 과금·SLA는 미검증",
       "hypothesisStatus": "strategy-hypothesis",
@@ -306,6 +306,21 @@
       "killCriteria": "Recall·권한·P99 · 상호운용성·계측 정확도 중 하나라도 Baseline 미달이면 서비스 승격을 중단",
       "evidence": [
         {
+          "id": "b2256d505fc2e7c1ee66",
+          "ruleId": "capacity-commitment",
+          "title": "Memory industry · HBF · DISCLOSED",
+          "source": "sandisk.com",
+          "sourceId": "sandisk-newsroom",
+          "sourceClass": "official",
+          "url": "https://www.sandisk.com/company/newsroom/blogs/2025/scaling-beyond-the-wall-inside-sandisks-high-bandwidth-flash-for-ai",
+          "publishedAt": "2026-12-15",
+          "stage": "DISCLOSED",
+          "confidence": "confirmed-primary",
+          "claimType": "verified-fact",
+          "asOf": "2026-12-15",
+          "excerpt": "High Bandwidth Flash (HBF)—a new form of NAND—delivers performance within 2.2% of unlimited-capacity HBM, while offering a significant increase in memory capacity—unlocking AI services that traditional HBM simply can’t support"
+        },
+        {
           "score": 1.75,
           "chunkId": "2fc882f2b8a22a2d8f1f",
           "title": "Samsung Semiconductor Global Newsroom - Samsung Semiconductor Global Newsroom",
@@ -320,21 +335,6 @@
           "sourceChangeDetectedAt": "2026-12-16T16:48:57.167Z",
           "freshnessDays": 365,
           "documentStatus": "current"
-        },
-        {
-          "id": "528f3bd478503b784e99",
-          "ruleId": "capacity-commitment",
-          "title": "Memory industry · HBF · DISCLOSED",
-          "source": "sandisk.com",
-          "sourceId": "sandisk-newsroom",
-          "sourceClass": "official",
-          "url": "https://www.sandisk.com/company/newsroom/blogs/2025/scaling-beyond-the-wall-inside-sandisks-high-bandwidth-flash-for-ai",
-          "publishedAt": "2026-12-14",
-          "stage": "DISCLOSED",
-          "confidence": "confirmed-primary",
-          "claimType": "verified-fact",
-          "asOf": "2026-12-14",
-          "excerpt": "High Bandwidth Flash (HBF)—a new form of NAND—delivers performance within 2.2% of unlimited-capacity HBM, while offering a significant increase in memory capacity—unlocking AI services that traditional HBM simply can’t support"
         },
         {
           "id": "667d89c1d134b15d8557",
@@ -393,10 +393,10 @@
       "deliverable": "Partner Model · Execution Roadmap · RACI · KPI/Trigger/Kill Dashboard",
       "status": "DECISION_READY",
       "whatChanged": "전력·냉각·Fabric·Storage Gate를 통과한 Rack Cell만 파트너와 확장할 것인가",
-      "latestSignal": "OpenAI and Broadcom unveil LLM-optimized inference chip | OpenAI",
-      "sourceStage": "ANNOUNCED",
+      "latestSignal": "Memory industry · HBF · DISCLOSED",
+      "sourceStage": "DISCLOSED",
       "stage": "SCALE_GATE",
-      "confidence": "verified-primary",
+      "confidence": "confirmed-primary",
       "customerPain": "가속기·Fabric·Storage·전력·냉각의 병목이 Rack/POD 단위 확장을 제한",
       "factBoundary": "공식 원문·제품 Stage·날짜가 확인된 내용만 사실로 승격 · 전망 수치는 시장 추정치로 분리",
       "hypothesisStatus": "strategy-hypothesis",
@@ -429,6 +429,21 @@
       "killCriteria": "전력 인입·열 제거·복구 SLO·수요 기준선 중 하나라도 검증되지 않으면 대규모 CAPEX를 승인하지 않음",
       "evidence": [
         {
+          "id": "b2256d505fc2e7c1ee66",
+          "ruleId": "capacity-commitment",
+          "title": "Memory industry · HBF · DISCLOSED",
+          "source": "sandisk.com",
+          "sourceId": "sandisk-newsroom",
+          "sourceClass": "official",
+          "url": "https://www.sandisk.com/company/newsroom/blogs/2025/scaling-beyond-the-wall-inside-sandisks-high-bandwidth-flash-for-ai",
+          "publishedAt": "2026-12-15",
+          "stage": "DISCLOSED",
+          "confidence": "confirmed-primary",
+          "claimType": "verified-fact",
+          "asOf": "2026-12-15",
+          "excerpt": "High Bandwidth Flash (HBF)—a new form of NAND—delivers performance within 2.2% of unlimited-capacity HBM, while offering a significant increase in memory capacity—unlocking AI services that traditional HBM simply can’t support"
+        },
+        {
           "score": 2.75,
           "chunkId": "19ad1711c9a6edc4b5f0",
           "title": "OpenAI and Broadcom unveil LLM-optimized inference chip | OpenAI",
@@ -443,21 +458,6 @@
           "sourceChangeDetectedAt": "2026-12-16T22:41:11.370Z",
           "freshnessDays": 365,
           "documentStatus": "current"
-        },
-        {
-          "id": "528f3bd478503b784e99",
-          "ruleId": "capacity-commitment",
-          "title": "Memory industry · HBF · DISCLOSED",
-          "source": "sandisk.com",
-          "sourceId": "sandisk-newsroom",
-          "sourceClass": "official",
-          "url": "https://www.sandisk.com/company/newsroom/blogs/2025/scaling-beyond-the-wall-inside-sandisks-high-bandwidth-flash-for-ai",
-          "publishedAt": "2026-12-14",
-          "stage": "DISCLOSED",
-          "confidence": "confirmed-primary",
-          "claimType": "verified-fact",
-          "asOf": "2026-12-14",
-          "excerpt": "High Bandwidth Flash (HBF)—a new form of NAND—delivers performance within 2.2% of unlimited-capacity HBM, while offering a significant increase in memory capacity—unlocking AI services that traditional HBM simply can’t support"
         },
         {
           "id": "667d89c1d134b15d8557",
@@ -593,11 +593,11 @@
           "microsoft-ai-infra"
         ],
         "currentSignal": {
-          "title": "Yole은 AI 추론을 통해 NAND 매출을 2031년까지 7,200억 달러로 늘릴 것이라고 말함",
+          "title": "디링크, '기업 주권 AI' 전략으로 민간 AI 수요 공략",
           "decision": "출하량과 대당 탑재량을 분리하고 고객 CapEx·전력·패키징 제약을 반영해 제품군 시나리오를 갱신",
           "source": "digitimes.com",
-          "url": "https://www.digitimes.com/news/a20261216VL224/revenue-yole-nand-ai-inference-nand-flash.html",
-          "publishedAt": "2026-12-16",
+          "url": "https://www.digitimes.com/news/a20261217PD201/d-link-demand-management-equipment-taiwan.html",
+          "publishedAt": "2026-12-17",
           "evidenceLevel": "Reported"
         }
       },
@@ -640,10 +640,10 @@
           "marvell-custom-hbm"
         ],
         "currentSignal": {
-          "title": "서버 DRAM이 2027년 말까지 하락할 수 있어 메모리 가격 상승폭이 정점에 가까워짐",
-          "decision": "Spot 방향이 계약가로 전이되는지와 CXMT 고객·캐파 신호를 함께 확인해 범용 DRAM 가격 방어 강도 결정",
-          "source": "digitimes.com",
-          "url": "https://www.digitimes.com/news/a20261216PD223/dram-nand-ssd-price-demand-2027.html",
+          "title": "Kioxia, QLC 플래시를 탑재한 저가형 PCIe 5 클라이언트 SSD 추가",
+          "decision": "NAND 계약가·웨이퍼 가격·eSSD 고객 신호를 분리해 Dalian/Solidigm의 제품 믹스와 가격 방어를 결정",
+          "source": "blocksandfiles.com",
+          "url": "https://www.blocksandfiles.com/flash/2026/12/16/kioxia-adds-lower-cost-pcie-5-client-ssd-with-qlc-flash/5316981",
           "publishedAt": "2026-12-16",
           "evidenceLevel": "Watch"
         }
@@ -692,7 +692,7 @@
           "decision": "GSM·HBM Business·MSR과 외부 파트너의 결정을 LTA·Qualification·Capacity·90일 실행으로 연결",
           "source": "Broadcom × Meta MTIA",
           "url": "https://investors.broadcom.com/node/64236/pdf",
-          "publishedAt": "2026-12-16T22:42:44.443Z",
+          "publishedAt": "2026-12-17T04:35:40.114Z",
           "evidenceLevel": "Official baseline"
         }
       }
@@ -735,8 +735,8 @@
       },
       "enabled": true
     },
-    "runId": "49919893155",
-    "generatedAt": "2026-12-16T22:42:44.443Z",
+    "runId": "49974067703",
+    "generatedAt": "2026-12-17T04:35:40.114Z",
     "liveEvidenceCount": 3,
     "automation": {
       "taxonomy": "three-pillar-mece",

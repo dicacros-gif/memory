@@ -1,12 +1,12 @@
 {
   "schemaVersion": "1.0",
   "clientArtifact": true,
-  "runId": "49919893155",
-  "generatedAt": "2026-12-16T22:42:44.443Z",
+  "runId": "49974067703",
+  "generatedAt": "2026-12-17T04:35:40.114Z",
   "coverage": {
     "companiesObserved": 37,
     "companiesWithDerivedDemand": 31,
-    "derivedRequirements": 125,
+    "derivedRequirements": 126,
     "rules": 40,
     "unmappedTechnologies": []
   },
@@ -115,6 +115,24 @@
     },
     "amd": {
       "requirements": [
+        {
+          "technology": "2nm",
+          "systemShift": "선단 공정 전환으로 로직 측 전력·면적 예산이 변화",
+          "memoryNeed": "Base Die 공정 선택과 메모리 인터페이스 전력의 재조정",
+          "productAxis": "Custom HBM",
+          "stage": "QUALIFY",
+          "gate": "Interface Power · Base Die 공정",
+          "hold": "관측",
+          "firstSeen": "2026-12-16",
+          "lastSeen": "2026-12-16",
+          "evidenceCount": 1,
+          "evidenceIds": [
+            "0szo0as"
+          ],
+          "evidence": "Apple, AMD, Broadcom 및 Qualcomm은 TSMC의 2nm 텍사스 팹을 응원합니다. 엔비디아가 빠졌네요",
+          "source": "digitimes.com",
+          "url": "https://www.digitimes.com/news/a20261217VL200/tsmc-texas-taiwan-fab-qualcomm.html"
+        },
         {
           "technology": "Chiplet",
           "systemShift": "다이 분할로 메모리 인터페이스 위치가 유연해짐",
@@ -513,7 +531,7 @@
           "hold": "지속",
           "firstSeen": "2026-09-15",
           "lastSeen": "2026-12-16",
-          "evidenceCount": 9,
+          "evidenceCount": 10,
           "evidenceIds": [
             "1uhvy0c",
             "1d7b4dv",
@@ -523,7 +541,8 @@
             "02op6lb",
             "1ru7irk",
             "123o751",
-            "1ew96ef"
+            "1ew96ef",
+            "0szo0as"
           ],
           "evidence": "TSMC는 A14가 발전함에 따라 2nm SRAM 셀 전류를 7% 높입니다.",
           "source": "digitimes.com",
@@ -1774,15 +1793,16 @@
           "gate": "$/TB · Rack Density · Recovery Time",
           "hold": "반복",
           "firstSeen": "2026-11-17",
-          "lastSeen": "2026-12-16",
-          "evidenceCount": 2,
+          "lastSeen": "2026-12-17",
+          "evidenceCount": 3,
           "evidenceIds": [
             "1sv4xjf",
-            "06w9imv"
+            "06w9imv",
+            "1b4ee38"
           ],
-          "evidence": "Kioxia, QLC 플래시를 탑재한 저가형 PCIe 5 클라이언트 SSD 추가",
-          "source": "blocksandfiles.com",
-          "url": "https://www.blocksandfiles.com/flash/2026/12/16/kioxia-adds-lower-cost-pcie-5-client-ssd-with-qlc-flash/5316981"
+          "evidence": "Kioxia, EG8 시리즈를 통해 PCIe 5.0 및 QLC를 가치 있는 클라이언트 SSD로 제공",
+          "source": "servethehome.com",
+          "url": "https://www.servethehome.com/kioxia-brings-pcie-5-0-and-qlc-to-value-client-ssds-with-eg8-series/"
         },
         {
           "technology": "NVL72",
@@ -1924,6 +1944,25 @@
     "broadcom": {
       "requirements": [
         {
+          "technology": "2nm",
+          "systemShift": "선단 공정 전환으로 로직 측 전력·면적 예산이 변화",
+          "memoryNeed": "Base Die 공정 선택과 메모리 인터페이스 전력의 재조정",
+          "productAxis": "Custom HBM",
+          "stage": "QUALIFY",
+          "gate": "Interface Power · Base Die 공정",
+          "hold": "반복",
+          "firstSeen": "2026-09-02",
+          "lastSeen": "2026-12-16",
+          "evidenceCount": 2,
+          "evidenceIds": [
+            "1m9xw6m",
+            "0szo0as"
+          ],
+          "evidence": "Apple, AMD, Broadcom 및 Qualcomm은 TSMC의 2nm 텍사스 팹을 응원합니다. 엔비디아가 빠졌네요",
+          "source": "digitimes.com",
+          "url": "https://www.digitimes.com/news/a20261217VL200/tsmc-texas-taiwan-fab-qualcomm.html"
+        },
+        {
           "technology": "Custom HBM",
           "systemShift": "XPU별 PPA 목표가 표준 스택으로 충족되지 않음",
           "memoryNeed": "Base Die 단계부터 고객 사양에 맞춘 공동 설계",
@@ -1940,24 +1979,6 @@
           "evidence": "맞춤형 HBM 베이스 다이 — MediaTek, Marvell 및 Broadcom이 삼성, SKHY로부터 메모리 설계를 가져오려는 노력",
           "source": "digitimes.com",
           "url": "https://www.digitimes.com/news/a20261201PD203/mediatek-marvell-broadcom-asic-design.html"
-        },
-        {
-          "technology": "2nm",
-          "systemShift": "선단 공정 전환으로 로직 측 전력·면적 예산이 변화",
-          "memoryNeed": "Base Die 공정 선택과 메모리 인터페이스 전력의 재조정",
-          "productAxis": "Custom HBM",
-          "stage": "QUALIFY",
-          "gate": "Interface Power · Base Die 공정",
-          "hold": "관측",
-          "firstSeen": "2026-09-02",
-          "lastSeen": "2026-09-02",
-          "evidenceCount": 1,
-          "evidenceIds": [
-            "1m9xw6m"
-          ],
-          "evidence": "삼성과 브로드컴, 메모리/파운드리로 협업 확대",
-          "source": "eetimes.itmedia.co.jp",
-          "url": "https://eetimes.itmedia.co.jp/ee/articles/2609/02/news070.html"
         }
       ]
     },
@@ -2310,6 +2331,25 @@
     "apple": {
       "requirements": [
         {
+          "technology": "2nm",
+          "systemShift": "선단 공정 전환으로 로직 측 전력·면적 예산이 변화",
+          "memoryNeed": "Base Die 공정 선택과 메모리 인터페이스 전력의 재조정",
+          "productAxis": "Custom HBM",
+          "stage": "QUALIFY",
+          "gate": "Interface Power · Base Die 공정",
+          "hold": "반복",
+          "firstSeen": "2026-10-29",
+          "lastSeen": "2026-12-16",
+          "evidenceCount": 2,
+          "evidenceIds": [
+            "0ve8qrg",
+            "0szo0as"
+          ],
+          "evidence": "Apple, AMD, Broadcom 및 Qualcomm은 TSMC의 2nm 텍사스 팹을 응원합니다. 엔비디아가 빠졌네요",
+          "source": "digitimes.com",
+          "url": "https://www.digitimes.com/news/a20261217VL200/tsmc-texas-taiwan-fab-qualcomm.html"
+        },
+        {
           "technology": "Silicon Photonics",
           "systemShift": "데이터 이동 방식이 전기에서 광으로 이동",
           "memoryNeed": "이동 비용이 낮아진 만큼 용량 계층의 위치가 재조정",
@@ -2327,24 +2367,6 @@
           "evidence": "주간 뉴스 정리: 메모리 거대 기업이 다년간 계약을 체결했습니다. 인텔 18A, 수율 70% 달성",
           "source": "digitimes.com",
           "url": "https://www.digitimes.com/news/a20261130VL200/weekly-news-roundup-micron-samsung-sk-hynix-intel-capacity-demand-2026.html"
-        },
-        {
-          "technology": "2nm",
-          "systemShift": "선단 공정 전환으로 로직 측 전력·면적 예산이 변화",
-          "memoryNeed": "Base Die 공정 선택과 메모리 인터페이스 전력의 재조정",
-          "productAxis": "Custom HBM",
-          "stage": "QUALIFY",
-          "gate": "Interface Power · Base Die 공정",
-          "hold": "관측",
-          "firstSeen": "2026-10-29",
-          "lastSeen": "2026-10-29",
-          "evidenceCount": 1,
-          "evidenceIds": [
-            "0ve8qrg"
-          ],
-          "evidence": "2nm 미세화의 효과는 절대, Apple 새로운 스마트폰 칩 'A20 Pro' 분해",
-          "source": "eetimes.itmedia.co.jp",
-          "url": "https://eetimes.itmedia.co.jp/ee/articles/2610/30/news012.html"
         },
         {
           "technology": "HBM4",
@@ -2702,9 +2724,10 @@
       "technologies": [
         "2nm"
       ],
-      "accountCount": 11,
+      "accountCount": 12,
       "accounts": [
         "alchip",
+        "amd",
         "apple",
         "broadcom",
         "ibm",
@@ -2716,7 +2739,7 @@
         "tesla",
         "tsmc"
       ],
-      "weight": 24
+      "weight": 27
     },
     {
       "memoryNeed": "현행 세대 물량의 안정 공급",

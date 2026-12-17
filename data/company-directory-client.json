@@ -1,8 +1,8 @@
 {
   "schemaVersion": "1.0",
   "clientArtifact": true,
-  "runId": "49919893155",
-  "generatedAt": "2026-12-16T22:42:44.443Z",
+  "runId": "49974067703",
+  "generatedAt": "2026-12-17T04:35:40.114Z",
   "automation": {
     "registry": "data/accounts.json",
     "companyFacts": "data/company-intelligence.json",
@@ -298,6 +298,17 @@
         "quotes": [],
         "tech": [
           {
+            "key": "tech:2nm",
+            "label": "2nm",
+            "headline": "Apple, AMD, Broadcom 및 Qualcomm은 TSMC의 2nm 텍사스 팹을 응원합니다. 엔비디아가 빠졌네요",
+            "url": "https://www.digitimes.com/news/a20261217VL200/tsmc-texas-taiwan-fab-qualcomm.html",
+            "source": "digitimes.com",
+            "asOf": "2026-12-16",
+            "firstSeen": "2026-12-16",
+            "lastSeen": "2026-12-16",
+            "seenCount": 1
+          },
+          {
             "key": "tech:Chiplet",
             "label": "Chiplet",
             "headline": "AMD는 AI 고객이 맞춤형 실리콘을 추구함에 따라 칩렛 유연성에 베팅합니다.",
@@ -403,6 +414,24 @@
         ]
       },
       "derivedDemand": [
+        {
+          "technology": "2nm",
+          "systemShift": "선단 공정 전환으로 로직 측 전력·면적 예산이 변화",
+          "memoryNeed": "Base Die 공정 선택과 메모리 인터페이스 전력의 재조정",
+          "productAxis": "Custom HBM",
+          "stage": "QUALIFY",
+          "gate": "Interface Power · Base Die 공정",
+          "hold": "관측",
+          "firstSeen": "2026-12-16",
+          "lastSeen": "2026-12-16",
+          "evidenceCount": 1,
+          "evidenceIds": [
+            "0szo0as"
+          ],
+          "evidence": "Apple, AMD, Broadcom 및 Qualcomm은 TSMC의 2nm 텍사스 팹을 응원합니다. 엔비디아가 빠졌네요",
+          "source": "digitimes.com",
+          "url": "https://www.digitimes.com/news/a20261217VL200/tsmc-texas-taiwan-fab-qualcomm.html"
+        },
         {
           "technology": "Chiplet",
           "systemShift": "다이 분할로 메모리 인터페이스 위치가 유연해짐",
@@ -619,7 +648,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-07-31",
-        "ageDays": 138
+        "ageDays": 139
       }
     },
     {
@@ -937,7 +966,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-08-29",
-        "ageDays": 109
+        "ageDays": 110
       }
     },
     {
@@ -1055,27 +1084,7 @@
             "sourceId": "broadcom-ai"
           }
         ],
-        "painAxes": [
-          {
-            "id": "capacity",
-            "label": "용량",
-            "mentions": 1,
-            "trend": "up",
-            "productIds": [
-              "ai-d-b",
-              "ai-n-d"
-            ]
-          },
-          {
-            "id": "package-foundry",
-            "label": "패키징·파운드리",
-            "mentions": 1,
-            "trend": "up",
-            "productIds": [
-              "custom-hbm"
-            ]
-          }
-        ],
+        "painAxes": [],
         "supplierRelations": [
           {
             "supplierId": "samsung",
@@ -1153,10 +1162,7 @@
       },
       "executiveLens": {
         "question": "3자 Co-Design · Package Yield · NRE",
-        "painSignals": [
-          "용량",
-          "패키징·파운드리"
-        ],
+        "painSignals": [],
         "riskSignals": [],
         "recommendedProducts": [],
         "actions": [
@@ -1451,6 +1457,17 @@
         "quotes": [],
         "tech": [
           {
+            "key": "tech:2nm",
+            "label": "2nm",
+            "headline": "Apple, AMD, Broadcom 및 Qualcomm은 TSMC의 2nm 텍사스 팹을 응원합니다. 엔비디아가 빠졌네요",
+            "url": "https://www.digitimes.com/news/a20261217VL200/tsmc-texas-taiwan-fab-qualcomm.html",
+            "source": "digitimes.com",
+            "asOf": "2026-12-16",
+            "firstSeen": "2026-09-02",
+            "lastSeen": "2026-12-16",
+            "seenCount": 2
+          },
+          {
             "key": "tech:Custom HBM",
             "label": "Custom HBM",
             "headline": "맞춤형 HBM 베이스 다이 — MediaTek, Marvell 및 Broadcom이 삼성, SKHY로부터 메모리 설계를 가져오려는 노력",
@@ -1459,17 +1476,6 @@
             "asOf": "2026-12-01",
             "firstSeen": "2026-12-01",
             "lastSeen": "2026-12-01",
-            "seenCount": 1
-          },
-          {
-            "key": "tech:2nm",
-            "label": "2nm",
-            "headline": "삼성과 브로드컴, 메모리/파운드리로 협업 확대",
-            "url": "https://eetimes.itmedia.co.jp/ee/articles/2609/02/news070.html",
-            "source": "eetimes.itmedia.co.jp",
-            "asOf": "2026-09-02",
-            "firstSeen": "2026-09-02",
-            "lastSeen": "2026-09-02",
             "seenCount": 1
           }
         ],
@@ -1490,6 +1496,25 @@
       },
       "derivedDemand": [
         {
+          "technology": "2nm",
+          "systemShift": "선단 공정 전환으로 로직 측 전력·면적 예산이 변화",
+          "memoryNeed": "Base Die 공정 선택과 메모리 인터페이스 전력의 재조정",
+          "productAxis": "Custom HBM",
+          "stage": "QUALIFY",
+          "gate": "Interface Power · Base Die 공정",
+          "hold": "반복",
+          "firstSeen": "2026-09-02",
+          "lastSeen": "2026-12-16",
+          "evidenceCount": 2,
+          "evidenceIds": [
+            "1m9xw6m",
+            "0szo0as"
+          ],
+          "evidence": "Apple, AMD, Broadcom 및 Qualcomm은 TSMC의 2nm 텍사스 팹을 응원합니다. 엔비디아가 빠졌네요",
+          "source": "digitimes.com",
+          "url": "https://www.digitimes.com/news/a20261217VL200/tsmc-texas-taiwan-fab-qualcomm.html"
+        },
+        {
           "technology": "Custom HBM",
           "systemShift": "XPU별 PPA 목표가 표준 스택으로 충족되지 않음",
           "memoryNeed": "Base Die 단계부터 고객 사양에 맞춘 공동 설계",
@@ -1506,24 +1531,6 @@
           "evidence": "맞춤형 HBM 베이스 다이 — MediaTek, Marvell 및 Broadcom이 삼성, SKHY로부터 메모리 설계를 가져오려는 노력",
           "source": "digitimes.com",
           "url": "https://www.digitimes.com/news/a20261201PD203/mediatek-marvell-broadcom-asic-design.html"
-        },
-        {
-          "technology": "2nm",
-          "systemShift": "선단 공정 전환으로 로직 측 전력·면적 예산이 변화",
-          "memoryNeed": "Base Die 공정 선택과 메모리 인터페이스 전력의 재조정",
-          "productAxis": "Custom HBM",
-          "stage": "QUALIFY",
-          "gate": "Interface Power · Base Die 공정",
-          "hold": "관측",
-          "firstSeen": "2026-09-02",
-          "lastSeen": "2026-09-02",
-          "evidenceCount": 1,
-          "evidenceIds": [
-            "1m9xw6m"
-          ],
-          "evidence": "삼성과 브로드컴, 메모리/파운드리로 협업 확대",
-          "source": "eetimes.itmedia.co.jp",
-          "url": "https://eetimes.itmedia.co.jp/ee/articles/2609/02/news070.html"
         }
       ],
       "painPoints": [
@@ -1534,6 +1541,34 @@
         }
       ],
       "strategyOpportunities": [
+        {
+          "id": "broadcom:2nm:asic-partner",
+          "accountId": "broadcom",
+          "account": "Broadcom",
+          "layer": "asic-partner",
+          "status": "watch",
+          "statusLabel": "추가 검증",
+          "signal": "2nm · 반복",
+          "systemShift": "선단 공정 전환으로 로직 측 전력·면적 예산이 변화",
+          "painPoint": "선단 공정 전환으로 로직 측 전력·면적 예산이 변화에 맞춰 XPU·Base Die·PHY와 메모리 사양을 동시에 확정해야 함",
+          "memoryRequirement": "Base Die 공정 선택과 메모리 인터페이스 전력의 재조정",
+          "productAxis": "Custom HBM",
+          "solution": "Custom HBM 공동설계 · 인터페이스·전력·열 Requirement Lock",
+          "products": [
+            "Custom HBM"
+          ],
+          "newBiz": "Custom Silicon·Memory 공동설계 Design Win",
+          "economics": "NRE 회수 · Qualification Lead Time · Design Win",
+          "executionGate": "Interface Power · Base Die 공정",
+          "stage": "QUALIFY",
+          "evidence": {
+            "title": "Apple, AMD, Broadcom 및 Qualcomm은 TSMC의 2nm 텍사스 팹을 응원합니다. 엔비디아가 빠졌네요",
+            "source": "digitimes.com",
+            "url": "https://www.digitimes.com/news/a20261217VL200/tsmc-texas-taiwan-fab-qualcomm.html",
+            "asOf": "2026-12-16",
+            "count": 2
+          }
+        },
         {
           "id": "broadcom:custom-hbm:asic-partner",
           "accountId": "broadcom",
@@ -1559,34 +1594,6 @@
             "source": "digitimes.com",
             "url": "https://www.digitimes.com/news/a20261201PD203/mediatek-marvell-broadcom-asic-design.html",
             "asOf": "2026-12-01",
-            "count": 1
-          }
-        },
-        {
-          "id": "broadcom:2nm:asic-partner",
-          "accountId": "broadcom",
-          "account": "Broadcom",
-          "layer": "asic-partner",
-          "status": "watch",
-          "statusLabel": "추가 검증",
-          "signal": "2nm · 관측",
-          "systemShift": "선단 공정 전환으로 로직 측 전력·면적 예산이 변화",
-          "painPoint": "선단 공정 전환으로 로직 측 전력·면적 예산이 변화에 맞춰 XPU·Base Die·PHY와 메모리 사양을 동시에 확정해야 함",
-          "memoryRequirement": "Base Die 공정 선택과 메모리 인터페이스 전력의 재조정",
-          "productAxis": "Custom HBM",
-          "solution": "Custom HBM 공동설계 · 인터페이스·전력·열 Requirement Lock",
-          "products": [
-            "Custom HBM"
-          ],
-          "newBiz": "Custom Silicon·Memory 공동설계 Design Win",
-          "economics": "NRE 회수 · Qualification Lead Time · Design Win",
-          "executionGate": "Interface Power · Base Die 공정",
-          "stage": "QUALIFY",
-          "evidence": {
-            "title": "삼성과 브로드컴, 메모리/파운드리로 협업 확대",
-            "source": "eetimes.itmedia.co.jp",
-            "url": "https://eetimes.itmedia.co.jp/ee/articles/2609/02/news070.html",
-            "asOf": "2026-09-02",
             "count": 1
           }
         }
@@ -1690,10 +1697,10 @@
       },
       "evidence": [
         {
-          "title": "Broadcom-Toppan JV가 싱가포르에서 유리 기판 파일럿 라인을 계획하고 있는 것으로 알려졌음",
+          "title": "Apple, AMD, Broadcom 및 Qualcomm은 TSMC의 2nm 텍사스 팹을 응원 · 엔비디아가 빠졌네요",
           "source": "digitimes.com",
           "sourceClass": "authoritative-media",
-          "url": "https://www.digitimes.com/news/a20261216vl210/ast-glass-substrate-broadcom-toppan-joint-venture.html",
+          "url": "https://www.digitimes.com/news/a20261217vl200/tsmc-texas-taiwan-fab-qualcomm.html",
           "date": "2026-12-16"
         }
       ],
@@ -1773,7 +1780,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-09-02",
-        "ageDays": 105
+        "ageDays": 106
       }
     },
     {
@@ -2057,7 +2064,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-08-29",
-        "ageDays": 109
+        "ageDays": 110
       }
     },
     {
@@ -2891,7 +2898,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-08-27",
-        "ageDays": 111
+        "ageDays": 112
       }
     },
     {
@@ -3486,7 +3493,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-08-29",
-        "ageDays": 109
+        "ageDays": 110
       }
     },
     {
@@ -4505,7 +4512,15 @@
           }
         ]
       },
-      "evidence": [],
+      "evidence": [
+        {
+          "title": "Solidigm",
+          "source": "amazon.com",
+          "sourceClass": "general-media",
+          "url": "https://www.amazon.com/stores/solidigm/page/fa106b42-cf81-45d7-93e4-cbf31a482ad5",
+          "date": "2026-12-15"
+        }
+      ],
       "sources": [
         {
           "id": "aws-nvidia-trainium4-nvhbm-2026",
@@ -4579,7 +4594,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-08-27",
-        "ageDays": 111
+        "ageDays": 112
       }
     },
     {
@@ -5141,7 +5156,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-08-27",
-        "ageDays": 111
+        "ageDays": 112
       }
     },
     {
@@ -5270,7 +5285,17 @@
             "sourceId": "apple-pcc-expanding-2026"
           }
         ],
-        "painAxes": [],
+        "painAxes": [
+          {
+            "id": "power-thermal",
+            "label": "전력·열",
+            "mentions": 1,
+            "trend": "up",
+            "productIds": [
+              "ai-d-o"
+            ]
+          }
+        ],
         "supplierRelations": [],
         "decisionFocus": []
       },
@@ -5329,9 +5354,13 @@
       },
       "executiveLens": {
         "question": "Workload Placement · Energy/Task · Privacy · On-device 용량",
-        "painSignals": [],
+        "painSignals": [
+          "전력·열"
+        ],
         "riskSignals": [],
-        "recommendedProducts": [],
+        "recommendedProducts": [
+          "ai-d-o"
+        ],
         "actions": [
           {
             "phase": "DIAGNOSE",
@@ -5419,9 +5448,47 @@
       "organization": [],
       "priorities": [],
       "signals": {
-        "capex": [],
+        "capex": [
+          {
+            "key": "capex:us$8.5 billion",
+            "amount": "US$8.5 billion",
+            "context": "Apple commits US$8.5 billion to Micron's Virginia fab for first US-made LPDDR5X",
+            "attributionVersion": 1,
+            "headline": "Apple은 최초의 미국산 LPDDR5X를 위해 Micron의 버지니아 공장에 85억 달러를 투자했습니다.",
+            "url": "https://www.digitimes.com/news/a20261217VL201/apple-micron-fab-production-dram.html",
+            "source": "digitimes.com",
+            "asOf": "2026-12-16",
+            "firstSeen": "2026-12-16",
+            "lastSeen": "2026-12-16",
+            "seenCount": 1
+          },
+          {
+            "key": "capex:85억 달러",
+            "amount": "85억 달러",
+            "context": "Apple은 최초의 미국산 LPDDR5X를 위해 Micron의 버지니아 공장에 85억 달러를 투자했습니다.",
+            "attributionVersion": 1,
+            "headline": "Apple은 최초의 미국산 LPDDR5X를 위해 Micron의 버지니아 공장에 85억 달러를 투자했습니다.",
+            "url": "https://www.digitimes.com/news/a20261217VL201/apple-micron-fab-production-dram.html",
+            "source": "digitimes.com",
+            "asOf": "2026-12-16",
+            "firstSeen": "2026-12-16",
+            "lastSeen": "2026-12-16",
+            "seenCount": 1
+          }
+        ],
         "quotes": [],
         "tech": [
+          {
+            "key": "tech:2nm",
+            "label": "2nm",
+            "headline": "Apple, AMD, Broadcom 및 Qualcomm은 TSMC의 2nm 텍사스 팹을 응원합니다. 엔비디아가 빠졌네요",
+            "url": "https://www.digitimes.com/news/a20261217VL200/tsmc-texas-taiwan-fab-qualcomm.html",
+            "source": "digitimes.com",
+            "asOf": "2026-12-16",
+            "firstSeen": "2026-10-29",
+            "lastSeen": "2026-12-16",
+            "seenCount": 2
+          },
           {
             "key": "tech:Silicon Photonics",
             "label": "Silicon Photonics",
@@ -5432,17 +5499,6 @@
             "firstSeen": "2026-11-23",
             "lastSeen": "2026-11-30",
             "seenCount": 2
-          },
-          {
-            "key": "tech:2nm",
-            "label": "2nm",
-            "headline": "2nm 미세화의 효과는 절대, Apple 새로운 스마트폰 칩 'A20 Pro' 분해",
-            "url": "https://eetimes.itmedia.co.jp/ee/articles/2610/30/news012.html",
-            "source": "eetimes.itmedia.co.jp",
-            "asOf": "2026-10-29",
-            "firstSeen": "2026-10-29",
-            "lastSeen": "2026-10-29",
-            "seenCount": 1
           },
           {
             "key": "tech:HBM4",
@@ -5459,6 +5515,25 @@
         "stances": []
       },
       "derivedDemand": [
+        {
+          "technology": "2nm",
+          "systemShift": "선단 공정 전환으로 로직 측 전력·면적 예산이 변화",
+          "memoryNeed": "Base Die 공정 선택과 메모리 인터페이스 전력의 재조정",
+          "productAxis": "Custom HBM",
+          "stage": "QUALIFY",
+          "gate": "Interface Power · Base Die 공정",
+          "hold": "반복",
+          "firstSeen": "2026-10-29",
+          "lastSeen": "2026-12-16",
+          "evidenceCount": 2,
+          "evidenceIds": [
+            "0ve8qrg",
+            "0szo0as"
+          ],
+          "evidence": "Apple, AMD, Broadcom 및 Qualcomm은 TSMC의 2nm 텍사스 팹을 응원합니다. 엔비디아가 빠졌네요",
+          "source": "digitimes.com",
+          "url": "https://www.digitimes.com/news/a20261217VL200/tsmc-texas-taiwan-fab-qualcomm.html"
+        },
         {
           "technology": "Silicon Photonics",
           "systemShift": "데이터 이동 방식이 전기에서 광으로 이동",
@@ -5477,24 +5552,6 @@
           "evidence": "주간 뉴스 정리: 메모리 거대 기업이 다년간 계약을 체결했습니다. 인텔 18A, 수율 70% 달성",
           "source": "digitimes.com",
           "url": "https://www.digitimes.com/news/a20261130VL200/weekly-news-roundup-micron-samsung-sk-hynix-intel-capacity-demand-2026.html"
-        },
-        {
-          "technology": "2nm",
-          "systemShift": "선단 공정 전환으로 로직 측 전력·면적 예산이 변화",
-          "memoryNeed": "Base Die 공정 선택과 메모리 인터페이스 전력의 재조정",
-          "productAxis": "Custom HBM",
-          "stage": "QUALIFY",
-          "gate": "Interface Power · Base Die 공정",
-          "hold": "관측",
-          "firstSeen": "2026-10-29",
-          "lastSeen": "2026-10-29",
-          "evidenceCount": 1,
-          "evidenceIds": [
-            "0ve8qrg"
-          ],
-          "evidence": "2nm 미세화의 효과는 절대, Apple 새로운 스마트폰 칩 'A20 Pro' 분해",
-          "source": "eetimes.itmedia.co.jp",
-          "url": "https://eetimes.itmedia.co.jp/ee/articles/2610/30/news012.html"
         },
         {
           "technology": "HBM4",
@@ -5542,6 +5599,20 @@
         "statements": []
       },
       "evidence": [
+        {
+          "title": "Apple은 최초의 미국산 LPDDR5X를 위해 Micron의 버지니아 공장에 85억 달러를 투자",
+          "source": "digitimes.com",
+          "sourceClass": "authoritative-media",
+          "url": "https://www.digitimes.com/news/a20261217vl201/apple-micron-fab-production-dram.html",
+          "date": "2026-12-16"
+        },
+        {
+          "title": "Apple, AMD, Broadcom 및 Qualcomm은 TSMC의 2nm 텍사스 팹을 응원 · 엔비디아가 빠졌네요",
+          "source": "digitimes.com",
+          "sourceClass": "authoritative-media",
+          "url": "https://www.digitimes.com/news/a20261217vl200/tsmc-texas-taiwan-fab-qualcomm.html",
+          "date": "2026-12-16"
+        },
         {
           "title": "Apple은 2028년부터 2030년 이후까지 Micron으로부터 미국산 메모리를 조달할 예정",
           "source": "tomshardware.com",
@@ -5601,7 +5672,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-07-08",
-        "ageDays": 161
+        "ageDays": 162
       }
     },
     {
@@ -5837,7 +5908,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-08-29",
-        "ageDays": 109
+        "ageDays": 110
       }
     },
     {
@@ -6930,7 +7001,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-08-27",
-        "ageDays": 111
+        "ageDays": 112
       }
     },
     {
@@ -7451,7 +7522,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-08-27",
-        "ageDays": 111
+        "ageDays": 112
       }
     },
     {
@@ -8057,7 +8128,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-08-27",
-        "ageDays": 111
+        "ageDays": 112
       }
     },
     {
@@ -9764,6 +9835,13 @@
           "date": "2026-07-25"
         },
         {
+          "title": "Apple, AMD, Broadcom 및 Qualcomm은 TSMC의 2nm 텍사스 팹을 응원 · 엔비디아가 빠졌네요",
+          "source": "digitimes.com",
+          "sourceClass": "authoritative-media",
+          "url": "https://www.digitimes.com/news/a20261217vl200/tsmc-texas-taiwan-fab-qualcomm.html",
+          "date": "2026-12-16"
+        },
+        {
           "title": "High-band memory capacity bottleneck avoidance by Kioxia and Nvidia",
           "source": "blocksandfiles.com",
           "sourceClass": "authoritative-media",
@@ -9923,7 +10001,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-10-13",
-        "ageDays": 64
+        "ageDays": 65
       }
     },
     {
@@ -10614,7 +10692,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-08-27",
-        "ageDays": 111
+        "ageDays": 112
       }
     },
     {
@@ -10892,7 +10970,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-09-10",
-        "ageDays": 97
+        "ageDays": 98
       }
     },
     {
@@ -11285,7 +11363,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-08-27",
-        "ageDays": 111
+        "ageDays": 112
       }
     },
     {
@@ -11614,7 +11692,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-08-27",
-        "ageDays": 111
+        "ageDays": 112
       }
     },
     {
@@ -12056,7 +12134,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-08-29",
-        "ageDays": 109
+        "ageDays": 110
       }
     },
     {
@@ -12181,7 +12259,7 @@
           {
             "id": "package-foundry",
             "label": "패키징·파운드리",
-            "mentions": 4,
+            "mentions": 2,
             "trend": "up",
             "productIds": [
               "custom-hbm"
@@ -12427,18 +12505,18 @@
           }
         ],
         "capexBasis": "관측",
-        "capexHeadline": "TSMC expands US investment; minister says sub-1.6nm chips to stay in Taiwan through 2030",
-        "capexUrl": "https://www.digitimes.com/news/a20261216PD237/tsmc-texas-investment-taiwan-chips.html",
+        "capexHeadline": "TSMC의 텍사스 베팅은 이제 최첨단 칩이 만들어지는 곳에서 전기가 형성된다는 것을 보여줍니다.",
+        "capexUrl": "https://www.digitimes.com/news/a20261217PD209/tsmc-texas-electricity-taiwan-chips.html",
         "capexAsOf": "2026-12-16",
         "capexBaseline": "선단 공정·CoWoS 캐파 대규모 증설",
         "commentBasis": "기준선",
         "observed": {
-          "headline": "TSMC expands US investment; minister says sub-1.6nm chips to stay in Taiwan through 2030",
-          "url": "https://www.digitimes.com/news/a20261216PD237/tsmc-texas-investment-taiwan-chips.html",
+          "headline": "TSMC의 텍사스 베팅은 이제 최첨단 칩이 만들어지는 곳에서 전기가 형성된다는 것을 보여줍니다.",
+          "url": "https://www.digitimes.com/news/a20261217PD209/tsmc-texas-electricity-taiwan-chips.html",
           "date": "2026-12-16",
           "source": "digitimes.com",
           "amount": "226억 달러",
-          "observedCount": 2
+          "observedCount": 1
         }
       },
       "signals": {
@@ -12465,7 +12543,7 @@
             "asOf": "2026-12-16",
             "firstSeen": "2026-09-15",
             "lastSeen": "2026-12-16",
-            "seenCount": 9
+            "seenCount": 10
           },
           {
             "key": "tech:Custom HBM",
@@ -12547,6 +12625,18 @@
         ],
         "stances": [
           {
+            "key": "stance:tsmc가 주도하는 대형 마스크 동맹이 다시 확대됐고, 국내 메모리 제조사 skhy도 동참을 확정했다.",
+            "statement": "TSMC가 주도하는 대형 마스크 동맹이 다시 확대됐고, 국내 메모리 제조사 SKHY도 동참을 확정했다.",
+            "verb": "확대",
+            "headline": "TSMC가 주도하는 대형 마스크 동맹이 다시 확대됐고, 국내 메모리 제조사 SKHY도 동참을 확정했다.",
+            "url": "https://technews.tw/2026/12/17/alliance-for-large-format-photomasks-led-by-tsmc-expands-further/",
+            "source": "technews.tw",
+            "asOf": "2026-12-17",
+            "firstSeen": "2026-12-17",
+            "lastSeen": "2026-12-17",
+            "seenCount": 1
+          },
+          {
             "key": "stance:tsmc targets 830x ai memory bandwidth leap by 2029 with 3d-stacked sra",
             "statement": "TSMC targets 830x AI memory bandwidth leap by 2029 with 3D-stacked SRAM",
             "verb": "targets",
@@ -12593,18 +12683,6 @@
             "firstSeen": "2026-11-11",
             "lastSeen": "2026-11-11",
             "seenCount": 1
-          },
-          {
-            "key": "stance:급증하는 ai 수요로 인해 cowos는 골칫거리가 됩니다. mediatek 부사장은 패키징 용량 확보가 최우선 과제라고 밝혔습",
-            "statement": "급증하는 AI 수요로 인해 CoWoS는 골칫거리가 됩니다. MediaTek 부사장은 패키징 용량 확보가 최우선 과제라고 밝혔습니다.",
-            "verb": "밝혔",
-            "headline": "급증하는 AI 수요로 인해 CoWoS는 골칫거리가 됩니다. MediaTek 부사장은 패키징 용량 확보가 최우선 과제라고 밝혔습니다.",
-            "url": "https://www.digitimes.com/news/a20261108PD200/mediatek-cowos-packaging-demand-capacity.html",
-            "source": "digitimes.com",
-            "asOf": "2026-11-09",
-            "firstSeen": "2026-11-09",
-            "lastSeen": "2026-11-09",
-            "seenCount": 1
           }
         ]
       },
@@ -12619,7 +12697,7 @@
           "hold": "지속",
           "firstSeen": "2026-09-15",
           "lastSeen": "2026-12-16",
-          "evidenceCount": 9,
+          "evidenceCount": 10,
           "evidenceIds": [
             "1uhvy0c",
             "1d7b4dv",
@@ -12629,7 +12707,8 @@
             "02op6lb",
             "1ru7irk",
             "123o751",
-            "1ew96ef"
+            "1ew96ef",
+            "0szo0as"
           ],
           "evidence": "TSMC는 A14가 발전함에 따라 2nm SRAM 셀 전류를 7% 높입니다.",
           "source": "digitimes.com",
@@ -12834,7 +12913,7 @@
             "source": "digitimes.com",
             "url": "https://www.digitimes.com/news/a20261216VL222/tsmc-sram-2nm-production-manufacturing.html",
             "asOf": "2026-12-16",
-            "count": 9
+            "count": 10
           }
         },
         {
@@ -13034,6 +13113,20 @@
       },
       "evidence": [
         {
+          "title": "TSMC의 텍사스 베팅은 이제 최첨단 칩이 만들어지는 곳에서 전기가 형성된다는 것을 보여줌",
+          "source": "digitimes.com",
+          "sourceClass": "authoritative-media",
+          "url": "https://www.digitimes.com/news/a20261217pd209/tsmc-texas-electricity-taiwan-chips.html",
+          "date": "2026-12-16"
+        },
+        {
+          "title": "Apple, AMD, Broadcom 및 Qualcomm은 TSMC의 2nm 텍사스 팹을 응원 · 엔비디아가 빠졌네요",
+          "source": "digitimes.com",
+          "sourceClass": "authoritative-media",
+          "url": "https://www.digitimes.com/news/a20261217vl200/tsmc-texas-taiwan-fab-qualcomm.html",
+          "date": "2026-12-16"
+        },
+        {
           "title": "TSMC는 A14가 발전함에 따라 2nm SRAM 셀 전류를 7% 높임",
           "source": "digitimes.com",
           "sourceClass": "authoritative-media",
@@ -13041,25 +13134,11 @@
           "date": "2026-12-16"
         },
         {
-          "title": "TSMC expands US investment; minister says sub-1.6nm chips to stay in Taiwan through 2030",
-          "source": "digitimes.com",
+          "title": "TSMC targets 830x AI memory bandwidth leap by 2029 with 3D-stacked SRAM",
+          "source": "tomshardware.com",
           "sourceClass": "authoritative-media",
-          "url": "https://www.digitimes.com/news/a20261216pd237/tsmc-texas-investment-taiwan-chips.html",
-          "date": "2026-12-16"
-        },
-        {
-          "title": "SKHY, 일본 칩공장에 TSMC식 보조금 요청",
-          "source": "digitimes.com",
-          "sourceClass": "authoritative-media",
-          "url": "https://www.digitimes.com/news/a20261216vl218/sk-hynix-japan-memory-packaging-plant-subsidies-tsmc.html",
-          "date": "2026-12-16"
-        },
-        {
-          "title": "TSMC, 226억 달러 규모의 칩 캠퍼스 건설을 위해 텍사스 부지 선택",
-          "source": "digitimes.com",
-          "sourceClass": "authoritative-media",
-          "url": "https://www.digitimes.com/news/a20261216vl213/tsmc-texas-taiwan-manufacturing-investment.html",
-          "date": "2026-12-16"
+          "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/tsmc-targets-830x-ai-memory-bandwidth-leap-by-2029-with-3d-stacked-sram-cowos-roadmap-scales-to-24-hbm5e-stacks-on-massive-interposers-over-12-000-mm2",
+          "date": "2026-12-14"
         }
       ],
       "sources": [
@@ -13098,7 +13177,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-10-13",
-        "ageDays": 64
+        "ageDays": 65
       }
     },
     {
@@ -13547,6 +13626,15 @@
         ],
         "statements": [
           {
+            "key": "s:a chinese court has jailed a south korean engineer who reportedly told",
+            "text": "A Chinese court has jailed a South Korean engineer who reportedly told Seoul about chip technology flowing to ChangXin Memory Technologies (CXMT).",
+            "kind": "보도",
+            "attributionVersion": 1,
+            "date": "2026-12-16",
+            "url": "https://www.digitimes.com/news/a20261217VL203/cxmt-samsung-technology-dram-2026.html",
+            "source": "digitimes.com"
+          },
+          {
             "key": "s:analysts increasingly expect memory prices to peak in 2027, and china'",
             "text": "Analysts increasingly expect memory prices to peak in 2027, and China's ChangXin Memory Technologies (CXMT) is expanding fast in the commodity DRAM market where the US chipmaker is most exposed.",
             "kind": "보도",
@@ -13581,15 +13669,6 @@
             "date": "2026-10-16",
             "url": "https://www.digitimes.com/news/a20261016PD208/cxmt-sicarrier-ddr5-dram-equipment.html",
             "source": "digitimes.com"
-          },
-          {
-            "key": "s:중국의 주요 반도체 제조사인 창신메모리(cxmt)는 최근 cxmt가 2026년 말 이전에 4f² 구조의 첫 제품을 출시할 예정",
-            "text": "중국의 주요 반도체 제조사인 창신메모리(CXMT)는 최근 CXMT가 2026년 말 이전에 4F² 구조의 첫 제품을 출시할 예정이라고 밝혔다.",
-            "kind": "보도",
-            "attributionVersion": 1,
-            "date": "2026-10-14",
-            "url": "https://technews.tw/2026/10/14/changxin-memory-plans-to-launch-its-first-4f%c2%b2-server-ddr5-memory/",
-            "source": "technews.tw"
           }
         ]
       },
@@ -13639,7 +13718,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-08-29",
-        "ageDays": 109
+        "ageDays": 110
       }
     },
     {
@@ -14581,7 +14660,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-10-13",
-        "ageDays": 64
+        "ageDays": 65
       }
     },
     {
@@ -15157,6 +15236,18 @@
         ],
         "stances": [
           {
+            "key": "stance:2030년에도 전 세계 메모리 공급 부족할 것, 삼성전자, ai 추론 시대 구조적 위기 경고",
+            "statement": "2030년에도 전 세계 메모리 공급 부족할 것, 삼성전자, AI 추론 시대 구조적 위기 경고",
+            "verb": "경고",
+            "headline": "2030년에도 전 세계 메모리 공급 부족할 것, 삼성전자, AI 추론 시대 구조적 위기 경고",
+            "url": "https://finance.technews.tw/2026/12/17/global-memory-supply-will-still-be-insufficient-in-2030/",
+            "source": "finance.technews.tw",
+            "asOf": "2026-12-17",
+            "firstSeen": "2026-12-17",
+            "lastSeen": "2026-12-17",
+            "seenCount": 1
+          },
+          {
             "key": "stance:삼성전자, ai ssd 수요 예상 초과",
             "statement": "삼성전자, AI SSD 수요 예상 초과",
             "verb": "예상",
@@ -15479,6 +15570,15 @@
         "people": [],
         "statements": [
           {
+            "key": "s:samsung electronics plans to raise its semiconductor investment in tex",
+            "text": "Samsung Electronics plans to raise its semiconductor investment in Texas to as much as US$133 billion and build three more fabs in Taylor to make advanced logic chips, including base dies for high-bandwidth memory (HBM).",
+            "kind": "보도",
+            "attributionVersion": 1,
+            "date": "2026-12-17",
+            "url": "https://www.digitimes.com/news/a20261217VL208/samsung-investment-texas-hbm-austin.html",
+            "source": "digitimes.com"
+          },
+          {
             "key": "s:samsung rethinks sic, gan chip plans as key executives depart",
             "text": "Samsung rethinks SiC, GaN chip plans as key executives depart",
             "kind": "보도",
@@ -15512,15 +15612,6 @@
             "attributionVersion": 1,
             "date": "2026-12-01",
             "url": "https://www.digitimes.com/news/a20261201VL212/samsung-hbm-hbm4-price-2027.html",
-            "source": "digitimes.com"
-          },
-          {
-            "key": "s:samsung says ai ssd demand exceeds expectations",
-            "text": "Samsung says AI SSD demand exceeds expectations",
-            "kind": "보도",
-            "attributionVersion": 1,
-            "date": "2026-11-30",
-            "url": "https://www.digitimes.com/news/a20261130VL205/samsung-ssd-pcie-demand-data.html",
             "source": "digitimes.com"
           }
         ]
@@ -15635,7 +15726,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-10-08",
-        "ageDays": 69
+        "ageDays": 70
       }
     },
     {
@@ -16993,7 +17084,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-10-13",
-        "ageDays": 64
+        "ageDays": 65
       }
     },
     {
@@ -17463,7 +17554,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-09-09",
-        "ageDays": 98
+        "ageDays": 99
       }
     },
     {
@@ -17759,7 +17850,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-09-02",
-        "ageDays": 105
+        "ageDays": 106
       }
     },
     {
@@ -18003,7 +18094,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-08-29",
-        "ageDays": 109
+        "ageDays": 110
       }
     },
     {
@@ -18322,7 +18413,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-08-11",
-        "ageDays": 127
+        "ageDays": 128
       }
     },
     {
@@ -18579,7 +18670,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-08-29",
-        "ageDays": 109
+        "ageDays": 110
       }
     },
     {
@@ -18807,7 +18898,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-05-26",
-        "ageDays": 204
+        "ageDays": 205
       }
     },
     {
@@ -19017,7 +19108,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-03-16",
-        "ageDays": 275
+        "ageDays": 276
       }
     },
     {
@@ -19270,7 +19361,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-08-24",
-        "ageDays": 114
+        "ageDays": 115
       }
     },
     {
@@ -19593,7 +19684,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-06-01",
-        "ageDays": 198
+        "ageDays": 199
       }
     },
     {
@@ -19816,7 +19907,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-07-31",
-        "ageDays": 138
+        "ageDays": 139
       }
     },
     {
@@ -20118,7 +20209,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-10-13",
-        "ageDays": 64
+        "ageDays": 65
       }
     },
     {
@@ -20393,7 +20484,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-07-31",
-        "ageDays": 138
+        "ageDays": 139
       }
     },
     {
@@ -20602,7 +20693,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-07-31",
-        "ageDays": 138
+        "ageDays": 139
       }
     },
     {
@@ -20865,7 +20956,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-07-31",
-        "ageDays": 138
+        "ageDays": 139
       }
     }
   ],
