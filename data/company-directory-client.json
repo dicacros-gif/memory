@@ -1,8 +1,8 @@
 {
   "schemaVersion": "1.0",
   "clientArtifact": true,
-  "runId": "50027799680",
-  "generatedAt": "2026-12-17T10:26:34.675Z",
+  "runId": "50095046174",
+  "generatedAt": "2026-12-17T16:16:15.781Z",
   "automation": {
     "registry": "data/accounts.json",
     "companyFacts": "data/company-intelligence.json",
@@ -1695,15 +1695,7 @@
           }
         ]
       },
-      "evidence": [
-        {
-          "title": "Apple, AMD, Broadcom 및 Qualcomm은 TSMC의 2nm 텍사스 팹을 응원 · 엔비디아가 빠졌네요",
-          "source": "digitimes.com",
-          "sourceClass": "authoritative-media",
-          "url": "https://www.digitimes.com/news/a20261217vl200/tsmc-texas-taiwan-fab-qualcomm.html",
-          "date": "2026-12-16"
-        }
-      ],
+      "evidence": [],
       "sources": [
         {
           "id": "broadcom-ai",
@@ -3629,7 +3621,17 @@
             "sourceId": "nvidia-nvhbm-2026"
           }
         ],
-        "painAxes": [],
+        "painAxes": [
+          {
+            "id": "package-foundry",
+            "label": "패키징·파운드리",
+            "mentions": 1,
+            "trend": "up",
+            "productIds": [
+              "custom-hbm"
+            ]
+          }
+        ],
         "supplierRelations": [
           {
             "supplierId": "skhynix",
@@ -3733,9 +3735,13 @@
       },
       "executiveLens": {
         "question": "NVHBM Qualification · NVLink/MGX Interop · Rack Power/TCO",
-        "painSignals": [],
+        "painSignals": [
+          "패키징·파운드리"
+        ],
         "riskSignals": [],
-        "recommendedProducts": [],
+        "recommendedProducts": [
+          "custom-hbm"
+        ],
         "actions": [
           {
             "phase": "DIAGNOSE",
@@ -4519,6 +4525,13 @@
           "sourceClass": "public",
           "url": "https://nvidianews.nvidia.com/news/aws-and-nvidia-to-deliver-2-million-additional-gpus-and-next-generation-infrastructure-for-agentic-and-physical-ai",
           "date": "2026-05-20"
+        },
+        {
+          "title": "Redis 엔지니어의 GitHub 계정이 도난당했고, 비밀 도용 워크플로가 9개 저장소에 이식되었으며, 패키지 서명 개인 키가 노출될 수 있음",
+          "source": "ithome.com.tw",
+          "sourceClass": "authoritative-media",
+          "url": "https://www.ithome.com.tw/news/181450",
+          "date": "2026-12-17"
         }
       ],
       "sources": [
@@ -5607,14 +5620,7 @@
           "date": "2026-12-16"
         },
         {
-          "title": "Apple, AMD, Broadcom 및 Qualcomm은 TSMC의 2nm 텍사스 팹을 응원 · 엔비디아가 빠졌네요",
-          "source": "digitimes.com",
-          "sourceClass": "authoritative-media",
-          "url": "https://www.digitimes.com/news/a20261217vl200/tsmc-texas-taiwan-fab-qualcomm.html",
-          "date": "2026-12-16"
-        },
-        {
-          "title": "Apple은 2028년부터 2030년 이후까지 Micron으로부터 미국산 메모리를 조달할 예정",
+          "title": "Apple to procure American-made memory from Micron starting in 2028 and beyond 2030",
           "source": "tomshardware.com",
           "sourceClass": "authoritative-media",
           "url": "https://www.tomshardware.com/pc-components/dram/apple-to-procure-american-made-memory-from-micron-starting-in-2028-and-beyond-2030-companies-announce-usd8-5-billion-deal",
@@ -8076,15 +8082,7 @@
           }
         ]
       },
-      "evidence": [
-        {
-          "title": "Microsoft rewrites Xbox PC app in Rust, cutting start-up time to 1.7 seconds and RAM usage by up to 70%",
-          "source": "tomshardware.com",
-          "sourceClass": "authoritative-media",
-          "url": "https://www.tomshardware.com/software/windows/microsoft-rewrites-xbox-pc-app-in-rust-cutting-start-up-time-to-1-7-seconds-and-ram-usage-by-up-to-70-percent-experimental-preview-build-now-live-for-xbox-insiders-to-begin-testing",
-          "date": "2026-12-15"
-        }
-      ],
+      "evidence": [],
       "sources": [
         {
           "id": "microsoft-ai-infra",
@@ -9826,13 +9824,6 @@
           "sourceClass": "public",
           "url": "https://news.skhynix.com/en/skhynix-nvidia-partnership-2026",
           "date": "2026-07-25"
-        },
-        {
-          "title": "Apple, AMD, Broadcom 및 Qualcomm은 TSMC의 2nm 텍사스 팹을 응원 · 엔비디아가 빠졌네요",
-          "source": "digitimes.com",
-          "sourceClass": "authoritative-media",
-          "url": "https://www.digitimes.com/news/a20261217vl200/tsmc-texas-taiwan-fab-qualcomm.html",
-          "date": "2026-12-16"
         },
         {
           "title": "High-band memory capacity bottleneck avoidance by Kioxia and Nvidia",
@@ -12252,20 +12243,10 @@
           {
             "id": "package-foundry",
             "label": "패키징·파운드리",
-            "mentions": 2,
-            "trend": "up",
-            "productIds": [
-              "custom-hbm"
-            ]
-          },
-          {
-            "id": "bandwidth",
-            "label": "대역폭",
             "mentions": 1,
             "trend": "up",
             "productIds": [
-              "custom-hbm",
-              "ai-n-b"
+              "custom-hbm"
             ]
           }
         ],
@@ -12308,8 +12289,7 @@
       "executiveLens": {
         "question": "Node Slot · Yield · Package Allocation",
         "painSignals": [
-          "패키징·파운드리",
-          "대역폭"
+          "패키징·파운드리"
         ],
         "riskSignals": [],
         "recommendedProducts": [],
@@ -13117,13 +13097,6 @@
           "source": "digitimes.com",
           "sourceClass": "authoritative-media",
           "url": "https://www.digitimes.com/news/a20261217pd209/tsmc-texas-electricity-taiwan-chips.html",
-          "date": "2026-12-16"
-        },
-        {
-          "title": "Apple, AMD, Broadcom 및 Qualcomm은 TSMC의 2nm 텍사스 팹을 응원 · 엔비디아가 빠졌네요",
-          "source": "digitimes.com",
-          "sourceClass": "authoritative-media",
-          "url": "https://www.digitimes.com/news/a20261217vl200/tsmc-texas-taiwan-fab-qualcomm.html",
           "date": "2026-12-16"
         },
         {
