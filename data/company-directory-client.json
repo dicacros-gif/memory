@@ -1,8 +1,8 @@
 {
   "schemaVersion": "1.0",
   "clientArtifact": true,
-  "runId": "50328367738",
-  "generatedAt": "2026-12-18T15:55:29.922Z",
+  "runId": "50391905490",
+  "generatedAt": "2026-12-18T21:44:09.049Z",
   "automation": {
     "registry": "data/accounts.json",
     "companyFacts": "data/company-intelligence.json",
@@ -12166,7 +12166,18 @@
             "sourceId": "tsmc-3dfabric"
           }
         ],
-        "painAxes": [],
+        "painAxes": [
+          {
+            "id": "capacity",
+            "label": "용량",
+            "mentions": 1,
+            "trend": "up",
+            "productIds": [
+              "ai-d-b",
+              "ai-n-d"
+            ]
+          }
+        ],
         "supplierRelations": [],
         "decisionFocus": [
           "선단 노드 양산 램프와 고객 제품 전환",
@@ -12205,7 +12216,9 @@
       },
       "executiveLens": {
         "question": "Node Slot · Yield · Package Allocation",
-        "painSignals": [],
+        "painSignals": [
+          "용량"
+        ],
         "riskSignals": [],
         "recommendedProducts": [],
         "actions": [
@@ -12393,7 +12406,14 @@
           }
         ],
         "capexBasis": "기준선",
-        "commentBasis": "기준선"
+        "commentBasis": "기준선",
+        "observed": {
+          "headline": "TSMC, Micron, ASE 확장으로 대만 팹 엔지니어링 공급업체가 미국 시장으로 진출",
+          "url": "https://www.digitimes.com/news/a20261217PD213/fab-taiwan-tsmc-capex-expansion.html",
+          "date": "2026-12-18",
+          "source": "digitimes.com",
+          "observedCount": 1
+        }
       },
       "signals": {
         "capex": [],
@@ -12987,7 +13007,15 @@
         ],
         "basis": "기준선"
       },
-      "evidence": [],
+      "evidence": [
+        {
+          "title": "TSMC, Micron, ASE 확장으로 대만 팹 엔지니어링 공급업체가 미국 시장으로 진출",
+          "source": "digitimes.com",
+          "sourceClass": "authoritative-media",
+          "url": "https://www.digitimes.com/news/a20261217pd213/fab-taiwan-tsmc-capex-expansion.html",
+          "date": "2026-12-18"
+        }
+      ],
       "sources": [
         {
           "id": "tsmc-3dfabric",
