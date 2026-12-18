@@ -1,8 +1,8 @@
 {
   "schemaVersion": "1.0",
   "clientArtifact": true,
-  "runId": "50218302128",
-  "generatedAt": "2026-12-18T03:52:06.388Z",
+  "runId": "50265662513",
+  "generatedAt": "2026-12-18T09:43:03.452Z",
   "automation": {
     "registry": "data/accounts.json",
     "companyFacts": "data/company-intelligence.json",
@@ -2824,7 +2824,15 @@
           }
         ]
       },
-      "evidence": [],
+      "evidence": [
+        {
+          "title": "Jensen Huang이 NVIDIA로 복귀, HBM 매진 | 칩 관찰자",
+          "source": "TechInsights",
+          "sourceClass": "news",
+          "url": "https://www.techinsights.com/chip-observer/november-2026",
+          "date": "2026-11-23"
+        }
+      ],
       "sources": [
         {
           "id": "marvell-custom-asic",
@@ -7634,9 +7642,7 @@
       "executiveLens": {
         "question": "Model Portability · Region Ramp · TCO",
         "painSignals": [],
-        "riskSignals": [
-          "가격 정책"
-        ],
+        "riskSignals": [],
         "recommendedProducts": [],
         "actions": [
           {
@@ -8034,15 +8040,7 @@
           }
         ]
       },
-      "evidence": [
-        {
-          "title": "NemesIIS 해결(CVE-2026-142748): 업그레이드 지침 및 Azure WAF ...",
-          "source": "techcommunity.microsoft.com",
-          "sourceClass": "official",
-          "url": "https://techcommunity.microsoft.com/blog/azurenetworksecurityblog/addressing-nemesiis-cve-2026-142748-upgrade-guidance-and-azure-waf-mitigations/4580359",
-          "date": "2026-12-18"
-        }
-      ],
+      "evidence": [],
       "sources": [
         {
           "id": "microsoft-ai-infra",
@@ -8198,28 +8196,7 @@
             "sourceId": "nvidia-newsroom"
           }
         ],
-        "painAxes": [
-          {
-            "id": "bandwidth",
-            "label": "대역폭",
-            "mentions": 1,
-            "trend": "flat",
-            "productIds": [
-              "custom-hbm",
-              "ai-n-b"
-            ]
-          },
-          {
-            "id": "capacity",
-            "label": "용량",
-            "mentions": 1,
-            "trend": "flat",
-            "productIds": [
-              "ai-d-b",
-              "ai-n-d"
-            ]
-          }
-        ],
+        "painAxes": [],
         "supplierRelations": [
           {
             "supplierId": "skhynix",
@@ -8319,17 +8296,9 @@
       },
       "executiveLens": {
         "question": "Qualification · Ramp · Package Capacity",
-        "painSignals": [
-          "대역폭",
-          "용량"
-        ],
+        "painSignals": [],
         "riskSignals": [],
-        "recommendedProducts": [
-          "custom-hbm",
-          "ai-n-b",
-          "ai-d-b",
-          "ai-n-d"
-        ],
+        "recommendedProducts": [],
         "actions": [
           {
             "phase": "DIAGNOSE",
@@ -9786,11 +9755,18 @@
           "date": "2026-07-25"
         },
         {
-          "title": "High-band memory capacity bottleneck avoidance by Kioxia and Nvidia",
-          "source": "blocksandfiles.com",
+          "title": "Nvidia의 정치적 폭풍으로 Micron의 맞춤형 HBM 야망이 시험대에 올랐음",
+          "source": "digitimes.com",
           "sourceClass": "authoritative-media",
-          "url": "https://www.blocksandfiles.com/flash/2026/11/30/high-band-memory-capacity-bottleneck-avoidance-by-kioxia-and-nvidia/5313350",
-          "date": "2026-11-30"
+          "url": "https://www.digitimes.com/news/a20261218vl218/micron-nvidia-chips-accelerator-hbm.html",
+          "date": "2026-12-18"
+        },
+        {
+          "title": "Jensen Huang이 NVIDIA로 복귀, HBM 매진 | 칩 관찰자",
+          "source": "TechInsights",
+          "sourceClass": "news",
+          "url": "https://www.techinsights.com/chip-observer/november-2026",
+          "date": "2026-11-23"
         }
       ],
       "sources": [
@@ -14024,7 +14000,34 @@
         "commentBasis": "기준선"
       },
       "signals": {
-        "capex": [],
+        "capex": [
+          {
+            "key": "capex:1,720억 달러",
+            "amount": "1,720억 달러",
+            "context": "마이크론은 더 이상 오래된 규칙을 따르지 않는 메모리 시장에 1,720억 달러를 투자했습니다.",
+            "attributionVersion": 1,
+            "headline": "마이크론은 더 이상 오래된 규칙을 따르지 않는 메모리 시장에 1,720억 달러를 투자했습니다.",
+            "url": "https://www.digitimes.com/news/a20261218VL211/micron-market-demand-earnings-data.html",
+            "source": "digitimes.com",
+            "asOf": "2026-12-18",
+            "firstSeen": "2026-12-18",
+            "lastSeen": "2026-12-18",
+            "seenCount": 1
+          },
+          {
+            "key": "capex:us$25 billion",
+            "amount": "US$25 billion",
+            "context": "Micron plans to invest US$25 billion to build its first US advanced packaging site for future high-bandwidth memory (HBM) products, expanding its US manufacturing as memory chip demand surges and Washington pushes to reshore semiconductor production.",
+            "attributionVersion": 1,
+            "headline": "Micron plans US$25B New York HBM packaging site",
+            "url": "https://www.digitimes.com/news/a20261218VL208/micron-hbm-packaging-cleanroom-production.html",
+            "source": "digitimes.com",
+            "asOf": "2026-12-18",
+            "firstSeen": "2026-12-18",
+            "lastSeen": "2026-12-18",
+            "seenCount": 1
+          }
+        ],
         "quotes": [],
         "tech": [
           {
@@ -14140,6 +14143,42 @@
         ],
         "stances": [
           {
+            "key": "stance:마이크론은 중국 기반 고객과 전략적 메모리 거래가 없다고 밝혔습니다.",
+            "statement": "마이크론은 중국 기반 고객과 전략적 메모리 거래가 없다고 밝혔습니다.",
+            "verb": "밝혔",
+            "headline": "마이크론은 중국 기반 고객과 전략적 메모리 거래가 없다고 밝혔습니다.",
+            "url": "https://www.digitimes.com/news/a20261218VL225/micron-earnings-2027-demand-samsung.html",
+            "source": "digitimes.com",
+            "asOf": "2026-12-18",
+            "firstSeen": "2026-12-18",
+            "lastSeen": "2026-12-18",
+            "seenCount": 1
+          },
+          {
+            "key": "stance:마이크론, 수출 규제와 중국 수요 약화, 메모리 칩 시장 압박 경고",
+            "statement": "마이크론, 수출 규제와 중국 수요 약화, 메모리 칩 시장 압박 경고",
+            "verb": "경고",
+            "headline": "마이크론, 수출 규제와 중국 수요 약화, 메모리 칩 시장 압박 경고",
+            "url": "https://technews.tw/2026/12/18/micron-export-controls-weak-china-demand-memory-market-pressure/",
+            "source": "technews.tw",
+            "asOf": "2026-12-18",
+            "firstSeen": "2026-12-18",
+            "lastSeen": "2026-12-18",
+            "seenCount": 1
+          },
+          {
+            "key": "stance:micron plans us$25b new york hbm packaging site",
+            "statement": "Micron plans US$25B New York HBM packaging site",
+            "verb": "plans",
+            "headline": "Micron plans US$25B New York HBM packaging site",
+            "url": "https://www.digitimes.com/news/a20261218VL208/micron-hbm-packaging-cleanroom-production.html",
+            "source": "digitimes.com",
+            "asOf": "2026-12-18",
+            "firstSeen": "2026-12-18",
+            "lastSeen": "2026-12-18",
+            "seenCount": 1
+          },
+          {
             "key": "stance:micron, 뉴욕주에 250억 달러 규모의 hbm 패키징 시설 발표",
             "statement": "Micron, 뉴욕주에 250억 달러 규모의 HBM 패키징 시설 발표",
             "verb": "발표",
@@ -14152,51 +14191,15 @@
             "seenCount": 1
           },
           {
-            "key": "stance:마이크론의 재무 보고서 발표 전날, 도이체방크는 이러한 추세를 거스르고 2028년까지 연장되는 ai 메모리 슈퍼 사이클에 대해",
-            "statement": "마이크론의 재무 보고서 발표 전날, 도이체방크는 이러한 추세를 거스르고 2028년까지 연장되는 AI 메모리 슈퍼 사이클에 대해 낙관적이었습니다.",
-            "verb": "발표",
-            "headline": "마이크론의 재무 보고서 발표 전날, 도이체방크는 이러한 추세를 거스르고 2028년까지 연장되는 AI 메모리 슈퍼 사이클에 대해 낙관적이었습니다.",
-            "url": "https://finance.technews.tw/2026/12/14/bucking-the-trend-deutsche-bank-remains-bullish-predicting-the-ai-%e2%80%8b%e2%80%8bmemory-supercycle-will-extend-through-2028/",
-            "source": "finance.technews.tw",
-            "asOf": "2026-12-14",
-            "firstSeen": "2026-12-14",
-            "lastSeen": "2026-12-14",
-            "seenCount": 1
-          },
-          {
-            "key": "stance:마이크론, 2027~2028년 메모리 공급 타이트해질 것 경고: nand 고정 가격 하락에도 불구하고 hbm과 장기 계약으로 ",
-            "statement": "마이크론, 2027~2028년 메모리 공급 타이트해질 것 경고: NAND 고정 가격 하락에도 불구하고 HBM과 장기 계약으로 인해 DRAM 생산 능력은 여전히 고정",
-            "verb": "경고",
-            "headline": "마이크론, 2027~2028년 메모리 공급 타이트해질 것 경고: NAND 고정 가격 하락에도 불구하고 HBM과 장기 계약으로 인해 DRAM 생산 능력은 여전히 고정",
-            "url": "https://technews.tw/2026/12/03/memory-market/",
-            "source": "technews.tw",
-            "asOf": "2026-12-03",
-            "firstSeen": "2026-12-03",
-            "lastSeen": "2026-12-03",
-            "seenCount": 1
-          },
-          {
-            "key": "stance:마이크론은 데이터센터 ssd에 투자하고 있기 때문에 모바일 nand가 대부분 부족하다고 밝혔습니다.",
-            "statement": "마이크론은 데이터센터 SSD에 투자하고 있기 때문에 모바일 NAND가 대부분 부족하다고 밝혔습니다.",
-            "verb": "밝혔",
-            "headline": "마이크론은 데이터센터 SSD에 투자하고 있기 때문에 모바일 NAND가 대부분 부족하다고 밝혔습니다.",
-            "url": "https://www.digitimes.com/news/a20261202VL231/micron-mobile-nand-dram-ssd.html",
-            "source": "digitimes.com",
-            "asOf": "2026-12-02",
-            "firstSeen": "2026-12-02",
-            "lastSeen": "2026-12-02",
-            "seenCount": 1
-          },
-          {
-            "key": "stance:micron의 싱가포르 hbm 첨단 패키징 공장의 첫 번째 기계가 배치되어 2027년 초에 생산을 시작할 것으로 예상됩니다.",
-            "statement": "Micron의 싱가포르 HBM 첨단 패키징 공장의 첫 번째 기계가 배치되어 2027년 초에 생산을 시작할 것으로 예상됩니다.",
-            "verb": "예상",
-            "headline": "Micron의 싱가포르 HBM 첨단 패키징 공장의 첫 번째 기계가 배치되어 2027년 초에 생산을 시작할 것으로 예상됩니다.",
-            "url": "https://finance.technews.tw/2026/11/19/micron-singapore-hbm-advanced-packaging-plant-installs-first-machine/",
-            "source": "finance.technews.tw",
-            "asOf": "2026-11-19",
-            "firstSeen": "2026-11-19",
-            "lastSeen": "2026-11-19",
+            "key": "stance:micron announces $25 billion hbm packaging facility in new york state",
+            "statement": "Micron announces $25 billion HBM packaging facility in New York state",
+            "verb": "announces",
+            "headline": "Micron announces $25 billion HBM packaging facility in New York state",
+            "url": "https://www.tomshardware.com/tech-industry/semiconductors/micron-announces-usd25-billion-hbm-packaging-facility-in-new-york-state-site-expected-to-begin-production-in-2031-create-18-000-jobs",
+            "source": "tomshardware.com",
+            "asOf": "2026-12-17",
+            "firstSeen": "2026-12-17",
+            "lastSeen": "2026-12-17",
             "seenCount": 1
           }
         ]
@@ -14304,6 +14307,23 @@
           "url": "https://www.blocksandfiles.com/architecture/2026/10/26/breaking-the-kv-cache-memory-wall-using-dynamo-and-liqid-cxl-shared-memory/5305130"
         },
         {
+          "technology": "Hybrid Bonding",
+          "systemShift": "적층 높이가 올라가며 열과 수율이 동시 설계 변수로 이동",
+          "memoryNeed": "본딩 방식과 열 설계를 사양 단계에서 함께 결정",
+          "productAxis": "HBM",
+          "stage": "QUALIFY",
+          "gate": "Thermal · Yield",
+          "hold": "관측",
+          "firstSeen": "2026-12-18",
+          "lastSeen": "2026-12-18",
+          "evidenceCount": 1,
+          "evidenceIds": [
+            "1ivzvgt"
+          ],
+          "source": "technews.tw",
+          "url": "https://technews.tw/2026/12/18/micron-reportedly-succeeds-in-developing-8-high-hbm-with-hybrid-bonding/"
+        },
+        {
           "technology": "LPDDR",
           "systemShift": "엣지와 온디바이스 추론이 별도 수요축으로 분리",
           "memoryNeed": "저전력 우선의 메모리 구성",
@@ -14405,6 +14425,42 @@
         "people": [],
         "statements": [
           {
+            "key": "s:micron says it has no strategic memory deals with china-based customer",
+            "text": "Micron says it has no strategic memory deals with China-based customers",
+            "kind": "보도",
+            "attributionVersion": 1,
+            "date": "2026-12-18",
+            "url": "https://www.digitimes.com/news/a20261218VL225/micron-earnings-2027-demand-samsung.html",
+            "source": "digitimes.com"
+          },
+          {
+            "key": "s:미국 최대 메모리반도체 제조사 마이크론 테크놀로지(micron technology)는 오늘 수출 통제, 중국 소비자 수요 약화",
+            "text": "미국 최대 메모리반도체 제조사 마이크론 테크놀로지(Micron Technology)는 오늘 수출 통제, 중국 소비자 수요 약화, 데이터센터 규제 등의 요인으로 인해 일부 메모리반도체 수요가 감소하고 있다고 밝혔다.",
+            "kind": "보도",
+            "attributionVersion": 1,
+            "date": "2026-12-18",
+            "url": "https://technews.tw/2026/12/18/micron-export-controls-weak-china-demand-memory-market-pressure/",
+            "source": "technews.tw"
+          },
+          {
+            "key": "s:micron plans us$25b new york hbm packaging site",
+            "text": "Micron plans US$25B New York HBM packaging site",
+            "kind": "보도",
+            "attributionVersion": 1,
+            "date": "2026-12-18",
+            "url": "https://www.digitimes.com/news/a20261218VL208/micron-hbm-packaging-cleanroom-production.html",
+            "source": "digitimes.com"
+          },
+          {
+            "key": "s:wolfspeed and micron have announced a us$600 million strategic collabo",
+            "text": "Wolfspeed and Micron have announced a US$600 million strategic collaboration that includes a US$200 million equity investment, lease agreements and joint development work aimed at 12-inch silicon carbide solutions, US advanced packaging and semiconductor manufacturing.",
+            "kind": "보도",
+            "attributionVersion": 1,
+            "date": "2026-12-18",
+            "url": "https://www.digitimes.com/news/a20261218VL212/wolfspeed-micron-packaging-silicon-investment.html",
+            "source": "digitimes.com"
+          },
+          {
             "key": "s:마이크론은 자격을 갖춘 자동차 등급 lpddr6 메모리 샘플을 최초로 출하해 차세대 소프트웨어 정의 차량(sdv) 개발을 가속",
             "text": "마이크론은 자격을 갖춘 자동차 등급 LPDDR6 메모리 샘플을 최초로 출하해 차세대 소프트웨어 정의 차량(SDV) 개발을 가속화하는 동시에 범용 로봇과 휴머노이드 로봇을 포함한 광범위한 물리적 AI 시스템의 기반을 마련했다고 밝혔습니다.",
             "kind": "보도",
@@ -14412,33 +14468,6 @@
             "date": "2026-12-12",
             "url": "https://www.digitimes.com/news/a20261211PD236/micron-automotive-lpddr-bandwidth-data-development.html",
             "source": "digitimes.com"
-          },
-          {
-            "key": "s:micron says it is largely out of mobile nand as it bets on data center",
-            "text": "Micron says it is largely out of mobile NAND as it bets on data center SSDs",
-            "kind": "보도",
-            "attributionVersion": 1,
-            "date": "2026-12-02",
-            "url": "https://www.digitimes.com/news/a20261202VL231/micron-mobile-nand-dram-ssd.html",
-            "source": "digitimes.com"
-          },
-          {
-            "key": "s:with a strike by micron taiwan employees looming, micron technology sa",
-            "text": "With a strike by Micron Taiwan employees looming, Micron Technology said Micron Memory Taiwan and the Taichung chapter of the Taiwan Micron Memory Union had reached agreement on several issues after multiple rounds of constructive discussions.",
-            "kind": "보도",
-            "attributionVersion": 1,
-            "date": "2026-10-21",
-            "url": "https://www.digitimes.com/news/a20261021PD250/micron-taiwan-strike-dram-management.html",
-            "source": "digitimes.com"
-          },
-          {
-            "key": "s:elon musk calls out memory makers over 'extortionate' chip pricing, sa",
-            "text": "Elon Musk calls out memory makers over 'extortionate' chip pricing, says Micron is playing smart for long-term loyalty",
-            "kind": "보도",
-            "attributionVersion": 1,
-            "date": "2026-10-15",
-            "url": "https://www.tomshardware.com/pc-components/dram/elon-musk-accuses-samsung-sk-hynix-of-unreasonable-memory-pricing",
-            "source": "tomshardware.com"
           }
         ]
       },
@@ -15081,6 +15110,17 @@
             "seenCount": 2
           },
           {
+            "key": "tech:KV Cache",
+            "label": "KV Cache",
+            "headline": "삼성 “KV 캐시 수요 연간 150% 증가할 것”",
+            "url": "https://www.digitimes.com/news/a20261218VL215/samsung-demand-dram-hbm-capacity.html",
+            "source": "digitimes.com",
+            "asOf": "2026-12-18",
+            "firstSeen": "2026-12-18",
+            "lastSeen": "2026-12-18",
+            "seenCount": 1
+          },
+          {
             "key": "tech:Hybrid Bonding",
             "label": "Hybrid Bonding",
             "headline": "HBM 하이브리드 본딩은 HBM5로 넘어갈 수 있습니다",
@@ -15100,17 +15140,6 @@
             "asOf": "2026-12-04",
             "firstSeen": "2026-12-04",
             "lastSeen": "2026-12-04",
-            "seenCount": 1
-          },
-          {
-            "key": "tech:SOCAMM",
-            "label": "SOCAMM",
-            "headline": "삼성, 에이전트 AI 서버용 SOCAMM2 메모리 모듈 출시",
-            "url": "https://www.digitimes.com/news/a20261120PD204/samsung-memory-module-efficiency-data-bandwidth.html",
-            "source": "digitimes.com",
-            "asOf": "2026-11-20",
-            "firstSeen": "2026-11-20",
-            "lastSeen": "2026-11-20",
             "seenCount": 1
           }
         ],
@@ -15386,6 +15415,24 @@
           "url": "https://finance.sina.com.cn/tech/roll/2026-08-26/doc-iniprqcu2268156.shtml"
         },
         {
+          "technology": "KV Cache",
+          "systemShift": "세션별 캐시 용량이 가속기 메모리를 잠식",
+          "memoryNeed": "HBM 밖으로 뺄 수 있는 용량 계층",
+          "productAxis": "AI-DRAM · CXL",
+          "stage": "POC",
+          "gate": "P99 · Cache Hit · Cost/Task",
+          "hold": "관측",
+          "firstSeen": "2026-12-18",
+          "lastSeen": "2026-12-18",
+          "evidenceCount": 1,
+          "evidenceIds": [
+            "17j6u5v"
+          ],
+          "evidence": "삼성 “KV 캐시 수요 연간 150% 증가할 것”",
+          "source": "digitimes.com",
+          "url": "https://www.digitimes.com/news/a20261218VL215/samsung-demand-dram-hbm-capacity.html"
+        },
+        {
           "technology": "Hybrid Bonding",
           "systemShift": "적층 높이가 올라가며 열과 수율이 동시 설계 변수로 이동",
           "memoryNeed": "본딩 방식과 열 설계를 사양 단계에서 함께 결정",
@@ -15420,24 +15467,6 @@
           "evidence": "AWS, 삼성·SKHY와 차세대 HBM 논의 중",
           "source": "digitimes.com",
           "url": "https://www.digitimes.com/news/a20261204VL222/aws-amazon-hbm-sk-hynix-samsung.html"
-        },
-        {
-          "technology": "SOCAMM",
-          "systemShift": "호스트 측 시스템 메모리의 밀도와 전력 요구가 상승",
-          "memoryNeed": "모듈 규격 단계에서의 용량·전력 최적화",
-          "productAxis": "AI-DRAM",
-          "stage": "QUALIFY",
-          "gate": "규격 채택 · Capacity/$",
-          "hold": "관측",
-          "firstSeen": "2026-11-20",
-          "lastSeen": "2026-11-20",
-          "evidenceCount": 1,
-          "evidenceIds": [
-            "1b8r01x"
-          ],
-          "evidence": "삼성, 에이전트 AI 서버용 SOCAMM2 메모리 모듈 출시",
-          "source": "digitimes.com",
-          "url": "https://www.digitimes.com/news/a20261120PD204/samsung-memory-module-efficiency-data-bandwidth.html"
         }
       ],
       "painPoints": [
@@ -15450,6 +15479,15 @@
       "org": {
         "people": [],
         "statements": [
+          {
+            "key": "s:samsung electronics expects demand for key-value (kv) cache capacity t",
+            "text": "Samsung Electronics expects demand for key-value (KV) cache capacity to rise 150% annually as artificial intelligence (AI) inference workloads become more complex, creating new opportunities for low-power DRAM and NAND flash beyond high-bandwidth memory (HBM).",
+            "kind": "보도",
+            "attributionVersion": 1,
+            "date": "2026-12-18",
+            "url": "https://www.digitimes.com/news/a20261218VL215/samsung-demand-dram-hbm-capacity.html",
+            "source": "digitimes.com"
+          },
           {
             "key": "s:samsung electronics plans to raise its semiconductor investment in tex",
             "text": "Samsung Electronics plans to raise its semiconductor investment in Texas to as much as US$133 billion and build three more fabs in Taylor to make advanced logic chips, including base dies for high-bandwidth memory (HBM).",
@@ -15484,15 +15522,6 @@
             "attributionVersion": 1,
             "date": "2026-12-02",
             "url": "https://www.digitimes.com/news/a20261202VL222/samsung-nand-market-manufacturing-nand-flash.html",
-            "source": "digitimes.com"
-          },
-          {
-            "key": "s:samsung electronics has completed pricing negotiations for its 2027 hb",
-            "text": "Samsung Electronics has completed pricing negotiations for its 2027 HBM4 supply, South Korea's KB Securities said on December 1, reiterating its forecast that the company's average selling price (ASP) for high-bandwidth memory (HBM) will rise about 150% year-over-year in 2027.",
-            "kind": "보도",
-            "attributionVersion": 1,
-            "date": "2026-12-01",
-            "url": "https://www.digitimes.com/news/a20261201VL212/samsung-hbm-hbm4-price-2027.html",
             "source": "digitimes.com"
           }
         ]

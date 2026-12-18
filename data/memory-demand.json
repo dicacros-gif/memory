@@ -1,12 +1,12 @@
 {
   "schemaVersion": "1.0",
   "clientArtifact": true,
-  "runId": "50218302128",
-  "generatedAt": "2026-12-18T03:52:06.388Z",
+  "runId": "50265662513",
+  "generatedAt": "2026-12-18T09:43:03.452Z",
   "coverage": {
     "companiesObserved": 37,
     "companiesWithDerivedDemand": 31,
-    "derivedRequirements": 126,
+    "derivedRequirements": 127,
     "rules": 40,
     "unmappedTechnologies": []
   },
@@ -1185,6 +1185,24 @@
           "url": "https://finance.sina.com.cn/tech/roll/2026-08-26/doc-iniprqcu2268156.shtml"
         },
         {
+          "technology": "KV Cache",
+          "systemShift": "세션별 캐시 용량이 가속기 메모리를 잠식",
+          "memoryNeed": "HBM 밖으로 뺄 수 있는 용량 계층",
+          "productAxis": "AI-DRAM · CXL",
+          "stage": "POC",
+          "gate": "P99 · Cache Hit · Cost/Task",
+          "hold": "관측",
+          "firstSeen": "2026-12-18",
+          "lastSeen": "2026-12-18",
+          "evidenceCount": 1,
+          "evidenceIds": [
+            "17j6u5v"
+          ],
+          "evidence": "삼성 “KV 캐시 수요 연간 150% 증가할 것”",
+          "source": "digitimes.com",
+          "url": "https://www.digitimes.com/news/a20261218VL215/samsung-demand-dram-hbm-capacity.html"
+        },
+        {
           "technology": "Hybrid Bonding",
           "systemShift": "적층 높이가 올라가며 열과 수율이 동시 설계 변수로 이동",
           "memoryNeed": "본딩 방식과 열 설계를 사양 단계에서 함께 결정",
@@ -1219,24 +1237,6 @@
           "evidence": "AWS, 삼성·SKHY와 차세대 HBM 논의 중",
           "source": "digitimes.com",
           "url": "https://www.digitimes.com/news/a20261204VL222/aws-amazon-hbm-sk-hynix-samsung.html"
-        },
-        {
-          "technology": "SOCAMM",
-          "systemShift": "호스트 측 시스템 메모리의 밀도와 전력 요구가 상승",
-          "memoryNeed": "모듈 규격 단계에서의 용량·전력 최적화",
-          "productAxis": "AI-DRAM",
-          "stage": "QUALIFY",
-          "gate": "규격 채택 · Capacity/$",
-          "hold": "관측",
-          "firstSeen": "2026-11-20",
-          "lastSeen": "2026-11-20",
-          "evidenceCount": 1,
-          "evidenceIds": [
-            "1b8r01x"
-          ],
-          "evidence": "삼성, 에이전트 AI 서버용 SOCAMM2 메모리 모듈 출시",
-          "source": "digitimes.com",
-          "url": "https://www.digitimes.com/news/a20261120PD204/samsung-memory-module-efficiency-data-bandwidth.html"
         }
       ]
     },
@@ -1342,6 +1342,23 @@
           "evidence": "Dynamo 및 Liqid CXL 공유 메모리를 사용하여 KV 캐시 메모리 벽 깨기",
           "source": "blocksandfiles.com",
           "url": "https://www.blocksandfiles.com/architecture/2026/10/26/breaking-the-kv-cache-memory-wall-using-dynamo-and-liqid-cxl-shared-memory/5305130"
+        },
+        {
+          "technology": "Hybrid Bonding",
+          "systemShift": "적층 높이가 올라가며 열과 수율이 동시 설계 변수로 이동",
+          "memoryNeed": "본딩 방식과 열 설계를 사양 단계에서 함께 결정",
+          "productAxis": "HBM",
+          "stage": "QUALIFY",
+          "gate": "Thermal · Yield",
+          "hold": "관측",
+          "firstSeen": "2026-12-18",
+          "lastSeen": "2026-12-18",
+          "evidenceCount": 1,
+          "evidenceIds": [
+            "1ivzvgt"
+          ],
+          "source": "technews.tw",
+          "url": "https://technews.tw/2026/12/18/micron-reportedly-succeeds-in-developing-8-high-hbm-with-hybrid-bonding/"
         },
         {
           "technology": "LPDDR",
@@ -2896,21 +2913,22 @@
       "weight": 12
     },
     {
-      "memoryNeed": "사양이 아니라 랙 단위 경제성으로 채택이 결정",
-      "productAxis": "HBM · System",
+      "memoryNeed": "본딩 방식과 열 설계를 사양 단계에서 함께 결정",
+      "productAxis": "HBM",
       "stage": "QUALIFY",
-      "gate": "Goodput/W · Package Capacity",
+      "gate": "Thermal · Yield",
       "technologies": [
-        "Vera Rubin"
+        "Hybrid Bonding"
       ],
-      "accountCount": 4,
+      "accountCount": 5,
       "accounts": [
-        "amd",
+        "asml",
+        "cxmt",
         "micron",
-        "nvidia",
+        "samsung",
         "skhynix"
       ],
-      "weight": 12
+      "weight": 7
     }
   ]
 }
