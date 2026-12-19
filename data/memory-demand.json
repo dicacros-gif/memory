@@ -1,12 +1,12 @@
 {
   "schemaVersion": "1.0",
   "clientArtifact": true,
-  "runId": "50391905490",
-  "generatedAt": "2026-12-18T21:44:09.049Z",
+  "runId": "50436567093",
+  "generatedAt": "2026-12-19T03:36:13.923Z",
   "coverage": {
     "companiesObserved": 37,
     "companiesWithDerivedDemand": 31,
-    "derivedRequirements": 127,
+    "derivedRequirements": 126,
     "rules": 40,
     "unmappedTechnologies": []
   },
@@ -1342,23 +1342,6 @@
           "evidence": "Dynamo 및 Liqid CXL 공유 메모리를 사용하여 KV 캐시 메모리 벽 깨기",
           "source": "blocksandfiles.com",
           "url": "https://www.blocksandfiles.com/architecture/2026/10/26/breaking-the-kv-cache-memory-wall-using-dynamo-and-liqid-cxl-shared-memory/5305130"
-        },
-        {
-          "technology": "Hybrid Bonding",
-          "systemShift": "적층 높이가 올라가며 열과 수율이 동시 설계 변수로 이동",
-          "memoryNeed": "본딩 방식과 열 설계를 사양 단계에서 함께 결정",
-          "productAxis": "HBM",
-          "stage": "QUALIFY",
-          "gate": "Thermal · Yield",
-          "hold": "관측",
-          "firstSeen": "2026-12-18",
-          "lastSeen": "2026-12-18",
-          "evidenceCount": 1,
-          "evidenceIds": [
-            "1ivzvgt"
-          ],
-          "source": "technews.tw",
-          "url": "https://technews.tw/2026/12/18/micron-reportedly-succeeds-in-developing-8-high-hbm-with-hybrid-bonding/"
         },
         {
           "technology": "LPDDR",
@@ -2913,22 +2896,21 @@
       "weight": 12
     },
     {
-      "memoryNeed": "본딩 방식과 열 설계를 사양 단계에서 함께 결정",
-      "productAxis": "HBM",
+      "memoryNeed": "사양이 아니라 랙 단위 경제성으로 채택이 결정",
+      "productAxis": "HBM · System",
       "stage": "QUALIFY",
-      "gate": "Thermal · Yield",
+      "gate": "Goodput/W · Package Capacity",
       "technologies": [
-        "Hybrid Bonding"
+        "Vera Rubin"
       ],
-      "accountCount": 5,
+      "accountCount": 4,
       "accounts": [
-        "asml",
-        "cxmt",
+        "amd",
         "micron",
-        "samsung",
+        "nvidia",
         "skhynix"
       ],
-      "weight": 7
+      "weight": 12
     }
   ]
 }

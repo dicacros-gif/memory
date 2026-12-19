@@ -1,8 +1,8 @@
 {
   "schemaVersion": "1.0",
   "clientArtifact": true,
-  "runId": "50391905490",
-  "generatedAt": "2026-12-18T21:44:09.049Z",
+  "runId": "50436567093",
+  "generatedAt": "2026-12-19T03:36:13.923Z",
   "automation": {
     "registry": "data/accounts.json",
     "companyFacts": "data/company-intelligence.json",
@@ -648,7 +648,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-07-31",
-        "ageDays": 140
+        "ageDays": 141
       }
     },
     {
@@ -966,7 +966,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-08-29",
-        "ageDays": 111
+        "ageDays": 112
       }
     },
     {
@@ -1772,7 +1772,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-09-02",
-        "ageDays": 107
+        "ageDays": 108
       }
     },
     {
@@ -2056,7 +2056,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-08-29",
-        "ageDays": 111
+        "ageDays": 112
       }
     },
     {
@@ -2824,7 +2824,15 @@
           }
         ]
       },
-      "evidence": [],
+      "evidence": [
+        {
+          "title": "Jensen Huang이 NVIDIA로 복귀, HBM 매진 | 칩 관찰자",
+          "source": "TechInsights",
+          "sourceClass": "news",
+          "url": "https://www.techinsights.com/chip-observer/november-2026",
+          "date": "2026-11-23"
+        }
+      ],
       "sources": [
         {
           "id": "marvell-custom-asic",
@@ -2890,7 +2898,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-08-27",
-        "ageDays": 113
+        "ageDays": 114
       }
     },
     {
@@ -3485,7 +3493,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-08-29",
-        "ageDays": 111
+        "ageDays": 112
       }
     },
     {
@@ -4511,13 +4519,6 @@
           "sourceClass": "public",
           "url": "https://nvidianews.nvidia.com/news/aws-and-nvidia-to-deliver-2-million-additional-gpus-and-next-generation-infrastructure-for-agentic-and-physical-ai",
           "date": "2026-05-20"
-        },
-        {
-          "title": "Solidigm",
-          "source": "amazon.com",
-          "sourceClass": "general-media",
-          "url": "https://www.amazon.com/stores/solidigm/page/fa106b42-cf81-45d7-93e4-cbf31a482ad5",
-          "date": "2026-12-17"
         }
       ],
       "sources": [
@@ -4593,7 +4594,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-08-27",
-        "ageDays": 113
+        "ageDays": 114
       }
     },
     {
@@ -5155,7 +5156,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-08-27",
-        "ageDays": 113
+        "ageDays": 114
       }
     },
     {
@@ -5583,7 +5584,15 @@
         ],
         "statements": []
       },
-      "evidence": [],
+      "evidence": [
+        {
+          "title": "수십억 달러의 보조금 너머: 애플과 마이크론이 아시아산 메모리에 대한 미국의 의존도를 깨뜨릴 수 있을까?",
+          "source": "digitimes.com",
+          "sourceClass": "authoritative-media",
+          "url": "https://www.digitimes.com/news/a20261218vl220/micron-apple-manufacturing-production-packaging.html",
+          "date": "2026-12-19"
+        }
+      ],
       "sources": [
         {
           "id": "apple-ai-infra",
@@ -5628,7 +5637,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-07-08",
-        "ageDays": 163
+        "ageDays": 164
       }
     },
     {
@@ -5864,7 +5873,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-08-29",
-        "ageDays": 111
+        "ageDays": 112
       }
     },
     {
@@ -6949,7 +6958,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-08-27",
-        "ageDays": 113
+        "ageDays": 114
       }
     },
     {
@@ -7470,7 +7479,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-08-27",
-        "ageDays": 113
+        "ageDays": 114
       }
     },
     {
@@ -8068,7 +8077,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-08-27",
-        "ageDays": 113
+        "ageDays": 114
       }
     },
     {
@@ -8187,7 +8196,28 @@
             "sourceId": "nvidia-newsroom"
           }
         ],
-        "painAxes": [],
+        "painAxes": [
+          {
+            "id": "bandwidth",
+            "label": "대역폭",
+            "mentions": 2,
+            "trend": "up",
+            "productIds": [
+              "custom-hbm",
+              "ai-n-b"
+            ]
+          },
+          {
+            "id": "capacity",
+            "label": "용량",
+            "mentions": 1,
+            "trend": "flat",
+            "productIds": [
+              "ai-d-b",
+              "ai-n-d"
+            ]
+          }
+        ],
         "supplierRelations": [
           {
             "supplierId": "skhynix",
@@ -8287,9 +8317,17 @@
       },
       "executiveLens": {
         "question": "Qualification · Ramp · Package Capacity",
-        "painSignals": [],
+        "painSignals": [
+          "대역폭",
+          "용량"
+        ],
         "riskSignals": [],
-        "recommendedProducts": [],
+        "recommendedProducts": [
+          "custom-hbm",
+          "ai-n-b",
+          "ai-d-b",
+          "ai-n-d"
+        ],
         "actions": [
           {
             "phase": "DIAGNOSE",
@@ -9746,6 +9784,13 @@
           "date": "2026-07-25"
         },
         {
+          "title": "Huawei의 AI 칩 확장으로 인해 HBM 병목 현상이 발생하여 고객은 자체 메모리를 가져와야 합니다",
+          "source": "finance.technews.tw",
+          "sourceClass": "authoritative-media",
+          "url": "https://finance.technews.tw/2026/12/19/huawei-faces-hbm-bottleneck-in-ai-chip-production-expansion",
+          "date": "2026-12-19"
+        },
+        {
           "title": "Nvidia가 출하를 중단함에 따라 중국 Huawei는 고객에게 자체 HBM 메모리를 가져오라고 요청",
           "source": "tomshardware.com",
           "sourceClass": "authoritative-media",
@@ -9758,6 +9803,13 @@
           "sourceClass": "authoritative-media",
           "url": "https://www.digitimes.com/news/a20261218vl218/micron-nvidia-chips-accelerator-hbm.html",
           "date": "2026-12-18"
+        },
+        {
+          "title": "High-band memory capacity bottleneck avoidance by Kioxia and Nvidia",
+          "source": "blocksandfiles.com",
+          "sourceClass": "authoritative-media",
+          "url": "https://www.blocksandfiles.com/flash/2026/11/30/high-band-memory-capacity-bottleneck-avoidance-by-kioxia-and-nvidia/5313350",
+          "date": "2026-11-30"
         }
       ],
       "sources": [
@@ -9912,7 +9964,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-10-13",
-        "ageDays": 66
+        "ageDays": 67
       }
     },
     {
@@ -10603,7 +10655,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-08-27",
-        "ageDays": 113
+        "ageDays": 114
       }
     },
     {
@@ -10881,7 +10933,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-09-10",
-        "ageDays": 99
+        "ageDays": 100
       }
     },
     {
@@ -11274,7 +11326,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-08-27",
-        "ageDays": 113
+        "ageDays": 114
       }
     },
     {
@@ -11603,7 +11655,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-08-27",
-        "ageDays": 113
+        "ageDays": 114
       }
     },
     {
@@ -12045,7 +12097,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-08-29",
-        "ageDays": 111
+        "ageDays": 112
       }
     },
     {
@@ -13052,7 +13104,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-10-13",
-        "ageDays": 66
+        "ageDays": 67
       }
     },
     {
@@ -13593,7 +13645,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-08-29",
-        "ageDays": 111
+        "ageDays": 112
       }
     },
     {
@@ -14326,23 +14378,6 @@
           "url": "https://www.blocksandfiles.com/architecture/2026/10/26/breaking-the-kv-cache-memory-wall-using-dynamo-and-liqid-cxl-shared-memory/5305130"
         },
         {
-          "technology": "Hybrid Bonding",
-          "systemShift": "적층 높이가 올라가며 열과 수율이 동시 설계 변수로 이동",
-          "memoryNeed": "본딩 방식과 열 설계를 사양 단계에서 함께 결정",
-          "productAxis": "HBM",
-          "stage": "QUALIFY",
-          "gate": "Thermal · Yield",
-          "hold": "관측",
-          "firstSeen": "2026-12-18",
-          "lastSeen": "2026-12-18",
-          "evidenceCount": 1,
-          "evidenceIds": [
-            "1ivzvgt"
-          ],
-          "source": "technews.tw",
-          "url": "https://technews.tw/2026/12/18/micron-reportedly-succeeds-in-developing-8-high-hbm-with-hybrid-bonding/"
-        },
-        {
           "technology": "LPDDR",
           "systemShift": "엣지와 온디바이스 추론이 별도 수요축으로 분리",
           "memoryNeed": "저전력 우선의 메모리 구성",
@@ -14588,7 +14623,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-10-13",
-        "ageDays": 66
+        "ageDays": 67
       }
     },
     {
@@ -15655,7 +15690,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-10-08",
-        "ageDays": 71
+        "ageDays": 72
       }
     },
     {
@@ -17028,7 +17063,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-10-13",
-        "ageDays": 66
+        "ageDays": 67
       }
     },
     {
@@ -17498,7 +17533,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-09-09",
-        "ageDays": 100
+        "ageDays": 101
       }
     },
     {
@@ -17794,7 +17829,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-09-02",
-        "ageDays": 107
+        "ageDays": 108
       }
     },
     {
@@ -18038,7 +18073,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-08-29",
-        "ageDays": 111
+        "ageDays": 112
       }
     },
     {
@@ -18357,7 +18392,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-08-11",
-        "ageDays": 129
+        "ageDays": 130
       }
     },
     {
@@ -18614,7 +18649,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-08-29",
-        "ageDays": 111
+        "ageDays": 112
       }
     },
     {
@@ -18842,7 +18877,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-05-26",
-        "ageDays": 206
+        "ageDays": 207
       }
     },
     {
@@ -19052,7 +19087,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-03-16",
-        "ageDays": 277
+        "ageDays": 278
       }
     },
     {
@@ -19305,7 +19340,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-08-24",
-        "ageDays": 116
+        "ageDays": 117
       }
     },
     {
@@ -19628,7 +19663,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-06-01",
-        "ageDays": 200
+        "ageDays": 201
       }
     },
     {
@@ -19851,7 +19886,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-07-31",
-        "ageDays": 140
+        "ageDays": 141
       }
     },
     {
@@ -20153,7 +20188,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-10-13",
-        "ageDays": 66
+        "ageDays": 67
       }
     },
     {
@@ -20428,7 +20463,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-07-31",
-        "ageDays": 140
+        "ageDays": 141
       }
     },
     {
@@ -20637,7 +20672,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-07-31",
-        "ageDays": 140
+        "ageDays": 141
       }
     },
     {
@@ -20900,7 +20935,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-07-31",
-        "ageDays": 140
+        "ageDays": 141
       }
     }
   ],

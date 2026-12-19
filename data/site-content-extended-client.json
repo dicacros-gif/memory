@@ -1,14 +1,14 @@
 {
   "schemaVersion": "1.1",
-  "runId": "50391905490",
-  "generatedAt": "2026-12-18T21:44:09.049Z",
-  "expiresAt": "2026-12-19T23:44:07.475Z",
+  "runId": "50436567093",
+  "generatedAt": "2026-12-19T03:36:13.923Z",
+  "expiresAt": "2026-12-20T05:36:11.545Z",
   "clientArtifact": true,
   "decisionIntelligence": {
     "schemaVersion": "1.3",
     "status": "pass",
-    "generatedAt": "2026-12-18T21:42:43.989Z",
-    "runId": "50391905490",
+    "generatedAt": "2026-12-19T03:34:44.659Z",
+    "runId": "50436567093",
     "refreshTrigger": "full",
     "metrics": [
       {
@@ -121,30 +121,6 @@
       }
     ],
     "eventTriggers": [
-      {
-        "id": "dff57348873b43ac1df8",
-        "ruleId": "partner-codesign",
-        "label": "Customer·Foundry Co-Design",
-        "priority": "immediate",
-        "sourceId": "llm-serving-systems-research",
-        "source": "LLM Serving Systems Research",
-        "sourceClass": "research",
-        "title": "[2309.06180] Efficient Memory Management for Large Language Model Serving with PagedAttention",
-        "url": "https://arxiv.org/abs/2309.06180",
-        "changed": true
-      },
-      {
-        "id": "eb4f168190781a3a450f",
-        "ruleId": "customer-silicon-roadmap",
-        "label": "Customer Silicon · Memory Requirement",
-        "priority": "immediate",
-        "sourceId": "llm-serving-systems-research",
-        "source": "LLM Serving Systems Research",
-        "sourceClass": "research",
-        "title": "[2309.06180] Efficient Memory Management for Large Language Model Serving with PagedAttention",
-        "url": "https://arxiv.org/abs/2309.06180",
-        "changed": true
-      },
       {
         "id": "e550fd119fddd4b4cc7d",
         "ruleId": "earnings-release",
@@ -263,9 +239,35 @@
         "changed": false
       },
       {
+        "id": "0b3bb5c557df92f72dea",
+        "ruleId": "customer-silicon-roadmap",
+        "label": "Customer Silicon · Memory Requirement",
+        "priority": "immediate",
+        "sourceId": "marvell-custom-hbm",
+        "source": "Marvell Custom HBM Compute",
+        "sourceClass": "official",
+        "title": "Accelerating AI Infrastructure with Marvell Structera A and SK hynix CXL Memory: Enabling Efficient Near-Memory Processing",
+        "url": "https://www.marvell.com/blogs/accelerating-ai-infrastructure-marvell-structera-sk-hynix-cxl-memory.html",
+        "publishedAt": "2026-08-05",
+        "changed": false
+      },
+      {
         "id": "4906727cdb233c39d0bb",
         "ruleId": "hbf-standardization-stage",
         "label": "HBF Standard → Lighthouse PoC",
+        "priority": "immediate",
+        "sourceId": "skhynix-newsroom",
+        "source": "SK hynix Newsroom",
+        "sourceClass": "official",
+        "title": "SK hynix Unveils First HBF Standard Specifications with Sandisk, Presenting AI Memory Solutions at ‘FMS 2026’",
+        "url": "https://news.skhynix.com/en/hbf-at-fms-2026",
+        "publishedAt": "2026-08-04",
+        "changed": false
+      },
+      {
+        "id": "12accdfd6e76576ee155",
+        "ruleId": "partner-codesign",
+        "label": "Customer·Foundry Co-Design",
         "priority": "immediate",
         "sourceId": "skhynix-newsroom",
         "source": "SK hynix Newsroom",
@@ -278,13 +280,13 @@
     ],
     "claimEvents": {
       "schemaVersion": "1.1",
-      "generatedAt": "2026-12-18T21:42:43.989Z",
+      "generatedAt": "2026-12-19T03:34:44.659Z",
       "stats": {
         "eligibleDocuments": 46,
         "structuredEvents": 42,
         "verifiedEvents": 37,
         "currentStages": 32,
-        "newEvents": 0,
+        "newEvents": 1,
         "contradictionReviews": 0
       },
       "events": [
@@ -697,6 +699,40 @@
           "isCurrentStage": true
         },
         {
+          "id": "01c89b9521e41dbbc40d",
+          "ruleId": "customer-silicon-roadmap",
+          "eventType": "customer-roadmap",
+          "label": "Customer Silicon · Memory Requirement",
+          "entity": {
+            "id": "sk-hynix",
+            "label": "SK hynix"
+          },
+          "product": {
+            "id": "cxl",
+            "label": "CXL"
+          },
+          "stage": {
+            "id": "DISCLOSED",
+            "rank": 25
+          },
+          "metrics": [
+            "512 GB",
+            "32 GB"
+          ],
+          "evidenceSpan": "The CMM-Ax Applied LLM inference System was tested against standard GPU and CPU-offloading baselines using the Llama3-8B-1048K model1 across 128K–1024K token sequences, with accuracy validated by the RULER benchmark.2 Reported metrics reflect a projected 512 GB per-device configuration (scaled from the 32 GB prototype), focusing on decode throughput (tokens/s) as the primary efficiency metric",
+          "source": "Marvell Custom HBM Compute",
+          "sourceId": "marvell-custom-hbm",
+          "sourceClass": "official",
+          "sourceUrl": "https://www.marvell.com/blogs/accelerating-ai-infrastructure-marvell-structera-sk-hynix-cxl-memory.html",
+          "publishedAt": "2026-08-05",
+          "confidence": "confirmed-primary",
+          "claimType": "verified-fact",
+          "asOf": "2026-08-05",
+          "promotionStatus": "verified-primary",
+          "contradictionStatus": "clear",
+          "isCurrentStage": true
+        },
+        {
           "id": "cf015c32d7166653e4c8",
           "ruleId": "customer-silicon-roadmap",
           "eventType": "customer-roadmap",
@@ -754,37 +790,6 @@
           "confidence": "confirmed-primary",
           "claimType": "verified-fact",
           "asOf": "2026-05-20",
-          "promotionStatus": "verified-primary",
-          "contradictionStatus": "clear",
-          "isCurrentStage": true
-        },
-        {
-          "id": "2bba443d461375820020",
-          "ruleId": "memory-centric-compute",
-          "eventType": "memory-centric-architecture",
-          "label": "PIM · CXL Pooling · 3D Stacked DRAM",
-          "entity": {
-            "id": "sk-hynix",
-            "label": "SK hynix"
-          },
-          "product": {
-            "id": "ai-memory",
-            "label": "AI Memory"
-          },
-          "stage": {
-            "id": "DISCLOSED",
-            "rank": 25
-          },
-          "metrics": [],
-          "evidenceSpan": "Utilizing hybrid bonding technology that connects chips without bumps, SoIC widens data processing bandwidth and reduces chip size, making it an essential technology for next generation AI semiconductor production",
-          "source": "SK hynix Newsroom",
-          "sourceId": "skhynix-newsroom",
-          "sourceClass": "official",
-          "sourceUrl": "https://news.skhynix.com/en/tsmc-technology-symposium-2026",
-          "publishedAt": "2026-04-23",
-          "confidence": "confirmed-primary",
-          "claimType": "verified-fact",
-          "asOf": "2026-04-23",
           "promotionStatus": "verified-primary",
           "contradictionStatus": "clear",
           "isCurrentStage": true
@@ -851,8 +856,8 @@
             "refreshMode": "poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-18T21:42:39.960Z",
-            "lastUsefulObservationAt": "2026-12-18T21:42:39.960Z",
+            "lastSuccessAt": "2026-12-19T03:34:39.112Z",
+            "lastUsefulObservationAt": "2026-12-19T03:34:39.112Z",
             "usefulObservation": true,
             "eventYield": 4
           },
@@ -863,8 +868,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-18T21:42:39.960Z",
-            "lastUsefulObservationAt": "2026-12-18T21:42:39.960Z",
+            "lastSuccessAt": "2026-12-19T03:34:39.112Z",
+            "lastUsefulObservationAt": "2026-12-19T03:34:39.112Z",
             "usefulObservation": true,
             "eventYield": 0
           },
@@ -875,7 +880,7 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-18T21:42:39.960Z",
+            "lastSuccessAt": "2026-12-19T03:34:39.112Z",
             "usefulObservation": false,
             "eventYield": 0
           },
@@ -886,8 +891,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-18T21:42:39.960Z",
-            "lastUsefulObservationAt": "2026-12-18T21:42:39.960Z",
+            "lastSuccessAt": "2026-12-19T03:34:39.112Z",
+            "lastUsefulObservationAt": "2026-12-19T03:34:39.112Z",
             "usefulObservation": true,
             "eventYield": 1
           },
@@ -898,8 +903,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-18T21:42:39.960Z",
-            "lastUsefulObservationAt": "2026-12-18T21:42:39.960Z",
+            "lastSuccessAt": "2026-12-19T03:34:39.112Z",
+            "lastUsefulObservationAt": "2026-12-19T03:34:39.112Z",
             "usefulObservation": true,
             "eventYield": 2
           },
@@ -910,8 +915,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-18T21:42:39.960Z",
-            "lastUsefulObservationAt": "2026-12-18T21:42:39.960Z",
+            "lastSuccessAt": "2026-12-19T03:34:39.112Z",
+            "lastUsefulObservationAt": "2026-12-19T03:34:39.112Z",
             "usefulObservation": true,
             "eventYield": 1
           },
@@ -922,7 +927,7 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-18T21:42:39.960Z",
+            "lastSuccessAt": "2026-12-19T03:34:39.112Z",
             "usefulObservation": false,
             "eventYield": 0
           },
@@ -933,8 +938,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-18T21:42:39.960Z",
-            "lastUsefulObservationAt": "2026-12-18T21:42:39.960Z",
+            "lastSuccessAt": "2026-12-19T03:34:39.112Z",
+            "lastUsefulObservationAt": "2026-12-19T03:34:39.112Z",
             "usefulObservation": true,
             "eventYield": 3
           },
@@ -945,8 +950,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-18T21:42:39.960Z",
-            "lastUsefulObservationAt": "2026-12-18T21:42:39.960Z",
+            "lastSuccessAt": "2026-12-19T03:34:39.112Z",
+            "lastUsefulObservationAt": "2026-12-19T03:34:39.112Z",
             "usefulObservation": true,
             "eventYield": 1
           },
@@ -957,8 +962,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-18T21:42:39.960Z",
-            "lastUsefulObservationAt": "2026-12-18T21:42:39.960Z",
+            "lastSuccessAt": "2026-12-19T03:34:39.112Z",
+            "lastUsefulObservationAt": "2026-12-19T03:34:39.112Z",
             "usefulObservation": true,
             "eventYield": 1
           },
@@ -969,8 +974,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-18T21:42:39.960Z",
-            "lastUsefulObservationAt": "2026-12-18T21:42:39.960Z",
+            "lastSuccessAt": "2026-12-19T03:34:39.112Z",
+            "lastUsefulObservationAt": "2026-12-19T03:34:39.112Z",
             "usefulObservation": true,
             "eventYield": 2
           },
@@ -981,8 +986,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-18T21:42:39.960Z",
-            "lastUsefulObservationAt": "2026-12-18T21:42:39.960Z",
+            "lastSuccessAt": "2026-12-19T03:34:39.112Z",
+            "lastUsefulObservationAt": "2026-12-19T03:34:39.112Z",
             "usefulObservation": true,
             "eventYield": 2
           },
@@ -993,8 +998,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-18T21:42:39.960Z",
-            "lastUsefulObservationAt": "2026-12-18T21:42:39.960Z",
+            "lastSuccessAt": "2026-12-19T03:34:39.112Z",
+            "lastUsefulObservationAt": "2026-12-19T03:34:39.112Z",
             "usefulObservation": true,
             "eventYield": 3
           },
@@ -1005,8 +1010,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-18T21:42:39.960Z",
-            "lastUsefulObservationAt": "2026-12-18T21:42:39.960Z",
+            "lastSuccessAt": "2026-12-19T03:34:39.112Z",
+            "lastUsefulObservationAt": "2026-12-19T03:34:39.112Z",
             "usefulObservation": true,
             "eventYield": 1
           },
@@ -1017,8 +1022,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-18T21:42:39.960Z",
-            "lastUsefulObservationAt": "2026-12-18T21:42:39.960Z",
+            "lastSuccessAt": "2026-12-19T03:34:39.112Z",
+            "lastUsefulObservationAt": "2026-12-19T03:34:39.112Z",
             "usefulObservation": true,
             "eventYield": 1
           },
@@ -1029,7 +1034,7 @@
             "refreshMode": "poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-18T21:42:39.960Z",
+            "lastSuccessAt": "2026-12-19T03:34:39.112Z",
             "usefulObservation": false,
             "eventYield": 0
           },
@@ -1040,8 +1045,8 @@
             "refreshMode": "poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-18T21:42:39.960Z",
-            "lastUsefulObservationAt": "2026-12-18T21:42:39.960Z",
+            "lastSuccessAt": "2026-12-19T03:34:39.112Z",
+            "lastUsefulObservationAt": "2026-12-19T03:34:39.112Z",
             "usefulObservation": true,
             "eventYield": 2
           },
@@ -1050,12 +1055,11 @@
             "sourceId": "vllm-kv-offloading",
             "latencyClass": "knowledge",
             "refreshMode": "poll",
-            "transportStatus": "fetched",
-            "attempts": 1,
-            "lastSuccessAt": "2026-12-18T21:42:39.960Z",
-            "lastUsefulObservationAt": "2026-12-18T21:42:39.960Z",
+            "transportStatus": "unavailable",
+            "attempts": 0,
+            "lastUsefulObservationAt": "2026-12-19T03:34:44.659Z",
             "usefulObservation": true,
-            "eventYield": 1
+            "eventYield": 0
           },
           {
             "id": "llm-serving-systems-research",
@@ -1064,8 +1068,8 @@
             "refreshMode": "poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-18T21:42:39.960Z",
-            "lastUsefulObservationAt": "2026-12-18T21:42:39.960Z",
+            "lastSuccessAt": "2026-12-19T03:34:39.112Z",
+            "lastUsefulObservationAt": "2026-12-19T03:34:39.112Z",
             "usefulObservation": true,
             "eventYield": 0
           },
@@ -1076,8 +1080,8 @@
             "refreshMode": "poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-18T21:42:39.960Z",
-            "lastUsefulObservationAt": "2026-12-18T21:42:39.960Z",
+            "lastSuccessAt": "2026-12-19T03:34:39.112Z",
+            "lastUsefulObservationAt": "2026-12-19T03:34:39.112Z",
             "usefulObservation": true,
             "eventYield": 0
           },
@@ -1088,8 +1092,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-18T21:42:39.960Z",
-            "lastUsefulObservationAt": "2026-12-18T21:42:39.960Z",
+            "lastSuccessAt": "2026-12-19T03:34:39.112Z",
+            "lastUsefulObservationAt": "2026-12-19T03:34:39.112Z",
             "usefulObservation": true,
             "eventYield": 1
           },
@@ -1100,8 +1104,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-18T21:42:39.960Z",
-            "lastUsefulObservationAt": "2026-12-18T21:42:39.960Z",
+            "lastSuccessAt": "2026-12-19T03:34:39.112Z",
+            "lastUsefulObservationAt": "2026-12-19T03:34:39.112Z",
             "usefulObservation": true,
             "eventYield": 1
           },
@@ -1112,7 +1116,7 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-18T21:42:39.960Z",
+            "lastSuccessAt": "2026-12-19T03:34:39.112Z",
             "usefulObservation": false,
             "eventYield": 0
           },
@@ -1123,8 +1127,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-18T21:42:39.960Z",
-            "lastUsefulObservationAt": "2026-12-18T21:42:39.960Z",
+            "lastSuccessAt": "2026-12-19T03:34:39.112Z",
+            "lastUsefulObservationAt": "2026-12-19T03:34:39.112Z",
             "usefulObservation": true,
             "eventYield": 1
           },
@@ -1135,8 +1139,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-18T21:42:39.960Z",
-            "lastUsefulObservationAt": "2026-12-18T21:42:39.960Z",
+            "lastSuccessAt": "2026-12-19T03:34:39.112Z",
+            "lastUsefulObservationAt": "2026-12-19T03:34:39.112Z",
             "usefulObservation": true,
             "eventYield": 1
           },
@@ -1157,8 +1161,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-18T21:42:39.960Z",
-            "lastUsefulObservationAt": "2026-12-18T21:42:39.960Z",
+            "lastSuccessAt": "2026-12-19T03:34:39.112Z",
+            "lastUsefulObservationAt": "2026-12-19T03:34:39.112Z",
             "usefulObservation": true,
             "eventYield": 1
           },
@@ -1169,7 +1173,7 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched-metadata",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-18T21:42:39.960Z",
+            "lastSuccessAt": "2026-12-19T03:34:39.112Z",
             "usefulObservation": false,
             "eventYield": 0
           },
@@ -1180,8 +1184,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-18T21:42:39.960Z",
-            "lastUsefulObservationAt": "2026-12-18T21:42:39.960Z",
+            "lastSuccessAt": "2026-12-19T03:34:39.112Z",
+            "lastUsefulObservationAt": "2026-12-19T03:34:39.112Z",
             "usefulObservation": true,
             "eventYield": 1
           },
@@ -1192,7 +1196,7 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-18T21:42:39.960Z",
+            "lastSuccessAt": "2026-12-19T03:34:39.112Z",
             "usefulObservation": false,
             "eventYield": 0
           },
@@ -1203,8 +1207,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-18T21:42:39.960Z",
-            "lastUsefulObservationAt": "2026-12-18T21:42:39.960Z",
+            "lastSuccessAt": "2026-12-19T03:34:39.112Z",
+            "lastUsefulObservationAt": "2026-12-19T03:34:39.112Z",
             "usefulObservation": true,
             "eventYield": 1
           },
@@ -1215,8 +1219,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-18T21:42:39.960Z",
-            "lastUsefulObservationAt": "2026-12-18T21:42:39.960Z",
+            "lastSuccessAt": "2026-12-19T03:34:39.112Z",
+            "lastUsefulObservationAt": "2026-12-19T03:34:39.112Z",
             "usefulObservation": true,
             "eventYield": 1
           },
@@ -1227,8 +1231,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-18T21:42:39.960Z",
-            "lastUsefulObservationAt": "2026-12-18T21:42:39.960Z",
+            "lastSuccessAt": "2026-12-19T03:34:39.112Z",
+            "lastUsefulObservationAt": "2026-12-19T03:34:39.112Z",
             "usefulObservation": true,
             "eventYield": 0
           },
@@ -1237,11 +1241,12 @@
             "sourceId": "marvell-custom-hbm",
             "latencyClass": "technology-validation",
             "refreshMode": "event+poll",
-            "transportStatus": "unavailable",
-            "attempts": 0,
-            "lastUsefulObservationAt": "2026-12-18T21:42:43.989Z",
+            "transportStatus": "fetched",
+            "attempts": 1,
+            "lastSuccessAt": "2026-12-19T03:34:39.112Z",
+            "lastUsefulObservationAt": "2026-12-19T03:34:39.112Z",
             "usefulObservation": true,
-            "eventYield": 0
+            "eventYield": 1
           },
           {
             "id": "openai-jalapeno-2026",
@@ -1250,8 +1255,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-18T21:42:39.960Z",
-            "lastUsefulObservationAt": "2026-12-18T21:42:39.960Z",
+            "lastSuccessAt": "2026-12-19T03:34:39.112Z",
+            "lastUsefulObservationAt": "2026-12-19T03:34:39.112Z",
             "usefulObservation": true,
             "eventYield": 0
           },
@@ -1262,8 +1267,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-18T21:42:39.960Z",
-            "lastUsefulObservationAt": "2026-12-18T21:42:39.960Z",
+            "lastSuccessAt": "2026-12-19T03:34:39.112Z",
+            "lastUsefulObservationAt": "2026-12-19T03:34:39.112Z",
             "usefulObservation": true,
             "eventYield": 1
           },
@@ -1274,8 +1279,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-18T21:42:39.960Z",
-            "lastUsefulObservationAt": "2026-12-18T21:42:39.960Z",
+            "lastSuccessAt": "2026-12-19T03:34:39.112Z",
+            "lastUsefulObservationAt": "2026-12-19T03:34:39.112Z",
             "usefulObservation": true,
             "eventYield": 2
           },
@@ -1286,7 +1291,7 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-18T21:42:39.960Z",
+            "lastSuccessAt": "2026-12-19T03:34:39.112Z",
             "usefulObservation": false,
             "eventYield": 0
           },
@@ -1321,7 +1326,7 @@
           "decisionStage": "CUSTOMER_QUALIFICATION",
           "deliverable": "Customer Fact Base · Pain Map · Requirement Matrix · Memory Proposal",
           "status": "DECISION_READY",
-          "updatedAt": "2026-12-18T21:42:43.989Z",
+          "updatedAt": "2026-12-19T03:34:44.659Z",
           "whatChanged": "HBM4 상업화 신호를 고객별 Custom Qualification·계약 Gate로 전환할 것인가",
           "latestSignal": "Memory industry · AI Memory · ROADMAP",
           "sourceStage": "ROADMAP",
@@ -1447,7 +1452,7 @@
           "decisionStage": "ARCHITECTURE_BENCHMARK",
           "deliverable": "Workload Trace · Bottleneck Tree · Architecture Benchmark · TCO",
           "status": "DECISION_READY",
-          "updatedAt": "2026-12-18T21:42:43.989Z",
+          "updatedAt": "2026-12-19T03:34:44.659Z",
           "whatChanged": "KV Cache 지배 병목을 HBM·Host DRAM/CXL·eSSD 계층화로 낮출 것인가",
           "latestSignal": "Samsung Semiconductor Global Newsroom - Samsung Semiconductor Global Newsroom",
           "sourceStage": "COMMERCIAL_SHIPMENT",
@@ -1575,7 +1580,7 @@
           "decisionStage": "BUSINESS_CASE",
           "deliverable": "Tech/Market Insight · Opportunity Thesis · Partner Screen · Business Case",
           "status": "DECISION_READY",
-          "updatedAt": "2026-12-18T21:42:43.989Z",
+          "updatedAt": "2026-12-19T03:34:44.659Z",
           "whatChanged": "RAG·Agentic AI의 Memory Tier를 CXL Pool·AI-N/HBF 서비스로 확장할 것인가",
           "latestSignal": "AI 메모리 및 스토리지 - Micron Technology, Inc",
           "sourceStage": "DISCLOSED",
@@ -1701,7 +1706,7 @@
           "decisionStage": "SCALE_GATE",
           "deliverable": "Partner Model · Execution Roadmap · RACI · KPI/Trigger/Kill Dashboard",
           "status": "DECISION_READY",
-          "updatedAt": "2026-12-18T21:42:43.989Z",
+          "updatedAt": "2026-12-19T03:34:44.659Z",
           "whatChanged": "전력·냉각·Fabric·Storage Gate를 통과한 Rack Cell만 파트너와 확장할 것인가",
           "latestSignal": "OpenAI and Broadcom unveil LLM-optimized inference chip | OpenAI",
           "sourceStage": "ANNOUNCED",
@@ -1826,9 +1831,9 @@
       ],
       "catalogCoverage": {
         "configured": 147,
-        "observed": 8,
-        "fresh": 7,
-        "observationRatePct": 5.4,
+        "observed": 9,
+        "fresh": 3,
+        "observationRatePct": 6.1,
         "officialConfigured": 123,
         "officialObserved": 0,
         "officialFresh": 0,
@@ -1948,7 +1953,7 @@
         "id": "vllm-kv-offloading",
         "sourceId": "vllm-kv-offloading",
         "kind": "knowledge",
-        "status": "fetched"
+        "status": "unavailable"
       },
       {
         "id": "llm-serving-systems-research",
@@ -2044,7 +2049,7 @@
         "id": "marvell-cmm-ax-pnm-2026",
         "sourceId": "marvell-custom-hbm",
         "kind": "event",
-        "status": "unavailable"
+        "status": "fetched"
       },
       {
         "id": "openai-jalapeno-2026",
@@ -2089,10 +2094,10 @@
         "documents": 171,
         "chunks": 616,
         "added": 0,
-        "changed": 1,
-        "unchanged": 45,
+        "changed": 0,
+        "unchanged": 46,
         "retained": 125,
-        "reindexed": 1
+        "reindexed": 0
       },
       "packs": [
         {
@@ -2186,7 +2191,7 @@
               "publishedAt": "2026-08-05",
               "indexedAt": "2026-12-08T17:18:08.978Z",
               "sourceChangeDetectedAt": "2026-12-08T17:18:01.175Z",
-              "stale": true
+              "stale": false
             },
             {
               "title": "Accelerating AI Infrastructure with Marvell Structera A and SK hynix CXL Memory: Enabling Efficient Near-Memory Processing",
@@ -2196,7 +2201,7 @@
               "publishedAt": "2026-08-05",
               "indexedAt": "2026-12-08T17:18:08.978Z",
               "sourceChangeDetectedAt": "2026-12-08T17:18:01.175Z",
-              "stale": true
+              "stale": false
             }
           ]
         },
@@ -2309,7 +2314,7 @@
               "publishedAt": "2026-01-08",
               "indexedAt": "2026-12-17T16:14:48.001Z",
               "sourceChangeDetectedAt": "2026-12-17T16:14:42.769Z",
-              "stale": false
+              "stale": true
             },
             {
               "title": "Overview | NVIDIA Reference Architectures",
@@ -2444,7 +2449,7 @@
               "publishedAt": "2026-01-08",
               "indexedAt": "2026-12-17T16:14:48.001Z",
               "sourceChangeDetectedAt": "2026-12-17T16:14:42.769Z",
-              "stale": false
+              "stale": true
             }
           ]
         }
@@ -2452,7 +2457,7 @@
     },
     "freshness": {
       "framework": "evidence-freshness-v1",
-      "score": 88.3,
+      "score": 88.6,
       "status": "current",
       "label": "최신",
       "revalidationRequired": false,
@@ -2470,25 +2475,25 @@
         "contentAge": 96.4,
         "embeddingLag": 100,
         "staleRetrievalRate": 59.6,
-        "coverageDrift": 98.4
+        "coverageDrift": 100
       },
       "diagnostics": {
         "staleRetrievalRatePct": 40.4,
         "feedCoveragePct": 85.4,
         "trackCoveragePct": 100,
         "metricCoveragePct": 100,
-        "coverageDropPctPoint": 0.8,
+        "coverageDropPctPoint": 0,
         "activeDocumentCount": 25
       },
       "coverage": {
         "currentPct": 95.1,
-        "previousPct": 95.9
+        "previousPct": 95.1
       },
       "timestamps": {
         "sourceChangeDetectedAt": "2026-12-18T21:42:39.960Z",
         "indexedAt": "2026-12-18T21:42:43.989Z"
       },
-      "generatedAt": "2026-12-18T21:42:43.989Z"
+      "generatedAt": "2026-12-19T03:34:44.659Z"
     },
     "evaluation": {
       "framework": "grounded-retrieval-quality-loop",
@@ -2507,7 +2512,7 @@
   },
   "strategyBoard": {
     "schemaVersion": "1.0",
-    "generatedAt": "2026-12-18T21:44:09.049Z",
+    "generatedAt": "2026-12-19T03:36:13.923Z",
     "status": "evidence-connected",
     "tech": {
       "eyebrow": "TECH & MARKET INSIGHTS",
@@ -4244,6 +4249,642 @@
             },
             "servesAccounts": [],
             "buyingCriteria": [],
+            "mentions": 0,
+            "sourceCount": 0,
+            "officialEvidenceCount": 0,
+            "weekly": [
+              {
+                "week": "2026-10-26",
+                "count": 0
+              },
+              {
+                "week": "2026-11-02",
+                "count": 0
+              },
+              {
+                "week": "2026-11-09",
+                "count": 0
+              },
+              {
+                "week": "2026-11-16",
+                "count": 0
+              },
+              {
+                "week": "2026-11-23",
+                "count": 0
+              },
+              {
+                "week": "2026-11-30",
+                "count": 0
+              },
+              {
+                "week": "2026-12-07",
+                "count": 0
+              },
+              {
+                "week": "2026-12-14",
+                "count": 0
+              }
+            ],
+            "painAxes": [
+              {
+                "id": "bandwidth",
+                "index": "1",
+                "label": "대역폭",
+                "accent": "#447BA6",
+                "productIds": [
+                  "custom-hbm",
+                  "ai-n-b"
+                ],
+                "mentions": 0,
+                "sourceCount": 0,
+                "weekly": [
+                  {
+                    "week": "2026-10-26",
+                    "count": 0
+                  },
+                  {
+                    "week": "2026-11-02",
+                    "count": 0
+                  },
+                  {
+                    "week": "2026-11-09",
+                    "count": 0
+                  },
+                  {
+                    "week": "2026-11-16",
+                    "count": 0
+                  },
+                  {
+                    "week": "2026-11-23",
+                    "count": 0
+                  },
+                  {
+                    "week": "2026-11-30",
+                    "count": 0
+                  },
+                  {
+                    "week": "2026-12-07",
+                    "count": 0
+                  },
+                  {
+                    "week": "2026-12-14",
+                    "count": 0
+                  }
+                ],
+                "trend": "flat",
+                "delta": 0,
+                "risingTwoWeeks": false
+              },
+              {
+                "id": "capacity",
+                "index": "2",
+                "label": "용량",
+                "accent": "#3E7198",
+                "productIds": [
+                  "ai-d-b",
+                  "ai-n-d"
+                ],
+                "mentions": 0,
+                "sourceCount": 0,
+                "weekly": [
+                  {
+                    "week": "2026-10-26",
+                    "count": 0
+                  },
+                  {
+                    "week": "2026-11-02",
+                    "count": 0
+                  },
+                  {
+                    "week": "2026-11-09",
+                    "count": 0
+                  },
+                  {
+                    "week": "2026-11-16",
+                    "count": 0
+                  },
+                  {
+                    "week": "2026-11-23",
+                    "count": 0
+                  },
+                  {
+                    "week": "2026-11-30",
+                    "count": 0
+                  },
+                  {
+                    "week": "2026-12-07",
+                    "count": 0
+                  },
+                  {
+                    "week": "2026-12-14",
+                    "count": 0
+                  }
+                ],
+                "trend": "flat",
+                "delta": 0,
+                "risingTwoWeeks": false
+              },
+              {
+                "id": "power-thermal",
+                "index": "3",
+                "label": "전력·열",
+                "accent": "#30A59D",
+                "productIds": [
+                  "ai-d-o"
+                ],
+                "mentions": 0,
+                "sourceCount": 0,
+                "weekly": [
+                  {
+                    "week": "2026-10-26",
+                    "count": 0
+                  },
+                  {
+                    "week": "2026-11-02",
+                    "count": 0
+                  },
+                  {
+                    "week": "2026-11-09",
+                    "count": 0
+                  },
+                  {
+                    "week": "2026-11-16",
+                    "count": 0
+                  },
+                  {
+                    "week": "2026-11-23",
+                    "count": 0
+                  },
+                  {
+                    "week": "2026-11-30",
+                    "count": 0
+                  },
+                  {
+                    "week": "2026-12-07",
+                    "count": 0
+                  },
+                  {
+                    "week": "2026-12-14",
+                    "count": 0
+                  }
+                ],
+                "trend": "flat",
+                "delta": 0,
+                "risingTwoWeeks": false
+              },
+              {
+                "id": "package-foundry",
+                "index": "4",
+                "label": "패키징·파운드리",
+                "accent": "#B48E46",
+                "productIds": [
+                  "custom-hbm"
+                ],
+                "mentions": 0,
+                "sourceCount": 0,
+                "weekly": [
+                  {
+                    "week": "2026-10-26",
+                    "count": 0
+                  },
+                  {
+                    "week": "2026-11-02",
+                    "count": 0
+                  },
+                  {
+                    "week": "2026-11-09",
+                    "count": 0
+                  },
+                  {
+                    "week": "2026-11-16",
+                    "count": 0
+                  },
+                  {
+                    "week": "2026-11-23",
+                    "count": 0
+                  },
+                  {
+                    "week": "2026-11-30",
+                    "count": 0
+                  },
+                  {
+                    "week": "2026-12-07",
+                    "count": 0
+                  },
+                  {
+                    "week": "2026-12-14",
+                    "count": 0
+                  }
+                ],
+                "trend": "flat",
+                "delta": 0,
+                "risingTwoWeeks": false
+              },
+              {
+                "id": "logic-boundary",
+                "index": "5",
+                "label": "로직 경계",
+                "accent": "#C26262",
+                "productIds": [
+                  "custom-hbm"
+                ],
+                "mentions": 0,
+                "sourceCount": 0,
+                "weekly": [
+                  {
+                    "week": "2026-10-26",
+                    "count": 0
+                  },
+                  {
+                    "week": "2026-11-02",
+                    "count": 0
+                  },
+                  {
+                    "week": "2026-11-09",
+                    "count": 0
+                  },
+                  {
+                    "week": "2026-11-16",
+                    "count": 0
+                  },
+                  {
+                    "week": "2026-11-23",
+                    "count": 0
+                  },
+                  {
+                    "week": "2026-11-30",
+                    "count": 0
+                  },
+                  {
+                    "week": "2026-12-07",
+                    "count": 0
+                  },
+                  {
+                    "week": "2026-12-14",
+                    "count": 0
+                  }
+                ],
+                "trend": "flat",
+                "delta": 0,
+                "risingTwoWeeks": false
+              }
+            ],
+            "whyLost": [
+              {
+                "id": "pricing",
+                "index": "1",
+                "label": "가격 정책",
+                "productIds": [],
+                "mentions": 0,
+                "sourceCount": 0,
+                "weekly": [
+                  {
+                    "week": "2026-10-26",
+                    "count": 0
+                  },
+                  {
+                    "week": "2026-11-02",
+                    "count": 0
+                  },
+                  {
+                    "week": "2026-11-09",
+                    "count": 0
+                  },
+                  {
+                    "week": "2026-11-16",
+                    "count": 0
+                  },
+                  {
+                    "week": "2026-11-23",
+                    "count": 0
+                  },
+                  {
+                    "week": "2026-11-30",
+                    "count": 0
+                  },
+                  {
+                    "week": "2026-12-07",
+                    "count": 0
+                  },
+                  {
+                    "week": "2026-12-14",
+                    "count": 0
+                  }
+                ],
+                "trend": "flat",
+                "delta": 0,
+                "risingTwoWeeks": false
+              },
+              {
+                "id": "one-stop",
+                "index": "2",
+                "label": "원스톱 통합",
+                "productIds": [],
+                "mentions": 0,
+                "sourceCount": 0,
+                "weekly": [
+                  {
+                    "week": "2026-10-26",
+                    "count": 0
+                  },
+                  {
+                    "week": "2026-11-02",
+                    "count": 0
+                  },
+                  {
+                    "week": "2026-11-09",
+                    "count": 0
+                  },
+                  {
+                    "week": "2026-11-16",
+                    "count": 0
+                  },
+                  {
+                    "week": "2026-11-23",
+                    "count": 0
+                  },
+                  {
+                    "week": "2026-11-30",
+                    "count": 0
+                  },
+                  {
+                    "week": "2026-12-07",
+                    "count": 0
+                  },
+                  {
+                    "week": "2026-12-14",
+                    "count": 0
+                  }
+                ],
+                "trend": "flat",
+                "delta": 0,
+                "risingTwoWeeks": false
+              },
+              {
+                "id": "spec-gate",
+                "index": "3",
+                "label": "스펙 게이트",
+                "productIds": [],
+                "mentions": 0,
+                "sourceCount": 0,
+                "weekly": [
+                  {
+                    "week": "2026-10-26",
+                    "count": 0
+                  },
+                  {
+                    "week": "2026-11-02",
+                    "count": 0
+                  },
+                  {
+                    "week": "2026-11-09",
+                    "count": 0
+                  },
+                  {
+                    "week": "2026-11-16",
+                    "count": 0
+                  },
+                  {
+                    "week": "2026-11-23",
+                    "count": 0
+                  },
+                  {
+                    "week": "2026-11-30",
+                    "count": 0
+                  },
+                  {
+                    "week": "2026-12-07",
+                    "count": 0
+                  },
+                  {
+                    "week": "2026-12-14",
+                    "count": 0
+                  }
+                ],
+                "trend": "flat",
+                "delta": 0,
+                "risingTwoWeeks": false
+              },
+              {
+                "id": "diversification",
+                "index": "4",
+                "label": "의도적 다변화",
+                "productIds": [],
+                "mentions": 0,
+                "sourceCount": 0,
+                "weekly": [
+                  {
+                    "week": "2026-10-26",
+                    "count": 0
+                  },
+                  {
+                    "week": "2026-11-02",
+                    "count": 0
+                  },
+                  {
+                    "week": "2026-11-09",
+                    "count": 0
+                  },
+                  {
+                    "week": "2026-11-16",
+                    "count": 0
+                  },
+                  {
+                    "week": "2026-11-23",
+                    "count": 0
+                  },
+                  {
+                    "week": "2026-11-30",
+                    "count": 0
+                  },
+                  {
+                    "week": "2026-12-07",
+                    "count": 0
+                  },
+                  {
+                    "week": "2026-12-14",
+                    "count": 0
+                  }
+                ],
+                "trend": "flat",
+                "delta": 0,
+                "risingTwoWeeks": false
+              }
+            ],
+            "generationProgression": {
+              "status": "insufficient",
+              "generations": []
+            },
+            "evidenceStream": [],
+            "chipStage": "Trainium4 · NVHBM 공동 설계",
+            "stageLedger": {
+              "stage": "DESIGN",
+              "label": "Custom HBM 공동설계 근거",
+              "source": {
+                "id": "aws-nvidia-trainium4-nvhbm-2026",
+                "name": "AWS × NVIDIA Trainium4 and NVHBM",
+                "tier": "primary-customer",
+                "sourceClass": "official",
+                "url": "https://nvidianews.nvidia.com/news/aws-and-nvidia-to-deliver-2-million-additional-gpus-and-next-generation-infrastructure-for-agentic-and-physical-ai",
+                "domains": [
+                  "nvidianews.nvidia.com"
+                ],
+                "topics": [
+                  "trainium4",
+                  "nvlink-fusion",
+                  "nvhbm",
+                  "annapurna-labs",
+                  "rack-scale"
+                ],
+                "roles": [
+                  "customer",
+                  "partnership",
+                  "technology",
+                  "demand"
+                ],
+                "languages": [
+                  "en"
+                ],
+                "freshnessHours": 168,
+                "discoveryQueries": [
+                  "site:nvidianews.nvidia.com AWS Trainium4 NVHBM NVLink Fusion"
+                ],
+                "enabled": true
+              }
+            }
+          },
+          {
+            "id": "apple",
+            "layer": "end-customer",
+            "focus": true,
+            "demandClass": "asic",
+            "group": "edge-physical",
+            "company": "Apple",
+            "chip": "Apple Silicon · AFM 3 · Private Cloud Compute",
+            "aliases": [
+              "apple",
+              "apple silicon",
+              "private cloud compute",
+              "apple intelligence",
+              "애플",
+              "afm 3",
+              "apple foundation model",
+              "pcc",
+              "baltra"
+            ],
+            "baseline": [
+              {
+                "label": "ON-DEVICE MODEL",
+                "value": "AFM 3 Core 3B dense · AFM 3 Core Advanced 20B sparse",
+                "sourceId": "apple-afm3-2026",
+                "source": {
+                  "id": "apple-afm3-2026",
+                  "name": "Apple · 3세대 Foundation Model (AFM 3)",
+                  "url": "https://machinelearning.apple.com/research/introducing-third-generation-of-apple-foundation-models"
+                }
+              },
+              {
+                "label": "MODEL RESIDENCE",
+                "value": "전체 모델은 NAND 상주 · 활성 Expert만 DRAM 적재",
+                "sourceId": "apple-afm3-2026",
+                "source": {
+                  "id": "apple-afm3-2026",
+                  "name": "Apple · 3세대 Foundation Model (AFM 3)",
+                  "url": "https://machinelearning.apple.com/research/introducing-third-generation-of-apple-foundation-models"
+                }
+              },
+              {
+                "label": "PRIVATE CLOUD",
+                "value": "Apple silicon 서버 · Secure Enclave · 재부팅 시 암호 소거",
+                "sourceId": "apple-pcc-architecture-2024",
+                "source": {
+                  "id": "apple-pcc-architecture-2024",
+                  "name": "Apple · Private Cloud Compute 아키텍처",
+                  "url": "https://security.apple.com/blog/private-cloud-compute/"
+                }
+              },
+              {
+                "label": "CLOUD EXPANSION",
+                "value": "Google Cloud · NVIDIA Confidential Computing으로 확장",
+                "sourceId": "apple-pcc-expanding-2026",
+                "source": {
+                  "id": "apple-pcc-expanding-2026",
+                  "name": "Apple · Private Cloud Compute 확장",
+                  "url": "https://security.apple.com/blog/expanding-pcc/"
+                }
+              }
+            ],
+            "chipPortfolio": [
+              {
+                "name": "AFM 3 Core · Core Advanced",
+                "type": "ON-DEVICE FOUNDATION MODEL",
+                "workload": "On-device Inference · Prompt 단위 Expert 라우팅",
+                "publicSpec": "3B dense · 20B sparse에서 요청당 1~4B 활성 · 전체 가중치는 NAND 상주 · 용량과 대역폭 사양은 미공개",
+                "memoryPain": "NAND→DRAM 대역폭이 토큰 단위 스왑을 감당하지 못해 Prompt 단위로만 Expert 교체 가능",
+                "memoryProposal": "고밀도·고속 온디바이스 NAND와 LPDDR 대역폭을 한 세트로 제안 · Expert 적재 지연이 곧 체감 지연",
+                "evidenceLabel": "OFFICIAL RESEARCH",
+                "sourceId": "apple-afm3-2026",
+                "source": {
+                  "id": "apple-afm3-2026",
+                  "name": "Apple · 3세대 Foundation Model (AFM 3)",
+                  "url": "https://machinelearning.apple.com/research/introducing-third-generation-of-apple-foundation-models",
+                  "sourceClass": "official"
+                }
+              },
+              {
+                "name": "Private Cloud Compute",
+                "type": "CUSTOM CLOUD SILICON",
+                "workload": "Private Inference · On-device/Cloud 라우팅",
+                "publicSpec": "Apple silicon 서버 · Secure Enclave · 요청 처리 후 데이터 삭제 · 재부팅 시 암호학적 소거 · Memory Spec 미공개",
+                "memoryPain": "영속 저장 없이 상태를 남기지 않아야 하므로 작업 집합이 메모리에 머무는 구조",
+                "memoryProposal": "Stateless 서빙에 맞춘 Unified Memory 용량과 기밀 연산 메모리 계층",
+                "evidenceLabel": "OFFICIAL ARCHITECTURE",
+                "sourceId": "apple-pcc-architecture-2024",
+                "source": {
+                  "id": "apple-pcc-architecture-2024",
+                  "name": "Apple · Private Cloud Compute 아키텍처",
+                  "url": "https://security.apple.com/blog/private-cloud-compute/",
+                  "sourceClass": "official"
+                }
+              },
+              {
+                "name": "Apple × Broadcom 커스텀 실리콘",
+                "type": "CUSTOM ASIC · RF",
+                "workload": "Apple 제품군 커스텀 부품 · 미국 생산",
+                "publicSpec": "$30B 초과 다년 약정 · 미국 생산 150억 개 이상 · 공식 범위는 RF·FBAR · 서버 실리콘 메모리 사양 미공개",
+                "memoryPain": "서버용 AI 실리콘 계획은 공식 발표 범위 밖이라 메모리 사양을 단정할 수 없음",
+                "memoryProposal": "공식 근거가 서버 실리콘까지 확장될 때 HBM·Host Memory 논의를 개시",
+                "evidenceLabel": "OFFICIAL PARTNERSHIP",
+                "sourceId": "apple-broadcom-us-chips-2026",
+                "source": {
+                  "id": "apple-broadcom-us-chips-2026",
+                  "name": "Apple × Broadcom · 미국 생산 커스텀 실리콘 확대",
+                  "url": "https://www.apple.com/newsroom/2026/07/apple-to-increase-spend-with-broadcom-to-produce-billions-more-us-chips/",
+                  "sourceClass": "official"
+                }
+              }
+            ],
+            "stage": "고객 제안 단계 검토",
+            "pain": "온디바이스 용량 한계와 Private Cloud 분기를 같은 Privacy 기준으로 유지",
+            "memory": "고밀도 NAND · LPDDR 대역폭 · Unified Memory · 기밀 연산 메모리",
+            "gate": "Workload Placement · Energy/Task · Privacy · On-device 용량",
+            "relationship": "온디바이스와 Private Cloud 양쪽의 메모리 요구를 분리해 추적",
+            "accent": "#647785",
+            "newsQueries": [
+              "Apple AI server chip",
+              "Apple data center silicon"
+            ],
+            "evidence": {
+              "status": "official-fact",
+              "label": "공식 확인",
+              "stage": "공개",
+              "source": "Apple AI Infrastructure",
+              "url": "https://www.apple.com/newsroom/2025/08/apple-increases-us-commitment-to-600-billion-usd-announces-ambitious-program",
+              "asOf": "2025-08-06"
+            },
+            "servesAccounts": [],
+            "buyingCriteria": [],
             "mentions": 1,
             "sourceCount": 1,
             "officialEvidenceCount": 0,
@@ -4713,649 +5354,13 @@
             },
             "evidenceStream": [
               {
-                "title": "Solidigm",
-                "source": "amazon.com",
-                "sourceClass": "general-media",
-                "url": "https://www.amazon.com/stores/solidigm/page/fa106b42-cf81-45d7-93e4-cbf31a482ad5",
-                "date": "2026-12-17"
+                "title": "수십억 달러의 보조금 너머: 애플과 마이크론이 아시아산 메모리에 대한 미국의 의존도를 깨뜨릴 수 있을까?",
+                "source": "digitimes.com",
+                "sourceClass": "authoritative-media",
+                "url": "https://www.digitimes.com/news/a20261218vl220/micron-apple-manufacturing-production-packaging.html",
+                "date": "2026-12-19"
               }
             ],
-            "chipStage": "Trainium4 · NVHBM 공동 설계",
-            "stageLedger": {
-              "stage": "DESIGN",
-              "label": "Custom HBM 공동설계 근거",
-              "source": {
-                "id": "aws-nvidia-trainium4-nvhbm-2026",
-                "name": "AWS × NVIDIA Trainium4 and NVHBM",
-                "tier": "primary-customer",
-                "sourceClass": "official",
-                "url": "https://nvidianews.nvidia.com/news/aws-and-nvidia-to-deliver-2-million-additional-gpus-and-next-generation-infrastructure-for-agentic-and-physical-ai",
-                "domains": [
-                  "nvidianews.nvidia.com"
-                ],
-                "topics": [
-                  "trainium4",
-                  "nvlink-fusion",
-                  "nvhbm",
-                  "annapurna-labs",
-                  "rack-scale"
-                ],
-                "roles": [
-                  "customer",
-                  "partnership",
-                  "technology",
-                  "demand"
-                ],
-                "languages": [
-                  "en"
-                ],
-                "freshnessHours": 168,
-                "discoveryQueries": [
-                  "site:nvidianews.nvidia.com AWS Trainium4 NVHBM NVLink Fusion"
-                ],
-                "enabled": true
-              }
-            }
-          },
-          {
-            "id": "apple",
-            "layer": "end-customer",
-            "focus": true,
-            "demandClass": "asic",
-            "group": "edge-physical",
-            "company": "Apple",
-            "chip": "Apple Silicon · AFM 3 · Private Cloud Compute",
-            "aliases": [
-              "apple",
-              "apple silicon",
-              "private cloud compute",
-              "apple intelligence",
-              "애플",
-              "afm 3",
-              "apple foundation model",
-              "pcc",
-              "baltra"
-            ],
-            "baseline": [
-              {
-                "label": "ON-DEVICE MODEL",
-                "value": "AFM 3 Core 3B dense · AFM 3 Core Advanced 20B sparse",
-                "sourceId": "apple-afm3-2026",
-                "source": {
-                  "id": "apple-afm3-2026",
-                  "name": "Apple · 3세대 Foundation Model (AFM 3)",
-                  "url": "https://machinelearning.apple.com/research/introducing-third-generation-of-apple-foundation-models"
-                }
-              },
-              {
-                "label": "MODEL RESIDENCE",
-                "value": "전체 모델은 NAND 상주 · 활성 Expert만 DRAM 적재",
-                "sourceId": "apple-afm3-2026",
-                "source": {
-                  "id": "apple-afm3-2026",
-                  "name": "Apple · 3세대 Foundation Model (AFM 3)",
-                  "url": "https://machinelearning.apple.com/research/introducing-third-generation-of-apple-foundation-models"
-                }
-              },
-              {
-                "label": "PRIVATE CLOUD",
-                "value": "Apple silicon 서버 · Secure Enclave · 재부팅 시 암호 소거",
-                "sourceId": "apple-pcc-architecture-2024",
-                "source": {
-                  "id": "apple-pcc-architecture-2024",
-                  "name": "Apple · Private Cloud Compute 아키텍처",
-                  "url": "https://security.apple.com/blog/private-cloud-compute/"
-                }
-              },
-              {
-                "label": "CLOUD EXPANSION",
-                "value": "Google Cloud · NVIDIA Confidential Computing으로 확장",
-                "sourceId": "apple-pcc-expanding-2026",
-                "source": {
-                  "id": "apple-pcc-expanding-2026",
-                  "name": "Apple · Private Cloud Compute 확장",
-                  "url": "https://security.apple.com/blog/expanding-pcc/"
-                }
-              }
-            ],
-            "chipPortfolio": [
-              {
-                "name": "AFM 3 Core · Core Advanced",
-                "type": "ON-DEVICE FOUNDATION MODEL",
-                "workload": "On-device Inference · Prompt 단위 Expert 라우팅",
-                "publicSpec": "3B dense · 20B sparse에서 요청당 1~4B 활성 · 전체 가중치는 NAND 상주 · 용량과 대역폭 사양은 미공개",
-                "memoryPain": "NAND→DRAM 대역폭이 토큰 단위 스왑을 감당하지 못해 Prompt 단위로만 Expert 교체 가능",
-                "memoryProposal": "고밀도·고속 온디바이스 NAND와 LPDDR 대역폭을 한 세트로 제안 · Expert 적재 지연이 곧 체감 지연",
-                "evidenceLabel": "OFFICIAL RESEARCH",
-                "sourceId": "apple-afm3-2026",
-                "source": {
-                  "id": "apple-afm3-2026",
-                  "name": "Apple · 3세대 Foundation Model (AFM 3)",
-                  "url": "https://machinelearning.apple.com/research/introducing-third-generation-of-apple-foundation-models",
-                  "sourceClass": "official"
-                }
-              },
-              {
-                "name": "Private Cloud Compute",
-                "type": "CUSTOM CLOUD SILICON",
-                "workload": "Private Inference · On-device/Cloud 라우팅",
-                "publicSpec": "Apple silicon 서버 · Secure Enclave · 요청 처리 후 데이터 삭제 · 재부팅 시 암호학적 소거 · Memory Spec 미공개",
-                "memoryPain": "영속 저장 없이 상태를 남기지 않아야 하므로 작업 집합이 메모리에 머무는 구조",
-                "memoryProposal": "Stateless 서빙에 맞춘 Unified Memory 용량과 기밀 연산 메모리 계층",
-                "evidenceLabel": "OFFICIAL ARCHITECTURE",
-                "sourceId": "apple-pcc-architecture-2024",
-                "source": {
-                  "id": "apple-pcc-architecture-2024",
-                  "name": "Apple · Private Cloud Compute 아키텍처",
-                  "url": "https://security.apple.com/blog/private-cloud-compute/",
-                  "sourceClass": "official"
-                }
-              },
-              {
-                "name": "Apple × Broadcom 커스텀 실리콘",
-                "type": "CUSTOM ASIC · RF",
-                "workload": "Apple 제품군 커스텀 부품 · 미국 생산",
-                "publicSpec": "$30B 초과 다년 약정 · 미국 생산 150억 개 이상 · 공식 범위는 RF·FBAR · 서버 실리콘 메모리 사양 미공개",
-                "memoryPain": "서버용 AI 실리콘 계획은 공식 발표 범위 밖이라 메모리 사양을 단정할 수 없음",
-                "memoryProposal": "공식 근거가 서버 실리콘까지 확장될 때 HBM·Host Memory 논의를 개시",
-                "evidenceLabel": "OFFICIAL PARTNERSHIP",
-                "sourceId": "apple-broadcom-us-chips-2026",
-                "source": {
-                  "id": "apple-broadcom-us-chips-2026",
-                  "name": "Apple × Broadcom · 미국 생산 커스텀 실리콘 확대",
-                  "url": "https://www.apple.com/newsroom/2026/07/apple-to-increase-spend-with-broadcom-to-produce-billions-more-us-chips/",
-                  "sourceClass": "official"
-                }
-              }
-            ],
-            "stage": "고객 제안 단계 검토",
-            "pain": "온디바이스 용량 한계와 Private Cloud 분기를 같은 Privacy 기준으로 유지",
-            "memory": "고밀도 NAND · LPDDR 대역폭 · Unified Memory · 기밀 연산 메모리",
-            "gate": "Workload Placement · Energy/Task · Privacy · On-device 용량",
-            "relationship": "온디바이스와 Private Cloud 양쪽의 메모리 요구를 분리해 추적",
-            "accent": "#647785",
-            "newsQueries": [
-              "Apple AI server chip",
-              "Apple data center silicon"
-            ],
-            "evidence": {
-              "status": "official-fact",
-              "label": "공식 확인",
-              "stage": "공개",
-              "source": "Apple AI Infrastructure",
-              "url": "https://www.apple.com/newsroom/2025/08/apple-increases-us-commitment-to-600-billion-usd-announces-ambitious-program",
-              "asOf": "2025-08-06"
-            },
-            "servesAccounts": [],
-            "buyingCriteria": [],
-            "mentions": 0,
-            "sourceCount": 0,
-            "officialEvidenceCount": 0,
-            "weekly": [
-              {
-                "week": "2026-10-26",
-                "count": 0
-              },
-              {
-                "week": "2026-11-02",
-                "count": 0
-              },
-              {
-                "week": "2026-11-09",
-                "count": 0
-              },
-              {
-                "week": "2026-11-16",
-                "count": 0
-              },
-              {
-                "week": "2026-11-23",
-                "count": 0
-              },
-              {
-                "week": "2026-11-30",
-                "count": 0
-              },
-              {
-                "week": "2026-12-07",
-                "count": 0
-              },
-              {
-                "week": "2026-12-14",
-                "count": 0
-              }
-            ],
-            "painAxes": [
-              {
-                "id": "bandwidth",
-                "index": "1",
-                "label": "대역폭",
-                "accent": "#447BA6",
-                "productIds": [
-                  "custom-hbm",
-                  "ai-n-b"
-                ],
-                "mentions": 0,
-                "sourceCount": 0,
-                "weekly": [
-                  {
-                    "week": "2026-10-26",
-                    "count": 0
-                  },
-                  {
-                    "week": "2026-11-02",
-                    "count": 0
-                  },
-                  {
-                    "week": "2026-11-09",
-                    "count": 0
-                  },
-                  {
-                    "week": "2026-11-16",
-                    "count": 0
-                  },
-                  {
-                    "week": "2026-11-23",
-                    "count": 0
-                  },
-                  {
-                    "week": "2026-11-30",
-                    "count": 0
-                  },
-                  {
-                    "week": "2026-12-07",
-                    "count": 0
-                  },
-                  {
-                    "week": "2026-12-14",
-                    "count": 0
-                  }
-                ],
-                "trend": "flat",
-                "delta": 0,
-                "risingTwoWeeks": false
-              },
-              {
-                "id": "capacity",
-                "index": "2",
-                "label": "용량",
-                "accent": "#3E7198",
-                "productIds": [
-                  "ai-d-b",
-                  "ai-n-d"
-                ],
-                "mentions": 0,
-                "sourceCount": 0,
-                "weekly": [
-                  {
-                    "week": "2026-10-26",
-                    "count": 0
-                  },
-                  {
-                    "week": "2026-11-02",
-                    "count": 0
-                  },
-                  {
-                    "week": "2026-11-09",
-                    "count": 0
-                  },
-                  {
-                    "week": "2026-11-16",
-                    "count": 0
-                  },
-                  {
-                    "week": "2026-11-23",
-                    "count": 0
-                  },
-                  {
-                    "week": "2026-11-30",
-                    "count": 0
-                  },
-                  {
-                    "week": "2026-12-07",
-                    "count": 0
-                  },
-                  {
-                    "week": "2026-12-14",
-                    "count": 0
-                  }
-                ],
-                "trend": "flat",
-                "delta": 0,
-                "risingTwoWeeks": false
-              },
-              {
-                "id": "power-thermal",
-                "index": "3",
-                "label": "전력·열",
-                "accent": "#30A59D",
-                "productIds": [
-                  "ai-d-o"
-                ],
-                "mentions": 0,
-                "sourceCount": 0,
-                "weekly": [
-                  {
-                    "week": "2026-10-26",
-                    "count": 0
-                  },
-                  {
-                    "week": "2026-11-02",
-                    "count": 0
-                  },
-                  {
-                    "week": "2026-11-09",
-                    "count": 0
-                  },
-                  {
-                    "week": "2026-11-16",
-                    "count": 0
-                  },
-                  {
-                    "week": "2026-11-23",
-                    "count": 0
-                  },
-                  {
-                    "week": "2026-11-30",
-                    "count": 0
-                  },
-                  {
-                    "week": "2026-12-07",
-                    "count": 0
-                  },
-                  {
-                    "week": "2026-12-14",
-                    "count": 0
-                  }
-                ],
-                "trend": "flat",
-                "delta": 0,
-                "risingTwoWeeks": false
-              },
-              {
-                "id": "package-foundry",
-                "index": "4",
-                "label": "패키징·파운드리",
-                "accent": "#B48E46",
-                "productIds": [
-                  "custom-hbm"
-                ],
-                "mentions": 0,
-                "sourceCount": 0,
-                "weekly": [
-                  {
-                    "week": "2026-10-26",
-                    "count": 0
-                  },
-                  {
-                    "week": "2026-11-02",
-                    "count": 0
-                  },
-                  {
-                    "week": "2026-11-09",
-                    "count": 0
-                  },
-                  {
-                    "week": "2026-11-16",
-                    "count": 0
-                  },
-                  {
-                    "week": "2026-11-23",
-                    "count": 0
-                  },
-                  {
-                    "week": "2026-11-30",
-                    "count": 0
-                  },
-                  {
-                    "week": "2026-12-07",
-                    "count": 0
-                  },
-                  {
-                    "week": "2026-12-14",
-                    "count": 0
-                  }
-                ],
-                "trend": "flat",
-                "delta": 0,
-                "risingTwoWeeks": false
-              },
-              {
-                "id": "logic-boundary",
-                "index": "5",
-                "label": "로직 경계",
-                "accent": "#C26262",
-                "productIds": [
-                  "custom-hbm"
-                ],
-                "mentions": 0,
-                "sourceCount": 0,
-                "weekly": [
-                  {
-                    "week": "2026-10-26",
-                    "count": 0
-                  },
-                  {
-                    "week": "2026-11-02",
-                    "count": 0
-                  },
-                  {
-                    "week": "2026-11-09",
-                    "count": 0
-                  },
-                  {
-                    "week": "2026-11-16",
-                    "count": 0
-                  },
-                  {
-                    "week": "2026-11-23",
-                    "count": 0
-                  },
-                  {
-                    "week": "2026-11-30",
-                    "count": 0
-                  },
-                  {
-                    "week": "2026-12-07",
-                    "count": 0
-                  },
-                  {
-                    "week": "2026-12-14",
-                    "count": 0
-                  }
-                ],
-                "trend": "flat",
-                "delta": 0,
-                "risingTwoWeeks": false
-              }
-            ],
-            "whyLost": [
-              {
-                "id": "pricing",
-                "index": "1",
-                "label": "가격 정책",
-                "productIds": [],
-                "mentions": 0,
-                "sourceCount": 0,
-                "weekly": [
-                  {
-                    "week": "2026-10-26",
-                    "count": 0
-                  },
-                  {
-                    "week": "2026-11-02",
-                    "count": 0
-                  },
-                  {
-                    "week": "2026-11-09",
-                    "count": 0
-                  },
-                  {
-                    "week": "2026-11-16",
-                    "count": 0
-                  },
-                  {
-                    "week": "2026-11-23",
-                    "count": 0
-                  },
-                  {
-                    "week": "2026-11-30",
-                    "count": 0
-                  },
-                  {
-                    "week": "2026-12-07",
-                    "count": 0
-                  },
-                  {
-                    "week": "2026-12-14",
-                    "count": 0
-                  }
-                ],
-                "trend": "flat",
-                "delta": 0,
-                "risingTwoWeeks": false
-              },
-              {
-                "id": "one-stop",
-                "index": "2",
-                "label": "원스톱 통합",
-                "productIds": [],
-                "mentions": 0,
-                "sourceCount": 0,
-                "weekly": [
-                  {
-                    "week": "2026-10-26",
-                    "count": 0
-                  },
-                  {
-                    "week": "2026-11-02",
-                    "count": 0
-                  },
-                  {
-                    "week": "2026-11-09",
-                    "count": 0
-                  },
-                  {
-                    "week": "2026-11-16",
-                    "count": 0
-                  },
-                  {
-                    "week": "2026-11-23",
-                    "count": 0
-                  },
-                  {
-                    "week": "2026-11-30",
-                    "count": 0
-                  },
-                  {
-                    "week": "2026-12-07",
-                    "count": 0
-                  },
-                  {
-                    "week": "2026-12-14",
-                    "count": 0
-                  }
-                ],
-                "trend": "flat",
-                "delta": 0,
-                "risingTwoWeeks": false
-              },
-              {
-                "id": "spec-gate",
-                "index": "3",
-                "label": "스펙 게이트",
-                "productIds": [],
-                "mentions": 0,
-                "sourceCount": 0,
-                "weekly": [
-                  {
-                    "week": "2026-10-26",
-                    "count": 0
-                  },
-                  {
-                    "week": "2026-11-02",
-                    "count": 0
-                  },
-                  {
-                    "week": "2026-11-09",
-                    "count": 0
-                  },
-                  {
-                    "week": "2026-11-16",
-                    "count": 0
-                  },
-                  {
-                    "week": "2026-11-23",
-                    "count": 0
-                  },
-                  {
-                    "week": "2026-11-30",
-                    "count": 0
-                  },
-                  {
-                    "week": "2026-12-07",
-                    "count": 0
-                  },
-                  {
-                    "week": "2026-12-14",
-                    "count": 0
-                  }
-                ],
-                "trend": "flat",
-                "delta": 0,
-                "risingTwoWeeks": false
-              },
-              {
-                "id": "diversification",
-                "index": "4",
-                "label": "의도적 다변화",
-                "productIds": [],
-                "mentions": 0,
-                "sourceCount": 0,
-                "weekly": [
-                  {
-                    "week": "2026-10-26",
-                    "count": 0
-                  },
-                  {
-                    "week": "2026-11-02",
-                    "count": 0
-                  },
-                  {
-                    "week": "2026-11-09",
-                    "count": 0
-                  },
-                  {
-                    "week": "2026-11-16",
-                    "count": 0
-                  },
-                  {
-                    "week": "2026-11-23",
-                    "count": 0
-                  },
-                  {
-                    "week": "2026-11-30",
-                    "count": 0
-                  },
-                  {
-                    "week": "2026-12-07",
-                    "count": 0
-                  },
-                  {
-                    "week": "2026-12-14",
-                    "count": 0
-                  }
-                ],
-                "trend": "flat",
-                "delta": 0,
-                "risingTwoWeeks": false
-              }
-            ],
-            "generationProgression": {
-              "status": "insufficient",
-              "generations": []
-            },
-            "evidenceStream": [],
             "chipStage": "공식 인프라 공개",
             "stageLedger": {
               "stage": "UNVERIFIED",
@@ -5438,8 +5443,8 @@
             },
             "servesAccounts": [],
             "buyingCriteria": [],
-            "mentions": 2,
-            "sourceCount": 2,
+            "mentions": 5,
+            "sourceCount": 5,
             "officialEvidenceCount": 0,
             "weekly": [
               {
@@ -5460,11 +5465,11 @@
               },
               {
                 "week": "2026-11-23",
-                "count": 0
+                "count": 1
               },
               {
                 "week": "2026-11-30",
-                "count": 0
+                "count": 1
               },
               {
                 "week": "2026-12-07",
@@ -5472,7 +5477,7 @@
               },
               {
                 "week": "2026-12-14",
-                "count": 2
+                "count": 3
               }
             ],
             "painAxes": [
@@ -5485,8 +5490,8 @@
                   "custom-hbm",
                   "ai-n-b"
                 ],
-                "mentions": 0,
-                "sourceCount": 0,
+                "mentions": 2,
+                "sourceCount": 2,
                 "weekly": [
                   {
                     "week": "2026-10-26",
@@ -5510,7 +5515,7 @@
                   },
                   {
                     "week": "2026-11-30",
-                    "count": 0
+                    "count": 1
                   },
                   {
                     "week": "2026-12-07",
@@ -5518,12 +5523,22 @@
                   },
                   {
                     "week": "2026-12-14",
-                    "count": 0
+                    "count": 1
                   }
                 ],
-                "trend": "flat",
-                "delta": 0,
-                "risingTwoWeeks": false
+                "trend": "up",
+                "delta": 1,
+                "risingTwoWeeks": false,
+                "latest": {
+                  "id": "2f59ed2ab711e6f966f3",
+                  "title": "Huawei의 AI 칩 확장으로 인해 HBM 병목 현상이 발생하여 고객은 자체 메모리를 가져와야 합니다",
+                  "summary": "미국이 중국 고대역폭 메모리(HBM)에 대한 수출 통제를 계속 강화하고 엔비디아의 일부 호환 AI 칩 중국 시장 출하가 차단되면서 중국 기술 대기업 화웨이가 AI 칩 생산 능력을 적극적으로 확대하고 있지만 키 메모리 공급이 부족하다는 큰 난관에 직면해 있음",
+                  "source": "finance.technews.tw",
+                  "sourceClass": "authoritative-media",
+                  "origin": "live-crawl",
+                  "url": "https://finance.technews.tw/2026/12/19/huawei-faces-hbm-bottleneck-in-ai-chip-production-expansion",
+                  "date": "2026-12-19"
+                }
               },
               {
                 "id": "capacity",
@@ -5534,8 +5549,8 @@
                   "ai-d-b",
                   "ai-n-d"
                 ],
-                "mentions": 0,
-                "sourceCount": 0,
+                "mentions": 1,
+                "sourceCount": 1,
                 "weekly": [
                   {
                     "week": "2026-10-26",
@@ -5559,7 +5574,7 @@
                   },
                   {
                     "week": "2026-11-30",
-                    "count": 0
+                    "count": 1
                   },
                   {
                     "week": "2026-12-07",
@@ -5572,7 +5587,17 @@
                 ],
                 "trend": "flat",
                 "delta": 0,
-                "risingTwoWeeks": false
+                "risingTwoWeeks": false,
+                "latest": {
+                  "id": "911f777d1c8c5f4d11f6",
+                  "title": "High-band memory capacity bottleneck avoidance by Kioxia and Nvidia",
+                  "text": "blocksandfiles.com aidemand high-band memory capacity bottleneck avoidance by kioxia and nvidia kioxia and nvidia have demonstrated the potential for a gb200 nvl72 rack-scale gpu server system to process 2 trillion vectors by bulking out high-bandwidth memory with 1.1 pb of nvme capacity. high-band memory capacity bottleneck avoidance by kioxia and nvidia",
+                  "source": "blocksandfiles.com",
+                  "sourceClass": "authoritative-media",
+                  "origin": "live-crawl",
+                  "url": "https://www.blocksandfiles.com/flash/2026/11/30/high-band-memory-capacity-bottleneck-avoidance-by-kioxia-and-nvidia/5313350",
+                  "date": "2026-11-30"
+                }
               },
               {
                 "id": "power-thermal",
@@ -5907,6 +5932,13 @@
             },
             "evidenceStream": [
               {
+                "title": "Huawei의 AI 칩 확장으로 인해 HBM 병목 현상이 발생하여 고객은 자체 메모리를 가져와야 합니다",
+                "source": "finance.technews.tw",
+                "sourceClass": "authoritative-media",
+                "url": "https://finance.technews.tw/2026/12/19/huawei-faces-hbm-bottleneck-in-ai-chip-production-expansion",
+                "date": "2026-12-19"
+              },
+              {
                 "title": "Nvidia가 출하를 중단함에 따라 중국 Huawei는 고객에게 자체 HBM 메모리를 가져오라고 요청",
                 "source": "tomshardware.com",
                 "sourceClass": "authoritative-media",
@@ -5919,6 +5951,13 @@
                 "sourceClass": "authoritative-media",
                 "url": "https://www.digitimes.com/news/a20261218vl218/micron-nvidia-chips-accelerator-hbm.html",
                 "date": "2026-12-18"
+              },
+              {
+                "title": "High-band memory capacity bottleneck avoidance by Kioxia and Nvidia",
+                "source": "blocksandfiles.com",
+                "sourceClass": "authoritative-media",
+                "url": "https://www.blocksandfiles.com/flash/2026/11/30/high-band-memory-capacity-bottleneck-avoidance-by-kioxia-and-nvidia/5313350",
+                "date": "2026-11-30"
               }
             ],
             "chipStage": "공식 플랫폼 공개",
@@ -11008,8 +11047,8 @@
           },
           "servesAccounts": [],
           "buyingCriteria": [],
-          "mentions": 2,
-          "sourceCount": 2,
+          "mentions": 5,
+          "sourceCount": 5,
           "officialEvidenceCount": 0,
           "weekly": [
             {
@@ -11030,11 +11069,11 @@
             },
             {
               "week": "2026-11-23",
-              "count": 0
+              "count": 1
             },
             {
               "week": "2026-11-30",
-              "count": 0
+              "count": 1
             },
             {
               "week": "2026-12-07",
@@ -11042,7 +11081,7 @@
             },
             {
               "week": "2026-12-14",
-              "count": 2
+              "count": 3
             }
           ],
           "painAxes": [
@@ -11055,8 +11094,8 @@
                 "custom-hbm",
                 "ai-n-b"
               ],
-              "mentions": 0,
-              "sourceCount": 0,
+              "mentions": 2,
+              "sourceCount": 2,
               "weekly": [
                 {
                   "week": "2026-10-26",
@@ -11080,7 +11119,7 @@
                 },
                 {
                   "week": "2026-11-30",
-                  "count": 0
+                  "count": 1
                 },
                 {
                   "week": "2026-12-07",
@@ -11088,12 +11127,22 @@
                 },
                 {
                   "week": "2026-12-14",
-                  "count": 0
+                  "count": 1
                 }
               ],
-              "trend": "flat",
-              "delta": 0,
-              "risingTwoWeeks": false
+              "trend": "up",
+              "delta": 1,
+              "risingTwoWeeks": false,
+              "latest": {
+                "id": "2f59ed2ab711e6f966f3",
+                "title": "Huawei의 AI 칩 확장으로 인해 HBM 병목 현상이 발생하여 고객은 자체 메모리를 가져와야 합니다",
+                "summary": "미국이 중국 고대역폭 메모리(HBM)에 대한 수출 통제를 계속 강화하고 엔비디아의 일부 호환 AI 칩 중국 시장 출하가 차단되면서 중국 기술 대기업 화웨이가 AI 칩 생산 능력을 적극적으로 확대하고 있지만 키 메모리 공급이 부족하다는 큰 난관에 직면해 있음",
+                "source": "finance.technews.tw",
+                "sourceClass": "authoritative-media",
+                "origin": "live-crawl",
+                "url": "https://finance.technews.tw/2026/12/19/huawei-faces-hbm-bottleneck-in-ai-chip-production-expansion",
+                "date": "2026-12-19"
+              }
             },
             {
               "id": "capacity",
@@ -11104,8 +11153,8 @@
                 "ai-d-b",
                 "ai-n-d"
               ],
-              "mentions": 0,
-              "sourceCount": 0,
+              "mentions": 1,
+              "sourceCount": 1,
               "weekly": [
                 {
                   "week": "2026-10-26",
@@ -11129,7 +11178,7 @@
                 },
                 {
                   "week": "2026-11-30",
-                  "count": 0
+                  "count": 1
                 },
                 {
                   "week": "2026-12-07",
@@ -11142,7 +11191,17 @@
               ],
               "trend": "flat",
               "delta": 0,
-              "risingTwoWeeks": false
+              "risingTwoWeeks": false,
+              "latest": {
+                "id": "911f777d1c8c5f4d11f6",
+                "title": "High-band memory capacity bottleneck avoidance by Kioxia and Nvidia",
+                "text": "blocksandfiles.com aidemand high-band memory capacity bottleneck avoidance by kioxia and nvidia kioxia and nvidia have demonstrated the potential for a gb200 nvl72 rack-scale gpu server system to process 2 trillion vectors by bulking out high-bandwidth memory with 1.1 pb of nvme capacity. high-band memory capacity bottleneck avoidance by kioxia and nvidia",
+                "source": "blocksandfiles.com",
+                "sourceClass": "authoritative-media",
+                "origin": "live-crawl",
+                "url": "https://www.blocksandfiles.com/flash/2026/11/30/high-band-memory-capacity-bottleneck-avoidance-by-kioxia-and-nvidia/5313350",
+                "date": "2026-11-30"
+              }
             },
             {
               "id": "power-thermal",
@@ -11477,6 +11536,13 @@
           },
           "evidenceStream": [
             {
+              "title": "Huawei의 AI 칩 확장으로 인해 HBM 병목 현상이 발생하여 고객은 자체 메모리를 가져와야 합니다",
+              "source": "finance.technews.tw",
+              "sourceClass": "authoritative-media",
+              "url": "https://finance.technews.tw/2026/12/19/huawei-faces-hbm-bottleneck-in-ai-chip-production-expansion",
+              "date": "2026-12-19"
+            },
+            {
               "title": "Nvidia가 출하를 중단함에 따라 중국 Huawei는 고객에게 자체 HBM 메모리를 가져오라고 요청",
               "source": "tomshardware.com",
               "sourceClass": "authoritative-media",
@@ -11489,6 +11555,13 @@
               "sourceClass": "authoritative-media",
               "url": "https://www.digitimes.com/news/a20261218vl218/micron-nvidia-chips-accelerator-hbm.html",
               "date": "2026-12-18"
+            },
+            {
+              "title": "High-band memory capacity bottleneck avoidance by Kioxia and Nvidia",
+              "source": "blocksandfiles.com",
+              "sourceClass": "authoritative-media",
+              "url": "https://www.blocksandfiles.com/flash/2026/11/30/high-band-memory-capacity-bottleneck-avoidance-by-kioxia-and-nvidia/5313350",
+              "date": "2026-11-30"
             }
           ],
           "chipStage": "공식 플랫폼 공개",
@@ -13457,8 +13530,8 @@
           },
           "servesAccounts": [],
           "buyingCriteria": [],
-          "mentions": 1,
-          "sourceCount": 1,
+          "mentions": 0,
+          "sourceCount": 0,
           "officialEvidenceCount": 0,
           "weekly": [
             {
@@ -13491,7 +13564,7 @@
             },
             {
               "week": "2026-12-14",
-              "count": 1
+              "count": 0
             }
           ],
           "painAxes": [
@@ -13924,15 +13997,7 @@
             "status": "insufficient",
             "generations": []
           },
-          "evidenceStream": [
-            {
-              "title": "Solidigm",
-              "source": "amazon.com",
-              "sourceClass": "general-media",
-              "url": "https://www.amazon.com/stores/solidigm/page/fa106b42-cf81-45d7-93e4-cbf31a482ad5",
-              "date": "2026-12-17"
-            }
-          ],
+          "evidenceStream": [],
           "chipStage": "Trainium4 · NVHBM 공동 설계",
           "stageLedger": {
             "stage": "DESIGN",
@@ -16416,8 +16481,8 @@
           },
           "servesAccounts": [],
           "buyingCriteria": [],
-          "mentions": 0,
-          "sourceCount": 0,
+          "mentions": 1,
+          "sourceCount": 1,
           "officialEvidenceCount": 0,
           "weekly": [
             {
@@ -16450,7 +16515,7 @@
             },
             {
               "week": "2026-12-14",
-              "count": 0
+              "count": 1
             }
           ],
           "painAxes": [
@@ -16883,7 +16948,15 @@
             "status": "insufficient",
             "generations": []
           },
-          "evidenceStream": [],
+          "evidenceStream": [
+            {
+              "title": "수십억 달러의 보조금 너머: 애플과 마이크론이 아시아산 메모리에 대한 미국의 의존도를 깨뜨릴 수 있을까?",
+              "source": "digitimes.com",
+              "sourceClass": "authoritative-media",
+              "url": "https://www.digitimes.com/news/a20261218vl220/micron-apple-manufacturing-production-packaging.html",
+              "date": "2026-12-19"
+            }
+          ],
           "chipStage": "공식 인프라 공개",
           "stageLedger": {
             "stage": "UNVERIFIED",
@@ -17512,8 +17585,8 @@
             "source": "Marvell Custom ASIC",
             "url": "https://www.marvell.com/products/custom-asic.html"
           },
-          "mentions": 0,
-          "sourceCount": 0,
+          "mentions": 1,
+          "sourceCount": 1,
           "officialEvidenceCount": 0,
           "weekly": [
             {
@@ -17534,7 +17607,7 @@
             },
             {
               "week": "2026-11-23",
-              "count": 0
+              "count": 1
             },
             {
               "week": "2026-11-30",
@@ -17979,7 +18052,15 @@
             "status": "insufficient",
             "generations": []
           },
-          "evidenceStream": [],
+          "evidenceStream": [
+            {
+              "title": "Jensen Huang이 NVIDIA로 복귀, HBM 매진 | 칩 관찰자",
+              "source": "TechInsights",
+              "sourceClass": "news",
+              "url": "https://www.techinsights.com/chip-observer/november-2026",
+              "date": "2026-11-23"
+            }
+          ],
           "chipStage": "공식 Custom ASIC 플랫폼",
           "stageLedger": {
             "stage": "UNVERIFIED",
@@ -22358,7 +22439,7 @@
       "competitiveDynamics": {
         "eyebrow": "COMPETITIVE DYNAMICS · VALUE CHAIN",
         "description": "AI 수요 → 가속기 → ASIC → 파운드리·패키징 → 네트워크 → 메모리 → OEM/ODM · 공식 원문 관계만",
-        "updatedAt": "2026-12-18T21:44:09.049Z",
+        "updatedAt": "2026-12-19T03:36:13.923Z",
         "defaultView": "skhynixVerified",
         "views": {
           "skhynixVerified": {
@@ -23120,14 +23201,7 @@
                 "stage": "Custom HBM 공동설계 근거",
                 "demandClass": "asic",
                 "servesAccounts": [],
-                "latestSignal": {
-                  "title": "Solidigm",
-                  "source": "amazon.com",
-                  "sourceClass": "general-media",
-                  "url": "https://www.amazon.com/stores/solidigm/page/fa106b42-cf81-45d7-93e4-cbf31a482ad5",
-                  "date": "2026-12-17"
-                },
-                "evidenceCount": 1,
+                "evidenceCount": 0,
                 "accent": "#B48E46",
                 "logo": "https://www.google.com/s2/favicons?domain_url=https%3A%2F%2Faws.amazon.com&sz=128",
                 "source": {
@@ -23327,7 +23401,14 @@
                 "stage": "고객 제안 단계 검토",
                 "demandClass": "asic",
                 "servesAccounts": [],
-                "evidenceCount": 0,
+                "latestSignal": {
+                  "title": "수십억 달러의 보조금 너머: 애플과 마이크론이 아시아산 메모리에 대한 미국의 의존도를 깨뜨릴 수 있을까?",
+                  "source": "digitimes.com",
+                  "sourceClass": "authoritative-media",
+                  "url": "https://www.digitimes.com/news/a20261218vl220/micron-apple-manufacturing-production-packaging.html",
+                  "date": "2026-12-19"
+                },
+                "evidenceCount": 1,
                 "accent": "#647785",
                 "logo": "https://www.google.com/s2/favicons?domain_url=https%3A%2F%2Fapple.com&sz=128",
                 "source": {
@@ -23501,13 +23582,13 @@
                 "demandClass": "gpu",
                 "servesAccounts": [],
                 "latestSignal": {
-                  "title": "Nvidia가 출하를 중단함에 따라 중국 Huawei는 고객에게 자체 HBM 메모리를 가져오라고 요청",
-                  "source": "tomshardware.com",
+                  "title": "Huawei의 AI 칩 확장으로 인해 HBM 병목 현상이 발생하여 고객은 자체 메모리를 가져와야 합니다",
+                  "source": "finance.technews.tw",
                   "sourceClass": "authoritative-media",
-                  "url": "https://www.tomshardware.com/tech-industry/semiconductors/chinas-huawei-asks-customers-to-bring-their-own-hbm-memory-as-nvidia-pauses-shipments-targets-2-million-ai-chip-deliveries-but-chinas-homegrown-hbm3e-production-only-enough-for-800-000",
-                  "date": "2026-12-18"
+                  "url": "https://finance.technews.tw/2026/12/19/huawei-faces-hbm-bottleneck-in-ai-chip-production-expansion",
+                  "date": "2026-12-19"
                 },
-                "evidenceCount": 2,
+                "evidenceCount": 4,
                 "accent": "#447BA6",
                 "logo": "https://www.google.com/s2/favicons?domain_url=https%3A%2F%2Fnvidia.com&sz=128",
                 "source": {
@@ -23656,7 +23737,14 @@
                   "Microsoft",
                   "Amazon AWS"
                 ],
-                "evidenceCount": 0,
+                "latestSignal": {
+                  "title": "Jensen Huang이 NVIDIA로 복귀, HBM 매진 | 칩 관찰자",
+                  "source": "TechInsights",
+                  "sourceClass": "news",
+                  "url": "https://www.techinsights.com/chip-observer/november-2026",
+                  "date": "2026-11-23"
+                },
+                "evidenceCount": 1,
                 "accent": "#876527",
                 "logo": "https://www.google.com/s2/favicons?domain_url=https%3A%2F%2Fmarvell.com&sz=128",
                 "source": {
@@ -24390,13 +24478,13 @@
             "demandClass": "gpu",
             "servesAccounts": [],
             "latestSignal": {
-              "title": "Nvidia가 출하를 중단함에 따라 중국 Huawei는 고객에게 자체 HBM 메모리를 가져오라고 요청",
-              "source": "tomshardware.com",
+              "title": "Huawei의 AI 칩 확장으로 인해 HBM 병목 현상이 발생하여 고객은 자체 메모리를 가져와야 합니다",
+              "source": "finance.technews.tw",
               "sourceClass": "authoritative-media",
-              "url": "https://www.tomshardware.com/tech-industry/semiconductors/chinas-huawei-asks-customers-to-bring-their-own-hbm-memory-as-nvidia-pauses-shipments-targets-2-million-ai-chip-deliveries-but-chinas-homegrown-hbm3e-production-only-enough-for-800-000",
-              "date": "2026-12-18"
+              "url": "https://finance.technews.tw/2026/12/19/huawei-faces-hbm-bottleneck-in-ai-chip-production-expansion",
+              "date": "2026-12-19"
             },
-            "evidenceCount": 2,
+            "evidenceCount": 4,
             "accent": "#447BA6",
             "logo": "https://www.google.com/s2/favicons?domain_url=https%3A%2F%2Fnvidia.com&sz=128",
             "source": {
@@ -24599,14 +24687,7 @@
             "stage": "Custom HBM 공동설계 근거",
             "demandClass": "asic",
             "servesAccounts": [],
-            "latestSignal": {
-              "title": "Solidigm",
-              "source": "amazon.com",
-              "sourceClass": "general-media",
-              "url": "https://www.amazon.com/stores/solidigm/page/fa106b42-cf81-45d7-93e4-cbf31a482ad5",
-              "date": "2026-12-17"
-            },
-            "evidenceCount": 1,
+            "evidenceCount": 0,
             "accent": "#B48E46",
             "logo": "https://www.google.com/s2/favicons?domain_url=https%3A%2F%2Faws.amazon.com&sz=128",
             "source": {
@@ -24806,7 +24887,14 @@
             "stage": "고객 제안 단계 검토",
             "demandClass": "asic",
             "servesAccounts": [],
-            "evidenceCount": 0,
+            "latestSignal": {
+              "title": "수십억 달러의 보조금 너머: 애플과 마이크론이 아시아산 메모리에 대한 미국의 의존도를 깨뜨릴 수 있을까?",
+              "source": "digitimes.com",
+              "sourceClass": "authoritative-media",
+              "url": "https://www.digitimes.com/news/a20261218vl220/micron-apple-manufacturing-production-packaging.html",
+              "date": "2026-12-19"
+            },
+            "evidenceCount": 1,
             "accent": "#647785",
             "logo": "https://www.google.com/s2/favicons?domain_url=https%3A%2F%2Fapple.com&sz=128",
             "source": {
@@ -24905,7 +24993,14 @@
               "Microsoft",
               "Amazon AWS"
             ],
-            "evidenceCount": 0,
+            "latestSignal": {
+              "title": "Jensen Huang이 NVIDIA로 복귀, HBM 매진 | 칩 관찰자",
+              "source": "TechInsights",
+              "sourceClass": "news",
+              "url": "https://www.techinsights.com/chip-observer/november-2026",
+              "date": "2026-11-23"
+            },
+            "evidenceCount": 1,
             "accent": "#876527",
             "logo": "https://www.google.com/s2/favicons?domain_url=https%3A%2F%2Fmarvell.com&sz=128",
             "source": {
@@ -27640,17 +27735,148 @@
           "headline": "NVIDIA · Vera Rubin",
           "layer": "end-customer",
           "decisionQuestion": "Qualification · Ramp · Package Capacity",
-          "topPainAxes": [],
+          "topPainAxes": [
+            {
+              "id": "bandwidth",
+              "index": "1",
+              "label": "대역폭",
+              "accent": "#447BA6",
+              "productIds": [
+                "custom-hbm",
+                "ai-n-b"
+              ],
+              "mentions": 2,
+              "sourceCount": 2,
+              "weekly": [
+                {
+                  "week": "2026-10-26",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-02",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-09",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-16",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-23",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-30",
+                  "count": 1
+                },
+                {
+                  "week": "2026-12-07",
+                  "count": 0
+                },
+                {
+                  "week": "2026-12-14",
+                  "count": 1
+                }
+              ],
+              "trend": "up",
+              "delta": 1,
+              "risingTwoWeeks": false,
+              "latest": {
+                "id": "2f59ed2ab711e6f966f3",
+                "title": "Huawei의 AI 칩 확장으로 인해 HBM 병목 현상이 발생하여 고객은 자체 메모리를 가져와야 합니다",
+                "summary": "미국이 중국 고대역폭 메모리(HBM)에 대한 수출 통제를 계속 강화하고 엔비디아의 일부 호환 AI 칩 중국 시장 출하가 차단되면서 중국 기술 대기업 화웨이가 AI 칩 생산 능력을 적극적으로 확대하고 있지만 키 메모리 공급이 부족하다는 큰 난관에 직면해 있음",
+                "source": "finance.technews.tw",
+                "sourceClass": "authoritative-media",
+                "origin": "live-crawl",
+                "url": "https://finance.technews.tw/2026/12/19/huawei-faces-hbm-bottleneck-in-ai-chip-production-expansion",
+                "date": "2026-12-19"
+              }
+            },
+            {
+              "id": "capacity",
+              "index": "2",
+              "label": "용량",
+              "accent": "#3E7198",
+              "productIds": [
+                "ai-d-b",
+                "ai-n-d"
+              ],
+              "mentions": 1,
+              "sourceCount": 1,
+              "weekly": [
+                {
+                  "week": "2026-10-26",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-02",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-09",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-16",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-23",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-30",
+                  "count": 1
+                },
+                {
+                  "week": "2026-12-07",
+                  "count": 0
+                },
+                {
+                  "week": "2026-12-14",
+                  "count": 0
+                }
+              ],
+              "trend": "flat",
+              "delta": 0,
+              "risingTwoWeeks": false,
+              "latest": {
+                "id": "911f777d1c8c5f4d11f6",
+                "title": "High-band memory capacity bottleneck avoidance by Kioxia and Nvidia",
+                "text": "blocksandfiles.com aidemand high-band memory capacity bottleneck avoidance by kioxia and nvidia kioxia and nvidia have demonstrated the potential for a gb200 nvl72 rack-scale gpu server system to process 2 trillion vectors by bulking out high-bandwidth memory with 1.1 pb of nvme capacity. high-band memory capacity bottleneck avoidance by kioxia and nvidia",
+                "source": "blocksandfiles.com",
+                "sourceClass": "authoritative-media",
+                "origin": "live-crawl",
+                "url": "https://www.blocksandfiles.com/flash/2026/11/30/high-band-memory-capacity-bottleneck-avoidance-by-kioxia-and-nvidia/5313350",
+                "date": "2026-11-30"
+              }
+            }
+          ],
           "whyLost": [],
           "generationProgression": {
             "status": "insufficient",
             "generations": []
           },
-          "recommendedProductIds": [],
+          "recommendedProductIds": [
+            "custom-hbm",
+            "ai-n-b",
+            "ai-d-b",
+            "ai-n-d"
+          ],
           "dealEvents": [],
           "supplierAlerts": [],
           "whatChanged": [],
           "evidence": [
+            {
+              "title": "Huawei의 AI 칩 확장으로 인해 HBM 병목 현상이 발생하여 고객은 자체 메모리를 가져와야 합니다",
+              "source": "finance.technews.tw",
+              "sourceClass": "authoritative-media",
+              "url": "https://finance.technews.tw/2026/12/19/huawei-faces-hbm-bottleneck-in-ai-chip-production-expansion",
+              "date": "2026-12-19"
+            },
             {
               "title": "Nvidia가 출하를 중단함에 따라 중국 Huawei는 고객에게 자체 HBM 메모리를 가져오라고 요청",
               "source": "tomshardware.com",
@@ -27664,6 +27890,13 @@
               "sourceClass": "authoritative-media",
               "url": "https://www.digitimes.com/news/a20261218vl218/micron-nvidia-chips-accelerator-hbm.html",
               "date": "2026-12-18"
+            },
+            {
+              "title": "High-band memory capacity bottleneck avoidance by Kioxia and Nvidia",
+              "source": "blocksandfiles.com",
+              "sourceClass": "authoritative-media",
+              "url": "https://www.blocksandfiles.com/flash/2026/11/30/high-band-memory-capacity-bottleneck-avoidance-by-kioxia-and-nvidia/5313350",
+              "date": "2026-11-30"
             }
           ]
         },
@@ -27760,15 +27993,7 @@
           "dealEvents": [],
           "supplierAlerts": [],
           "whatChanged": [],
-          "evidence": [
-            {
-              "title": "Solidigm",
-              "source": "amazon.com",
-              "sourceClass": "general-media",
-              "url": "https://www.amazon.com/stores/solidigm/page/fa106b42-cf81-45d7-93e4-cbf31a482ad5",
-              "date": "2026-12-17"
-            }
-          ]
+          "evidence": []
         },
         {
           "accountId": "oracle",
@@ -27853,7 +28078,15 @@
           "dealEvents": [],
           "supplierAlerts": [],
           "whatChanged": [],
-          "evidence": []
+          "evidence": [
+            {
+              "title": "수십억 달러의 보조금 너머: 애플과 마이크론이 아시아산 메모리에 대한 미국의 의존도를 깨뜨릴 수 있을까?",
+              "source": "digitimes.com",
+              "sourceClass": "authoritative-media",
+              "url": "https://www.digitimes.com/news/a20261218vl220/micron-apple-manufacturing-production-packaging.html",
+              "date": "2026-12-19"
+            }
+          ]
         },
         {
           "accountId": "marvell",
@@ -27870,7 +28103,15 @@
           "dealEvents": [],
           "supplierAlerts": [],
           "whatChanged": [],
-          "evidence": []
+          "evidence": [
+            {
+              "title": "Jensen Huang이 NVIDIA로 복귀, HBM 매진 | 칩 관찰자",
+              "source": "TechInsights",
+              "sourceClass": "news",
+              "url": "https://www.techinsights.com/chip-observer/november-2026",
+              "date": "2026-11-23"
+            }
+          ]
         },
         {
           "accountId": "openai",
@@ -28003,8 +28244,8 @@
           },
           "servesAccounts": [],
           "buyingCriteria": [],
-          "mentions": 2,
-          "sourceCount": 2,
+          "mentions": 5,
+          "sourceCount": 5,
           "officialEvidenceCount": 0,
           "weekly": [
             {
@@ -28025,11 +28266,11 @@
             },
             {
               "week": "2026-11-23",
-              "count": 0
+              "count": 1
             },
             {
               "week": "2026-11-30",
-              "count": 0
+              "count": 1
             },
             {
               "week": "2026-12-07",
@@ -28037,7 +28278,7 @@
             },
             {
               "week": "2026-12-14",
-              "count": 2
+              "count": 3
             }
           ],
           "painAxes": [
@@ -28050,8 +28291,8 @@
                 "custom-hbm",
                 "ai-n-b"
               ],
-              "mentions": 0,
-              "sourceCount": 0,
+              "mentions": 2,
+              "sourceCount": 2,
               "weekly": [
                 {
                   "week": "2026-10-26",
@@ -28075,7 +28316,7 @@
                 },
                 {
                   "week": "2026-11-30",
-                  "count": 0
+                  "count": 1
                 },
                 {
                   "week": "2026-12-07",
@@ -28083,12 +28324,22 @@
                 },
                 {
                   "week": "2026-12-14",
-                  "count": 0
+                  "count": 1
                 }
               ],
-              "trend": "flat",
-              "delta": 0,
-              "risingTwoWeeks": false
+              "trend": "up",
+              "delta": 1,
+              "risingTwoWeeks": false,
+              "latest": {
+                "id": "2f59ed2ab711e6f966f3",
+                "title": "Huawei의 AI 칩 확장으로 인해 HBM 병목 현상이 발생하여 고객은 자체 메모리를 가져와야 합니다",
+                "summary": "미국이 중국 고대역폭 메모리(HBM)에 대한 수출 통제를 계속 강화하고 엔비디아의 일부 호환 AI 칩 중국 시장 출하가 차단되면서 중국 기술 대기업 화웨이가 AI 칩 생산 능력을 적극적으로 확대하고 있지만 키 메모리 공급이 부족하다는 큰 난관에 직면해 있음",
+                "source": "finance.technews.tw",
+                "sourceClass": "authoritative-media",
+                "origin": "live-crawl",
+                "url": "https://finance.technews.tw/2026/12/19/huawei-faces-hbm-bottleneck-in-ai-chip-production-expansion",
+                "date": "2026-12-19"
+              }
             },
             {
               "id": "capacity",
@@ -28099,8 +28350,8 @@
                 "ai-d-b",
                 "ai-n-d"
               ],
-              "mentions": 0,
-              "sourceCount": 0,
+              "mentions": 1,
+              "sourceCount": 1,
               "weekly": [
                 {
                   "week": "2026-10-26",
@@ -28124,7 +28375,7 @@
                 },
                 {
                   "week": "2026-11-30",
-                  "count": 0
+                  "count": 1
                 },
                 {
                   "week": "2026-12-07",
@@ -28137,7 +28388,17 @@
               ],
               "trend": "flat",
               "delta": 0,
-              "risingTwoWeeks": false
+              "risingTwoWeeks": false,
+              "latest": {
+                "id": "911f777d1c8c5f4d11f6",
+                "title": "High-band memory capacity bottleneck avoidance by Kioxia and Nvidia",
+                "text": "blocksandfiles.com aidemand high-band memory capacity bottleneck avoidance by kioxia and nvidia kioxia and nvidia have demonstrated the potential for a gb200 nvl72 rack-scale gpu server system to process 2 trillion vectors by bulking out high-bandwidth memory with 1.1 pb of nvme capacity. high-band memory capacity bottleneck avoidance by kioxia and nvidia",
+                "source": "blocksandfiles.com",
+                "sourceClass": "authoritative-media",
+                "origin": "live-crawl",
+                "url": "https://www.blocksandfiles.com/flash/2026/11/30/high-band-memory-capacity-bottleneck-avoidance-by-kioxia-and-nvidia/5313350",
+                "date": "2026-11-30"
+              }
             },
             {
               "id": "power-thermal",
@@ -28472,6 +28733,13 @@
           },
           "evidenceStream": [
             {
+              "title": "Huawei의 AI 칩 확장으로 인해 HBM 병목 현상이 발생하여 고객은 자체 메모리를 가져와야 합니다",
+              "source": "finance.technews.tw",
+              "sourceClass": "authoritative-media",
+              "url": "https://finance.technews.tw/2026/12/19/huawei-faces-hbm-bottleneck-in-ai-chip-production-expansion",
+              "date": "2026-12-19"
+            },
+            {
               "title": "Nvidia가 출하를 중단함에 따라 중국 Huawei는 고객에게 자체 HBM 메모리를 가져오라고 요청",
               "source": "tomshardware.com",
               "sourceClass": "authoritative-media",
@@ -28484,6 +28752,13 @@
               "sourceClass": "authoritative-media",
               "url": "https://www.digitimes.com/news/a20261218vl218/micron-nvidia-chips-accelerator-hbm.html",
               "date": "2026-12-18"
+            },
+            {
+              "title": "High-band memory capacity bottleneck avoidance by Kioxia and Nvidia",
+              "source": "blocksandfiles.com",
+              "sourceClass": "authoritative-media",
+              "url": "https://www.blocksandfiles.com/flash/2026/11/30/high-band-memory-capacity-bottleneck-avoidance-by-kioxia-and-nvidia/5313350",
+              "date": "2026-11-30"
             }
           ],
           "chipStage": "공식 플랫폼 공개",
@@ -30452,8 +30727,8 @@
           },
           "servesAccounts": [],
           "buyingCriteria": [],
-          "mentions": 1,
-          "sourceCount": 1,
+          "mentions": 0,
+          "sourceCount": 0,
           "officialEvidenceCount": 0,
           "weekly": [
             {
@@ -30486,7 +30761,7 @@
             },
             {
               "week": "2026-12-14",
-              "count": 1
+              "count": 0
             }
           ],
           "painAxes": [
@@ -30919,15 +31194,7 @@
             "status": "insufficient",
             "generations": []
           },
-          "evidenceStream": [
-            {
-              "title": "Solidigm",
-              "source": "amazon.com",
-              "sourceClass": "general-media",
-              "url": "https://www.amazon.com/stores/solidigm/page/fa106b42-cf81-45d7-93e4-cbf31a482ad5",
-              "date": "2026-12-17"
-            }
-          ],
+          "evidenceStream": [],
           "chipStage": "Trainium4 · NVHBM 공동 설계",
           "stageLedger": {
             "stage": "DESIGN",
@@ -33411,8 +33678,8 @@
           },
           "servesAccounts": [],
           "buyingCriteria": [],
-          "mentions": 0,
-          "sourceCount": 0,
+          "mentions": 1,
+          "sourceCount": 1,
           "officialEvidenceCount": 0,
           "weekly": [
             {
@@ -33445,7 +33712,7 @@
             },
             {
               "week": "2026-12-14",
-              "count": 0
+              "count": 1
             }
           ],
           "painAxes": [
@@ -33878,7 +34145,15 @@
             "status": "insufficient",
             "generations": []
           },
-          "evidenceStream": [],
+          "evidenceStream": [
+            {
+              "title": "수십억 달러의 보조금 너머: 애플과 마이크론이 아시아산 메모리에 대한 미국의 의존도를 깨뜨릴 수 있을까?",
+              "source": "digitimes.com",
+              "sourceClass": "authoritative-media",
+              "url": "https://www.digitimes.com/news/a20261218vl220/micron-apple-manufacturing-production-packaging.html",
+              "date": "2026-12-19"
+            }
+          ],
           "chipStage": "공식 인프라 공개",
           "stageLedger": {
             "stage": "UNVERIFIED",
@@ -33978,8 +34253,8 @@
             "source": "Marvell Custom ASIC",
             "url": "https://www.marvell.com/products/custom-asic.html"
           },
-          "mentions": 0,
-          "sourceCount": 0,
+          "mentions": 1,
+          "sourceCount": 1,
           "officialEvidenceCount": 0,
           "weekly": [
             {
@@ -34000,7 +34275,7 @@
             },
             {
               "week": "2026-11-23",
-              "count": 0
+              "count": 1
             },
             {
               "week": "2026-11-30",
@@ -34445,7 +34720,15 @@
             "status": "insufficient",
             "generations": []
           },
-          "evidenceStream": [],
+          "evidenceStream": [
+            {
+              "title": "Jensen Huang이 NVIDIA로 복귀, HBM 매진 | 칩 관찰자",
+              "source": "TechInsights",
+              "sourceClass": "news",
+              "url": "https://www.techinsights.com/chip-observer/november-2026",
+              "date": "2026-11-23"
+            }
+          ],
           "chipStage": "공식 Custom ASIC 플랫폼",
           "stageLedger": {
             "stage": "UNVERIFIED",
@@ -38442,8 +38725,8 @@
             "minMentions": 2,
             "minSources": 2
           },
-          "mentions": 1,
-          "sourceCount": 1,
+          "mentions": 0,
+          "sourceCount": 0,
           "weekly": [
             {
               "week": "2026-10-26",
@@ -38475,20 +38758,9 @@
             },
             {
               "week": "2026-12-14",
-              "count": 1
+              "count": 0
             }
           ],
-          "latest": {
-            "id": "ecb11c02886d9d8bba54",
-            "title": "대만은 미국 EDA 면제에서 제외됩니까? MOEA는 이를 수출 통제 파트너라고 부릅니다",
-            "summary": "The US Department of Commerce on December 15, 2026, added key software and technologies related to quantum computing and semiconductors to its export controls. Backside power delivery-related EDA software and process technology relevant to Taiwan was not exempted, with Taiwan's Ministry of Economic Affairs (MOEA) saying Taiwan is classified as an export-control partner under the US Export Administration Regulations (EAR) but is not eligible for export license exceptions because it is not a member of the Wassenaar Arrangement or NATO",
-            "text": "digitimes.com aidemand taiwan excluded from us eda exemption? moea calls it an export-control partner the us department of commerce on december 15, 2026, added key software and technologies related to quantum computing and semiconductors to its export controls. backside power delivery-related eda software and process technology relevant to taiwan was not exempted, with taiwan's ministry of economic affairs (moea) saying taiwan is classified as an export-control partner under the us export administration regulations (ear) but is not eligible for export license exceptions because it is not a member of the wassenaar arrangement or nato. 대만은 미국 eda 면제에서 제외됩니까? moea는 이를 수출 통제 파트너라고 부릅니다 · the us department of commerce on december 15, 2026, added key software and technologies related to quantum computing and semiconductors to its export controls. backside power delivery-related eda software and process technology relevant to taiwan was not exempted, with taiwan's ministry of economic affairs (moea) saying taiwan is classified as an export-control partner under the us export administration regulations (ear) but is not eligible for export license exceptions because it is not a member of the wassenaar arrangement or nato",
-            "source": "digitimes.com",
-            "sourceClass": "authoritative-media",
-            "origin": "live-crawl",
-            "url": "https://www.digitimes.com/news/a20261218pd200/taiwan-moea-eda-software-2026.html",
-            "date": "2026-12-18"
-          },
           "status": "monitoring",
           "evidenceStatus": "insufficient",
           "evidenceLabel": "MONITORING",
@@ -38688,8 +38960,8 @@
             "minMentions": 2,
             "minSources": 2
           },
-          "mentions": 0,
-          "sourceCount": 0,
+          "mentions": 2,
+          "sourceCount": 2,
           "weekly": [
             {
               "week": "2026-10-26",
@@ -38713,20 +38985,30 @@
             },
             {
               "week": "2026-11-30",
-              "count": 0
+              "count": 1
             },
             {
               "week": "2026-12-07",
-              "count": 0
+              "count": 1
             },
             {
               "week": "2026-12-14",
               "count": 0
             }
           ],
-          "status": "monitoring",
-          "evidenceStatus": "insufficient",
-          "evidenceLabel": "MONITORING",
+          "latest": {
+            "id": "2026-12-08:66",
+            "title": "Q3 NAND revenue up 25% QoQ to $86bn",
+            "text": "electronics weekly q3 nand revenue up 25% qoq to $86bn - electronics weekly q3 nand revenue for the top five producers grew 25.2% qoq to top $86.25 billion, according to trendforce. evolving ai inference architectures and the widespread adoption of agentic ai applications [&hellip;] q3 nand revenue up 25% qoq to $86bn - electronics weekly",
+            "source": "Electronics Weekly",
+            "sourceClass": "news",
+            "origin": "live-crawl",
+            "url": "https://www.electronicsweekly.com/news/business/q3-nand-revenue-up-25-qoq-to-86bn-2026-12",
+            "date": "2026-12-08"
+          },
+          "status": "opportunity-candidate",
+          "evidenceStatus": "cross-checked",
+          "evidenceLabel": "2-SOURCE SIGNAL",
           "translation": {
             "ruleId": "Agentic Inference",
             "systemShift": "도구 호출·재검색·다단계 추론 반복 → 세션당 활성 Context 확대",
@@ -38735,6 +39017,12 @@
             "stage": "POC",
             "gate": "Cache Hit · Bytes/Task · Cost/Successful Task",
             "status": "approved-rule"
+          },
+          "source": {
+            "name": "Electronics Weekly",
+            "url": "https://www.electronicsweekly.com/news/business/q3-nand-revenue-up-25-qoq-to-86bn-2026-12",
+            "asOf": "2026-12-08",
+            "sourceClass": "news"
           }
         },
         {
@@ -38843,8 +39131,8 @@
             "minMentions": 2,
             "minSources": 2
           },
-          "mentions": 1,
-          "sourceCount": 1,
+          "mentions": 2,
+          "sourceCount": 2,
           "weekly": [
             {
               "week": "2026-10-26",
@@ -38868,7 +39156,7 @@
             },
             {
               "week": "2026-11-30",
-              "count": 0
+              "count": 1
             },
             {
               "week": "2026-12-07",
@@ -38890,9 +39178,9 @@
             "url": "https://www.digitimes.com/news/a20261218vl215/samsung-demand-dram-hbm-capacity.html",
             "date": "2026-12-18"
           },
-          "status": "monitoring",
-          "evidenceStatus": "insufficient",
-          "evidenceLabel": "MONITORING",
+          "status": "opportunity-candidate",
+          "evidenceStatus": "cross-checked",
+          "evidenceLabel": "2-SOURCE SIGNAL",
           "translation": {
             "ruleId": "Long Context",
             "systemShift": "컨텍스트 길이 증가가 용량 요구를 선형 이상으로 밀어올림",
@@ -38901,6 +39189,12 @@
             "stage": "POC",
             "gate": "Capacity/$ · TTFT",
             "status": "approved-rule"
+          },
+          "source": {
+            "name": "digitimes.com",
+            "url": "https://www.digitimes.com/news/a20261218vl215/samsung-demand-dram-hbm-capacity.html",
+            "asOf": "2026-12-18",
+            "sourceClass": "authoritative-media"
           }
         },
         {
@@ -39214,7 +39508,198 @@
       "horizonPortfolio": [
         {
           "horizon": "H1",
-          "items": []
+          "items": [
+            {
+              "id": "agentic-inference",
+              "label": "AGENTIC INFERENCE",
+              "horizon": "H1",
+              "aliases": [
+                "agentic AI",
+                "agentic inference",
+                "AI agent",
+                "tool calling",
+                "multi-step reasoning",
+                "reasoning AI"
+              ],
+              "memoryMapKeys": [
+                "Agentic Inference",
+                "Context Caching"
+              ],
+              "painAxisIds": [
+                "capacity",
+                "power-thermal"
+              ],
+              "productIds": [
+                "custom-hbm",
+                "ai-d-b",
+                "ai-n-d"
+              ],
+              "promotionRule": {
+                "minMentions": 2,
+                "minSources": 2
+              },
+              "mentions": 2,
+              "sourceCount": 2,
+              "weekly": [
+                {
+                  "week": "2026-10-26",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-02",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-09",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-16",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-23",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-30",
+                  "count": 1
+                },
+                {
+                  "week": "2026-12-07",
+                  "count": 1
+                },
+                {
+                  "week": "2026-12-14",
+                  "count": 0
+                }
+              ],
+              "latest": {
+                "id": "2026-12-08:66",
+                "title": "Q3 NAND revenue up 25% QoQ to $86bn",
+                "text": "electronics weekly q3 nand revenue up 25% qoq to $86bn - electronics weekly q3 nand revenue for the top five producers grew 25.2% qoq to top $86.25 billion, according to trendforce. evolving ai inference architectures and the widespread adoption of agentic ai applications [&hellip;] q3 nand revenue up 25% qoq to $86bn - electronics weekly",
+                "source": "Electronics Weekly",
+                "sourceClass": "news",
+                "origin": "live-crawl",
+                "url": "https://www.electronicsweekly.com/news/business/q3-nand-revenue-up-25-qoq-to-86bn-2026-12",
+                "date": "2026-12-08"
+              },
+              "status": "opportunity-candidate",
+              "evidenceStatus": "cross-checked",
+              "evidenceLabel": "2-SOURCE SIGNAL",
+              "translation": {
+                "ruleId": "Agentic Inference",
+                "systemShift": "도구 호출·재검색·다단계 추론 반복 → 세션당 활성 Context 확대",
+                "memoryNeed": "KV Cache 재사용·장기 세션 보존·Hot/Warm 데이터 계층화",
+                "productAxis": "HBM · AI-DRAM · AI-NAND",
+                "stage": "POC",
+                "gate": "Cache Hit · Bytes/Task · Cost/Successful Task",
+                "status": "approved-rule"
+              },
+              "source": {
+                "name": "Electronics Weekly",
+                "url": "https://www.electronicsweekly.com/news/business/q3-nand-revenue-up-25-qoq-to-86bn-2026-12",
+                "asOf": "2026-12-08",
+                "sourceClass": "news"
+              }
+            },
+            {
+              "id": "long-context-kv",
+              "label": "LONG CONTEXT · KV CACHE",
+              "horizon": "H1",
+              "aliases": [
+                "long context",
+                "long-context",
+                "KV cache",
+                "context caching",
+                "prefix cache",
+                "롱 컨텍스트"
+              ],
+              "memoryMapKeys": [
+                "Long Context",
+                "KV Cache",
+                "Context Caching"
+              ],
+              "painAxisIds": [
+                "capacity",
+                "bandwidth"
+              ],
+              "productIds": [
+                "custom-hbm",
+                "ai-d-b",
+                "ai-d-e"
+              ],
+              "promotionRule": {
+                "minMentions": 2,
+                "minSources": 2
+              },
+              "mentions": 2,
+              "sourceCount": 2,
+              "weekly": [
+                {
+                  "week": "2026-10-26",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-02",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-09",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-16",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-23",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-30",
+                  "count": 1
+                },
+                {
+                  "week": "2026-12-07",
+                  "count": 0
+                },
+                {
+                  "week": "2026-12-14",
+                  "count": 1
+                }
+              ],
+              "latest": {
+                "id": "9d4c5f07a15bc3972153",
+                "title": "삼성 “KV 캐시 수요 연간 150% 증가할 것”",
+                "summary": "삼성전자는 인공지능(AI) 추론 워크로드가 더욱 복잡해짐에 따라 키값(KV) 캐시 용량에 대한 수요가 연간 150% 증가해 고대역폭메모리(HBM)를 넘어 저전력 D램과 낸드플래시에 새로운 기회가 창출될 것으로 기대하고 있음",
+                "text": "digitimes.com nand samsung says kv cache demand could rise 150% a year samsung electronics expects demand for key-value (kv) cache capacity to rise 150% annually as artificial intelligence (ai) inference workloads become more complex, creating new opportunities for low-power dram and nand flash beyond high-bandwidth memory (hbm). 삼성 “kv 캐시 수요 연간 150% 증가할 것” 삼성전자는 인공지능(ai) 추론 워크로드가 더욱 복잡해짐에 따라 키값(kv) 캐시 용량에 대한 수요가 연간 150% 증가해 고대역폭메모리(hbm)를 넘어 저전력 d램과 낸드플래시에 새로운 기회가 창출될 것으로 기대하고 있음",
+                "source": "digitimes.com",
+                "sourceClass": "authoritative-media",
+                "origin": "live-crawl",
+                "url": "https://www.digitimes.com/news/a20261218vl215/samsung-demand-dram-hbm-capacity.html",
+                "date": "2026-12-18"
+              },
+              "status": "opportunity-candidate",
+              "evidenceStatus": "cross-checked",
+              "evidenceLabel": "2-SOURCE SIGNAL",
+              "translation": {
+                "ruleId": "Long Context",
+                "systemShift": "컨텍스트 길이 증가가 용량 요구를 선형 이상으로 밀어올림",
+                "memoryNeed": "CPU DRAM 또는 새로운 Memory Tier",
+                "productAxis": "AI-DRAM · CXL · AI-NAND",
+                "stage": "POC",
+                "gate": "Capacity/$ · TTFT",
+                "status": "approved-rule"
+              },
+              "source": {
+                "name": "digitimes.com",
+                "url": "https://www.digitimes.com/news/a20261218vl215/samsung-demand-dram-hbm-capacity.html",
+                "asOf": "2026-12-18",
+                "sourceClass": "authoritative-media"
+              }
+            }
+          ]
         },
         {
           "horizon": "H2",
@@ -39227,12 +39712,36 @@
       ],
       "whatChanged": {
         "windowDays": 7,
-        "generatedAt": "2026-12-18T21:42:44.338Z",
-        "items": [],
-        "newItems": [],
-        "newCount": 0,
-        "recentIds": [],
-        "counts": {}
+        "generatedAt": "2026-12-19T03:34:45.065Z",
+        "items": [
+          {
+            "id": "opportunity:long-context-kv:2026-12-18:https-www-digitimes-com-news-a20261218vl215-samsung-demand-dram-hbm-capacity-html",
+            "kind": "opportunity-candidate",
+            "headline": "LONG CONTEXT · KV CACHE · H1 기회 후보",
+            "asOf": "2026-12-18",
+            "source": "digitimes.com",
+            "sourceUrl": "https://www.digitimes.com/news/a20261218vl215/samsung-demand-dram-hbm-capacity.html",
+            "isNew": true
+          }
+        ],
+        "newItems": [
+          {
+            "id": "opportunity:long-context-kv:2026-12-18:https-www-digitimes-com-news-a20261218vl215-samsung-demand-dram-hbm-capacity-html",
+            "kind": "opportunity-candidate",
+            "headline": "LONG CONTEXT · KV CACHE · H1 기회 후보",
+            "asOf": "2026-12-18",
+            "source": "digitimes.com",
+            "sourceUrl": "https://www.digitimes.com/news/a20261218vl215/samsung-demand-dram-hbm-capacity.html",
+            "isNew": true
+          }
+        ],
+        "newCount": 1,
+        "recentIds": [
+          "opportunity:long-context-kv:2026-12-18:https-www-digitimes-com-news-a20261218vl215-samsung-demand-dram-hbm-capacity-html"
+        ],
+        "counts": {
+          "opportunity-candidate": 1
+        }
       },
       "roadmap90d": [
         {
@@ -39345,6 +39854,48 @@
     "disclosure": "전략 플레이북 · 실제 고객 성과가 아닌 공개 근거 기반 검증 가설",
     "reports": [
       {
+        "title": "AI의 메모리가 GPU를 능가할 때: Micron의 130억 달러 SSD 사업 뒤에 숨은 기회",
+        "summary": "인공 지능(AI)의 다음 주요 효율성 혁신이 모델의 사고 속도를 높이는 것이 아니라 이전 계산을 저장하고 검색하는 더 저렴한 방법을 찾는 데서 나온다면 어떨까요?",
+        "url": "https://www.digitimes.com/news/a20261218VL221/micron-efficiency-ssd-business-nand.html",
+        "source": "digitimes.com",
+        "publishedAt": "2026-12-19",
+        "sourceClass": "authoritative-media",
+        "evidenceLevel": "Watch",
+        "topics": [
+          {
+            "id": "rag",
+            "label": "RAG / VECTOR"
+          },
+          {
+            "id": "accelerator",
+            "label": "ACCELERATOR / MEMORY"
+          }
+        ],
+        "freshness": "fresh",
+        "ageDays": 0
+      },
+      {
+        "title": "삼성은 V10 투자 지연 속에서 더 빠른 V8, V9 NAND를 계획하고 있는 것으로 알려졌음",
+        "summary": "Samsung Electronics is reportedly developing faster versions of its eighth- and ninth-generation NAND flash chips to meet demand for high-performance storage as large-scale invest…",
+        "url": "https://www.digitimes.com/news/a20261216VL219/samsung-nand-investment-equipment-technology.html",
+        "source": "digitimes.com",
+        "publishedAt": "2026-12-19",
+        "sourceClass": "authoritative-media",
+        "evidenceLevel": "Watch",
+        "topics": [
+          {
+            "id": "rag",
+            "label": "RAG / VECTOR"
+          },
+          {
+            "id": "accelerator",
+            "label": "ACCELERATOR / MEMORY"
+          }
+        ],
+        "freshness": "fresh",
+        "ageDays": 0
+      },
+      {
         "title": "삼성 “KV 캐시 수요 연간 150% 증가할 것”",
         "summary": "삼성전자는 인공지능(AI) 추론 워크로드가 더욱 복잡해짐에 따라 키값(KV) 캐시 용량에 대한 수요가 연간 150% 증가해 고대역폭메모리(HBM)를 넘어 저전력 D램과 낸드플래시에 새로운 기회가 창출될 것으로 기대하고 있음",
         "url": "https://www.digitimes.com/news/a20261218VL215/samsung-demand-dram-hbm-capacity.html",
@@ -39366,11 +39917,10 @@
         "ageDays": 1
       },
       {
-        "title": "Micron은 메모리 가격 인상으로 인해 621% 상승한 후 눈에 띄는 86.7%의 총 마진을 달성",
-        "summary": "Micron은 2027년까지 공식적으로 매진되었으며 아직 RAM 및 스토리지 부족으로 인해 터널 끝에서 빛이 보이지 않음",
-        "url": "https://www.tomshardware.com/pc-components/dram/micron-hits-an-eye-watering-86-7-percent-gross-margin-after-a-621-percent-jump-driven-by-increased-memory-pricing-company-is-already-sold-out-for-2027-and-half-of-2028",
-        "source": "tomshardware.com",
-        "publishedAt": "2026-12-18",
+        "title": "중국 주요 기술 기업, 장기 메모리 계약 재협상 요구, Lu Xingzhi: 한국 메이저 기업의 수급 우위가 도전에 직면할 수 있음",
+        "url": "https://finance.technews.tw/2026/12/19/major-chinese-tech-firms-seek-to-renegotiate-long-term-memory-contracts/",
+        "source": "finance.technews.tw",
+        "publishedAt": "2026-12-19",
         "sourceClass": "authoritative-media",
         "evidenceLevel": "Watch",
         "topics": [
@@ -39380,14 +39930,14 @@
           }
         ],
         "freshness": "fresh",
-        "ageDays": 1
+        "ageDays": 0
       },
       {
-        "title": "Nvidia가 출하를 중단함에 따라 중국 Huawei는 고객에게 자체 HBM 메모리를 가져오라고 요청",
-        "summary": "이러한 움직임은 수출 규정을 준수하는 Nvidia 칩의 공급이 강화됨에 따라 이루어졌음",
-        "url": "https://www.tomshardware.com/tech-industry/semiconductors/chinas-huawei-asks-customers-to-bring-their-own-hbm-memory-as-nvidia-pauses-shipments-targets-2-million-ai-chip-deliveries-but-chinas-homegrown-hbm3e-production-only-enough-for-800-000",
-        "source": "tomshardware.com",
-        "publishedAt": "2026-12-18",
+        "title": "Huawei의 AI 칩 확장으로 인해 HBM 병목 현상이 발생하여 고객은 자체 메모리를 가져와야 합니다",
+        "summary": "미국이 중국 고대역폭 메모리(HBM)에 대한 수출 통제를 계속 강화하고 엔비디아의 일부 호환 AI 칩 중국 시장 출하가 차단되면서 중국 기술 대기업 화웨이가 AI 칩 생산 능력을 적극적으로 확대하고 있지만 키 메모리 공급이 부족하다는 큰 난관에 직면해 있음",
+        "url": "https://finance.technews.tw/2026/12/19/huawei-faces-hbm-bottleneck-in-ai-chip-production-expansion/",
+        "source": "finance.technews.tw",
+        "publishedAt": "2026-12-19",
         "sourceClass": "authoritative-media",
         "evidenceLevel": "Watch",
         "topics": [
@@ -39397,48 +39947,14 @@
           }
         ],
         "freshness": "fresh",
-        "ageDays": 1
+        "ageDays": 0
       },
       {
-        "title": "중국 AI 하이퍼스케일러는 장기적인 약속에 따라 메모리 구매를 줄이려고 합니다",
-        "summary": "CXMT와 YMTC가 생산량을 늘리면서 중국 하이퍼스케일 업체들의 3D NAND와 DRAM 수요가 감소하고 있음 · 하지만 이것이 중국의 메모리 가격을 낮출 수 있을까?",
-        "url": "https://www.tomshardware.com/pc-components/dram/chinese-ai-hyperscalers-seek-to-reduce-memory-purchases-under-long-term-commitments-3d-nand-and-dram-demand-sinks-due-to-tight-us-chip-export-restrictions",
-        "source": "tomshardware.com",
-        "publishedAt": "2026-12-18",
-        "sourceClass": "authoritative-media",
-        "evidenceLevel": "Watch",
-        "topics": [
-          {
-            "id": "accelerator",
-            "label": "ACCELERATOR / MEMORY"
-          }
-        ],
-        "freshness": "fresh",
-        "ageDays": 1
-      },
-      {
-        "title": "Node.js 26에는 JSON 구문 분석에 심각한 취약점이 있어 원격 공격자가 로그인하지 않고 애플리케이션을 중단시킬 수 있음",
-        "summary": "12월 17일, Node.js 프로젝트는 JavaScript 엔진 V8의 주요 취약점 CVE-2026-143945를 공개 · 문제는 특정 잘못된 JSON 데이터를 처리할 때 메모리 손상을 일으킬 수 있는 Node.js의 내장 JSON.parse() 함수에 있음 · 이로 인해 공격자는 로그인이나 권한 획득 없이 애플리케이…",
-        "url": "https://www.ithome.com.tw/news/181462",
-        "source": "ithome.com.tw",
-        "publishedAt": "2026-12-18",
-        "sourceClass": "authoritative-media",
-        "evidenceLevel": "Watch",
-        "topics": [
-          {
-            "id": "accelerator",
-            "label": "ACCELERATOR / MEMORY"
-          }
-        ],
-        "freshness": "fresh",
-        "ageDays": 1
-      },
-      {
-        "title": "마이크론은 중국 기반 고객과 전략적 메모리 거래가 없다고 밝혔음",
-        "summary": "마이크론 테크놀로지는 중국 기반 고객과 전략적 고객 계약(SCA)이 없다고 밝혔음 · 중국의 거대 기술 기업들이 삼성전자, SKHY와의 다년 계약에 따라 메모리 구매 약속을 줄이려고 하는 것으로 알려졌음",
-        "url": "https://www.digitimes.com/news/a20261218VL225/micron-earnings-2027-demand-samsung.html",
+        "title": "수십억 달러의 보조금 너머: 애플과 마이크론이 아시아산 메모리에 대한 미국의 의존도를 깨뜨릴 수 있을까?",
+        "summary": "미국의 반도체 제조 능력을 재건하려는 워싱턴의 야망은 점점 더 고급 논리 칩을 넘어 현대 기술 생태계의 또 다른 필수 구성 요소인 메모리로 옮겨가고 있음",
+        "url": "https://www.digitimes.com/news/a20261218VL220/micron-apple-manufacturing-production-packaging.html",
         "source": "digitimes.com",
-        "publishedAt": "2026-12-18",
+        "publishedAt": "2026-12-19",
         "sourceClass": "authoritative-media",
         "evidenceLevel": "Watch",
         "topics": [
@@ -39448,7 +39964,7 @@
           }
         ],
         "freshness": "fresh",
-        "ageDays": 1
+        "ageDays": 0
       }
     ],
     "reportPolicy": {
@@ -39735,8 +40251,8 @@
       },
       "enabled": true
     },
-    "runId": "50391905490",
-    "generatedAt": "2026-12-18T21:44:09.049Z",
+    "runId": "50436567093",
+    "generatedAt": "2026-12-19T03:36:13.923Z",
     "liveEvidenceCount": 3,
     "automation": {
       "taxonomy": "three-pillar-mece",
@@ -40074,8 +40590,8 @@
         "gate": "Thermal · Reliability · Density · Supply · Commercial Ramp"
       }
     ],
-    "runId": "50391905490",
-    "generatedAt": "2026-12-18T21:44:09.049Z",
+    "runId": "50436567093",
+    "generatedAt": "2026-12-19T03:36:13.923Z",
     "sources": [
       {
         "id": "skhynix-dtf-2026",
@@ -40847,8 +41363,8 @@
       "scheduleHours": 6,
       "failClosed": true
     },
-    "generatedAt": "2026-12-18T21:44:09.049Z",
-    "runId": "50391905490"
+    "generatedAt": "2026-12-19T03:36:13.923Z",
+    "runId": "50436567093"
   },
   "workloadOptimization": {
     "title": "Data Center Workload Optimization · Bottleneck-to-PoC",
@@ -41089,7 +41605,7 @@
         "근거 없는 답변율"
       ],
       "liveControl": {
-        "freshnessScore": 88.3,
+        "freshnessScore": 88.6,
         "freshnessStatus": "current",
         "retrievalStatus": "pass",
         "citationCoveragePct": 100,
@@ -41231,8 +41747,8 @@
       }
     ],
     "currentSignals": [],
-    "generatedAt": "2026-12-18T21:44:09.049Z",
-    "runId": "50391905490"
+    "generatedAt": "2026-12-19T03:36:13.923Z",
+    "runId": "50436567093"
   },
   "agentCouncil": {
     "title": "AI Infra Planning Agent Council",
@@ -41267,7 +41783,7 @@
           "evidenceLevel": "Reported",
           "sourceClass": "authoritative-media"
         },
-        "evidenceCount": 7,
+        "evidenceCount": 9,
         "signals": [
           [
             "Reported · AUTHORITATIVE-MEDIA",
@@ -41405,7 +41921,7 @@
           "evidenceLevel": "Watch",
           "sourceClass": "authoritative-media"
         },
-        "evidenceCount": 7,
+        "evidenceCount": 8,
         "signals": [
           [
             "Watch · AUTHORITATIVE-MEDIA",
@@ -41535,9 +42051,9 @@
           "pending": true,
           "title": "eSSD를 AI 추론의 독립 성장축으로 운영",
           "summary": "RAG의 Index·Cache·Document 경로에서 DRAM/CXL과 TLC/QLC eSSD를 어떻게 배치해야 P99 · 신뢰성·Cost/Query가 개선되는가?",
-          "publishedAt": "2026-12-18T21:44:09.049Z"
+          "publishedAt": "2026-12-19T03:36:13.923Z"
         },
-        "evidenceCount": 11,
+        "evidenceCount": 16,
         "signals": [
           [
             "EXECUTIVE DECISION",
@@ -41658,11 +42174,11 @@
           "pending": true,
           "title": "DRAM·범용 가격",
           "summary": "DDR4 16Gb (2Gx8) 3200의 누적 변동률은 관측 구간 또는 이상치 검증이 필요해 의사결정 수치로 사용하지 않음",
-          "publishedAt": "2026-12-18T21:44:09.049Z",
+          "publishedAt": "2026-12-19T03:36:13.923Z",
           "evidenceLevel": "Watch",
           "sourceClass": "unclassified"
         },
-        "evidenceCount": 11,
+        "evidenceCount": 12,
         "signals": [
           [
             "EXECUTIVE DECISION",
@@ -41788,7 +42304,7 @@
           "evidenceLevel": "Watch",
           "sourceClass": "authoritative-media"
         },
-        "evidenceCount": 7,
+        "evidenceCount": 8,
         "signals": [
           [
             "Watch · AUTHORITATIVE-MEDIA",
@@ -41920,9 +42436,9 @@
           "pending": true,
           "title": "검증 결과를 반복 가능한 공동사업 패키지로 전환",
           "summary": "AI 개발사·데이터센터·OEM·컨설팅 파트너를 어떤 RACI로 묶어 Pain 진단부터 Qualification·반복주문까지 연결할 것인가?",
-          "publishedAt": "2026-12-18T21:44:09.049Z"
+          "publishedAt": "2026-12-19T03:36:13.923Z"
         },
-        "evidenceCount": 7,
+        "evidenceCount": 8,
         "signals": [
           [
             "EXECUTIVE DECISION",
