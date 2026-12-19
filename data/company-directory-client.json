@@ -1,8 +1,8 @@
 {
   "schemaVersion": "1.0",
   "clientArtifact": true,
-  "runId": "50501784594",
-  "generatedAt": "2026-12-19T15:18:20.441Z",
+  "runId": "50538086036",
+  "generatedAt": "2026-12-19T21:09:25.821Z",
   "automation": {
     "registry": "data/accounts.json",
     "companyFacts": "data/company-intelligence.json",
@@ -4511,13 +4511,6 @@
           "sourceClass": "public",
           "url": "https://nvidianews.nvidia.com/news/aws-and-nvidia-to-deliver-2-million-additional-gpus-and-next-generation-infrastructure-for-agentic-and-physical-ai",
           "date": "2026-05-20"
-        },
-        {
-          "title": "Solidigm",
-          "source": "amazon.com",
-          "sourceClass": "general-media",
-          "url": "https://www.amazon.com/stores/solidigm/page/fa106b42-cf81-45d7-93e4-cbf31a482ad5",
-          "date": "2026-12-17"
         }
       ],
       "sources": [
@@ -5284,7 +5277,17 @@
             "sourceId": "apple-pcc-expanding-2026"
           }
         ],
-        "painAxes": [],
+        "painAxes": [
+          {
+            "id": "power-thermal",
+            "label": "전력·열",
+            "mentions": 1,
+            "trend": "up",
+            "productIds": [
+              "ai-d-o"
+            ]
+          }
+        ],
         "supplierRelations": [],
         "decisionFocus": []
       },
@@ -5343,9 +5346,13 @@
       },
       "executiveLens": {
         "question": "Workload Placement · Energy/Task · Privacy · On-device 용량",
-        "painSignals": [],
+        "painSignals": [
+          "전력·열"
+        ],
         "riskSignals": [],
-        "recommendedProducts": [],
+        "recommendedProducts": [
+          "ai-d-o"
+        ],
         "actions": [
           {
             "phase": "DIAGNOSE",
@@ -5584,6 +5591,13 @@
         "statements": []
       },
       "evidence": [
+        {
+          "title": "Apple, 이중 의미를 지닌 공급망 이동에서 미국산 메모리 부문에서 Micron과 협력",
+          "source": "digitimes.com",
+          "sourceClass": "authoritative-media",
+          "url": "https://www.digitimes.com/news/a20261218pd236/apple-micron-supply-chain-partnership-5g.html",
+          "date": "2026-12-19"
+        },
         {
           "title": "수십억 달러의 보조금 너머: 애플과 마이크론이 아시아산 메모리에 대한 미국의 의존도를 깨뜨릴 수 있을까?",
           "source": "digitimes.com",
@@ -13024,6 +13038,13 @@
         "basis": "기준선"
       },
       "evidence": [
+        {
+          "title": "폭스콘 인터뷰 3부: 대만은 양자의 TSMC가 될 수 있을까?",
+          "source": "digitimes.com",
+          "sourceClass": "authoritative-media",
+          "url": "https://www.digitimes.com/news/a20261214pd210/taiwan-investment-materials-hardware.html",
+          "date": "2026-12-19"
+        },
         {
           "title": "TSMC, Micron, ASE 확장으로 대만 팹 엔지니어링 공급업체가 미국 시장으로 진출",
           "source": "digitimes.com",
