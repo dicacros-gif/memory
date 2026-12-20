@@ -1,14 +1,14 @@
 {
   "schemaVersion": "1.1",
-  "runId": "50538086036",
-  "generatedAt": "2026-12-19T21:09:25.821Z",
-  "expiresAt": "2026-12-20T23:09:23.592Z",
+  "runId": "50571600114",
+  "generatedAt": "2026-12-20T03:01:12.515Z",
+  "expiresAt": "2026-12-21T05:01:10.163Z",
   "clientArtifact": true,
   "decisionIntelligence": {
     "schemaVersion": "1.3",
     "status": "pass",
-    "generatedAt": "2026-12-19T21:07:57.418Z",
-    "runId": "50538086036",
+    "generatedAt": "2026-12-20T02:59:43.362Z",
+    "runId": "50571600114",
     "refreshTrigger": "full",
     "metrics": [
       {
@@ -121,30 +121,6 @@
       }
     ],
     "eventTriggers": [
-      {
-        "id": "dff57348873b43ac1df8",
-        "ruleId": "partner-codesign",
-        "label": "Customer·Foundry Co-Design",
-        "priority": "immediate",
-        "sourceId": "llm-serving-systems-research",
-        "source": "LLM Serving Systems Research",
-        "sourceClass": "research",
-        "title": "[2309.06180] Efficient Memory Management for Large Language Model Serving with PagedAttention",
-        "url": "https://arxiv.org/abs/2309.06180",
-        "changed": true
-      },
-      {
-        "id": "eb4f168190781a3a450f",
-        "ruleId": "customer-silicon-roadmap",
-        "label": "Customer Silicon · Memory Requirement",
-        "priority": "immediate",
-        "sourceId": "llm-serving-systems-research",
-        "source": "LLM Serving Systems Research",
-        "sourceClass": "research",
-        "title": "[2309.06180] Efficient Memory Management for Large Language Model Serving with PagedAttention",
-        "url": "https://arxiv.org/abs/2309.06180",
-        "changed": true
-      },
       {
         "id": "e550fd119fddd4b4cc7d",
         "ruleId": "earnings-release",
@@ -274,17 +250,43 @@
         "url": "https://www.marvell.com/blogs/accelerating-ai-infrastructure-marvell-structera-sk-hynix-cxl-memory.html",
         "publishedAt": "2026-08-05",
         "changed": false
+      },
+      {
+        "id": "4906727cdb233c39d0bb",
+        "ruleId": "hbf-standardization-stage",
+        "label": "HBF Standard → Lighthouse PoC",
+        "priority": "immediate",
+        "sourceId": "skhynix-newsroom",
+        "source": "SK hynix Newsroom",
+        "sourceClass": "official",
+        "title": "SK hynix Unveils First HBF Standard Specifications with Sandisk, Presenting AI Memory Solutions at ‘FMS 2026’",
+        "url": "https://news.skhynix.com/en/hbf-at-fms-2026",
+        "publishedAt": "2026-08-04",
+        "changed": false
+      },
+      {
+        "id": "12accdfd6e76576ee155",
+        "ruleId": "partner-codesign",
+        "label": "Customer·Foundry Co-Design",
+        "priority": "immediate",
+        "sourceId": "skhynix-newsroom",
+        "source": "SK hynix Newsroom",
+        "sourceClass": "official",
+        "title": "SK hynix Unveils First HBF Standard Specifications with Sandisk, Presenting AI Memory Solutions at ‘FMS 2026’",
+        "url": "https://news.skhynix.com/en/hbf-at-fms-2026",
+        "publishedAt": "2026-08-04",
+        "changed": false
       }
     ],
     "claimEvents": {
       "schemaVersion": "1.1",
-      "generatedAt": "2026-12-19T21:07:57.418Z",
+      "generatedAt": "2026-12-20T02:59:43.362Z",
       "stats": {
-        "eligibleDocuments": 46,
-        "structuredEvents": 42,
-        "verifiedEvents": 37,
-        "currentStages": 32,
-        "newEvents": 0,
+        "eligibleDocuments": 47,
+        "structuredEvents": 43,
+        "verifiedEvents": 38,
+        "currentStages": 33,
+        "newEvents": 1,
         "contradictionReviews": 0
       },
       "events": [
@@ -825,17 +827,17 @@
       "state": "DECISION_READY",
       "funnel": {
         "sourceDocuments": 171,
-        "structuredEvents": 42,
-        "verifiedEvents": 37,
+        "structuredEvents": 43,
+        "verifiedEvents": 38,
         "decisionReadyBriefs": 4,
         "executionTrackingBriefs": 0
       },
       "sourceOperations": {
         "configured": 41,
-        "observed": 35,
+        "observed": 36,
         "useful": 30,
-        "observationRatePct": 85.4,
-        "usefulYieldPct": 85.7,
+        "observationRatePct": 87.8,
+        "usefulYieldPct": 83.3,
         "sources": [
           {
             "id": "counterpoint-hbm-quarterly-share",
@@ -854,8 +856,8 @@
             "refreshMode": "poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-19T21:07:52.687Z",
-            "lastUsefulObservationAt": "2026-12-19T21:07:52.687Z",
+            "lastSuccessAt": "2026-12-20T02:59:35.207Z",
+            "lastUsefulObservationAt": "2026-12-20T02:59:35.207Z",
             "usefulObservation": true,
             "eventYield": 4
           },
@@ -866,8 +868,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-19T21:07:52.687Z",
-            "lastUsefulObservationAt": "2026-12-19T21:07:52.687Z",
+            "lastSuccessAt": "2026-12-20T02:59:35.207Z",
+            "lastUsefulObservationAt": "2026-12-20T02:59:35.207Z",
             "usefulObservation": true,
             "eventYield": 0
           },
@@ -878,7 +880,7 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-19T21:07:52.687Z",
+            "lastSuccessAt": "2026-12-20T02:59:35.207Z",
             "usefulObservation": false,
             "eventYield": 0
           },
@@ -889,8 +891,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-19T21:07:52.687Z",
-            "lastUsefulObservationAt": "2026-12-19T21:07:52.687Z",
+            "lastSuccessAt": "2026-12-20T02:59:35.207Z",
+            "lastUsefulObservationAt": "2026-12-20T02:59:35.207Z",
             "usefulObservation": true,
             "eventYield": 1
           },
@@ -901,8 +903,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-19T21:07:52.687Z",
-            "lastUsefulObservationAt": "2026-12-19T21:07:52.687Z",
+            "lastSuccessAt": "2026-12-20T02:59:35.207Z",
+            "lastUsefulObservationAt": "2026-12-20T02:59:35.207Z",
             "usefulObservation": true,
             "eventYield": 2
           },
@@ -913,8 +915,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-19T21:07:52.687Z",
-            "lastUsefulObservationAt": "2026-12-19T21:07:52.687Z",
+            "lastSuccessAt": "2026-12-20T02:59:35.207Z",
+            "lastUsefulObservationAt": "2026-12-20T02:59:35.207Z",
             "usefulObservation": true,
             "eventYield": 1
           },
@@ -925,7 +927,7 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-19T21:07:52.687Z",
+            "lastSuccessAt": "2026-12-20T02:59:35.207Z",
             "usefulObservation": false,
             "eventYield": 0
           },
@@ -936,8 +938,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-19T21:07:52.687Z",
-            "lastUsefulObservationAt": "2026-12-19T21:07:52.687Z",
+            "lastSuccessAt": "2026-12-20T02:59:35.207Z",
+            "lastUsefulObservationAt": "2026-12-20T02:59:35.207Z",
             "usefulObservation": true,
             "eventYield": 3
           },
@@ -948,8 +950,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-19T21:07:52.687Z",
-            "lastUsefulObservationAt": "2026-12-19T21:07:52.687Z",
+            "lastSuccessAt": "2026-12-20T02:59:35.207Z",
+            "lastUsefulObservationAt": "2026-12-20T02:59:35.207Z",
             "usefulObservation": true,
             "eventYield": 1
           },
@@ -960,8 +962,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-19T21:07:52.687Z",
-            "lastUsefulObservationAt": "2026-12-19T21:07:52.687Z",
+            "lastSuccessAt": "2026-12-20T02:59:35.207Z",
+            "lastUsefulObservationAt": "2026-12-20T02:59:35.207Z",
             "usefulObservation": true,
             "eventYield": 1
           },
@@ -972,8 +974,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-19T21:07:52.687Z",
-            "lastUsefulObservationAt": "2026-12-19T21:07:52.687Z",
+            "lastSuccessAt": "2026-12-20T02:59:35.207Z",
+            "lastUsefulObservationAt": "2026-12-20T02:59:35.207Z",
             "usefulObservation": true,
             "eventYield": 2
           },
@@ -984,8 +986,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-19T21:07:52.687Z",
-            "lastUsefulObservationAt": "2026-12-19T21:07:52.687Z",
+            "lastSuccessAt": "2026-12-20T02:59:35.207Z",
+            "lastUsefulObservationAt": "2026-12-20T02:59:35.207Z",
             "usefulObservation": true,
             "eventYield": 2
           },
@@ -996,8 +998,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-19T21:07:52.687Z",
-            "lastUsefulObservationAt": "2026-12-19T21:07:52.687Z",
+            "lastSuccessAt": "2026-12-20T02:59:35.207Z",
+            "lastUsefulObservationAt": "2026-12-20T02:59:35.207Z",
             "usefulObservation": true,
             "eventYield": 3
           },
@@ -1008,8 +1010,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-19T21:07:52.687Z",
-            "lastUsefulObservationAt": "2026-12-19T21:07:52.687Z",
+            "lastSuccessAt": "2026-12-20T02:59:35.207Z",
+            "lastUsefulObservationAt": "2026-12-20T02:59:35.207Z",
             "usefulObservation": true,
             "eventYield": 1
           },
@@ -1020,8 +1022,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-19T21:07:52.687Z",
-            "lastUsefulObservationAt": "2026-12-19T21:07:52.687Z",
+            "lastSuccessAt": "2026-12-20T02:59:35.207Z",
+            "lastUsefulObservationAt": "2026-12-20T02:59:35.207Z",
             "usefulObservation": true,
             "eventYield": 1
           },
@@ -1032,7 +1034,7 @@
             "refreshMode": "poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-19T21:07:52.687Z",
+            "lastSuccessAt": "2026-12-20T02:59:35.207Z",
             "usefulObservation": false,
             "eventYield": 0
           },
@@ -1043,8 +1045,8 @@
             "refreshMode": "poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-19T21:07:52.687Z",
-            "lastUsefulObservationAt": "2026-12-19T21:07:52.687Z",
+            "lastSuccessAt": "2026-12-20T02:59:35.207Z",
+            "lastUsefulObservationAt": "2026-12-20T02:59:35.207Z",
             "usefulObservation": true,
             "eventYield": 2
           },
@@ -1053,11 +1055,12 @@
             "sourceId": "vllm-kv-offloading",
             "latencyClass": "knowledge",
             "refreshMode": "poll",
-            "transportStatus": "unavailable",
-            "attempts": 0,
-            "lastUsefulObservationAt": "2026-12-19T21:07:57.418Z",
+            "transportStatus": "fetched",
+            "attempts": 1,
+            "lastSuccessAt": "2026-12-20T02:59:35.207Z",
+            "lastUsefulObservationAt": "2026-12-20T02:59:35.207Z",
             "usefulObservation": true,
-            "eventYield": 0
+            "eventYield": 1
           },
           {
             "id": "llm-serving-systems-research",
@@ -1066,8 +1069,8 @@
             "refreshMode": "poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-19T21:07:52.687Z",
-            "lastUsefulObservationAt": "2026-12-19T21:07:52.687Z",
+            "lastSuccessAt": "2026-12-20T02:59:35.207Z",
+            "lastUsefulObservationAt": "2026-12-20T02:59:35.207Z",
             "usefulObservation": true,
             "eventYield": 0
           },
@@ -1078,8 +1081,8 @@
             "refreshMode": "poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-19T21:07:52.687Z",
-            "lastUsefulObservationAt": "2026-12-19T21:07:52.687Z",
+            "lastSuccessAt": "2026-12-20T02:59:35.207Z",
+            "lastUsefulObservationAt": "2026-12-20T02:59:35.207Z",
             "usefulObservation": true,
             "eventYield": 0
           },
@@ -1090,8 +1093,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-19T21:07:52.687Z",
-            "lastUsefulObservationAt": "2026-12-19T21:07:52.687Z",
+            "lastSuccessAt": "2026-12-20T02:59:35.207Z",
+            "lastUsefulObservationAt": "2026-12-20T02:59:35.207Z",
             "usefulObservation": true,
             "eventYield": 1
           },
@@ -1102,8 +1105,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-19T21:07:52.687Z",
-            "lastUsefulObservationAt": "2026-12-19T21:07:52.687Z",
+            "lastSuccessAt": "2026-12-20T02:59:35.207Z",
+            "lastUsefulObservationAt": "2026-12-20T02:59:35.207Z",
             "usefulObservation": true,
             "eventYield": 1
           },
@@ -1114,7 +1117,7 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-19T21:07:52.687Z",
+            "lastSuccessAt": "2026-12-20T02:59:35.207Z",
             "usefulObservation": false,
             "eventYield": 0
           },
@@ -1125,8 +1128,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-19T21:07:52.687Z",
-            "lastUsefulObservationAt": "2026-12-19T21:07:52.687Z",
+            "lastSuccessAt": "2026-12-20T02:59:35.207Z",
+            "lastUsefulObservationAt": "2026-12-20T02:59:35.207Z",
             "usefulObservation": true,
             "eventYield": 1
           },
@@ -1137,8 +1140,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-19T21:07:52.687Z",
-            "lastUsefulObservationAt": "2026-12-19T21:07:52.687Z",
+            "lastSuccessAt": "2026-12-20T02:59:35.207Z",
+            "lastUsefulObservationAt": "2026-12-20T02:59:35.207Z",
             "usefulObservation": true,
             "eventYield": 1
           },
@@ -1159,8 +1162,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-19T21:07:52.687Z",
-            "lastUsefulObservationAt": "2026-12-19T21:07:52.687Z",
+            "lastSuccessAt": "2026-12-20T02:59:35.207Z",
+            "lastUsefulObservationAt": "2026-12-20T02:59:35.207Z",
             "usefulObservation": true,
             "eventYield": 1
           },
@@ -1171,7 +1174,7 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched-metadata",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-19T21:07:52.687Z",
+            "lastSuccessAt": "2026-12-20T02:59:35.207Z",
             "usefulObservation": false,
             "eventYield": 0
           },
@@ -1182,8 +1185,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-19T21:07:52.687Z",
-            "lastUsefulObservationAt": "2026-12-19T21:07:52.687Z",
+            "lastSuccessAt": "2026-12-20T02:59:35.207Z",
+            "lastUsefulObservationAt": "2026-12-20T02:59:35.207Z",
             "usefulObservation": true,
             "eventYield": 1
           },
@@ -1194,7 +1197,7 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-19T21:07:52.687Z",
+            "lastSuccessAt": "2026-12-20T02:59:35.207Z",
             "usefulObservation": false,
             "eventYield": 0
           },
@@ -1205,8 +1208,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-19T21:07:52.687Z",
-            "lastUsefulObservationAt": "2026-12-19T21:07:52.687Z",
+            "lastSuccessAt": "2026-12-20T02:59:35.207Z",
+            "lastUsefulObservationAt": "2026-12-20T02:59:35.207Z",
             "usefulObservation": true,
             "eventYield": 1
           },
@@ -1217,8 +1220,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-19T21:07:52.687Z",
-            "lastUsefulObservationAt": "2026-12-19T21:07:52.687Z",
+            "lastSuccessAt": "2026-12-20T02:59:35.207Z",
+            "lastUsefulObservationAt": "2026-12-20T02:59:35.207Z",
             "usefulObservation": true,
             "eventYield": 1
           },
@@ -1229,8 +1232,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-19T21:07:52.687Z",
-            "lastUsefulObservationAt": "2026-12-19T21:07:52.687Z",
+            "lastSuccessAt": "2026-12-20T02:59:35.207Z",
+            "lastUsefulObservationAt": "2026-12-20T02:59:35.207Z",
             "usefulObservation": true,
             "eventYield": 0
           },
@@ -1241,8 +1244,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-19T21:07:52.687Z",
-            "lastUsefulObservationAt": "2026-12-19T21:07:52.687Z",
+            "lastSuccessAt": "2026-12-20T02:59:35.207Z",
+            "lastUsefulObservationAt": "2026-12-20T02:59:35.207Z",
             "usefulObservation": true,
             "eventYield": 1
           },
@@ -1253,8 +1256,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-19T21:07:52.687Z",
-            "lastUsefulObservationAt": "2026-12-19T21:07:52.687Z",
+            "lastSuccessAt": "2026-12-20T02:59:35.207Z",
+            "lastUsefulObservationAt": "2026-12-20T02:59:35.207Z",
             "usefulObservation": true,
             "eventYield": 0
           },
@@ -1265,8 +1268,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-19T21:07:52.687Z",
-            "lastUsefulObservationAt": "2026-12-19T21:07:52.687Z",
+            "lastSuccessAt": "2026-12-20T02:59:35.207Z",
+            "lastUsefulObservationAt": "2026-12-20T02:59:35.207Z",
             "usefulObservation": true,
             "eventYield": 1
           },
@@ -1277,8 +1280,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-19T21:07:52.687Z",
-            "lastUsefulObservationAt": "2026-12-19T21:07:52.687Z",
+            "lastSuccessAt": "2026-12-20T02:59:35.207Z",
+            "lastUsefulObservationAt": "2026-12-20T02:59:35.207Z",
             "usefulObservation": true,
             "eventYield": 2
           },
@@ -1289,7 +1292,7 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-19T21:07:52.687Z",
+            "lastSuccessAt": "2026-12-20T02:59:35.207Z",
             "usefulObservation": false,
             "eventYield": 0
           },
@@ -1324,7 +1327,7 @@
           "decisionStage": "CUSTOMER_QUALIFICATION",
           "deliverable": "Customer Fact Base · Pain Map · Requirement Matrix · Memory Proposal",
           "status": "DECISION_READY",
-          "updatedAt": "2026-12-19T21:07:57.418Z",
+          "updatedAt": "2026-12-20T02:59:43.362Z",
           "whatChanged": "HBM4 상업화 신호를 고객별 Custom Qualification·계약 Gate로 전환할 것인가",
           "latestSignal": "Memory industry · AI Memory · ROADMAP",
           "sourceStage": "ROADMAP",
@@ -1450,7 +1453,7 @@
           "decisionStage": "ARCHITECTURE_BENCHMARK",
           "deliverable": "Workload Trace · Bottleneck Tree · Architecture Benchmark · TCO",
           "status": "DECISION_READY",
-          "updatedAt": "2026-12-19T21:07:57.418Z",
+          "updatedAt": "2026-12-20T02:59:43.362Z",
           "whatChanged": "KV Cache 지배 병목을 HBM·Host DRAM/CXL·eSSD 계층화로 낮출 것인가",
           "latestSignal": "뉴스 아카이브 | 솔리다임 뉴스룸",
           "sourceStage": "COMMERCIAL_SHIPMENT",
@@ -1578,7 +1581,7 @@
           "decisionStage": "BUSINESS_CASE",
           "deliverable": "Tech/Market Insight · Opportunity Thesis · Partner Screen · Business Case",
           "status": "DECISION_READY",
-          "updatedAt": "2026-12-19T21:07:57.418Z",
+          "updatedAt": "2026-12-20T02:59:43.362Z",
           "whatChanged": "RAG·Agentic AI의 Memory Tier를 CXL Pool·AI-N/HBF 서비스로 확장할 것인가",
           "latestSignal": "Solidigm, 새로운 공동 CEO Xin Guo와 Richard Chin 발표",
           "sourceStage": "DISCLOSED",
@@ -1704,7 +1707,7 @@
           "decisionStage": "SCALE_GATE",
           "deliverable": "Partner Model · Execution Roadmap · RACI · KPI/Trigger/Kill Dashboard",
           "status": "DECISION_READY",
-          "updatedAt": "2026-12-19T21:07:57.418Z",
+          "updatedAt": "2026-12-20T02:59:43.362Z",
           "whatChanged": "전력·냉각·Fabric·Storage Gate를 통과한 Rack Cell만 파트너와 확장할 것인가",
           "latestSignal": "OpenAI and Broadcom unveil LLM-optimized inference chip | OpenAI",
           "sourceStage": "ANNOUNCED",
@@ -1830,7 +1833,7 @@
       "catalogCoverage": {
         "configured": 147,
         "observed": 8,
-        "fresh": 4,
+        "fresh": 1,
         "observationRatePct": 5.4,
         "officialConfigured": 123,
         "officialObserved": 0,
@@ -1951,7 +1954,7 @@
         "id": "vllm-kv-offloading",
         "sourceId": "vllm-kv-offloading",
         "kind": "knowledge",
-        "status": "unavailable"
+        "status": "fetched"
       },
       {
         "id": "llm-serving-systems-research",
@@ -2092,10 +2095,10 @@
         "documents": 171,
         "chunks": 616,
         "added": 0,
-        "changed": 1,
-        "unchanged": 45,
-        "retained": 125,
-        "reindexed": 1
+        "changed": 0,
+        "unchanged": 47,
+        "retained": 124,
+        "reindexed": 0
       },
       "packs": [
         {
@@ -2312,7 +2315,7 @@
               "publishedAt": "2026-01-08",
               "indexedAt": "2026-12-19T09:23:37.035Z",
               "sourceChangeDetectedAt": "2026-12-19T09:23:33.565Z",
-              "stale": true
+              "stale": false
             },
             {
               "title": "Overview | NVIDIA Reference Architectures",
@@ -2447,7 +2450,7 @@
               "publishedAt": "2026-01-08",
               "indexedAt": "2026-12-19T09:23:37.035Z",
               "sourceChangeDetectedAt": "2026-12-19T09:23:33.565Z",
-              "stale": true
+              "stale": false
             }
           ]
         }
@@ -2455,7 +2458,7 @@
     },
     "freshness": {
       "framework": "evidence-freshness-v1",
-      "score": 88.3,
+      "score": 89.5,
       "status": "current",
       "label": "최신",
       "revalidationRequired": false,
@@ -2472,26 +2475,26 @@
       "components": {
         "contentAge": 96.2,
         "embeddingLag": 100,
-        "staleRetrievalRate": 59.6,
-        "coverageDrift": 98.4
+        "staleRetrievalRate": 63.5,
+        "coverageDrift": 100
       },
       "diagnostics": {
-        "staleRetrievalRatePct": 40.4,
-        "feedCoveragePct": 85.4,
+        "staleRetrievalRatePct": 36.5,
+        "feedCoveragePct": 87.8,
         "trackCoveragePct": 100,
         "metricCoveragePct": 100,
-        "coverageDropPctPoint": 0.8,
+        "coverageDropPctPoint": 0,
         "activeDocumentCount": 24
       },
       "coverage": {
-        "currentPct": 95.1,
-        "previousPct": 95.9
+        "currentPct": 95.9,
+        "previousPct": 95.1
       },
       "timestamps": {
         "sourceChangeDetectedAt": "2026-12-19T21:07:52.687Z",
         "indexedAt": "2026-12-19T21:07:57.418Z"
       },
-      "generatedAt": "2026-12-19T21:07:57.418Z"
+      "generatedAt": "2026-12-20T02:59:43.362Z"
     },
     "evaluation": {
       "framework": "grounded-retrieval-quality-loop",
@@ -2510,7 +2513,7 @@
   },
   "strategyBoard": {
     "schemaVersion": "1.0",
-    "generatedAt": "2026-12-19T21:09:25.821Z",
+    "generatedAt": "2026-12-20T03:01:12.515Z",
     "status": "evidence-connected",
     "tech": {
       "eyebrow": "TECH & MARKET INSIGHTS",
@@ -5459,8 +5462,8 @@
             },
             "servesAccounts": [],
             "buyingCriteria": [],
-            "mentions": 4,
-            "sourceCount": 4,
+            "mentions": 5,
+            "sourceCount": 5,
             "officialEvidenceCount": 0,
             "weekly": [
               {
@@ -5481,7 +5484,7 @@
               },
               {
                 "week": "2026-11-23",
-                "count": 0
+                "count": 1
               },
               {
                 "week": "2026-11-30",
@@ -11063,8 +11066,8 @@
           },
           "servesAccounts": [],
           "buyingCriteria": [],
-          "mentions": 4,
-          "sourceCount": 4,
+          "mentions": 5,
+          "sourceCount": 5,
           "officialEvidenceCount": 0,
           "weekly": [
             {
@@ -11085,7 +11088,7 @@
             },
             {
               "week": "2026-11-23",
-              "count": 0
+              "count": 1
             },
             {
               "week": "2026-11-30",
@@ -17619,8 +17622,8 @@
             "source": "Marvell Custom ASIC",
             "url": "https://www.marvell.com/products/custom-asic.html"
           },
-          "mentions": 0,
-          "sourceCount": 0,
+          "mentions": 1,
+          "sourceCount": 1,
           "officialEvidenceCount": 0,
           "weekly": [
             {
@@ -17641,7 +17644,7 @@
             },
             {
               "week": "2026-11-23",
-              "count": 0
+              "count": 1
             },
             {
               "week": "2026-11-30",
@@ -18086,7 +18089,15 @@
             "status": "insufficient",
             "generations": []
           },
-          "evidenceStream": [],
+          "evidenceStream": [
+            {
+              "title": "Jensen Huang이 NVIDIA로 복귀, HBM 매진 | 칩 관찰자",
+              "source": "TechInsights",
+              "sourceClass": "news",
+              "url": "https://www.techinsights.com/chip-observer/november-2026",
+              "date": "2026-11-23"
+            }
+          ],
           "chipStage": "공식 Custom ASIC 플랫폼",
           "stageLedger": {
             "stage": "UNVERIFIED",
@@ -22472,7 +22483,7 @@
       "competitiveDynamics": {
         "eyebrow": "COMPETITIVE DYNAMICS · VALUE CHAIN",
         "description": "AI 수요 → 가속기 → ASIC → 파운드리·패키징 → 네트워크 → 메모리 → OEM/ODM · 공식 원문 관계만",
-        "updatedAt": "2026-12-19T21:09:25.821Z",
+        "updatedAt": "2026-12-20T03:01:12.515Z",
         "defaultView": "skhynixVerified",
         "views": {
           "skhynixVerified": {
@@ -23770,7 +23781,14 @@
                   "Microsoft",
                   "Amazon AWS"
                 ],
-                "evidenceCount": 0,
+                "latestSignal": {
+                  "title": "Jensen Huang이 NVIDIA로 복귀, HBM 매진 | 칩 관찰자",
+                  "source": "TechInsights",
+                  "sourceClass": "news",
+                  "url": "https://www.techinsights.com/chip-observer/november-2026",
+                  "date": "2026-11-23"
+                },
+                "evidenceCount": 1,
                 "accent": "#876527",
                 "logo": "https://www.google.com/s2/favicons?domain_url=https%3A%2F%2Fmarvell.com&sz=128",
                 "source": {
@@ -25019,7 +25037,14 @@
               "Microsoft",
               "Amazon AWS"
             ],
-            "evidenceCount": 0,
+            "latestSignal": {
+              "title": "Jensen Huang이 NVIDIA로 복귀, HBM 매진 | 칩 관찰자",
+              "source": "TechInsights",
+              "sourceClass": "news",
+              "url": "https://www.techinsights.com/chip-observer/november-2026",
+              "date": "2026-11-23"
+            },
+            "evidenceCount": 1,
             "accent": "#876527",
             "logo": "https://www.google.com/s2/favicons?domain_url=https%3A%2F%2Fmarvell.com&sz=128",
             "source": {
@@ -28191,7 +28216,15 @@
           "dealEvents": [],
           "supplierAlerts": [],
           "whatChanged": [],
-          "evidence": []
+          "evidence": [
+            {
+              "title": "Jensen Huang이 NVIDIA로 복귀, HBM 매진 | 칩 관찰자",
+              "source": "TechInsights",
+              "sourceClass": "news",
+              "url": "https://www.techinsights.com/chip-observer/november-2026",
+              "date": "2026-11-23"
+            }
+          ]
         },
         {
           "accountId": "openai",
@@ -28324,8 +28357,8 @@
           },
           "servesAccounts": [],
           "buyingCriteria": [],
-          "mentions": 4,
-          "sourceCount": 4,
+          "mentions": 5,
+          "sourceCount": 5,
           "officialEvidenceCount": 0,
           "weekly": [
             {
@@ -28346,7 +28379,7 @@
             },
             {
               "week": "2026-11-23",
-              "count": 0
+              "count": 1
             },
             {
               "week": "2026-11-30",
@@ -34351,8 +34384,8 @@
             "source": "Marvell Custom ASIC",
             "url": "https://www.marvell.com/products/custom-asic.html"
           },
-          "mentions": 0,
-          "sourceCount": 0,
+          "mentions": 1,
+          "sourceCount": 1,
           "officialEvidenceCount": 0,
           "weekly": [
             {
@@ -34373,7 +34406,7 @@
             },
             {
               "week": "2026-11-23",
-              "count": 0
+              "count": 1
             },
             {
               "week": "2026-11-30",
@@ -34818,7 +34851,15 @@
             "status": "insufficient",
             "generations": []
           },
-          "evidenceStream": [],
+          "evidenceStream": [
+            {
+              "title": "Jensen Huang이 NVIDIA로 복귀, HBM 매진 | 칩 관찰자",
+              "source": "TechInsights",
+              "sourceClass": "news",
+              "url": "https://www.techinsights.com/chip-observer/november-2026",
+              "date": "2026-11-23"
+            }
+          ],
           "chipStage": "공식 Custom ASIC 플랫폼",
           "stageLedger": {
             "stage": "UNVERIFIED",
@@ -39050,8 +39091,8 @@
             "minMentions": 2,
             "minSources": 2
           },
-          "mentions": 0,
-          "sourceCount": 0,
+          "mentions": 2,
+          "sourceCount": 2,
           "weekly": [
             {
               "week": "2026-10-26",
@@ -39075,20 +39116,30 @@
             },
             {
               "week": "2026-11-30",
-              "count": 0
+              "count": 1
             },
             {
               "week": "2026-12-07",
-              "count": 0
+              "count": 1
             },
             {
               "week": "2026-12-14",
               "count": 0
             }
           ],
-          "status": "monitoring",
-          "evidenceStatus": "insufficient",
-          "evidenceLabel": "MONITORING",
+          "latest": {
+            "id": "2026-12-08:66",
+            "title": "Q3 NAND revenue up 25% QoQ to $86bn",
+            "text": "electronics weekly q3 nand revenue up 25% qoq to $86bn - electronics weekly q3 nand revenue for the top five producers grew 25.2% qoq to top $86.25 billion, according to trendforce. evolving ai inference architectures and the widespread adoption of agentic ai applications [&hellip;] q3 nand revenue up 25% qoq to $86bn - electronics weekly",
+            "source": "Electronics Weekly",
+            "sourceClass": "news",
+            "origin": "live-crawl",
+            "url": "https://www.electronicsweekly.com/news/business/q3-nand-revenue-up-25-qoq-to-86bn-2026-12",
+            "date": "2026-12-08"
+          },
+          "status": "opportunity-candidate",
+          "evidenceStatus": "cross-checked",
+          "evidenceLabel": "2-SOURCE SIGNAL",
           "translation": {
             "ruleId": "Agentic Inference",
             "systemShift": "도구 호출·재검색·다단계 추론 반복 → 세션당 활성 Context 확대",
@@ -39097,6 +39148,12 @@
             "stage": "POC",
             "gate": "Cache Hit · Bytes/Task · Cost/Successful Task",
             "status": "approved-rule"
+          },
+          "source": {
+            "name": "Electronics Weekly",
+            "url": "https://www.electronicsweekly.com/news/business/q3-nand-revenue-up-25-qoq-to-86bn-2026-12",
+            "asOf": "2026-12-08",
+            "sourceClass": "news"
           }
         },
         {
@@ -39230,7 +39287,7 @@
             },
             {
               "week": "2026-11-30",
-              "count": 0
+              "count": 1
             },
             {
               "week": "2026-12-07",
@@ -39238,19 +39295,18 @@
             },
             {
               "week": "2026-12-14",
-              "count": 1
+              "count": 0
             }
           ],
           "latest": {
-            "id": "9d4c5f07a15bc3972153",
-            "title": "Samsung says KV cache demand could rise 150% a year",
-            "summary": "삼성전자는 인공지능(AI) 추론 워크로드가 더욱 복잡해짐에 따라 키값(KV) 캐시 용량에 대한 수요가 연간 150% 증가해 고대역폭메모리(HBM)를 넘어 저전력 D램과 낸드플래시에 새로운 기회가 창출될 것으로 기대하고 있음",
-            "text": "digitimes.com nand samsung says kv cache demand could rise 150% a year samsung electronics expects demand for key-value (kv) cache capacity to rise 150% annually as artificial intelligence (ai) inference workloads become more complex, creating new opportunities for low-power dram and nand flash beyond high-bandwidth memory (hbm). samsung says kv cache demand could rise 150% a year 삼성전자는 인공지능(ai) 추론 워크로드가 더욱 복잡해짐에 따라 키값(kv) 캐시 용량에 대한 수요가 연간 150% 증가해 고대역폭메모리(hbm)를 넘어 저전력 d램과 낸드플래시에 새로운 기회가 창출될 것으로 기대하고 있음",
-            "source": "digitimes.com",
-            "sourceClass": "authoritative-media",
+            "id": "2026-12-02:67",
+            "title": "Global Top Five NAND Flash Suppliers’ Combined Revenue Rose by 25.2% QoQ in 3Q26; Broad Price Hikes Helped Kioxia Reclaim Third Place, Says TrendForce",
+            "text": "trendforce global top five nand flash suppliers’ combined revenue rose by 25.2% qoq in 3q26; broad price hikes helped kioxia reclaim third place, says trendforce - trendforce according to trendforce’s latest research on the memory sector, combined revenue for the top five publicly listed nand flash suppliers worldwide exceeded us$86.25 billion in 3q26. this represents a 25.2% qoq increase. growth was primarily driven by evolving ai inference architectures and the widespread adoption of agentic ai applications. these trends fueled strong demand from kv cache and retrieval databases for high-speed tlc and high-capacity qlc enterprise ssds. consequently, strong demand from the ai server sector successfully offset declines in consumer applications. global top five nand flash suppliers’ combined revenue rose by 25.2% qoq in 3q26; broad price hikes helped kioxia reclaim third place, says trendforce - trendforce",
+            "source": "TrendForce",
+            "sourceClass": "news",
             "origin": "live-crawl",
-            "url": "https://www.digitimes.com/news/a20261218vl215/samsung-demand-dram-hbm-capacity.html",
-            "date": "2026-12-18"
+            "url": "https://www.trendforce.com/presscenter/news/20261202-13336.html",
+            "date": "2026-12-02"
           },
           "status": "monitoring",
           "evidenceStatus": "insufficient",
@@ -39576,7 +39632,102 @@
       "horizonPortfolio": [
         {
           "horizon": "H1",
-          "items": []
+          "items": [
+            {
+              "id": "agentic-inference",
+              "label": "AGENTIC INFERENCE",
+              "horizon": "H1",
+              "aliases": [
+                "agentic AI",
+                "agentic inference",
+                "AI agent",
+                "tool calling",
+                "multi-step reasoning",
+                "reasoning AI"
+              ],
+              "memoryMapKeys": [
+                "Agentic Inference",
+                "Context Caching"
+              ],
+              "painAxisIds": [
+                "capacity",
+                "power-thermal"
+              ],
+              "productIds": [
+                "custom-hbm",
+                "ai-d-b",
+                "ai-n-d"
+              ],
+              "promotionRule": {
+                "minMentions": 2,
+                "minSources": 2
+              },
+              "mentions": 2,
+              "sourceCount": 2,
+              "weekly": [
+                {
+                  "week": "2026-10-26",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-02",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-09",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-16",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-23",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-30",
+                  "count": 1
+                },
+                {
+                  "week": "2026-12-07",
+                  "count": 1
+                },
+                {
+                  "week": "2026-12-14",
+                  "count": 0
+                }
+              ],
+              "latest": {
+                "id": "2026-12-08:66",
+                "title": "Q3 NAND revenue up 25% QoQ to $86bn",
+                "text": "electronics weekly q3 nand revenue up 25% qoq to $86bn - electronics weekly q3 nand revenue for the top five producers grew 25.2% qoq to top $86.25 billion, according to trendforce. evolving ai inference architectures and the widespread adoption of agentic ai applications [&hellip;] q3 nand revenue up 25% qoq to $86bn - electronics weekly",
+                "source": "Electronics Weekly",
+                "sourceClass": "news",
+                "origin": "live-crawl",
+                "url": "https://www.electronicsweekly.com/news/business/q3-nand-revenue-up-25-qoq-to-86bn-2026-12",
+                "date": "2026-12-08"
+              },
+              "status": "opportunity-candidate",
+              "evidenceStatus": "cross-checked",
+              "evidenceLabel": "2-SOURCE SIGNAL",
+              "translation": {
+                "ruleId": "Agentic Inference",
+                "systemShift": "도구 호출·재검색·다단계 추론 반복 → 세션당 활성 Context 확대",
+                "memoryNeed": "KV Cache 재사용·장기 세션 보존·Hot/Warm 데이터 계층화",
+                "productAxis": "HBM · AI-DRAM · AI-NAND",
+                "stage": "POC",
+                "gate": "Cache Hit · Bytes/Task · Cost/Successful Task",
+                "status": "approved-rule"
+              },
+              "source": {
+                "name": "Electronics Weekly",
+                "url": "https://www.electronicsweekly.com/news/business/q3-nand-revenue-up-25-qoq-to-86bn-2026-12",
+                "asOf": "2026-12-08",
+                "sourceClass": "news"
+              }
+            }
+          ]
         },
         {
           "horizon": "H2",
@@ -39589,7 +39740,7 @@
       ],
       "whatChanged": {
         "windowDays": 7,
-        "generatedAt": "2026-12-19T21:07:57.797Z",
+        "generatedAt": "2026-12-20T02:59:43.804Z",
         "items": [],
         "newItems": [],
         "newCount": 0,
@@ -39747,27 +39898,6 @@
         ],
         "freshness": "fresh",
         "ageDays": 1
-      },
-      {
-        "title": "Samsung says KV cache demand could rise 150% a year",
-        "summary": "삼성전자는 인공지능(AI) 추론 워크로드가 더욱 복잡해짐에 따라 키값(KV) 캐시 용량에 대한 수요가 연간 150% 증가해 고대역폭메모리(HBM)를 넘어 저전력 D램과 낸드플래시에 새로운 기회가 창출될 것으로 기대하고 있음",
-        "url": "https://www.digitimes.com/news/a20261218VL215/samsung-demand-dram-hbm-capacity.html",
-        "source": "digitimes.com",
-        "publishedAt": "2026-12-18",
-        "sourceClass": "authoritative-media",
-        "evidenceLevel": "Watch",
-        "topics": [
-          {
-            "id": "serving",
-            "label": "LLM SERVING"
-          },
-          {
-            "id": "accelerator",
-            "label": "ACCELERATOR / MEMORY"
-          }
-        ],
-        "freshness": "fresh",
-        "ageDays": 2
       },
       {
         "title": "메모리 부족으로 인해 새로운 게이밍 PC가 중고 RAM과 함께 출시",
@@ -40058,10 +40188,10 @@
           "microsoft-ai-infra"
         ],
         "currentSignal": {
-          "title": "Samsung says KV cache demand could rise 150% a year",
+          "title": "Texas researchers show closed-loop AI data center cooling reduces water consumption to nearly zero with digital…",
           "decision": "출하량과 대당 탑재량을 분리하고 고객 CapEx·전력·패키징 제약을 반영해 제품군 시나리오를 갱신",
-          "source": "digitimes.com",
-          "url": "https://www.digitimes.com/news/a20261218VL215/samsung-demand-dram-hbm-capacity.html",
+          "source": "tomshardware.com",
+          "url": "https://www.tomshardware.com/tech-industry/data-centers/texas-researchers-show-closed-loop-ai-data-center-cooling-reduces-water-consumption-to-nearly-zero-with-digital-3d-model-off-site-usage-still-offsets-much-of-the-benefit-of-the-cooling-system",
           "publishedAt": "2026-12-18",
           "evidenceLevel": "Watch"
         }
@@ -40105,8 +40235,8 @@
       },
       "enabled": true
     },
-    "runId": "50538086036",
-    "generatedAt": "2026-12-19T21:09:25.821Z",
+    "runId": "50571600114",
+    "generatedAt": "2026-12-20T03:01:12.515Z",
     "liveEvidenceCount": 3,
     "automation": {
       "taxonomy": "three-pillar-mece",
@@ -40444,8 +40574,8 @@
         "gate": "Thermal · Reliability · Density · Supply · Commercial Ramp"
       }
     ],
-    "runId": "50538086036",
-    "generatedAt": "2026-12-19T21:09:25.821Z",
+    "runId": "50571600114",
+    "generatedAt": "2026-12-20T03:01:12.515Z",
     "sources": [
       {
         "id": "skhynix-dtf-2026",
@@ -41217,8 +41347,8 @@
       "scheduleHours": 6,
       "failClosed": true
     },
-    "generatedAt": "2026-12-19T21:09:25.821Z",
-    "runId": "50538086036"
+    "generatedAt": "2026-12-20T03:01:12.515Z",
+    "runId": "50571600114"
   },
   "workloadOptimization": {
     "title": "Data Center Workload Optimization · Bottleneck-to-PoC",
@@ -41459,7 +41589,7 @@
         "근거 없는 답변율"
       ],
       "liveControl": {
-        "freshnessScore": 88.3,
+        "freshnessScore": 89.5,
         "freshnessStatus": "current",
         "retrievalStatus": "pass",
         "citationCoveragePct": 100,
@@ -41601,8 +41731,8 @@
       }
     ],
     "currentSignals": [],
-    "generatedAt": "2026-12-19T21:09:25.821Z",
-    "runId": "50538086036"
+    "generatedAt": "2026-12-20T03:01:12.515Z",
+    "runId": "50571600114"
   },
   "agentCouncil": {
     "title": "AI Infra Planning Agent Council",
@@ -41754,7 +41884,6 @@
         "phase": "NEXT",
         "tabLabel": "Agentic Inference",
         "title": "Data Center Workload Optimization · Agentic AI",
-        "subtitle": "digitimes.com · 2026-12-18",
         "answerTitle": "Agentic Inference를 Serving SW × Data Placement로 판단",
         "recommendation": "BOTTLENECK-FIRST PoC",
         "question": "Compute·Memory·Network·Serving SW 가운데 무엇이 SLO-constrained Goodput을 제한하며, 어떤 조합이 고객 경제성을 개선하는가?",
@@ -41766,22 +41895,13 @@
         },
         "stop": "공식 출하 전망 또는 고객 CapEx가 기준 시나리오 대비 10% 이상 변경",
         "latest": {
-          "pending": false,
-          "title": "Samsung says KV cache demand could rise 150% a year",
-          "summary": "삼성전자는 인공지능(AI) 추론 워크로드가 더욱 복잡해짐에 따라 키값(KV) 캐시 용량에 대한 수요가 연간 150% 증가해 고대역폭메모리(HBM)를 넘어 저전력 D램과 낸드플래시에 새로운 기회가 창출될 것으로 기대하고 있음",
-          "source": "digitimes.com",
-          "url": "https://www.digitimes.com/news/a20261218VL215/samsung-demand-dram-hbm-capacity.html",
-          "publishedAt": "2026-12-18",
-          "evidenceLevel": "Watch",
-          "sourceClass": "authoritative-media"
+          "pending": true,
+          "title": "Agentic Inference를 Serving SW × Data Placement로 판단",
+          "summary": "Compute·Memory·Network·Serving SW 가운데 무엇이 SLO-constrained Goodput을 제한하며, 어떤 조합이 고객 경제성을 개선하는가?",
+          "publishedAt": "2026-12-20T03:01:12.515Z"
         },
-        "evidenceCount": 7,
+        "evidenceCount": 6,
         "signals": [
-          [
-            "Watch · AUTHORITATIVE-MEDIA",
-            "Samsung says KV cache demand could rise 150% a year",
-            "삼성전자는 인공지능(AI) 추론 워크로드가 더욱 복잡해짐에 따라 키값(KV) 캐시 용량에 대한 수요가 연간 150% 증가해 고대역폭메모리(HBM)를 넘어 저전력 D램과 낸드플래시에 새로운 기회가 창출될 것으로 기대하고 있음"
-          ],
           [
             "EXECUTIVE DECISION",
             "Agentic Inference를 Serving SW × Data Placement로 판단",
@@ -41866,11 +41986,6 @@
         "useCase": "MODELED STRATEGY CASE · Agentic AI Serving · Bottleneck Trace → SW/Placement PoC → Qualification Gate",
         "sources": [
           [
-            "Watch",
-            "digitimes.com · 2026-12-18",
-            "https://www.digitimes.com/news/a20261218VL215/samsung-demand-dram-hbm-capacity.html"
-          ],
-          [
             "CONTROL",
             "고객 Trace·계약·Qualification은 내부 검증 전 공개 원문과 분리",
             ""
@@ -41905,7 +42020,7 @@
           "pending": true,
           "title": "eSSD를 AI 추론의 독립 성장축으로 운영",
           "summary": "RAG의 Index·Cache·Document 경로에서 DRAM/CXL과 TLC/QLC eSSD를 어떻게 배치해야 P99 · 신뢰성·Cost/Query가 개선되는가?",
-          "publishedAt": "2026-12-19T21:09:25.821Z"
+          "publishedAt": "2026-12-20T03:01:12.515Z"
         },
         "evidenceCount": 16,
         "signals": [
@@ -42028,11 +42143,11 @@
           "pending": true,
           "title": "DRAM·범용 가격",
           "summary": "DDR4 16Gb (2Gx8) 3200의 누적 변동률은 관측 구간 또는 이상치 검증이 필요해 의사결정 수치로 사용하지 않음",
-          "publishedAt": "2026-12-19T21:09:25.821Z",
+          "publishedAt": "2026-12-20T03:01:12.515Z",
           "evidenceLevel": "Watch",
           "sourceClass": "unclassified"
         },
-        "evidenceCount": 10,
+        "evidenceCount": 9,
         "signals": [
           [
             "EXECUTIVE DECISION",
@@ -42137,7 +42252,7 @@
         "phase": "SCALE",
         "tabLabel": "AI Factory System",
         "title": "AI Factory · System Co-Optimization",
-        "subtitle": "digitimes.com · 2026-12-18",
+        "subtitle": "tomshardware.com · 2026-12-18",
         "answerTitle": "Useful AI Work/MW/원을 단일 North Star로 운영",
         "recommendation": "MODULAR CELL → SCALE",
         "question": "전력·냉각·Fabric·Storage·Scheduler·Serving·Memory 가운데 어느 병목을 먼저 제거해야 고객 SLO와 단위경제성이 동시에 개선되는가?",
@@ -42150,20 +42265,20 @@
         "stop": "공식 출하 전망 또는 고객 CapEx가 기준 시나리오 대비 10% 이상 변경",
         "latest": {
           "pending": false,
-          "title": "Samsung says KV cache demand could rise 150% a year",
-          "summary": "삼성전자는 인공지능(AI) 추론 워크로드가 더욱 복잡해짐에 따라 키값(KV) 캐시 용량에 대한 수요가 연간 150% 증가해 고대역폭메모리(HBM)를 넘어 저전력 D램과 낸드플래시에 새로운 기회가 창출될 것으로 기대하고 있음",
-          "source": "digitimes.com",
-          "url": "https://www.digitimes.com/news/a20261218VL215/samsung-demand-dram-hbm-capacity.html",
+          "title": "Texas researchers show closed-loop AI data center cooling reduces water consumption to nearly zero with digital 3D model",
+          "summary": "이 모델은 데이터 센터 개발자가 방정식에서 제외하고 있는 물 소비량을 보여줌",
+          "source": "tomshardware.com",
+          "url": "https://www.tomshardware.com/tech-industry/data-centers/texas-researchers-show-closed-loop-ai-data-center-cooling-reduces-water-consumption-to-nearly-zero-with-digital-3d-model-off-site-usage-still-offsets-much-of-the-benefit-of-the-cooling-system",
           "publishedAt": "2026-12-18",
           "evidenceLevel": "Watch",
           "sourceClass": "authoritative-media"
         },
-        "evidenceCount": 7,
+        "evidenceCount": 6,
         "signals": [
           [
             "Watch · AUTHORITATIVE-MEDIA",
-            "Samsung says KV cache demand could rise 150% a year",
-            "삼성전자는 인공지능(AI) 추론 워크로드가 더욱 복잡해짐에 따라 키값(KV) 캐시 용량에 대한 수요가 연간 150% 증가해 고대역폭메모리(HBM)를 넘어 저전력 D램과 낸드플래시에 새로운 기회가 창출될 것으로 기대하고 있음"
+            "Texas researchers show closed-loop AI data center cooling reduces water consumption to nearly zero with digital 3D model",
+            "이 모델은 데이터 센터 개발자가 방정식에서 제외하고 있는 물 소비량을 보여줌"
           ],
           [
             "EXECUTIVE DECISION",
@@ -42252,8 +42367,8 @@
         "sources": [
           [
             "Watch",
-            "digitimes.com · 2026-12-18",
-            "https://www.digitimes.com/news/a20261218VL215/samsung-demand-dram-hbm-capacity.html"
+            "tomshardware.com · 2026-12-18",
+            "https://www.tomshardware.com/tech-industry/data-centers/texas-researchers-show-closed-loop-ai-data-center-cooling-reduces-water-consumption-to-nearly-zero-with-digital-3d-model-off-site-usage-still-offsets-much-of-the-benefit-of-the-cooling-system"
           ],
           [
             "CONTROL",
@@ -42290,9 +42405,9 @@
           "pending": true,
           "title": "검증 결과를 반복 가능한 공동사업 패키지로 전환",
           "summary": "AI 개발사·데이터센터·OEM·컨설팅 파트너를 어떤 RACI로 묶어 Pain 진단부터 Qualification·반복주문까지 연결할 것인가?",
-          "publishedAt": "2026-12-19T21:09:25.821Z"
+          "publishedAt": "2026-12-20T03:01:12.515Z"
         },
-        "evidenceCount": 7,
+        "evidenceCount": 6,
         "signals": [
           [
             "EXECUTIVE DECISION",
