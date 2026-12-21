@@ -1,8 +1,8 @@
 {
   "schemaVersion": "1.0",
   "clientArtifact": true,
-  "runId": "50755602877",
-  "generatedAt": "2026-12-21T08:14:32.710Z",
+  "runId": "50814428706",
+  "generatedAt": "2026-12-21T14:01:20.922Z",
   "automation": {
     "registry": "data/accounts.json",
     "companyFacts": "data/company-intelligence.json",
@@ -414,23 +414,6 @@
         ]
       },
       "derivedDemand": [
-        {
-          "technology": "CoWoS",
-          "systemShift": "패키징 용량이 가속기 출하 상한을 결정",
-          "memoryNeed": "HBM 매칭 스택을 패키지 일정과 하나로 묶어 확보",
-          "productAxis": "HBM · Package",
-          "stage": "SCALE",
-          "gate": "Package Capacity · Ramp 일정",
-          "hold": "관측",
-          "firstSeen": "2026-12-21",
-          "lastSeen": "2026-12-21",
-          "evidenceCount": 1,
-          "evidenceIds": [
-            "1vgx0uy"
-          ],
-          "source": "technews.tw",
-          "url": "https://technews.tw/2026/12/21/jp-morgan-and-cowos-and-advanced-packaging/"
-        },
         {
           "technology": "2nm",
           "systemShift": "선단 공정 전환으로 로직 측 전력·면적 예산이 변화",
@@ -2841,7 +2824,15 @@
           }
         ]
       },
-      "evidence": [],
+      "evidence": [
+        {
+          "title": "Jensen Huang이 NVIDIA로 복귀, HBM 매진 | 칩 관찰자",
+          "source": "TechInsights",
+          "sourceClass": "news",
+          "url": "https://www.techinsights.com/chip-observer/november-2026",
+          "date": "2026-11-23"
+        }
+      ],
       "sources": [
         {
           "id": "marvell-custom-asic",
@@ -6516,24 +6507,6 @@
       },
       "derivedDemand": [
         {
-          "technology": "CoWoS",
-          "systemShift": "패키징 용량이 가속기 출하 상한을 결정",
-          "memoryNeed": "HBM 매칭 스택을 패키지 일정과 하나로 묶어 확보",
-          "productAxis": "HBM · Package",
-          "stage": "SCALE",
-          "gate": "Package Capacity · Ramp 일정",
-          "hold": "반복",
-          "firstSeen": "2026-11-23",
-          "lastSeen": "2026-12-21",
-          "evidenceCount": 2,
-          "evidenceIds": [
-            "1c9msl5",
-            "1vgx0uy"
-          ],
-          "source": "technews.tw",
-          "url": "https://technews.tw/2026/12/21/jp-morgan-and-cowos-and-advanced-packaging/"
-        },
-        {
           "technology": "HBM5",
           "systemShift": "차차세대 논의가 시작되며 구조 선택지가 다시 열림",
           "memoryNeed": "적층 구조와 인터페이스를 고객 로드맵과 함께 선정",
@@ -6661,30 +6634,6 @@
         }
       ],
       "strategyOpportunities": [
-        {
-          "id": "google:cowos:training-bandwidth",
-          "accountId": "google",
-          "account": "Google",
-          "layer": "end-customer",
-          "status": "validated",
-          "statusLabel": "반복 근거",
-          "signal": "CoWoS · 반복",
-          "systemShift": "패키징 용량이 가속기 출하 상한을 결정",
-          "painPoint": "Google · 학습 축에서 대역폭과 Collective 처리량이 스텝 시간을 지배",
-          "memoryRequirement": "HBM 매칭 스택을 패키지 일정과 하나로 묶어 확보",
-          "productAxis": "HBM · Package",
-          "solution": "HBM4·HBM4E 매칭 스택 확보 · iHBM 열관리 · Hybrid Bonding R&D를 상용화 단계와 분리",
-          "products": [
-            "HBM4",
-            "HBM4E",
-            "iHBM 열관리",
-            "Hybrid Bonding · R&D"
-          ],
-          "newBiz": "세대 Ramp 선행 물량 약정 · 공동 개발",
-          "economics": "Bandwidth/$ · 스텝당 시간",
-          "executionGate": "Package Capacity · Ramp 일정",
-          "stage": "SCALE"
-        },
         {
           "id": "google:hbm5:inference-kv-cache",
           "accountId": "google",
@@ -8212,16 +8161,6 @@
         ],
         "painAxes": [
           {
-            "id": "bandwidth",
-            "label": "대역폭",
-            "mentions": 1,
-            "trend": "flat",
-            "productIds": [
-              "custom-hbm",
-              "ai-n-b"
-            ]
-          },
-          {
             "id": "capacity",
             "label": "용량",
             "mentions": 1,
@@ -8332,13 +8271,10 @@
       "executiveLens": {
         "question": "Qualification · Ramp · Package Capacity",
         "painSignals": [
-          "대역폭",
           "용량"
         ],
         "riskSignals": [],
         "recommendedProducts": [
-          "custom-hbm",
-          "ai-n-b",
           "ai-d-b",
           "ai-n-d"
         ],
@@ -9285,25 +9221,6 @@
           "url": "https://www.digitimes.com/news/a20261023PD235/tsmc-3nm-demand-samsung-hbm.html"
         },
         {
-          "technology": "CoWoS",
-          "systemShift": "패키징 용량이 가속기 출하 상한을 결정",
-          "memoryNeed": "HBM 매칭 스택을 패키지 일정과 하나로 묶어 확보",
-          "productAxis": "HBM · Package",
-          "stage": "SCALE",
-          "gate": "Package Capacity · Ramp 일정",
-          "hold": "반복",
-          "firstSeen": "2026-10-27",
-          "lastSeen": "2026-12-21",
-          "evidenceCount": 3,
-          "evidenceIds": [
-            "08hf09d",
-            "14nkqu2",
-            "1vgx0uy"
-          ],
-          "source": "technews.tw",
-          "url": "https://technews.tw/2026/12/21/jp-morgan-and-cowos-and-advanced-packaging/"
-        },
-        {
           "technology": "NVL72",
           "systemShift": "랙이 단일 설계 단위가 되며 구성이 표준화",
           "memoryNeed": "랙 레퍼런스 단위의 인증과 공급",
@@ -9498,30 +9415,6 @@
       ],
       "strategyOpportunities": [
         {
-          "id": "nvidia:cowos:training-bandwidth",
-          "accountId": "nvidia",
-          "account": "NVIDIA",
-          "layer": "end-customer",
-          "status": "validated",
-          "statusLabel": "반복 근거",
-          "signal": "CoWoS · 반복",
-          "systemShift": "패키징 용량이 가속기 출하 상한을 결정",
-          "painPoint": "NVIDIA · 학습 축에서 대역폭과 Collective 처리량이 스텝 시간을 지배",
-          "memoryRequirement": "HBM 매칭 스택을 패키지 일정과 하나로 묶어 확보",
-          "productAxis": "HBM · Package",
-          "solution": "HBM4·HBM4E 매칭 스택 확보 · iHBM 열관리 · Hybrid Bonding R&D를 상용화 단계와 분리",
-          "products": [
-            "HBM4",
-            "HBM4E",
-            "iHBM 열관리",
-            "Hybrid Bonding · R&D"
-          ],
-          "newBiz": "세대 Ramp 선행 물량 약정 · 공동 개발",
-          "economics": "Bandwidth/$ · 스텝당 시간",
-          "executionGate": "Package Capacity · Ramp 일정",
-          "stage": "SCALE"
-        },
-        {
           "id": "nvidia:nvl72:dual-axis",
           "accountId": "nvidia",
           "account": "NVIDIA",
@@ -9610,6 +9503,36 @@
             "url": "https://www.digitimes.com/news/a20261119PD210/cooling-demand-ai-chip-development-roadmap.html",
             "asOf": "2026-11-19",
             "count": 13
+          }
+        },
+        {
+          "id": "nvidia:custom-hbm:inference-kv-cache",
+          "accountId": "nvidia",
+          "account": "NVIDIA",
+          "layer": "end-customer",
+          "status": "validated",
+          "statusLabel": "반복 근거",
+          "signal": "Custom HBM · 지속",
+          "systemShift": "XPU별 PPA 목표가 표준 스택으로 충족되지 않음",
+          "painPoint": "NVIDIA · 추론 축에서 KV 캐시와 롱컨텍스트가 HBM 용량을 먼저 소진",
+          "memoryRequirement": "Base Die 단계부터 고객 사양에 맞춘 공동 설계",
+          "productAxis": "Custom HBM",
+          "solution": "HBM 증설 대신 DRAM·CXL·eSSD 계층으로 KV 캐시를 분산",
+          "products": [
+            "Custom HBM",
+            "CXL 메모리 풀링",
+            "고용량 eSSD"
+          ],
+          "newBiz": "Memory-centric AI architecture · 계층 설계 컨설팅",
+          "economics": "$/query · Capacity/$",
+          "executionGate": "NRE 회수 · 확정 물량 · Margin",
+          "stage": "QUALIFY",
+          "evidence": {
+            "title": "삼성, 메타용 맞춤형 HBM 개발, 2nm 공정 채택",
+            "source": "digitimes.com",
+            "url": "https://www.digitimes.com/news/a20261117PD225/samsung-hbm-meta-2nm-nvidia.html",
+            "asOf": "2026-11-17",
+            "count": 5
           }
         }
       ],
@@ -9794,11 +9717,18 @@
           "date": "2026-12-21"
         },
         {
-          "title": "High-band memory capacity bottleneck avoidance by Kioxia and Nvidia",
-          "source": "blocksandfiles.com",
-          "sourceClass": "authoritative-media",
-          "url": "https://www.blocksandfiles.com/flash/2026/11/30/high-band-memory-capacity-bottleneck-avoidance-by-kioxia-and-nvidia/5313350",
-          "date": "2026-11-30"
+          "title": "NVIDIA B300 리드 타임은 40주에 달한 것으로 알려졌음 · 메모리 공급이 타이트해짐에 따라 RTX 60이 지연될 수 있음",
+          "source": "TrendForce",
+          "sourceClass": "news",
+          "url": "https://www.trendforce.com/news/2026/11/25/news-nvidia-b300-lead-times-reportedly-hit-40-weeks-rtx-60-may-face-delays-as-memory-supply-tightens",
+          "date": "2026-11-25"
+        },
+        {
+          "title": "Jensen Huang이 NVIDIA로 복귀, HBM 매진 | 칩 관찰자",
+          "source": "TechInsights",
+          "sourceClass": "news",
+          "url": "https://www.techinsights.com/chip-observer/november-2026",
+          "date": "2026-11-23"
         }
       ],
       "sources": [
@@ -12229,19 +12159,9 @@
         ],
         "painAxes": [
           {
-            "id": "bandwidth",
-            "label": "대역폭",
-            "mentions": 1,
-            "trend": "up",
-            "productIds": [
-              "custom-hbm",
-              "ai-n-b"
-            ]
-          },
-          {
             "id": "capacity",
             "label": "용량",
-            "mentions": 1,
+            "mentions": 2,
             "trend": "up",
             "productIds": [
               "ai-d-b",
@@ -12251,10 +12171,20 @@
           {
             "id": "package-foundry",
             "label": "패키징·파운드리",
-            "mentions": 1,
+            "mentions": 2,
             "trend": "up",
             "productIds": [
               "custom-hbm"
+            ]
+          },
+          {
+            "id": "bandwidth",
+            "label": "대역폭",
+            "mentions": 1,
+            "trend": "up",
+            "productIds": [
+              "custom-hbm",
+              "ai-n-b"
             ]
           }
         ],
@@ -12297,9 +12227,9 @@
       "executiveLens": {
         "question": "Node Slot · Yield · Package Allocation",
         "painSignals": [
-          "대역폭",
           "용량",
-          "패키징·파운드리"
+          "패키징·파운드리",
+          "대역폭"
         ],
         "riskSignals": [],
         "recommendedProducts": [],
@@ -12488,7 +12418,14 @@
           }
         ],
         "capexBasis": "기준선",
-        "commentBasis": "기준선"
+        "commentBasis": "기준선",
+        "observed": {
+          "headline": "Lasertek, 2027년 매출 30% 성장 예상, CoWoS 및 TCV 장비 주문 탄력 강화",
+          "url": "https://www.digitimes.com/news/a20261221PD212/equipment-2027-revenue-growth-cowos.html",
+          "date": "2026-12-21",
+          "source": "digitimes.com",
+          "observedCount": 1
+        }
       },
       "signals": {
         "capex": [],
@@ -12548,6 +12485,17 @@
             "firstSeen": "2026-08-25",
             "lastSeen": "2026-10-28",
             "seenCount": 2
+          },
+          {
+            "key": "tech:CoWoS",
+            "label": "CoWoS",
+            "headline": "Lasertek, 2027년 매출 30% 성장 예상, CoWoS 및 TCV 장비 주문 탄력 강화",
+            "url": "https://www.digitimes.com/news/a20261221PD212/equipment-2027-revenue-growth-cowos.html",
+            "source": "digitimes.com",
+            "asOf": "2026-12-21",
+            "firstSeen": "2026-12-21",
+            "lastSeen": "2026-12-21",
+            "seenCount": 1
           },
           {
             "key": "tech:CPO",
@@ -12728,26 +12676,6 @@
           "url": "https://www.digitimes.com/news/a20261204PD210/tsmc-kumamoto-fab-investment-3nm.html"
         },
         {
-          "technology": "CoWoS",
-          "systemShift": "패키징 용량이 가속기 출하 상한을 결정",
-          "memoryNeed": "HBM 매칭 스택을 패키지 일정과 하나로 묶어 확보",
-          "productAxis": "HBM · Package",
-          "stage": "SCALE",
-          "gate": "Package Capacity · Ramp 일정",
-          "hold": "반복",
-          "firstSeen": "2026-12-14",
-          "lastSeen": "2026-12-21",
-          "evidenceCount": 4,
-          "evidenceIds": [
-            "1my8r7h",
-            "1x4csoz",
-            "0o73mr3",
-            "1vgx0uy"
-          ],
-          "source": "technews.tw",
-          "url": "https://technews.tw/2026/12/21/jp-morgan-and-cowos-and-advanced-packaging/"
-        },
-        {
           "technology": "TPU",
           "systemShift": "자체 실리콘 세대 Ramp가 외부 조달과 병행",
           "memoryNeed": "세대 일정에 동기화된 Capacity와 Package",
@@ -12784,6 +12712,24 @@
           "evidence": "Skymizer는 Egis와 협력하여 12nm 및 6nm AI 가속기 개발",
           "source": "digitimes.com",
           "url": "https://www.digitimes.com/news/a20261027PD246/skymizer-startup-12nm-6nm-egistec.html"
+        },
+        {
+          "technology": "CoWoS",
+          "systemShift": "패키징 용량이 가속기 출하 상한을 결정",
+          "memoryNeed": "HBM 매칭 스택을 패키지 일정과 하나로 묶어 확보",
+          "productAxis": "HBM · Package",
+          "stage": "SCALE",
+          "gate": "Package Capacity · Ramp 일정",
+          "hold": "관측",
+          "firstSeen": "2026-12-21",
+          "lastSeen": "2026-12-21",
+          "evidenceCount": 1,
+          "evidenceIds": [
+            "030pd5j"
+          ],
+          "evidence": "Lasertek, 2027년 매출 30% 성장 예상, CoWoS 및 TCV 장비 주문 탄력 강화",
+          "source": "digitimes.com",
+          "url": "https://www.digitimes.com/news/a20261221PD212/equipment-2027-revenue-growth-cowos.html"
         },
         {
           "technology": "CPO",
@@ -12855,7 +12801,7 @@
           "layer": "foundry-package",
           "status": "watch",
           "statusLabel": "추가 검증",
-          "signal": "CoWoS · 반복",
+          "signal": "CoWoS · 관측",
           "systemShift": "패키징 용량이 가속기 출하 상한을 결정",
           "painPoint": "패키징 용량이 가속기 출하 상한을 결정가 Package Yield·Capacity 일정과 동시에 걸림",
           "memoryRequirement": "HBM 매칭 스택을 패키지 일정과 하나로 묶어 확보",
@@ -12867,7 +12813,14 @@
           "newBiz": "Known-good-die·Package Capacity 연동 공급",
           "economics": "Package Throughput · Yield · Ramp Lead Time",
           "executionGate": "Package Capacity · Ramp 일정",
-          "stage": "SCALE"
+          "stage": "SCALE",
+          "evidence": {
+            "title": "Lasertek, 2027년 매출 30% 성장 예상, CoWoS 및 TCV 장비 주문 탄력 강화",
+            "source": "digitimes.com",
+            "url": "https://www.digitimes.com/news/a20261221PD212/equipment-2027-revenue-growth-cowos.html",
+            "asOf": "2026-12-21",
+            "count": 1
+          }
         },
         {
           "id": "tsmc:2nm:foundry-package",
@@ -13066,6 +13019,20 @@
       },
       "evidence": [
         {
+          "title": "칩 장비 공급망은 재료 부족 딜레마에 직면해 있음! 주요 부품은 일본 기업에 대한 의존도가 높음 · 대만 제조업체는 어떻게 돌파할 수 있습니까?",
+          "source": "technews.tw",
+          "sourceClass": "authoritative-media",
+          "url": "https://technews.tw/2026/12/21/taiwan-supply-chain-and-japan",
+          "date": "2026-12-21"
+        },
+        {
+          "title": "Lasertek, 2027년 매출 30% 성장 예상, CoWoS 및 TCV 장비 주문 탄력 강화",
+          "source": "digitimes.com",
+          "sourceClass": "authoritative-media",
+          "url": "https://www.digitimes.com/news/a20261221pd212/equipment-2027-revenue-growth-cowos.html",
+          "date": "2026-12-21"
+        },
+        {
           "title": "논평: 중국의 희토류 레버리지는 MATCH 법에 따른 TSMC의 미국 확장을 복잡하게 만들 수 있음",
           "source": "digitimes.com",
           "sourceClass": "authoritative-media",
@@ -13078,13 +13045,6 @@
           "sourceClass": "authoritative-media",
           "url": "https://www.digitimes.com/news/a20261221vl200/2026-intel-competition-design-packaging.html",
           "date": "2026-12-21"
-        },
-        {
-          "title": "DIGITIMES Insight: Apple set to lead adoption of TSMC's Angstrom-era processes from 2028",
-          "source": "digitimes.com",
-          "sourceClass": "authoritative-media",
-          "url": "https://www.digitimes.com/news/a20261218pd210.html",
-          "date": "2026-12-20"
         }
       ],
       "sources": [
@@ -15553,6 +15513,15 @@
         "people": [],
         "statements": [
           {
+            "key": "s:samsung electronics plans to manufacture high-bandwidth memory (hbm) b",
+            "text": "Samsung Electronics plans to manufacture high-bandwidth memory (HBM) base dies and expand advanced packaging capacity in Texas, but its latest US investment plan does not include a DRAM wafer fab, as Washington presses South Korean chipmakers to expand domestic memory production.",
+            "kind": "보도",
+            "attributionVersion": 1,
+            "date": "2026-12-21",
+            "url": "https://www.digitimes.com/news/a20261221VL221/samsung-usa-investment-dram-hbm-fab.html",
+            "source": "digitimes.com"
+          },
+          {
             "key": "s:samsung electronics expects demand for key-value (kv) cache capacity t",
             "text": "Samsung Electronics expects demand for key-value (KV) cache capacity to rise 150% annually as artificial intelligence (AI) inference workloads become more complex, creating new opportunities for low-power DRAM and NAND flash beyond high-bandwidth memory (HBM).",
             "kind": "보도",
@@ -15586,15 +15555,6 @@
             "attributionVersion": 1,
             "date": "2026-12-03",
             "url": "https://www.digitimes.com/news/a20261203PD210/samsung-nand-flash-dram-design.html",
-            "source": "digitimes.com"
-          },
-          {
-            "key": "s:samsung electronics plans to use its latest 430-layer-class nand flash",
-            "text": "Samsung Electronics plans to use its latest 430-layer-class NAND flash memory in a new product for on-device artificial intelligence (AI).",
-            "kind": "보도",
-            "attributionVersion": 1,
-            "date": "2026-12-02",
-            "url": "https://www.digitimes.com/news/a20261202VL222/samsung-nand-market-manufacturing-nand-flash.html",
             "source": "digitimes.com"
           }
         ]
