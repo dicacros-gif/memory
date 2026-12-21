@@ -1,8 +1,8 @@
 {
   "schemaVersion": "1.0",
   "clientArtifact": true,
-  "runId": "50674821702",
-  "generatedAt": "2026-12-20T20:36:00.568Z",
+  "runId": "50712027489",
+  "generatedAt": "2026-12-21T02:25:19.880Z",
   "automation": {
     "registry": "data/accounts.json",
     "companyFacts": "data/company-intelligence.json",
@@ -648,7 +648,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-07-31",
-        "ageDays": 142
+        "ageDays": 143
       }
     },
     {
@@ -966,7 +966,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-08-29",
-        "ageDays": 113
+        "ageDays": 114
       }
     },
     {
@@ -1772,7 +1772,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-09-02",
-        "ageDays": 109
+        "ageDays": 110
       }
     },
     {
@@ -2056,7 +2056,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-08-29",
-        "ageDays": 113
+        "ageDays": 114
       }
     },
     {
@@ -2898,7 +2898,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-08-27",
-        "ageDays": 115
+        "ageDays": 116
       }
     },
     {
@@ -3006,7 +3006,37 @@
             "sourceId": "ms-google-asic-2026-08"
           }
         ],
-        "painAxes": [],
+        "painAxes": [
+          {
+            "id": "bandwidth",
+            "label": "대역폭",
+            "mentions": 1,
+            "trend": "up",
+            "productIds": [
+              "custom-hbm",
+              "ai-n-b"
+            ]
+          },
+          {
+            "id": "capacity",
+            "label": "용량",
+            "mentions": 1,
+            "trend": "up",
+            "productIds": [
+              "ai-d-b",
+              "ai-n-d"
+            ]
+          },
+          {
+            "id": "package-foundry",
+            "label": "패키징·파운드리",
+            "mentions": 1,
+            "trend": "up",
+            "productIds": [
+              "custom-hbm"
+            ]
+          }
+        ],
         "supplierRelations": [],
         "decisionFocus": []
       },
@@ -3036,7 +3066,11 @@
       },
       "executiveLens": {
         "question": "HBM 구매 주체·I/O 인터페이스·최종 패키징 책임 확인 · 매출 총액보다 부가가치·수율 부담·운전자본 검토",
-        "painSignals": [],
+        "painSignals": [
+          "대역폭",
+          "용량",
+          "패키징·파운드리"
+        ],
         "riskSignals": [],
         "recommendedProducts": [],
         "actions": [
@@ -3472,7 +3506,15 @@
         ],
         "basis": "기준선"
       },
-      "evidence": [],
+      "evidence": [
+        {
+          "title": "주간 뉴스 요약: AI 칩 공급망은 경쟁 심화, 용량 제약 및 패키징 문제에 직면해 있음",
+          "source": "digitimes.com",
+          "sourceClass": "authoritative-media",
+          "url": "https://www.digitimes.com/news/a20261221vl200/2026-intel-competition-design-packaging.html",
+          "date": "2026-12-21"
+        }
+      ],
       "sources": [
         {
           "id": "ms-google-asic-2026-08",
@@ -3493,7 +3535,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-08-29",
-        "ageDays": 113
+        "ageDays": 114
       }
     },
     {
@@ -4594,7 +4636,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-08-27",
-        "ageDays": 115
+        "ageDays": 116
       }
     },
     {
@@ -5156,7 +5198,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-08-27",
-        "ageDays": 115
+        "ageDays": 116
       }
     },
     {
@@ -5285,17 +5327,7 @@
             "sourceId": "apple-pcc-expanding-2026"
           }
         ],
-        "painAxes": [
-          {
-            "id": "power-thermal",
-            "label": "전력·열",
-            "mentions": 1,
-            "trend": "up",
-            "productIds": [
-              "ai-d-o"
-            ]
-          }
-        ],
+        "painAxes": [],
         "supplierRelations": [],
         "decisionFocus": []
       },
@@ -5354,13 +5386,9 @@
       },
       "executiveLens": {
         "question": "Workload Placement · Energy/Task · Privacy · On-device 용량",
-        "painSignals": [
-          "전력·열"
-        ],
+        "painSignals": [],
         "riskSignals": [],
-        "recommendedProducts": [
-          "ai-d-o"
-        ],
+        "recommendedProducts": [],
         "actions": [
           {
             "phase": "DIAGNOSE",
@@ -5598,22 +5626,7 @@
         ],
         "statements": []
       },
-      "evidence": [
-        {
-          "title": "Apple, 이중 의미를 지닌 공급망 이동에서 미국산 메모리 부문에서 Micron과 협력",
-          "source": "digitimes.com",
-          "sourceClass": "authoritative-media",
-          "url": "https://www.digitimes.com/news/a20261218pd236/apple-micron-supply-chain-partnership-5g.html",
-          "date": "2026-12-19"
-        },
-        {
-          "title": "수십억 달러의 보조금 너머: 애플과 마이크론이 아시아산 메모리에 대한 미국의 의존도를 깨뜨릴 수 있을까?",
-          "source": "digitimes.com",
-          "sourceClass": "authoritative-media",
-          "url": "https://www.digitimes.com/news/a20261218vl220/micron-apple-manufacturing-production-packaging.html",
-          "date": "2026-12-19"
-        }
-      ],
+      "evidence": [],
       "sources": [
         {
           "id": "apple-ai-infra",
@@ -5658,7 +5671,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-07-08",
-        "ageDays": 165
+        "ageDays": 166
       }
     },
     {
@@ -5894,7 +5907,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-08-29",
-        "ageDays": 113
+        "ageDays": 114
       }
     },
     {
@@ -6944,7 +6957,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-08-27",
-        "ageDays": 115
+        "ageDays": 116
       }
     },
     {
@@ -7465,7 +7478,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-08-27",
-        "ageDays": 115
+        "ageDays": 116
       }
     },
     {
@@ -8073,7 +8086,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-08-27",
-        "ageDays": 115
+        "ageDays": 116
       }
     },
     {
@@ -8197,7 +8210,7 @@
             "id": "bandwidth",
             "label": "대역폭",
             "mentions": 2,
-            "trend": "up",
+            "trend": "down",
             "productIds": [
               "custom-hbm",
               "ai-n-b"
@@ -8206,7 +8219,7 @@
           {
             "id": "capacity",
             "label": "용량",
-            "mentions": 1,
+            "mentions": 2,
             "trend": "flat",
             "productIds": [
               "ai-d-b",
@@ -9787,18 +9800,18 @@
           "date": "2026-12-19"
         },
         {
-          "title": "Nvidia's political storm puts Micron's custom-HBM ambitions to the test",
-          "source": "digitimes.com",
-          "sourceClass": "authoritative-media",
-          "url": "https://www.digitimes.com/news/a20261218vl218/micron-nvidia-chips-accelerator-hbm.html",
-          "date": "2026-12-18"
-        },
-        {
           "title": "High-band memory capacity bottleneck avoidance by Kioxia and Nvidia",
           "source": "blocksandfiles.com",
           "sourceClass": "authoritative-media",
           "url": "https://www.blocksandfiles.com/flash/2026/11/30/high-band-memory-capacity-bottleneck-avoidance-by-kioxia-and-nvidia/5313350",
           "date": "2026-11-30"
+        },
+        {
+          "title": "NVIDIA B300 리드 타임은 40주에 달한 것으로 알려졌음 · 메모리 공급이 타이트해짐에 따라 RTX 60이 지연될 수 있음",
+          "source": "TrendForce",
+          "sourceClass": "news",
+          "url": "https://www.trendforce.com/news/2026/11/25/news-nvidia-b300-lead-times-reportedly-hit-40-weeks-rtx-60-may-face-delays-as-memory-supply-tightens",
+          "date": "2026-11-25"
         },
         {
           "title": "Jensen Huang이 NVIDIA로 복귀, HBM 매진 | 칩 관찰자",
@@ -9960,7 +9973,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-10-13",
-        "ageDays": 68
+        "ageDays": 69
       }
     },
     {
@@ -10651,7 +10664,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-08-27",
-        "ageDays": 115
+        "ageDays": 116
       }
     },
     {
@@ -10929,7 +10942,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-09-10",
-        "ageDays": 101
+        "ageDays": 102
       }
     },
     {
@@ -11322,7 +11335,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-08-27",
-        "ageDays": 115
+        "ageDays": 116
       }
     },
     {
@@ -11651,7 +11664,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-08-27",
-        "ageDays": 115
+        "ageDays": 116
       }
     },
     {
@@ -12093,7 +12106,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-08-29",
-        "ageDays": 113
+        "ageDays": 114
       }
     },
     {
@@ -12216,6 +12229,16 @@
         ],
         "painAxes": [
           {
+            "id": "bandwidth",
+            "label": "대역폭",
+            "mentions": 1,
+            "trend": "up",
+            "productIds": [
+              "custom-hbm",
+              "ai-n-b"
+            ]
+          },
+          {
             "id": "capacity",
             "label": "용량",
             "mentions": 1,
@@ -12223,6 +12246,15 @@
             "productIds": [
               "ai-d-b",
               "ai-n-d"
+            ]
+          },
+          {
+            "id": "package-foundry",
+            "label": "패키징·파운드리",
+            "mentions": 1,
+            "trend": "up",
+            "productIds": [
+              "custom-hbm"
             ]
           }
         ],
@@ -12265,7 +12297,9 @@
       "executiveLens": {
         "question": "Node Slot · Yield · Package Allocation",
         "painSignals": [
-          "용량"
+          "대역폭",
+          "용량",
+          "패키징·파운드리"
         ],
         "riskSignals": [],
         "recommendedProducts": [],
@@ -12454,14 +12488,7 @@
           }
         ],
         "capexBasis": "기준선",
-        "commentBasis": "기준선",
-        "observed": {
-          "headline": "TSMC, Micron, ASE 확장으로 대만 팹 엔지니어링 공급업체가 미국 시장으로 진출",
-          "url": "https://www.digitimes.com/news/a20261217PD213/fab-taiwan-tsmc-capex-expansion.html",
-          "date": "2026-12-18",
-          "source": "digitimes.com",
-          "observedCount": 1
-        }
+        "commentBasis": "기준선"
       },
       "signals": {
         "capex": [],
@@ -13057,18 +13084,18 @@
       },
       "evidence": [
         {
-          "title": "폭스콘 인터뷰 3부: 대만은 양자의 TSMC가 될 수 있을까?",
+          "title": "논평: 중국의 희토류 레버리지는 MATCH 법에 따른 TSMC의 미국 확장을 복잡하게 만들 수 있음",
           "source": "digitimes.com",
           "sourceClass": "authoritative-media",
-          "url": "https://www.digitimes.com/news/a20261214pd210/taiwan-investment-materials-hardware.html",
-          "date": "2026-12-19"
+          "url": "https://www.digitimes.com/news/a20261218pd230/semiconductors-equipment-usa-china-rare-earth-asml-tsmc.html",
+          "date": "2026-12-21"
         },
         {
-          "title": "TSMC, Micron, ASE 확장으로 대만 팹 엔지니어링 공급업체가 미국 시장으로 진출",
+          "title": "주간 뉴스 요약: AI 칩 공급망은 경쟁 심화, 용량 제약 및 패키징 문제에 직면해 있음",
           "source": "digitimes.com",
           "sourceClass": "authoritative-media",
-          "url": "https://www.digitimes.com/news/a20261217pd213/fab-taiwan-tsmc-capex-expansion.html",
-          "date": "2026-12-18"
+          "url": "https://www.digitimes.com/news/a20261221vl200/2026-intel-competition-design-packaging.html",
+          "date": "2026-12-21"
         }
       ],
       "sources": [
@@ -13107,7 +13134,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-10-13",
-        "ageDays": 68
+        "ageDays": 69
       }
     },
     {
@@ -13648,7 +13675,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-08-29",
-        "ageDays": 113
+        "ageDays": 114
       }
     },
     {
@@ -14626,7 +14653,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-10-13",
-        "ageDays": 68
+        "ageDays": 69
       }
     },
     {
@@ -15693,7 +15720,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-10-08",
-        "ageDays": 73
+        "ageDays": 74
       }
     },
     {
@@ -17066,7 +17093,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-10-13",
-        "ageDays": 68
+        "ageDays": 69
       }
     },
     {
@@ -17536,7 +17563,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-09-09",
-        "ageDays": 102
+        "ageDays": 103
       }
     },
     {
@@ -17832,7 +17859,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-09-02",
-        "ageDays": 109
+        "ageDays": 110
       }
     },
     {
@@ -18076,7 +18103,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-08-29",
-        "ageDays": 113
+        "ageDays": 114
       }
     },
     {
@@ -18395,7 +18422,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-08-11",
-        "ageDays": 131
+        "ageDays": 132
       }
     },
     {
@@ -18652,7 +18679,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-08-29",
-        "ageDays": 113
+        "ageDays": 114
       }
     },
     {
@@ -18880,7 +18907,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-05-26",
-        "ageDays": 208
+        "ageDays": 209
       }
     },
     {
@@ -19090,7 +19117,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-03-16",
-        "ageDays": 279
+        "ageDays": 280
       }
     },
     {
@@ -19343,7 +19370,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-08-24",
-        "ageDays": 118
+        "ageDays": 119
       }
     },
     {
@@ -19666,7 +19693,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-06-01",
-        "ageDays": 202
+        "ageDays": 203
       }
     },
     {
@@ -19889,7 +19916,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-07-31",
-        "ageDays": 142
+        "ageDays": 143
       }
     },
     {
@@ -20191,7 +20218,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-10-13",
-        "ageDays": 68
+        "ageDays": 69
       }
     },
     {
@@ -20466,7 +20493,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-07-31",
-        "ageDays": 142
+        "ageDays": 143
       }
     },
     {
@@ -20675,7 +20702,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-07-31",
-        "ageDays": 142
+        "ageDays": 143
       }
     },
     {
@@ -20938,7 +20965,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-07-31",
-        "ageDays": 142
+        "ageDays": 143
       }
     }
   ],
