@@ -1,8 +1,8 @@
 {
   "schemaVersion": "1.0",
   "clientArtifact": true,
-  "runId": "50814428706",
-  "generatedAt": "2026-12-21T14:01:20.922Z",
+  "runId": "50881482791",
+  "generatedAt": "2026-12-21T19:50:35.264Z",
   "automation": {
     "registry": "data/accounts.json",
     "companyFacts": "data/company-intelligence.json",
@@ -3006,37 +3006,7 @@
             "sourceId": "ms-google-asic-2026-08"
           }
         ],
-        "painAxes": [
-          {
-            "id": "bandwidth",
-            "label": "대역폭",
-            "mentions": 1,
-            "trend": "up",
-            "productIds": [
-              "custom-hbm",
-              "ai-n-b"
-            ]
-          },
-          {
-            "id": "capacity",
-            "label": "용량",
-            "mentions": 1,
-            "trend": "up",
-            "productIds": [
-              "ai-d-b",
-              "ai-n-d"
-            ]
-          },
-          {
-            "id": "package-foundry",
-            "label": "패키징·파운드리",
-            "mentions": 1,
-            "trend": "up",
-            "productIds": [
-              "custom-hbm"
-            ]
-          }
-        ],
+        "painAxes": [],
         "supplierRelations": [],
         "decisionFocus": []
       },
@@ -3066,11 +3036,7 @@
       },
       "executiveLens": {
         "question": "HBM 구매 주체·I/O 인터페이스·최종 패키징 책임 확인 · 매출 총액보다 부가가치·수율 부담·운전자본 검토",
-        "painSignals": [
-          "대역폭",
-          "용량",
-          "패키징·파운드리"
-        ],
+        "painSignals": [],
         "riskSignals": [],
         "recommendedProducts": [],
         "actions": [
@@ -3506,15 +3472,7 @@
         ],
         "basis": "기준선"
       },
-      "evidence": [
-        {
-          "title": "주간 뉴스 요약: AI 칩 공급망은 경쟁 심화, 용량 제약 및 패키징 문제에 직면해 있음",
-          "source": "digitimes.com",
-          "sourceClass": "authoritative-media",
-          "url": "https://www.digitimes.com/news/a20261221vl200/2026-intel-competition-design-packaging.html",
-          "date": "2026-12-21"
-        }
-      ],
+      "evidence": [],
       "sources": [
         {
           "id": "ms-google-asic-2026-08",
@@ -5634,15 +5592,7 @@
         ],
         "statements": []
       },
-      "evidence": [
-        {
-          "title": "DIGITIMES Insight: Apple set to lead adoption of TSMC's Angstrom-era processes from 2028",
-          "source": "digitimes.com",
-          "sourceClass": "authoritative-media",
-          "url": "https://www.digitimes.com/news/a20261218pd210.html",
-          "date": "2026-12-20"
-        }
-      ],
+      "evidence": [],
       "sources": [
         {
           "id": "apple-ai-infra",
@@ -7605,7 +7555,9 @@
       "executiveLens": {
         "question": "Model Portability · Region Ramp · TCO",
         "painSignals": [],
-        "riskSignals": [],
+        "riskSignals": [
+          "가격 정책"
+        ],
         "recommendedProducts": [],
         "actions": [
           {
@@ -8003,7 +7955,15 @@
           }
         ]
       },
-      "evidence": [],
+      "evidence": [
+        {
+          "title": "NemesIIS 해결(CVE-2026-142748): 업그레이드 지침 및 Azure WAF ...",
+          "source": "techcommunity.microsoft.com",
+          "sourceClass": "official",
+          "url": "https://techcommunity.microsoft.com/blog/azurenetworksecurityblog/addressing-nemesiis-cve-2026-142748-upgrade-guidance-and-azure-waf-mitigations/4580359",
+          "date": "2026-12-21"
+        }
+      ],
       "sources": [
         {
           "id": "microsoft-ai-infra",
@@ -8159,18 +8119,7 @@
             "sourceId": "nvidia-newsroom"
           }
         ],
-        "painAxes": [
-          {
-            "id": "capacity",
-            "label": "용량",
-            "mentions": 1,
-            "trend": "flat",
-            "productIds": [
-              "ai-d-b",
-              "ai-n-d"
-            ]
-          }
-        ],
+        "painAxes": [],
         "supplierRelations": [
           {
             "supplierId": "skhynix",
@@ -8270,14 +8219,9 @@
       },
       "executiveLens": {
         "question": "Qualification · Ramp · Package Capacity",
-        "painSignals": [
-          "용량"
-        ],
+        "painSignals": [],
         "riskSignals": [],
-        "recommendedProducts": [
-          "ai-d-b",
-          "ai-n-d"
-        ],
+        "recommendedProducts": [],
         "actions": [
           {
             "phase": "DIAGNOSE",
@@ -9717,13 +9661,6 @@
           "date": "2026-12-21"
         },
         {
-          "title": "NVIDIA B300 리드 타임은 40주에 달한 것으로 알려졌음 · 메모리 공급이 타이트해짐에 따라 RTX 60이 지연될 수 있음",
-          "source": "TrendForce",
-          "sourceClass": "news",
-          "url": "https://www.trendforce.com/news/2026/11/25/news-nvidia-b300-lead-times-reportedly-hit-40-weeks-rtx-60-may-face-delays-as-memory-supply-tightens",
-          "date": "2026-11-25"
-        },
-        {
           "title": "Jensen Huang이 NVIDIA로 복귀, HBM 매진 | 칩 관찰자",
           "source": "TechInsights",
           "sourceClass": "news",
@@ -10498,7 +10435,15 @@
           }
         ]
       },
-      "evidence": [],
+      "evidence": [
+        {
+          "title": "OpenAI의 '동적 이상한 기계 프로그래밍'은 GPT-6 Cyber가 메모리 손상 악용 코드를 즉시 재작업하고 조정할 수 있는 방법을 보여줌 · RCE 시간을 더욱 단축",
+          "source": "tomshardware.com",
+          "sourceClass": "authoritative-media",
+          "url": "https://www.tomshardware.com/tech-industry/cyber-security/openais-dynamic-weird-machine-programming-shows-how-gpt-6-cyber-can-rework-and-adjust-memory-corruption-exploit-code-on-the-fly-shaves-time-to-rce-down-even-further",
+          "date": "2026-12-21"
+        }
+      ],
       "sources": [
         {
           "id": "openai-infrastructure",
@@ -12161,7 +12106,7 @@
           {
             "id": "capacity",
             "label": "용량",
-            "mentions": 2,
+            "mentions": 1,
             "trend": "up",
             "productIds": [
               "ai-d-b",
@@ -12171,20 +12116,10 @@
           {
             "id": "package-foundry",
             "label": "패키징·파운드리",
-            "mentions": 2,
-            "trend": "up",
-            "productIds": [
-              "custom-hbm"
-            ]
-          },
-          {
-            "id": "bandwidth",
-            "label": "대역폭",
             "mentions": 1,
             "trend": "up",
             "productIds": [
-              "custom-hbm",
-              "ai-n-b"
+              "custom-hbm"
             ]
           }
         ],
@@ -12228,8 +12163,7 @@
         "question": "Node Slot · Yield · Package Allocation",
         "painSignals": [
           "용량",
-          "패키징·파운드리",
-          "대역폭"
+          "패키징·파운드리"
         ],
         "riskSignals": [],
         "recommendedProducts": [],
@@ -13030,20 +12964,6 @@
           "source": "digitimes.com",
           "sourceClass": "authoritative-media",
           "url": "https://www.digitimes.com/news/a20261221pd212/equipment-2027-revenue-growth-cowos.html",
-          "date": "2026-12-21"
-        },
-        {
-          "title": "논평: 중국의 희토류 레버리지는 MATCH 법에 따른 TSMC의 미국 확장을 복잡하게 만들 수 있음",
-          "source": "digitimes.com",
-          "sourceClass": "authoritative-media",
-          "url": "https://www.digitimes.com/news/a20261218pd230/semiconductors-equipment-usa-china-rare-earth-asml-tsmc.html",
-          "date": "2026-12-21"
-        },
-        {
-          "title": "주간 뉴스 요약: AI 칩 공급망은 경쟁 심화, 용량 제약 및 패키징 문제에 직면해 있음",
-          "source": "digitimes.com",
-          "sourceClass": "authoritative-media",
-          "url": "https://www.digitimes.com/news/a20261221vl200/2026-intel-competition-design-packaging.html",
           "date": "2026-12-21"
         }
       ],
