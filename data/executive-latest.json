@@ -1,19 +1,19 @@
 {
   "schemaVersion": "1.1",
   "type": "executive-decision-snapshot",
-  "runId": "51063559381",
-  "generatedAt": "2026-12-22T13:17:07.547Z",
-  "expiresAt": "2026-12-23T15:17:05.896Z",
+  "runId": "51140528737",
+  "generatedAt": "2026-12-22T19:06:51.846Z",
+  "expiresAt": "2026-12-23T21:06:49.847Z",
   "state": "DECISION_READY",
   "freshness": {
-    "score": 90.4,
+    "score": 90.9,
     "status": "current",
     "label": "최신"
   },
   "funnel": {
     "sourceDocuments": 171,
-    "structuredEvents": 44,
-    "verifiedEvents": 39,
+    "structuredEvents": 43,
+    "verifiedEvents": 38,
     "decisionReadyBriefs": 4,
     "executionTrackingBriefs": 0
   },
@@ -27,10 +27,10 @@
       "deliverable": "Customer Fact Base · Pain Map · Requirement Matrix · Memory Proposal",
       "status": "DECISION_READY",
       "whatChanged": "HBM4 상업화 신호를 고객별 Custom Qualification·계약 Gate로 전환할 것인가",
-      "latestSignal": "Memory industry · HBF · DISCLOSED",
-      "sourceStage": "DISCLOSED",
+      "latestSignal": "Memory industry · AI Memory · ROADMAP",
+      "sourceStage": "ROADMAP",
       "stage": "CUSTOMER_QUALIFICATION",
-      "confidence": "confirmed-primary",
+      "confidence": "research-observed",
       "customerPain": "HBM4 Ramp·HBM4E 준비·고객 인증·TSMC Base-Die·패키징·확정 물량을 같은 일정으로 잠금",
       "factBoundary": "공식 원문·제품 Stage·날짜가 확인된 내용만 사실로 승격 · 전망 수치는 시장 추정치로 분리",
       "hypothesisStatus": "strategy-hypothesis",
@@ -62,21 +62,6 @@
       "trigger": "SAMPLE 이후 고객 Qualification 또는 Commercial Shipment 단계가 공식 원문으로 확인",
       "killCriteria": "Trace 접근권·Qualification 경로·확정 물량·NRE 회수 중 2개 이상이 확인되지 않으면 Full-Custom 투자를 중단",
       "evidence": [
-        {
-          "id": "dc839d7c6480d7a443bd",
-          "ruleId": "capacity-commitment",
-          "title": "Memory industry · HBF · DISCLOSED",
-          "source": "sandisk.com",
-          "sourceId": "sandisk-newsroom",
-          "sourceClass": "official",
-          "url": "https://www.sandisk.com/company/newsroom/blogs/2025/scaling-beyond-the-wall-inside-sandisks-high-bandwidth-flash-for-ai",
-          "publishedAt": "2026-12-21",
-          "stage": "DISCLOSED",
-          "confidence": "confirmed-primary",
-          "claimType": "verified-fact",
-          "asOf": "2026-12-21",
-          "excerpt": "High Bandwidth Flash (HBF)—a new form of NAND—delivers performance within 2.2% of unlimited-capacity HBM, while offering a significant increase in memory capacity—unlocking AI services that traditional HBM simply can’t support"
-        },
         {
           "id": "667d89c1d134b15d8557",
           "ruleId": "capacity-commitment",
@@ -136,6 +121,21 @@
           "claimType": "market-estimate",
           "asOf": "2026-12-08",
           "excerpt": "SKHY는 점유율 전망보다 고객 인증, HBM4 수율, 베이스 다이와 패키징 병목의 실제 개선 속도를 우선 확인필요"
+        },
+        {
+          "score": 3.5,
+          "chunkId": "d7f64e9d77146b39d4c7",
+          "title": "NVIDIA’s Supply Commitments Soar to $279B as Memory Costs Surge; New NVHBM Boosts Bandwidth 30%",
+          "excerpt": "NVIDIA’s Supply Commitments Soar to $279B as Memory Costs Surge; New NVHBM Boosts Bandwidth 30% As NVIDIA forecasts a 70% surge in FY28 revenue, signaling that AI investment remains robust, the chipmaker is ramping up commitments to secure critical memory supply. According to Investopedia , NVIDIA’s supply and capacit…",
+          "sourceId": "trendforce",
+          "source": "TrendForce",
+          "sourceClass": "research",
+          "url": "https://www.trendforce.com/news/2026/08/27/news-nvidias-supply-commitments-soar-to-279b-as-memory-costs-surge-new-nvhbm-boosts-bandwidth-30-cuts-power-15",
+          "publishedAt": "2026-08-27",
+          "indexedAt": "2026-08-27T13:10:52.568Z",
+          "sourceChangeDetectedAt": "2026-08-27T13:09:12.774Z",
+          "freshnessDays": 180,
+          "documentStatus": "retained-last-verified"
         }
       ]
     },
@@ -148,7 +148,7 @@
       "deliverable": "Workload Trace · Bottleneck Tree · Architecture Benchmark · TCO",
       "status": "DECISION_READY",
       "whatChanged": "KV Cache 지배 병목을 HBM·Host DRAM/CXL·eSSD 계층화로 낮출 것인가",
-      "latestSignal": "Samsung Semiconductor Global Newsroom - Samsung Semiconductor Global Newsroom",
+      "latestSignal": "뉴스 아카이브 | 솔리다임 뉴스룸",
       "sourceStage": "COMMERCIAL_SHIPMENT",
       "stage": "ARCHITECTURE_BENCHMARK",
       "confidence": "verified-primary",
@@ -185,6 +185,21 @@
       "killCriteria": "동일 품질·SLO 조건에서 $/query와 Goodput/W 두 지표 모두 SW-only가 우위이면 HW 제안을 중단(2개 지표 기준)",
       "evidence": [
         {
+          "score": 1.75,
+          "chunkId": "a0e6463c36f708d6eb6e",
+          "title": "뉴스 아카이브 | 솔리다임 뉴스룸",
+          "excerpt": "News archive | Solidigm Newsroom Co-CEO Xin Guo talks NAND supply dynamics, the rise of the KV cache, and why storage has become a day-zero design decision for AI infrastructure",
+          "sourceId": "solidigm-newsroom",
+          "source": "news.solidigm.com",
+          "sourceClass": "official",
+          "url": "https://news.solidigm.com/en-WW/releases",
+          "publishedAt": "2026-12-22",
+          "indexedAt": "2026-11-16T14:52:11.037Z",
+          "sourceChangeDetectedAt": "2026-11-16T14:50:11.426Z",
+          "freshnessDays": 180,
+          "documentStatus": "current"
+        },
+        {
           "score": 2.75,
           "chunkId": "97a9e4241f024f4f80f3",
           "title": "Samsung Semiconductor Global Newsroom - Samsung Semiconductor Global Newsroom",
@@ -199,36 +214,6 @@
           "sourceChangeDetectedAt": "2026-12-22T01:36:44.526Z",
           "freshnessDays": 365,
           "documentStatus": "current"
-        },
-        {
-          "id": "dc839d7c6480d7a443bd",
-          "ruleId": "capacity-commitment",
-          "title": "Memory industry · HBF · DISCLOSED",
-          "source": "sandisk.com",
-          "sourceId": "sandisk-newsroom",
-          "sourceClass": "official",
-          "url": "https://www.sandisk.com/company/newsroom/blogs/2025/scaling-beyond-the-wall-inside-sandisks-high-bandwidth-flash-for-ai",
-          "publishedAt": "2026-12-21",
-          "stage": "DISCLOSED",
-          "confidence": "confirmed-primary",
-          "claimType": "verified-fact",
-          "asOf": "2026-12-21",
-          "excerpt": "High Bandwidth Flash (HBF)—a new form of NAND—delivers performance within 2.2% of unlimited-capacity HBM, while offering a significant increase in memory capacity—unlocking AI services that traditional HBM simply can’t support"
-        },
-        {
-          "score": 1.75,
-          "chunkId": "a0e6463c36f708d6eb6e",
-          "title": "뉴스 아카이브 | 솔리다임 뉴스룸",
-          "excerpt": "News archive | Solidigm Newsroom Co-CEO Xin Guo talks NAND supply dynamics, the rise of the KV cache, and why storage has become a day-zero design decision for AI infrastructure",
-          "sourceId": "solidigm-newsroom",
-          "source": "news.solidigm.com",
-          "sourceClass": "official",
-          "url": "https://news.solidigm.com/en-WW/releases",
-          "publishedAt": "2026-12-18",
-          "indexedAt": "2026-11-16T14:52:11.037Z",
-          "sourceChangeDetectedAt": "2026-11-16T14:50:11.426Z",
-          "freshnessDays": 180,
-          "documentStatus": "retained-last-verified"
         },
         {
           "id": "667d89c1d134b15d8557",
@@ -259,6 +244,21 @@
           "claimType": "market-estimate",
           "asOf": "2026-12-09",
           "excerpt": "SKHY는 점유율 전망보다 고객 인증, HBM4 수율, 베이스 다이와 패키징 병목의 실제 개선 속도를 우선 확인필요"
+        },
+        {
+          "id": "d4991adcbac05634444f",
+          "ruleId": "hbm4-production-stage",
+          "title": "Memory industry · HBM4 · QUALIFICATION",
+          "source": "Digitimes",
+          "sourceId": "digitimes.com",
+          "sourceClass": "research",
+          "url": "https://www.digitimes.com/news/a20261208VL222/hbm-chips-2028-demand-google.html",
+          "publishedAt": "2026-12-09",
+          "stage": "QUALIFICATION",
+          "confidence": "research-observed",
+          "claimType": "market-estimate",
+          "asOf": "2026-12-09",
+          "excerpt": "SKHY는 점유율 전망보다 고객 인증, HBM4 수율, 베이스 다이와 패키징 병목의 실제 개선 속도를 우선 확인필요"
         }
       ]
     },
@@ -271,7 +271,7 @@
       "deliverable": "Tech/Market Insight · Opportunity Thesis · Partner Screen · Business Case",
       "status": "DECISION_READY",
       "whatChanged": "RAG·Agentic AI의 Memory Tier를 CXL Pool·AI-N/HBF 서비스로 확장할 것인가",
-      "latestSignal": "Samsung Semiconductor Global Newsroom - Samsung Semiconductor Global Newsroom",
+      "latestSignal": "뉴스 아카이브 | 솔리다임 뉴스룸",
       "sourceStage": "DISCLOSED",
       "stage": "BUSINESS_CASE",
       "confidence": "verified-primary",
@@ -307,6 +307,21 @@
       "evidence": [
         {
           "score": 1.75,
+          "chunkId": "a0e6463c36f708d6eb6e",
+          "title": "뉴스 아카이브 | 솔리다임 뉴스룸",
+          "excerpt": "News archive | Solidigm Newsroom Co-CEO Xin Guo talks NAND supply dynamics, the rise of the KV cache, and why storage has become a day-zero design decision for AI infrastructure",
+          "sourceId": "solidigm-newsroom",
+          "source": "news.solidigm.com",
+          "sourceClass": "official",
+          "url": "https://news.solidigm.com/en-WW/releases",
+          "publishedAt": "2026-12-22",
+          "indexedAt": "2026-11-16T14:52:11.037Z",
+          "sourceChangeDetectedAt": "2026-11-16T14:50:11.426Z",
+          "freshnessDays": 180,
+          "documentStatus": "current"
+        },
+        {
+          "score": 1.75,
           "chunkId": "a7d5361674feca6a2e57",
           "title": "Samsung Semiconductor Global Newsroom - Samsung Semiconductor Global Newsroom",
           "excerpt": "type All categories Press Release Featured Stories About Us Technology [CES Innovation Awards® 2027 Honoree] LPDDR5X SOCAMM2: A Compact AI Server Module Powered by Low-Power Mobile Memory 2026-12-22 Learn more Technology [CES Innovation Awards® 2027 Honoree] UFS 5.0: The Industry’s First Next-Generation Storage Soluti…",
@@ -320,21 +335,6 @@
           "sourceChangeDetectedAt": "2026-12-22T01:36:44.526Z",
           "freshnessDays": 365,
           "documentStatus": "current"
-        },
-        {
-          "id": "dc839d7c6480d7a443bd",
-          "ruleId": "capacity-commitment",
-          "title": "Memory industry · HBF · DISCLOSED",
-          "source": "sandisk.com",
-          "sourceId": "sandisk-newsroom",
-          "sourceClass": "official",
-          "url": "https://www.sandisk.com/company/newsroom/blogs/2025/scaling-beyond-the-wall-inside-sandisks-high-bandwidth-flash-for-ai",
-          "publishedAt": "2026-12-21",
-          "stage": "DISCLOSED",
-          "confidence": "confirmed-primary",
-          "claimType": "verified-fact",
-          "asOf": "2026-12-21",
-          "excerpt": "High Bandwidth Flash (HBF)—a new form of NAND—delivers performance within 2.2% of unlimited-capacity HBM, while offering a significant increase in memory capacity—unlocking AI services that traditional HBM simply can’t support"
         },
         {
           "id": "667d89c1d134b15d8557",
@@ -393,15 +393,15 @@
       "deliverable": "Partner Model · Execution Roadmap · RACI · KPI/Trigger/Kill Dashboard",
       "status": "DECISION_READY",
       "whatChanged": "전력·냉각·Fabric·Storage Gate를 통과한 Rack Cell만 파트너와 확장할 것인가",
-      "latestSignal": "Memory industry · HBF · DISCLOSED",
-      "sourceStage": "DISCLOSED",
+      "latestSignal": "OpenAI and Broadcom unveil LLM-optimized inference chip | OpenAI",
+      "sourceStage": "ANNOUNCED",
       "stage": "SCALE_GATE",
-      "confidence": "confirmed-primary",
+      "confidence": "verified-primary",
       "customerPain": "가속기·Fabric·Storage·전력·냉각의 병목이 Rack/POD 단위 확장을 제한",
       "factBoundary": "공식 원문·제품 Stage·날짜가 확인된 내용만 사실로 승격 · 전망 수치는 시장 추정치로 분리",
       "hypothesisStatus": "strategy-hypothesis",
-      "officialFactCount": 7,
-      "marketEstimateCount": 1,
+      "officialFactCount": 6,
+      "marketEstimateCount": 2,
       "hypothesis": "서버 단품이 아니라 Useful AI Work / Total Cost와 Qualification / Time 기준으로 Rack Cell을 공동 최적화",
       "options": [
         "Retrofit",
@@ -429,21 +429,6 @@
       "killCriteria": "전력 인입·열 제거·복구 SLO·수요 기준선 중 하나라도 검증되지 않으면 대규모 CAPEX를 승인하지 않음",
       "evidence": [
         {
-          "id": "dc839d7c6480d7a443bd",
-          "ruleId": "capacity-commitment",
-          "title": "Memory industry · HBF · DISCLOSED",
-          "source": "sandisk.com",
-          "sourceId": "sandisk-newsroom",
-          "sourceClass": "official",
-          "url": "https://www.sandisk.com/company/newsroom/blogs/2025/scaling-beyond-the-wall-inside-sandisks-high-bandwidth-flash-for-ai",
-          "publishedAt": "2026-12-21",
-          "stage": "DISCLOSED",
-          "confidence": "confirmed-primary",
-          "claimType": "verified-fact",
-          "asOf": "2026-12-21",
-          "excerpt": "High Bandwidth Flash (HBF)—a new form of NAND—delivers performance within 2.2% of unlimited-capacity HBM, while offering a significant increase in memory capacity—unlocking AI services that traditional HBM simply can’t support"
-        },
-        {
           "score": 2.75,
           "chunkId": "19ad1711c9a6edc4b5f0",
           "title": "OpenAI and Broadcom unveil LLM-optimized inference chip | OpenAI",
@@ -453,9 +438,9 @@
           "source": "OpenAI Infrastructure",
           "sourceClass": "official",
           "url": "https://openai.com/index/openai-broadcom-jalapeno-inference-chip",
-          "publishedAt": "2026-12-15",
-          "indexedAt": "2026-12-16T22:41:15.227Z",
-          "sourceChangeDetectedAt": "2026-12-16T22:41:11.370Z",
+          "publishedAt": "2026-12-22",
+          "indexedAt": "2026-12-22T19:05:25.265Z",
+          "sourceChangeDetectedAt": "2026-12-22T19:05:06.666Z",
           "freshnessDays": 365,
           "documentStatus": "current"
         },
@@ -505,6 +490,22 @@
           "claimType": "verified-fact",
           "asOf": "2026-08-07",
           "excerpt": "SK hynix plans to proactively secure production infrastructure based on mid-to-long-term demand discussed with customers, while expanding actual production capacity in alignment with the timing of customer needs"
+        },
+        {
+          "id": "23573c07e31f7af6e053",
+          "ruleId": "partner-codesign",
+          "feedId": "skhynix-hbf-open-standard",
+          "title": "SK hynix · HBF · ANNOUNCED",
+          "source": "SK hynix Newsroom",
+          "sourceId": "skhynix-newsroom",
+          "sourceClass": "official",
+          "url": "https://news.skhynix.com/en/hbf-at-fms-2026",
+          "publishedAt": "2026-08-04",
+          "stage": "ANNOUNCED",
+          "confidence": "confirmed-primary",
+          "claimType": "verified-fact",
+          "asOf": "2026-08-04",
+          "excerpt": "(or “the company”, www.skhynix.com ) announced today in collaboration with Sandisk that it has unveiled the first standard specifications for High Bandwidth Flash (HBF), a next-generation storage technology"
         }
       ]
     }
@@ -593,10 +594,10 @@
           "microsoft-ai-infra"
         ],
         "currentSignal": {
-          "title": "2027년 스마트폰 출하량 다시 감소, 브랜드도 아끼지 않을 것",
-          "decision": "출하량과 대당 탑재량을 분리하고 고객 CapEx·전력·패키징 제약을 반영해 제품군 시나리오를 갱신",
+          "title": "삼성, HBM 검사 도구로 Cubixel 채택",
+          "decision": "고객 인증·공급 일정·베이스 다이·패키징 병목을 함께 확인한 뒤 프리미엄 캐파를 배분",
           "source": "digitimes.com",
-          "url": "https://www.digitimes.com/news/a20261222PD224/shipments-2027-2026-brand-apple.html",
+          "url": "https://www.digitimes.com/news/a20261222VL229/samsung-inspection-hbm-equipment-production.html",
           "publishedAt": "2026-12-22",
           "evidenceLevel": "Reported"
         }
@@ -688,12 +689,12 @@
           "microsoft-ai-infra"
         ],
         "currentSignal": {
-          "title": "Broadcom × Meta MTIA · 공식 Baseline",
-          "decision": "GSM·HBM Business·MSR과 외부 파트너의 결정을 LTA·Qualification·Capacity·90일 실행으로 연결",
-          "source": "Broadcom × Meta MTIA",
-          "url": "https://investors.broadcom.com/node/64236/pdf",
-          "publishedAt": "2026-12-22T13:17:07.547Z",
-          "evidenceLevel": "Official baseline"
+          "title": "2027년 스마트폰 출하량 다시 감소, 브랜드도 아끼지 않을 것",
+          "decision": "출하량과 대당 탑재량을 분리하고 고객 CapEx·전력·패키징 제약을 반영해 제품군 시나리오를 갱신",
+          "source": "digitimes.com",
+          "url": "https://www.digitimes.com/news/a20261222PD224/shipments-2027-2026-brand-apple.html",
+          "publishedAt": "2026-12-22",
+          "evidenceLevel": "Reported"
         }
       }
     ],
@@ -735,8 +736,8 @@
       },
       "enabled": true
     },
-    "runId": "51063559381",
-    "generatedAt": "2026-12-22T13:17:07.547Z",
+    "runId": "51140528737",
+    "generatedAt": "2026-12-22T19:06:51.846Z",
     "liveEvidenceCount": 3,
     "automation": {
       "taxonomy": "three-pillar-mece",
