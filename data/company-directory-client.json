@@ -1,8 +1,8 @@
 {
   "schemaVersion": "1.0",
   "clientArtifact": true,
-  "runId": "50943953971",
-  "generatedAt": "2026-12-22T01:38:11.736Z",
+  "runId": "50997228559",
+  "generatedAt": "2026-12-22T07:27:42.880Z",
   "automation": {
     "registry": "data/accounts.json",
     "companyFacts": "data/company-intelligence.json",
@@ -2910,15 +2910,7 @@
           }
         ]
       },
-      "evidence": [
-        {
-          "title": "Jensen Huang이 NVIDIA로 복귀, HBM 매진 | 칩 관찰자",
-          "source": "TechInsights",
-          "sourceClass": "news",
-          "url": "https://www.techinsights.com/chip-observer/november-2026",
-          "date": "2026-11-23"
-        }
-      ],
+      "evidence": [],
       "sources": [
         {
           "id": "marvell-custom-asic",
@@ -3558,7 +3550,15 @@
         ],
         "basis": "기준선"
       },
-      "evidence": [],
+      "evidence": [
+        {
+          "title": "중국 메모리 제조사들은 엔비디아를 대신해 화웨이를 먼저 놓을 것인가? MediaTek, Novatek은 여전히 부족을 우려하고 있음",
+          "source": "digitimes.com",
+          "sourceClass": "authoritative-media",
+          "url": "https://www.digitimes.com/news/a20261222pd212/nvidia-huawei-mediatek-novatek-chips.html",
+          "date": "2026-12-22"
+        }
+      ],
       "sources": [
         {
           "id": "ms-google-asic-2026-08",
@@ -3715,27 +3715,7 @@
             "sourceId": "nvidia-nvhbm-2026"
           }
         ],
-        "painAxes": [
-          {
-            "id": "bandwidth",
-            "label": "대역폭",
-            "mentions": 1,
-            "trend": "up",
-            "productIds": [
-              "custom-hbm",
-              "ai-n-b"
-            ]
-          },
-          {
-            "id": "power-thermal",
-            "label": "전력·열",
-            "mentions": 1,
-            "trend": "up",
-            "productIds": [
-              "ai-d-o"
-            ]
-          }
-        ],
+        "painAxes": [],
         "supplierRelations": [
           {
             "supplierId": "skhynix",
@@ -3839,16 +3819,9 @@
       },
       "executiveLens": {
         "question": "NVHBM Qualification · NVLink/MGX Interop · Rack Power/TCO",
-        "painSignals": [
-          "대역폭",
-          "전력·열"
-        ],
+        "painSignals": [],
         "riskSignals": [],
-        "recommendedProducts": [
-          "custom-hbm",
-          "ai-n-b",
-          "ai-d-o"
-        ],
+        "recommendedProducts": [],
         "actions": [
           {
             "phase": "DIAGNOSE",
@@ -4633,13 +4606,6 @@
           "sourceClass": "public",
           "url": "https://nvidianews.nvidia.com/news/aws-and-nvidia-to-deliver-2-million-additional-gpus-and-next-generation-infrastructure-for-agentic-and-physical-ai",
           "date": "2026-05-20"
-        },
-        {
-          "title": "NVHBM: NVIDIA를 위한 Micron의 대역폭 및 전력 사양",
-          "source": "troy-technical.com",
-          "sourceClass": "general-media",
-          "url": "https://troy-technical.com/2026/10/11/nvhbm-microns-bandwidth-and-power-specs-for-nvidia",
-          "date": "2026-12-21"
         }
       ],
       "sources": [
@@ -8214,37 +8180,7 @@
             "sourceId": "nvidia-newsroom"
           }
         ],
-        "painAxes": [
-          {
-            "id": "bandwidth",
-            "label": "대역폭",
-            "mentions": 1,
-            "trend": "up",
-            "productIds": [
-              "custom-hbm",
-              "ai-n-b"
-            ]
-          },
-          {
-            "id": "capacity",
-            "label": "용량",
-            "mentions": 1,
-            "trend": "flat",
-            "productIds": [
-              "ai-d-b",
-              "ai-n-d"
-            ]
-          },
-          {
-            "id": "power-thermal",
-            "label": "전력·열",
-            "mentions": 1,
-            "trend": "up",
-            "productIds": [
-              "ai-d-o"
-            ]
-          }
-        ],
+        "painAxes": [],
         "supplierRelations": [
           {
             "supplierId": "skhynix",
@@ -8344,19 +8280,9 @@
       },
       "executiveLens": {
         "question": "Qualification · Ramp · Package Capacity",
-        "painSignals": [
-          "대역폭",
-          "용량",
-          "전력·열"
-        ],
+        "painSignals": [],
         "riskSignals": [],
-        "recommendedProducts": [
-          "custom-hbm",
-          "ai-n-b",
-          "ai-d-b",
-          "ai-n-d",
-          "ai-d-o"
-        ],
+        "recommendedProducts": [],
         "actions": [
           {
             "phase": "DIAGNOSE",
@@ -9783,25 +9709,11 @@
           "date": "2026-07-25"
         },
         {
-          "title": "NVHBM: NVIDIA를 위한 Micron의 대역폭 및 전력 사양",
-          "source": "troy-technical.com",
-          "sourceClass": "general-media",
-          "url": "https://troy-technical.com/2026/10/11/nvhbm-microns-bandwidth-and-power-specs-for-nvidia",
-          "date": "2026-12-21"
-        },
-        {
-          "title": "NVIDIA B300 리드 타임은 40주에 달한 것으로 알려졌음 · 메모리 공급이 타이트해짐에 따라 RTX 60이 지연될 수 있음",
-          "source": "TrendForce",
-          "sourceClass": "news",
-          "url": "https://www.trendforce.com/news/2026/11/25/news-nvidia-b300-lead-times-reportedly-hit-40-weeks-rtx-60-may-face-delays-as-memory-supply-tightens",
-          "date": "2026-11-25"
-        },
-        {
-          "title": "Jensen Huang이 NVIDIA로 복귀, HBM 매진 | 칩 관찰자",
-          "source": "TechInsights",
-          "sourceClass": "news",
-          "url": "https://www.techinsights.com/chip-observer/november-2026",
-          "date": "2026-11-23"
+          "title": "중국 메모리 제조사들은 엔비디아를 대신해 화웨이를 먼저 놓을 것인가? MediaTek, Novatek은 여전히 부족을 우려하고 있음",
+          "source": "digitimes.com",
+          "sourceClass": "authoritative-media",
+          "url": "https://www.digitimes.com/news/a20261222pd212/nvidia-huawei-mediatek-novatek-chips.html",
+          "date": "2026-12-22"
         }
       ],
       "sources": [
@@ -10573,7 +10485,7 @@
       },
       "evidence": [
         {
-          "title": "OpenAI의 '동적 이상한 기계 프로그래밍'은 GPT-6 Cyber가 메모리 손상 공격 코드를 즉시 재작업하고 조정할 수 있는 방법을 보여줌",
+          "title": "OpenAI's 'dynamic weird machine programming' shows how GPT-6 Cyber can rework and adjust memory corruption exploit code on the fly",
           "source": "tomshardware.com",
           "sourceClass": "authoritative-media",
           "url": "https://www.tomshardware.com/tech-industry/cyber-security/openais-dynamic-weird-machine-programming-shows-how-gpt-6-cyber-can-rework-and-adjust-memory-corruption-exploit-code-on-the-fly-shaves-time-to-rce-down-even-further",
@@ -11772,7 +11684,7 @@
           {
             "id": "package-foundry",
             "label": "패키징·파운드리",
-            "mentions": 1,
+            "mentions": 2,
             "trend": "up",
             "productIds": [
               "custom-hbm"
@@ -11909,24 +11821,24 @@
           {
             "key": "tech:Silicon Photonics",
             "label": "Silicon Photonics",
-            "headline": "Semifive는 삼성이 주도하는 ASIC 푸시에서 Alchip의 힌트를 얻습니다.",
-            "url": "https://www.digitimes.com/news/a20261221PD215/asic-alchip-design-chips-revenue.html",
+            "headline": "삼성, TSMC에 도전할 광학엔진 공개",
+            "url": "https://www.digitimes.com/news/a20261222VL217/samsung-tsmc-photonics-data-silicon.html",
             "source": "digitimes.com",
-            "asOf": "2026-12-21",
+            "asOf": "2026-12-22",
             "firstSeen": "2026-10-17",
-            "lastSeen": "2026-12-21",
-            "seenCount": 15
+            "lastSeen": "2026-12-22",
+            "seenCount": 16
           },
           {
             "key": "tech:CPO",
             "label": "CPO",
-            "headline": "Ma-tek, 키사이트의 200Gbps 플랫폼으로 실리콘 포토닉스 테스트 확장",
-            "url": "https://www.digitimes.com/news/a20261215PD202/silicon-photonics-testing-keysight-cpo.html",
+            "headline": "삼성, TSMC에 도전할 광학엔진 공개",
+            "url": "https://www.digitimes.com/news/a20261222VL217/samsung-tsmc-photonics-data-silicon.html",
             "source": "digitimes.com",
-            "asOf": "2026-12-15",
+            "asOf": "2026-12-22",
             "firstSeen": "2026-11-16",
-            "lastSeen": "2026-12-15",
-            "seenCount": 3
+            "lastSeen": "2026-12-22",
+            "seenCount": 4
           }
         ],
         "stances": []
@@ -11941,8 +11853,8 @@
           "gate": "Energy/Task · 상호운용성",
           "hold": "지속",
           "firstSeen": "2026-10-17",
-          "lastSeen": "2026-12-21",
-          "evidenceCount": 15,
+          "lastSeen": "2026-12-22",
+          "evidenceCount": 16,
           "evidenceIds": [
             "0x8jxps",
             "0pap1z3",
@@ -11958,11 +11870,12 @@
             "166se8l",
             "1tjcze4",
             "00jqmbj",
-            "0cbhw95"
+            "0cbhw95",
+            "1poq70y"
           ],
-          "evidence": "Semifive는 삼성이 주도하는 ASIC 푸시에서 Alchip의 힌트를 얻습니다.",
+          "evidence": "삼성, TSMC에 도전할 광학엔진 공개",
           "source": "digitimes.com",
-          "url": "https://www.digitimes.com/news/a20261221PD215/asic-alchip-design-chips-revenue.html"
+          "url": "https://www.digitimes.com/news/a20261222VL217/samsung-tsmc-photonics-data-silicon.html"
         },
         {
           "technology": "CPO",
@@ -11973,16 +11886,17 @@
           "gate": "Goodput/MW · Bytes/Task · 열관리 · 양산 복잡도 · 표준화",
           "hold": "반복",
           "firstSeen": "2026-11-16",
-          "lastSeen": "2026-12-15",
-          "evidenceCount": 3,
+          "lastSeen": "2026-12-22",
+          "evidenceCount": 4,
           "evidenceIds": [
             "0spazn2",
             "1rc0vl8",
-            "00jqmbj"
+            "00jqmbj",
+            "1poq70y"
           ],
-          "evidence": "Ma-tek, 키사이트의 200Gbps 플랫폼으로 실리콘 포토닉스 테스트 확장",
+          "evidence": "삼성, TSMC에 도전할 광학엔진 공개",
           "source": "digitimes.com",
-          "url": "https://www.digitimes.com/news/a20261215PD202/silicon-photonics-testing-keysight-cpo.html"
+          "url": "https://www.digitimes.com/news/a20261222VL217/samsung-tsmc-photonics-data-silicon.html"
         }
       ],
       "painPoints": [
@@ -12014,11 +11928,11 @@
           "executionGate": "Energy/Task · 상호운용성",
           "stage": "EXPLORE",
           "evidence": {
-            "title": "Semifive는 삼성이 주도하는 ASIC 푸시에서 Alchip의 힌트를 얻습니다.",
+            "title": "삼성, TSMC에 도전할 광학엔진 공개",
             "source": "digitimes.com",
-            "url": "https://www.digitimes.com/news/a20261221PD215/asic-alchip-design-chips-revenue.html",
-            "asOf": "2026-12-21",
-            "count": 15
+            "url": "https://www.digitimes.com/news/a20261222VL217/samsung-tsmc-photonics-data-silicon.html",
+            "asOf": "2026-12-22",
+            "count": 16
           }
         },
         {
@@ -12042,11 +11956,11 @@
           "executionGate": "Goodput/MW · Bytes/Task · 열관리 · 양산 복잡도 · 표준화",
           "stage": "SELECTIVE",
           "evidence": {
-            "title": "Ma-tek, 키사이트의 200Gbps 플랫폼으로 실리콘 포토닉스 테스트 확장",
+            "title": "삼성, TSMC에 도전할 광학엔진 공개",
             "source": "digitimes.com",
-            "url": "https://www.digitimes.com/news/a20261215PD202/silicon-photonics-testing-keysight-cpo.html",
-            "asOf": "2026-12-15",
-            "count": 3
+            "url": "https://www.digitimes.com/news/a20261222VL217/samsung-tsmc-photonics-data-silicon.html",
+            "asOf": "2026-12-22",
+            "count": 4
           }
         }
       ],
@@ -12104,6 +12018,13 @@
           "sourceClass": "public",
           "url": "https://nvidianews.nvidia.com/news/nvidia-and-coherent-announce-strategic-partnership-to-develop-optics-technology-to-scale-next-generation-data-center-architecture",
           "date": "2026-03-02"
+        },
+        {
+          "title": "삼성, TSMC에 도전할 광학엔진 공개",
+          "source": "digitimes.com",
+          "sourceClass": "authoritative-media",
+          "url": "https://www.digitimes.com/news/a20261222vl217/samsung-tsmc-photonics-data-silicon.html",
+          "date": "2026-12-22"
         },
         {
           "title": "Semifive는 삼성이 주도하는 ASIC 푸시에서 Alchip의 힌트를 얻음",
@@ -12249,16 +12170,6 @@
         ],
         "painAxes": [
           {
-            "id": "capacity",
-            "label": "용량",
-            "mentions": 1,
-            "trend": "up",
-            "productIds": [
-              "ai-d-b",
-              "ai-n-d"
-            ]
-          },
-          {
             "id": "package-foundry",
             "label": "패키징·파운드리",
             "mentions": 1,
@@ -12307,7 +12218,6 @@
       "executiveLens": {
         "question": "Node Slot · Yield · Package Allocation",
         "painSignals": [
-          "용량",
           "패키징·파운드리"
         ],
         "riskSignals": [],
@@ -12497,14 +12407,7 @@
           }
         ],
         "capexBasis": "기준선",
-        "commentBasis": "기준선",
-        "observed": {
-          "headline": "Lasertek, 2027년 매출 30% 성장 예상, CoWoS 및 TCV 장비 주문 탄력 강화",
-          "url": "https://www.digitimes.com/news/a20261221PD212/equipment-2027-revenue-growth-cowos.html",
-          "date": "2026-12-21",
-          "source": "digitimes.com",
-          "observedCount": 1
-        }
+        "commentBasis": "기준선"
       },
       "signals": {
         "capex": [],
@@ -12544,6 +12447,17 @@
             "seenCount": 5
           },
           {
+            "key": "tech:CPO",
+            "label": "CPO",
+            "headline": "삼성, TSMC에 도전할 광학엔진 공개",
+            "url": "https://www.digitimes.com/news/a20261222VL217/samsung-tsmc-photonics-data-silicon.html",
+            "source": "digitimes.com",
+            "asOf": "2026-12-22",
+            "firstSeen": "2026-12-04",
+            "lastSeen": "2026-12-22",
+            "seenCount": 2
+          },
+          {
             "key": "tech:TPU",
             "label": "TPU",
             "headline": "MediaTek은 잠재적인 테스트 사례인 TPU v10을 통해 하이브리드 TSMC-Intel 첨단 패키징을 탐색합니다.",
@@ -12566,6 +12480,17 @@
             "seenCount": 2
           },
           {
+            "key": "tech:Silicon Photonics",
+            "label": "Silicon Photonics",
+            "headline": "삼성, TSMC에 도전할 광학엔진 공개",
+            "url": "https://www.digitimes.com/news/a20261222VL217/samsung-tsmc-photonics-data-silicon.html",
+            "source": "digitimes.com",
+            "asOf": "2026-12-22",
+            "firstSeen": "2026-12-22",
+            "lastSeen": "2026-12-22",
+            "seenCount": 1
+          },
+          {
             "key": "tech:CoWoS",
             "label": "CoWoS",
             "headline": "Lasertek, 2027년 매출 30% 성장 예상, CoWoS 및 TCV 장비 주문 탄력 강화",
@@ -12574,17 +12499,6 @@
             "asOf": "2026-12-21",
             "firstSeen": "2026-12-21",
             "lastSeen": "2026-12-21",
-            "seenCount": 1
-          },
-          {
-            "key": "tech:CPO",
-            "label": "CPO",
-            "headline": "JCET, XDIPE로 TSMC의 COUPE와 맞붙어 3.2T CPO 광학 엔진 출시",
-            "url": "https://www.digitimes.com/news/a20261204PD217/jcet-osat-cpo-tsmc-packaging.html",
-            "source": "digitimes.com",
-            "asOf": "2026-12-04",
-            "firstSeen": "2026-12-04",
-            "lastSeen": "2026-12-04",
             "seenCount": 1
           },
           {
@@ -12755,6 +12669,25 @@
           "url": "https://www.digitimes.com/news/a20261204PD210/tsmc-kumamoto-fab-investment-3nm.html"
         },
         {
+          "technology": "CPO",
+          "systemShift": "랙·팟 규모에서 Fabric 전력이 메모리와 같은 예산을 다투고, 광연결이 프로세서 간을 넘어 메모리 인터페이스까지 확장 검토",
+          "memoryNeed": "Memory와 Fabric을 한 아키텍처에서 함께 비교 · 로드맵 목표는 노드당 100Tb/s 초과 · 1pJ/bit 미만 · 칩간 지연 10ns 미만 (Nature Electronics 리뷰 2026 · 2D CPO → 2.5D 인터포저 → 3D 이종적층)",
+          "productAxis": "System",
+          "stage": "SELECTIVE",
+          "gate": "Goodput/MW · Bytes/Task · 열관리 · 양산 복잡도 · 표준화",
+          "hold": "반복",
+          "firstSeen": "2026-12-04",
+          "lastSeen": "2026-12-22",
+          "evidenceCount": 2,
+          "evidenceIds": [
+            "1h8bz74",
+            "1poq70y"
+          ],
+          "evidence": "삼성, TSMC에 도전할 광학엔진 공개",
+          "source": "digitimes.com",
+          "url": "https://www.digitimes.com/news/a20261222VL217/samsung-tsmc-photonics-data-silicon.html"
+        },
+        {
           "technology": "TPU",
           "systemShift": "자체 실리콘 세대 Ramp가 외부 조달과 병행",
           "memoryNeed": "세대 일정에 동기화된 Capacity와 Package",
@@ -12793,6 +12726,24 @@
           "url": "https://www.digitimes.com/news/a20261027PD246/skymizer-startup-12nm-6nm-egistec.html"
         },
         {
+          "technology": "Silicon Photonics",
+          "systemShift": "데이터 이동 방식이 전기에서 광으로 이동",
+          "memoryNeed": "이동 비용이 낮아진 만큼 용량 계층의 위치가 재조정",
+          "productAxis": "System",
+          "stage": "EXPLORE",
+          "gate": "Energy/Task · 상호운용성",
+          "hold": "관측",
+          "firstSeen": "2026-12-22",
+          "lastSeen": "2026-12-22",
+          "evidenceCount": 1,
+          "evidenceIds": [
+            "1poq70y"
+          ],
+          "evidence": "삼성, TSMC에 도전할 광학엔진 공개",
+          "source": "digitimes.com",
+          "url": "https://www.digitimes.com/news/a20261222VL217/samsung-tsmc-photonics-data-silicon.html"
+        },
+        {
           "technology": "CoWoS",
           "systemShift": "패키징 용량이 가속기 출하 상한을 결정",
           "memoryNeed": "HBM 매칭 스택을 패키지 일정과 하나로 묶어 확보",
@@ -12809,24 +12760,6 @@
           "evidence": "Lasertek, 2027년 매출 30% 성장 예상, CoWoS 및 TCV 장비 주문 탄력 강화",
           "source": "digitimes.com",
           "url": "https://www.digitimes.com/news/a20261221PD212/equipment-2027-revenue-growth-cowos.html"
-        },
-        {
-          "technology": "CPO",
-          "systemShift": "랙·팟 규모에서 Fabric 전력이 메모리와 같은 예산을 다투고, 광연결이 프로세서 간을 넘어 메모리 인터페이스까지 확장 검토",
-          "memoryNeed": "Memory와 Fabric을 한 아키텍처에서 함께 비교 · 로드맵 목표는 노드당 100Tb/s 초과 · 1pJ/bit 미만 · 칩간 지연 10ns 미만 (Nature Electronics 리뷰 2026 · 2D CPO → 2.5D 인터포저 → 3D 이종적층)",
-          "productAxis": "System",
-          "stage": "SELECTIVE",
-          "gate": "Goodput/MW · Bytes/Task · 열관리 · 양산 복잡도 · 표준화",
-          "hold": "관측",
-          "firstSeen": "2026-12-04",
-          "lastSeen": "2026-12-04",
-          "evidenceCount": 1,
-          "evidenceIds": [
-            "1h8bz74"
-          ],
-          "evidence": "JCET, XDIPE로 TSMC의 COUPE와 맞붙어 3.2T CPO 광학 엔진 출시",
-          "source": "digitimes.com",
-          "url": "https://www.digitimes.com/news/a20261204PD217/jcet-osat-cpo-tsmc-packaging.html"
         },
         {
           "technology": "HBF",
@@ -12873,6 +12806,62 @@
         }
       ],
       "strategyOpportunities": [
+        {
+          "id": "tsmc:cpo:foundry-package",
+          "accountId": "tsmc",
+          "account": "TSMC",
+          "layer": "foundry-package",
+          "status": "watch",
+          "statusLabel": "추가 검증",
+          "signal": "CPO · 반복",
+          "systemShift": "랙·팟 규모에서 Fabric 전력이 메모리와 같은 예산을 다투고, 광연결이 프로세서 간을 넘어 메모리 인터페이스까지 확장 검토",
+          "painPoint": "랙·팟 규모에서 Fabric 전력이 메모리와 같은 예산을 다투고, 광연결이 프로세서 간을 넘어 메모리 인터페이스까지 확장 검토가 Package Yield·Capacity 일정과 동시에 걸림",
+          "memoryRequirement": "Memory와 Fabric을 한 아키텍처에서 함께 비교 · 로드맵 목표는 노드당 100Tb/s 초과 · 1pJ/bit 미만 · 칩간 지연 10ns 미만 (Nature Electronics 리뷰 2026 · 2D CPO → 2.5D 인터포저 → 3D 이종적층)",
+          "productAxis": "System",
+          "solution": "System와 Logic·Package 공정의 공동 Ramp 계획",
+          "products": [
+            "System"
+          ],
+          "newBiz": "Known-good-die·Package Capacity 연동 공급",
+          "economics": "Package Throughput · Yield · Ramp Lead Time",
+          "executionGate": "Goodput/MW · Bytes/Task · 열관리 · 양산 복잡도 · 표준화",
+          "stage": "SELECTIVE",
+          "evidence": {
+            "title": "삼성, TSMC에 도전할 광학엔진 공개",
+            "source": "digitimes.com",
+            "url": "https://www.digitimes.com/news/a20261222VL217/samsung-tsmc-photonics-data-silicon.html",
+            "asOf": "2026-12-22",
+            "count": 2
+          }
+        },
+        {
+          "id": "tsmc:silicon-photonics:foundry-package",
+          "accountId": "tsmc",
+          "account": "TSMC",
+          "layer": "foundry-package",
+          "status": "watch",
+          "statusLabel": "추가 검증",
+          "signal": "Silicon Photonics · 관측",
+          "systemShift": "데이터 이동 방식이 전기에서 광으로 이동",
+          "painPoint": "데이터 이동 방식이 전기에서 광으로 이동가 Package Yield·Capacity 일정과 동시에 걸림",
+          "memoryRequirement": "이동 비용이 낮아진 만큼 용량 계층의 위치가 재조정",
+          "productAxis": "System",
+          "solution": "System와 Logic·Package 공정의 공동 Ramp 계획",
+          "products": [
+            "System"
+          ],
+          "newBiz": "Known-good-die·Package Capacity 연동 공급",
+          "economics": "Package Throughput · Yield · Ramp Lead Time",
+          "executionGate": "Energy/Task · 상호운용성",
+          "stage": "EXPLORE",
+          "evidence": {
+            "title": "삼성, TSMC에 도전할 광학엔진 공개",
+            "source": "digitimes.com",
+            "url": "https://www.digitimes.com/news/a20261222VL217/samsung-tsmc-photonics-data-silicon.html",
+            "asOf": "2026-12-22",
+            "count": 1
+          }
+        },
         {
           "id": "tsmc:cowos:foundry-package",
           "accountId": "tsmc",
@@ -12927,62 +12916,6 @@
             "url": "https://www.digitimes.com/news/a20261216VL222/tsmc-sram-2nm-production-manufacturing.html",
             "asOf": "2026-12-16",
             "count": 10
-          }
-        },
-        {
-          "id": "tsmc:tpu:foundry-package",
-          "accountId": "tsmc",
-          "account": "TSMC",
-          "layer": "foundry-package",
-          "status": "watch",
-          "statusLabel": "추가 검증",
-          "signal": "TPU · 반복",
-          "systemShift": "자체 실리콘 세대 Ramp가 외부 조달과 병행",
-          "painPoint": "자체 실리콘 세대 Ramp가 외부 조달과 병행가 Package Yield·Capacity 일정과 동시에 걸림",
-          "memoryRequirement": "세대 일정에 동기화된 Capacity와 Package",
-          "productAxis": "HBM",
-          "solution": "HBM와 Logic·Package 공정의 공동 Ramp 계획",
-          "products": [
-            "HBM"
-          ],
-          "newBiz": "Known-good-die·Package Capacity 연동 공급",
-          "economics": "Package Throughput · Yield · Ramp Lead Time",
-          "executionGate": "세대별 물량 동기화율",
-          "stage": "SCALE",
-          "evidence": {
-            "title": "MediaTek은 잠재적인 테스트 사례인 TPU v10을 통해 하이브리드 TSMC-Intel 첨단 패키징을 탐색합니다.",
-            "source": "digitimes.com",
-            "url": "https://www.digitimes.com/news/a20261215PD211/tpu-mediatek-packaging-supply-chain-production.html",
-            "asOf": "2026-12-15",
-            "count": 2
-          }
-        },
-        {
-          "id": "tsmc:custom-hbm:foundry-package",
-          "accountId": "tsmc",
-          "account": "TSMC",
-          "layer": "foundry-package",
-          "status": "watch",
-          "statusLabel": "추가 검증",
-          "signal": "Custom HBM · 지속",
-          "systemShift": "XPU별 PPA 목표가 표준 스택으로 충족되지 않음",
-          "painPoint": "XPU별 PPA 목표가 표준 스택으로 충족되지 않음가 Package Yield·Capacity 일정과 동시에 걸림",
-          "memoryRequirement": "Base Die 단계부터 고객 사양에 맞춘 공동 설계",
-          "productAxis": "Custom HBM",
-          "solution": "Custom HBM와 Logic·Package 공정의 공동 Ramp 계획",
-          "products": [
-            "Custom HBM"
-          ],
-          "newBiz": "Known-good-die·Package Capacity 연동 공급",
-          "economics": "Package Throughput · Yield · Ramp Lead Time",
-          "executionGate": "NRE 회수 · 확정 물량 · Margin",
-          "stage": "QUALIFY",
-          "evidence": {
-            "title": "SKHY, 맞춤형 HBM 경쟁에서 일본 공급업체 TSMC와 손잡아",
-            "source": "digitimes.com",
-            "url": "https://www.digitimes.com/news/a20261207VL228/sk-hynix-hbm-tsmc-development-technology.html",
-            "asOf": "2026-12-07",
-            "count": 5
           }
         }
       ],
@@ -13098,18 +13031,18 @@
       },
       "evidence": [
         {
-          "title": "칩 장비 공급망은 재료 부족 딜레마에 직면해 있음! 주요 부품은 일본 기업에 대한 의존도가 높음 · 대만 제조업체는 어떻게 돌파할 수 있습니까?",
-          "source": "technews.tw",
-          "sourceClass": "authoritative-media",
-          "url": "https://technews.tw/2026/12/21/taiwan-supply-chain-and-japan",
-          "date": "2026-12-21"
-        },
-        {
-          "title": "Lasertek, 2027년 매출 30% 성장 예상, CoWoS 및 TCV 장비 주문 탄력 강화",
+          "title": "삼성, TSMC에 도전할 광학엔진 공개",
           "source": "digitimes.com",
           "sourceClass": "authoritative-media",
-          "url": "https://www.digitimes.com/news/a20261221pd212/equipment-2027-revenue-growth-cowos.html",
-          "date": "2026-12-21"
+          "url": "https://www.digitimes.com/news/a20261222vl217/samsung-tsmc-photonics-data-silicon.html",
+          "date": "2026-12-22"
+        },
+        {
+          "title": "TSMC는 중국의 자동차 칩 제조업체를 안심시키고 2027년에 N3A 협력을 목표로 하고 있음",
+          "source": "digitimes.com",
+          "sourceClass": "authoritative-media",
+          "url": "https://www.digitimes.com/news/a20261222pd218/tsmc-china-automotive-chipmakers-production-2027.html",
+          "date": "2026-12-22"
         }
       ],
       "sources": [
@@ -13420,6 +13353,18 @@
           }
         ],
         "stances": [
+          {
+            "key": "stance:2027년 중국 메모리 공장 세계 진출, changxin은 hbm 생산 확대, euv 제한 테스트, yangtze memory",
+            "statement": "2027년 중국 메모리 공장 세계 진출, Changxin은 HBM 생산 확대, EUV 제한 테스트, Yangtze Memory는 NAND 리더가 되기 위해 노력",
+            "verb": "확대",
+            "headline": "2027년 중국 메모리 공장 세계 진출, Changxin은 HBM 생산 확대, EUV 제한 테스트, Yangtze Memory는 NAND 리더가 되기 위해 노력",
+            "url": "https://technews.tw/2026/12/22/chinas-memory-chip-makers-will-take-on-the-world-in-2027/",
+            "source": "technews.tw",
+            "asOf": "2026-12-22",
+            "firstSeen": "2026-12-22",
+            "lastSeen": "2026-12-22",
+            "seenCount": 1
+          },
           {
             "key": "stance:난야는 3분기 사상 최대 이익을 달성했지만 주가는 급락했습니다! 창신메모리의 생산 확대가 다가오고 있는데, 대만 메모리 제조사",
             "statement": "난야는 3분기 사상 최대 이익을 달성했지만 주가는 급락했습니다! 창신메모리의 생산 확대가 다가오고 있는데, 대만 메모리 제조사들이 두려워해야 할까?",
@@ -14117,6 +14062,19 @@
       "signals": {
         "capex": [
           {
+            "key": "capex:5억 달러",
+            "amount": "5억 달러",
+            "context": "Micron이 5억 달러를 투자함에 따라 GlobalWafers는 2027년 생산 능력을 거의 매진했습니다.",
+            "attributionVersion": 1,
+            "headline": "Micron이 5억 달러를 투자함에 따라 GlobalWafers는 2027년 생산 능력을 거의 매진했습니다.",
+            "url": "https://www.digitimes.com/news/a20261222PD200/globalwafers-capacity-micron-demand-2027.html",
+            "source": "digitimes.com",
+            "asOf": "2026-12-22",
+            "firstSeen": "2026-12-22",
+            "lastSeen": "2026-12-22",
+            "seenCount": 1
+          },
+          {
             "key": "capex:1,720억 달러",
             "amount": "1,720억 달러",
             "context": "마이크론은 더 이상 오래된 규칙을 따르지 않는 메모리 시장에 1,720억 달러를 투자했습니다.",
@@ -14524,6 +14482,15 @@
         "people": [],
         "statements": [
           {
+            "key": "s:메모리 대기업 마이크론의 산자이 메로트라 최고경영자(ceo)는 17일 실적발표회에서 자사가 체결한 '전략적 고객계약'(sca)",
+            "text": "메모리 대기업 마이크론의 산자이 메로트라 최고경영자(CEO)는 17일 실적발표회에서 자사가 체결한 '전략적 고객계약'(SCA) 중 중국 고객과 체결한 계약은 하나도 없다고 밝혔다.",
+            "kind": "보도",
+            "attributionVersion": 1,
+            "date": "2026-12-22",
+            "url": "https://finance.technews.tw/2026/12/22/micron-says-it-has-no-long-term-supply-deals-with-china-based-customers/",
+            "source": "finance.technews.tw"
+          },
+          {
             "key": "s:micron says it has no strategic memory deals with china-based customer",
             "text": "Micron says it has no strategic memory deals with China-based customers",
             "kind": "보도",
@@ -14557,15 +14524,6 @@
             "attributionVersion": 1,
             "date": "2026-12-18",
             "url": "https://www.digitimes.com/news/a20261218VL212/wolfspeed-micron-packaging-silicon-investment.html",
-            "source": "digitimes.com"
-          },
-          {
-            "key": "s:마이크론은 자격을 갖춘 자동차 등급 lpddr6 메모리 샘플을 최초로 출하해 차세대 소프트웨어 정의 차량(sdv) 개발을 가속",
-            "text": "마이크론은 자격을 갖춘 자동차 등급 LPDDR6 메모리 샘플을 최초로 출하해 차세대 소프트웨어 정의 차량(SDV) 개발을 가속화하는 동시에 범용 로봇과 휴머노이드 로봇을 포함한 광범위한 물리적 AI 시스템의 기반을 마련했다고 밝혔습니다.",
-            "kind": "보도",
-            "attributionVersion": 1,
-            "date": "2026-12-12",
-            "url": "https://www.digitimes.com/news/a20261211PD236/micron-automotive-lpddr-bandwidth-data-development.html",
             "source": "digitimes.com"
           }
         ]
@@ -15143,17 +15101,6 @@
             "seenCount": 7
           },
           {
-            "key": "tech:HBM4E",
-            "label": "HBM4E",
-            "headline": "Samsung reportedly moves up HBM4E production to March 2027",
-            "url": "https://www.digitimes.com/news/a20261215VL216/samsung-hbm-hbm4-production-2027.html",
-            "source": "digitimes.com",
-            "asOf": "2026-12-15",
-            "firstSeen": "2026-08-24",
-            "lastSeen": "2026-12-15",
-            "seenCount": 6
-          },
-          {
             "key": "tech:3nm",
             "label": "3nm",
             "headline": "팟캐스트 하이라이트: TSMC의 3nm 수요 스토리, 삼성 HBM 전환 및 A14 램프",
@@ -15174,6 +15121,17 @@
             "firstSeen": "2026-08-26",
             "lastSeen": "2026-12-17",
             "seenCount": 3
+          },
+          {
+            "key": "tech:Silicon Photonics",
+            "label": "Silicon Photonics",
+            "headline": "삼성, TSMC에 도전할 광학엔진 공개",
+            "url": "https://www.digitimes.com/news/a20261222VL217/samsung-tsmc-photonics-data-silicon.html",
+            "source": "digitimes.com",
+            "asOf": "2026-12-22",
+            "firstSeen": "2026-12-21",
+            "lastSeen": "2026-12-22",
+            "seenCount": 2
           },
           {
             "key": "tech:HBM5",
@@ -15209,14 +15167,14 @@
             "seenCount": 2
           },
           {
-            "key": "tech:Silicon Photonics",
-            "label": "Silicon Photonics",
-            "headline": "Semifive는 삼성이 주도하는 ASIC 푸시에서 Alchip의 힌트를 얻습니다.",
-            "url": "https://www.digitimes.com/news/a20261221PD215/asic-alchip-design-chips-revenue.html",
+            "key": "tech:CPO",
+            "label": "CPO",
+            "headline": "삼성, TSMC에 도전할 광학엔진 공개",
+            "url": "https://www.digitimes.com/news/a20261222VL217/samsung-tsmc-photonics-data-silicon.html",
             "source": "digitimes.com",
-            "asOf": "2026-12-21",
-            "firstSeen": "2026-12-21",
-            "lastSeen": "2026-12-21",
+            "asOf": "2026-12-22",
+            "firstSeen": "2026-12-22",
+            "lastSeen": "2026-12-22",
             "seenCount": 1
           },
           {
@@ -15228,17 +15186,6 @@
             "asOf": "2026-12-18",
             "firstSeen": "2026-12-18",
             "lastSeen": "2026-12-18",
-            "seenCount": 1
-          },
-          {
-            "key": "tech:Hybrid Bonding",
-            "label": "Hybrid Bonding",
-            "headline": "HBM 하이브리드 본딩은 HBM5로 넘어갈 수 있습니다",
-            "url": "https://www.digitimes.com/news/a20261210VL233/hbm-wafer-adoption-equipment-production.html",
-            "source": "digitimes.com",
-            "asOf": "2026-12-11",
-            "firstSeen": "2026-12-11",
-            "lastSeen": "2026-12-11",
             "seenCount": 1
           }
         ],
@@ -15315,19 +15262,20 @@
           "gate": "Thermal · Yield · Qualification Schedule",
           "hold": "지속",
           "firstSeen": "2026-08-24",
-          "lastSeen": "2026-12-15",
-          "evidenceCount": 6,
+          "lastSeen": "2026-12-22",
+          "evidenceCount": 8,
           "evidenceIds": [
             "0m4djqm",
             "0fyqwvp",
             "0ykarzn",
             "0ff1erm",
             "03uosok",
-            "1y2amca"
+            "1y2amca",
+            "0h5ellf",
+            "0sias9q"
           ],
-          "evidence": "Samsung reportedly moves up HBM4E production to March 2027",
-          "source": "digitimes.com",
-          "url": "https://www.digitimes.com/news/a20261215VL216/samsung-hbm-hbm4-production-2027.html"
+          "source": "finance.technews.tw",
+          "url": "https://finance.technews.tw/2026/12/22/samsung-plans-massive-hbm4e-memory-production-expansion-for-2027/"
         },
         {
           "technology": "HBM4",
@@ -15437,6 +15385,25 @@
           "url": "https://www.digitimes.com/news/a20261023PD235/tsmc-3nm-demand-samsung-hbm.html"
         },
         {
+          "technology": "Silicon Photonics",
+          "systemShift": "데이터 이동 방식이 전기에서 광으로 이동",
+          "memoryNeed": "이동 비용이 낮아진 만큼 용량 계층의 위치가 재조정",
+          "productAxis": "System",
+          "stage": "EXPLORE",
+          "gate": "Energy/Task · 상호운용성",
+          "hold": "반복",
+          "firstSeen": "2026-12-21",
+          "lastSeen": "2026-12-22",
+          "evidenceCount": 2,
+          "evidenceIds": [
+            "0cbhw95",
+            "1poq70y"
+          ],
+          "evidence": "삼성, TSMC에 도전할 광학엔진 공개",
+          "source": "digitimes.com",
+          "url": "https://www.digitimes.com/news/a20261222VL217/samsung-tsmc-photonics-data-silicon.html"
+        },
+        {
           "technology": "LPDDR",
           "systemShift": "엣지와 온디바이스 추론이 별도 수요축으로 분리",
           "memoryNeed": "저전력 우선의 메모리 구성",
@@ -15514,22 +15481,22 @@
           "url": "https://finance.sina.com.cn/tech/roll/2026-08-26/doc-iniprqcu2268156.shtml"
         },
         {
-          "technology": "Silicon Photonics",
-          "systemShift": "데이터 이동 방식이 전기에서 광으로 이동",
-          "memoryNeed": "이동 비용이 낮아진 만큼 용량 계층의 위치가 재조정",
+          "technology": "CPO",
+          "systemShift": "랙·팟 규모에서 Fabric 전력이 메모리와 같은 예산을 다투고, 광연결이 프로세서 간을 넘어 메모리 인터페이스까지 확장 검토",
+          "memoryNeed": "Memory와 Fabric을 한 아키텍처에서 함께 비교 · 로드맵 목표는 노드당 100Tb/s 초과 · 1pJ/bit 미만 · 칩간 지연 10ns 미만 (Nature Electronics 리뷰 2026 · 2D CPO → 2.5D 인터포저 → 3D 이종적층)",
           "productAxis": "System",
-          "stage": "EXPLORE",
-          "gate": "Energy/Task · 상호운용성",
+          "stage": "SELECTIVE",
+          "gate": "Goodput/MW · Bytes/Task · 열관리 · 양산 복잡도 · 표준화",
           "hold": "관측",
-          "firstSeen": "2026-12-21",
-          "lastSeen": "2026-12-21",
+          "firstSeen": "2026-12-22",
+          "lastSeen": "2026-12-22",
           "evidenceCount": 1,
           "evidenceIds": [
-            "0cbhw95"
+            "1poq70y"
           ],
-          "evidence": "Semifive는 삼성이 주도하는 ASIC 푸시에서 Alchip의 힌트를 얻습니다.",
+          "evidence": "삼성, TSMC에 도전할 광학엔진 공개",
           "source": "digitimes.com",
-          "url": "https://www.digitimes.com/news/a20261221PD215/asic-alchip-design-chips-revenue.html"
+          "url": "https://www.digitimes.com/news/a20261222VL217/samsung-tsmc-photonics-data-silicon.html"
         },
         {
           "technology": "KV Cache",
@@ -15548,24 +15515,6 @@
           "evidence": "삼성 “KV 캐시 수요 연간 150% 증가할 것”",
           "source": "digitimes.com",
           "url": "https://www.digitimes.com/news/a20261218VL215/samsung-demand-dram-hbm-capacity.html"
-        },
-        {
-          "technology": "Hybrid Bonding",
-          "systemShift": "적층 높이가 올라가며 열과 수율이 동시 설계 변수로 이동",
-          "memoryNeed": "본딩 방식과 열 설계를 사양 단계에서 함께 결정",
-          "productAxis": "HBM",
-          "stage": "QUALIFY",
-          "gate": "Thermal · Yield",
-          "hold": "관측",
-          "firstSeen": "2026-12-11",
-          "lastSeen": "2026-12-11",
-          "evidenceCount": 1,
-          "evidenceIds": [
-            "0alua61"
-          ],
-          "evidence": "HBM 하이브리드 본딩은 HBM5로 넘어갈 수 있습니다",
-          "source": "digitimes.com",
-          "url": "https://www.digitimes.com/news/a20261210VL233/hbm-wafer-adoption-equipment-production.html"
         }
       ],
       "painPoints": [
@@ -16441,13 +16390,13 @@
           {
             "key": "tech:HBM4E",
             "label": "HBM4E",
-            "headline": "AWS, 삼성·SKHY와 차세대 HBM 논의 중",
-            "url": "https://www.digitimes.com/news/a20261204VL222/aws-amazon-hbm-sk-hynix-samsung.html",
+            "headline": "삼성, 150억 달러 규모 HBM4E 확장 기대",
+            "url": "https://www.digitimes.com/news/a20261222VL212/samsung-dram-expansion-production-capacity.html",
             "source": "digitimes.com",
-            "asOf": "2026-12-04",
+            "asOf": "2026-12-22",
             "firstSeen": "2026-08-24",
-            "lastSeen": "2026-12-04",
-            "seenCount": 5
+            "lastSeen": "2026-12-22",
+            "seenCount": 6
           },
           {
             "key": "tech:eSSD",
@@ -16614,6 +16563,29 @@
       },
       "derivedDemand": [
         {
+          "technology": "HBM4E",
+          "systemShift": "세대 내 개선으로 사양 확정 시점이 앞당겨짐",
+          "memoryNeed": "Base Die·Bonding·Package Capacity를 사양과 동시에 잠금",
+          "productAxis": "HBM",
+          "stage": "SCALE",
+          "gate": "Thermal · Yield · Qualification Schedule",
+          "hold": "지속",
+          "firstSeen": "2026-08-24",
+          "lastSeen": "2026-12-22",
+          "evidenceCount": 6,
+          "evidenceIds": [
+            "105urmn",
+            "0m4djqm",
+            "0fyqwvp",
+            "0ykarzn",
+            "0ff1erm",
+            "0sias9q"
+          ],
+          "evidence": "삼성, 150억 달러 규모 HBM4E 확장 기대",
+          "source": "digitimes.com",
+          "url": "https://www.digitimes.com/news/a20261222VL212/samsung-dram-expansion-production-capacity.html"
+        },
+        {
           "technology": "HBM4",
           "systemShift": "가속기 세대 전환으로 스택당 대역폭과 적층 높이가 함께 상승",
           "memoryNeed": "대역폭·용량·열·수율을 같은 일정으로 동시 확보",
@@ -16669,28 +16641,6 @@
           "evidence": "SK Hynix faces hurdles in bringing HBF to market",
           "source": "digitimes.com",
           "url": "https://www.digitimes.com/news/a20261204PD208/sk-hynix-nand-development-flash-data.html"
-        },
-        {
-          "technology": "HBM4E",
-          "systemShift": "세대 내 개선으로 사양 확정 시점이 앞당겨짐",
-          "memoryNeed": "Base Die·Bonding·Package Capacity를 사양과 동시에 잠금",
-          "productAxis": "HBM",
-          "stage": "SCALE",
-          "gate": "Thermal · Yield · Qualification Schedule",
-          "hold": "지속",
-          "firstSeen": "2026-08-24",
-          "lastSeen": "2026-12-04",
-          "evidenceCount": 5,
-          "evidenceIds": [
-            "105urmn",
-            "0m4djqm",
-            "0fyqwvp",
-            "0ykarzn",
-            "0ff1erm"
-          ],
-          "evidence": "AWS, 삼성·SKHY와 차세대 HBM 논의 중",
-          "source": "digitimes.com",
-          "url": "https://www.digitimes.com/news/a20261204VL222/aws-amazon-hbm-sk-hynix-samsung.html"
         },
         {
           "technology": "eSSD",
