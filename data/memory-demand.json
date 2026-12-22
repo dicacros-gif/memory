@@ -1,12 +1,12 @@
 {
   "schemaVersion": "1.0",
   "clientArtifact": true,
-  "runId": "50881482791",
-  "generatedAt": "2026-12-21T19:50:35.264Z",
+  "runId": "50943953971",
+  "generatedAt": "2026-12-22T01:38:11.736Z",
   "coverage": {
     "companiesObserved": 37,
     "companiesWithDerivedDemand": 31,
-    "derivedRequirements": 125,
+    "derivedRequirements": 126,
     "rules": 40,
     "unmappedTechnologies": []
   },
@@ -716,6 +716,29 @@
     "nvidia": {
       "requirements": [
         {
+          "technology": "Custom HBM",
+          "systemShift": "XPU별 PPA 목표가 표준 스택으로 충족되지 않음",
+          "memoryNeed": "Base Die 단계부터 고객 사양에 맞춘 공동 설계",
+          "productAxis": "Custom HBM",
+          "stage": "QUALIFY",
+          "gate": "NRE 회수 · 확정 물량 · Margin",
+          "hold": "지속",
+          "firstSeen": "2026-10-19",
+          "lastSeen": "2026-12-21",
+          "evidenceCount": 6,
+          "evidenceIds": [
+            "0d63qpl",
+            "106hb70",
+            "1rv9k1i",
+            "0bpoiza",
+            "17u79ag",
+            "1vwth4w"
+          ],
+          "evidence": "NVHBM: NVIDIA를 위한 Micron의 대역폭 및 전력 사양",
+          "source": "troy-technical.com",
+          "url": "https://troy-technical.com/2026/10/11/nvhbm-microns-bandwidth-and-power-specs-for-nvidia/"
+        },
+        {
           "technology": "HBM4E",
           "systemShift": "세대 내 개선으로 사양 확정 시점이 앞당겨짐",
           "memoryNeed": "Base Die·Bonding·Package Capacity를 사양과 동시에 잠금",
@@ -771,28 +794,6 @@
           "evidence": "Nvidia의 리더십 개편으로 AI 칩 냉각 수요가 둔화될 가능성은 낮다고 대만 공급업체가 밝혔습니다.",
           "source": "digitimes.com",
           "url": "https://www.digitimes.com/news/a20261119PD210/cooling-demand-ai-chip-development-roadmap.html"
-        },
-        {
-          "technology": "Custom HBM",
-          "systemShift": "XPU별 PPA 목표가 표준 스택으로 충족되지 않음",
-          "memoryNeed": "Base Die 단계부터 고객 사양에 맞춘 공동 설계",
-          "productAxis": "Custom HBM",
-          "stage": "QUALIFY",
-          "gate": "NRE 회수 · 확정 물량 · Margin",
-          "hold": "지속",
-          "firstSeen": "2026-10-19",
-          "lastSeen": "2026-11-17",
-          "evidenceCount": 5,
-          "evidenceIds": [
-            "0d63qpl",
-            "106hb70",
-            "1rv9k1i",
-            "0bpoiza",
-            "17u79ag"
-          ],
-          "evidence": "삼성, 메타용 맞춤형 HBM 개발, 2nm 공정 채택",
-          "source": "digitimes.com",
-          "url": "https://www.digitimes.com/news/a20261117PD225/samsung-hbm-meta-2nm-nvidia.html"
         },
         {
           "technology": "HBM4",
@@ -1164,6 +1165,24 @@
           "url": "https://finance.sina.com.cn/tech/roll/2026-08-26/doc-iniprqcu2268156.shtml"
         },
         {
+          "technology": "Silicon Photonics",
+          "systemShift": "데이터 이동 방식이 전기에서 광으로 이동",
+          "memoryNeed": "이동 비용이 낮아진 만큼 용량 계층의 위치가 재조정",
+          "productAxis": "System",
+          "stage": "EXPLORE",
+          "gate": "Energy/Task · 상호운용성",
+          "hold": "관측",
+          "firstSeen": "2026-12-21",
+          "lastSeen": "2026-12-21",
+          "evidenceCount": 1,
+          "evidenceIds": [
+            "0cbhw95"
+          ],
+          "evidence": "Semifive는 삼성이 주도하는 ASIC 푸시에서 Alchip의 힌트를 얻습니다.",
+          "source": "digitimes.com",
+          "url": "https://www.digitimes.com/news/a20261221PD215/asic-alchip-design-chips-revenue.html"
+        },
+        {
           "technology": "KV Cache",
           "systemShift": "세션별 캐시 용량이 가속기 메모리를 잠식",
           "memoryNeed": "HBM 밖으로 뺄 수 있는 용량 계층",
@@ -1198,24 +1217,6 @@
           "evidence": "HBM 하이브리드 본딩은 HBM5로 넘어갈 수 있습니다",
           "source": "digitimes.com",
           "url": "https://www.digitimes.com/news/a20261210VL233/hbm-wafer-adoption-equipment-production.html"
-        },
-        {
-          "technology": "Trainium",
-          "systemShift": "자체 가속기가 표준 플랫폼과 다른 메모리 인터페이스를 요구",
-          "memoryNeed": "세대별 인터페이스를 고객과 공동 정의",
-          "productAxis": "Custom HBM",
-          "stage": "QUALIFY",
-          "gate": "직접 조달 구조 · 세대 동기화",
-          "hold": "관측",
-          "firstSeen": "2026-12-04",
-          "lastSeen": "2026-12-04",
-          "evidenceCount": 1,
-          "evidenceIds": [
-            "0ff1erm"
-          ],
-          "evidence": "AWS, 삼성·SKHY와 차세대 HBM 논의 중",
-          "source": "digitimes.com",
-          "url": "https://www.digitimes.com/news/a20261204VL222/aws-amazon-hbm-sk-hynix-samsung.html"
         }
       ]
     },
@@ -1242,6 +1243,26 @@
           "evidence": "NVHBM: Micron’s NVIDIA custom base die specs and 15% power cut",
           "source": "troy-technical.com",
           "url": "https://troy-technical.com/2026/10/04/nvhbm-microns-nvidia-custom-base-die-specs-and-15-power-cut/"
+        },
+        {
+          "technology": "Custom HBM",
+          "systemShift": "XPU별 PPA 목표가 표준 스택으로 충족되지 않음",
+          "memoryNeed": "Base Die 단계부터 고객 사양에 맞춘 공동 설계",
+          "productAxis": "Custom HBM",
+          "stage": "QUALIFY",
+          "gate": "NRE 회수 · 확정 물량 · Margin",
+          "hold": "반복",
+          "firstSeen": "2026-10-19",
+          "lastSeen": "2026-12-21",
+          "evidenceCount": 3,
+          "evidenceIds": [
+            "106hb70",
+            "17u79ag",
+            "1vwth4w"
+          ],
+          "evidence": "NVHBM: NVIDIA를 위한 Micron의 대역폭 및 전력 사양",
+          "source": "troy-technical.com",
+          "url": "https://troy-technical.com/2026/10/11/nvhbm-microns-bandwidth-and-power-specs-for-nvidia/"
         },
         {
           "technology": "3nm",
@@ -1283,25 +1304,6 @@
           "evidence": "주간 뉴스 정리: 새로운 미국 규정을 준수하는 TSMC; 머스크, 장비 확보 위해 한국 기업에 접근",
           "source": "digitimes.com",
           "url": "https://www.digitimes.com/news/a20261123VL200/weekly-news-roundup-tsmc-sk-hynix-chips-equipment-investment.html"
-        },
-        {
-          "technology": "Custom HBM",
-          "systemShift": "XPU별 PPA 목표가 표준 스택으로 충족되지 않음",
-          "memoryNeed": "Base Die 단계부터 고객 사양에 맞춘 공동 설계",
-          "productAxis": "Custom HBM",
-          "stage": "QUALIFY",
-          "gate": "NRE 회수 · 확정 물량 · Margin",
-          "hold": "반복",
-          "firstSeen": "2026-10-19",
-          "lastSeen": "2026-11-11",
-          "evidenceCount": 2,
-          "evidenceIds": [
-            "106hb70",
-            "17u79ag"
-          ],
-          "evidence": "NVHBM: Micron’s bandwidth and power specs for NVIDIA",
-          "source": "troy-technical.com",
-          "url": "https://troy-technical.com/2026/10/11/nvhbm-microns-bandwidth-and-power-specs-for-nvidia/"
         },
         {
           "technology": "CXL",
@@ -1695,14 +1697,15 @@
           "gate": "NRE 회수 · 확정 물량 · Margin",
           "hold": "반복",
           "firstSeen": "2026-10-19",
-          "lastSeen": "2026-11-11",
-          "evidenceCount": 3,
+          "lastSeen": "2026-12-21",
+          "evidenceCount": 4,
           "evidenceIds": [
             "106hb70",
             "1rv9k1i",
-            "17u79ag"
+            "17u79ag",
+            "1vwth4w"
           ],
-          "evidence": "NVHBM: Micron’s bandwidth and power specs for NVIDIA",
+          "evidence": "NVHBM: NVIDIA를 위한 Micron의 대역폭 및 전력 사양",
           "source": "troy-technical.com",
           "url": "https://troy-technical.com/2026/10/11/nvhbm-microns-bandwidth-and-power-specs-for-nvidia/"
         },
@@ -2215,8 +2218,8 @@
           "gate": "Energy/Task · 상호운용성",
           "hold": "지속",
           "firstSeen": "2026-10-17",
-          "lastSeen": "2026-12-15",
-          "evidenceCount": 14,
+          "lastSeen": "2026-12-21",
+          "evidenceCount": 15,
           "evidenceIds": [
             "0x8jxps",
             "0pap1z3",
@@ -2231,11 +2234,12 @@
             "1rc0vl8",
             "166se8l",
             "1tjcze4",
-            "00jqmbj"
+            "00jqmbj",
+            "0cbhw95"
           ],
-          "evidence": "Ma-tek, 키사이트의 200Gbps 플랫폼으로 실리콘 포토닉스 테스트 확장",
+          "evidence": "Semifive는 삼성이 주도하는 ASIC 푸시에서 Alchip의 힌트를 얻습니다.",
           "source": "digitimes.com",
-          "url": "https://www.digitimes.com/news/a20261215PD202/silicon-photonics-testing-keysight-cpo.html"
+          "url": "https://www.digitimes.com/news/a20261221PD215/asic-alchip-design-chips-revenue.html"
         },
         {
           "technology": "CPO",
@@ -2572,6 +2576,24 @@
     "alchip": {
       "requirements": [
         {
+          "technology": "Silicon Photonics",
+          "systemShift": "데이터 이동 방식이 전기에서 광으로 이동",
+          "memoryNeed": "이동 비용이 낮아진 만큼 용량 계층의 위치가 재조정",
+          "productAxis": "System",
+          "stage": "EXPLORE",
+          "gate": "Energy/Task · 상호운용성",
+          "hold": "관측",
+          "firstSeen": "2026-12-21",
+          "lastSeen": "2026-12-21",
+          "evidenceCount": 1,
+          "evidenceIds": [
+            "0cbhw95"
+          ],
+          "evidence": "Semifive는 삼성이 주도하는 ASIC 푸시에서 Alchip의 힌트를 얻습니다.",
+          "source": "digitimes.com",
+          "url": "https://www.digitimes.com/news/a20261221PD215/asic-alchip-design-chips-revenue.html"
+        },
+        {
           "technology": "2nm",
           "systemShift": "선단 공정 전환으로 로직 측 전력·면적 예산이 변화",
           "memoryNeed": "Base Die 공정 선택과 메모리 인터페이스 전력의 재조정",
@@ -2685,7 +2707,7 @@
         "skhynix",
         "tsmc"
       ],
-      "weight": 32
+      "weight": 35
     },
     {
       "memoryNeed": "Base Die 공정 선택과 메모리 인터페이스 전력의 재조정",
@@ -2768,6 +2790,25 @@
         "mediatek",
         "microsoft",
         "tsmc"
+      ],
+      "weight": 14
+    },
+    {
+      "memoryNeed": "이동 비용이 낮아진 만큼 용량 계층의 위치가 재조정",
+      "productAxis": "System",
+      "stage": "EXPLORE",
+      "gate": "Energy/Task · 상호운용성",
+      "technologies": [
+        "Silicon Photonics"
+      ],
+      "accountCount": 6,
+      "accounts": [
+        "alchip",
+        "apple",
+        "coherent",
+        "intel",
+        "nvidia",
+        "samsung"
       ],
       "weight": 14
     },
@@ -2860,23 +2901,6 @@
         "samsung",
         "skhynix",
         "tsmc"
-      ],
-      "weight": 12
-    },
-    {
-      "memoryNeed": "사양이 아니라 랙 단위 경제성으로 채택이 결정",
-      "productAxis": "HBM · System",
-      "stage": "QUALIFY",
-      "gate": "Goodput/W · Package Capacity",
-      "technologies": [
-        "Vera Rubin"
-      ],
-      "accountCount": 4,
-      "accounts": [
-        "amd",
-        "micron",
-        "nvidia",
-        "skhynix"
       ],
       "weight": 12
     }
