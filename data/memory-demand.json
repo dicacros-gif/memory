@@ -1,12 +1,12 @@
 {
   "schemaVersion": "1.0",
   "clientArtifact": true,
-  "runId": "50997228559",
-  "generatedAt": "2026-12-22T07:27:42.880Z",
+  "runId": "51063559381",
+  "generatedAt": "2026-12-22T13:17:07.547Z",
   "coverage": {
     "companiesObserved": 37,
     "companiesWithDerivedDemand": 31,
-    "derivedRequirements": 127,
+    "derivedRequirements": 126,
     "rules": 40,
     "unmappedTechnologies": []
   },
@@ -978,30 +978,6 @@
     "samsung": {
       "requirements": [
         {
-          "technology": "HBM4E",
-          "systemShift": "세대 내 개선으로 사양 확정 시점이 앞당겨짐",
-          "memoryNeed": "Base Die·Bonding·Package Capacity를 사양과 동시에 잠금",
-          "productAxis": "HBM",
-          "stage": "SCALE",
-          "gate": "Thermal · Yield · Qualification Schedule",
-          "hold": "지속",
-          "firstSeen": "2026-08-24",
-          "lastSeen": "2026-12-22",
-          "evidenceCount": 8,
-          "evidenceIds": [
-            "0m4djqm",
-            "0fyqwvp",
-            "0ykarzn",
-            "0ff1erm",
-            "03uosok",
-            "1y2amca",
-            "0h5ellf",
-            "0sias9q"
-          ],
-          "source": "finance.technews.tw",
-          "url": "https://finance.technews.tw/2026/12/22/samsung-plans-massive-hbm4e-memory-production-expansion-for-2027/"
-        },
-        {
           "technology": "HBM4",
           "systemShift": "가속기 세대 전환으로 스택당 대역폭과 적층 높이가 함께 상승",
           "memoryNeed": "대역폭·용량·열·수율을 같은 일정으로 동시 확보",
@@ -1126,6 +1102,24 @@
           "evidence": "삼성, TSMC에 도전할 광학엔진 공개",
           "source": "digitimes.com",
           "url": "https://www.digitimes.com/news/a20261222VL217/samsung-tsmc-photonics-data-silicon.html"
+        },
+        {
+          "technology": "HBM4E",
+          "systemShift": "세대 내 개선으로 사양 확정 시점이 앞당겨짐",
+          "memoryNeed": "Base Die·Bonding·Package Capacity를 사양과 동시에 잠금",
+          "productAxis": "HBM",
+          "stage": "SCALE",
+          "gate": "Thermal · Yield · Qualification Schedule",
+          "hold": "반복",
+          "firstSeen": "2026-12-22",
+          "lastSeen": "2026-12-22",
+          "evidenceCount": 2,
+          "evidenceIds": [
+            "0h5ellf",
+            "0sias9q"
+          ],
+          "source": "finance.technews.tw",
+          "url": "https://finance.technews.tw/2026/12/22/samsung-plans-massive-hbm4e-memory-production-expansion-for-2027/"
         },
         {
           "technology": "LPDDR",
@@ -1912,8 +1906,8 @@
           "gate": "Lighthouse Workload · 상호운용성 · Cost/Query",
           "hold": "지속",
           "firstSeen": "2026-08-28",
-          "lastSeen": "2026-12-15",
-          "evidenceCount": 20,
+          "lastSeen": "2026-12-21",
+          "evidenceCount": 21,
           "evidenceIds": [
             "0fv1za0",
             "1etr26h",
@@ -1934,7 +1928,8 @@
             "13s7q1e",
             "1427bqd",
             "12o9b9i",
-            "12y8wyh"
+            "12y8wyh",
+            "11u7com"
           ],
           "evidence": "Scaling the Memory Wall: Behind Sandisk’s High Bandwidth Flash for AI ...",
           "source": "sandisk.com",
@@ -2151,23 +2146,6 @@
           "evidence": "Google은 맞춤형 HBM5 디자인을 위해 MediaTek을 활용할 수 있습니다.",
           "source": "digitimes.com",
           "url": "https://www.digitimes.com/news/a20261130VL209/google-design-mediatek-hbm-accelerator.html"
-        },
-        {
-          "technology": "TPU",
-          "systemShift": "자체 실리콘 세대 Ramp가 외부 조달과 병행",
-          "memoryNeed": "세대 일정에 동기화된 Capacity와 Package",
-          "productAxis": "HBM",
-          "stage": "SCALE",
-          "gate": "세대별 물량 동기화율",
-          "hold": "관측",
-          "firstSeen": "2026-12-19",
-          "lastSeen": "2026-12-19",
-          "evidenceCount": 1,
-          "evidenceIds": [
-            "1nnkrt9"
-          ],
-          "source": "finance.technews.tw",
-          "url": "https://finance.technews.tw/2026/12/19/why-google-tpus-getting-smaller-ai-agent-era/"
         },
         {
           "technology": "Custom HBM",
@@ -2816,7 +2794,7 @@
         "samsung",
         "skhynix"
       ],
-      "weight": 36
+      "weight": 30
     },
     {
       "memoryNeed": "HBM 매칭 스택을 패키지 일정과 하나로 묶어 확보",
@@ -2836,25 +2814,6 @@
         "tsmc"
       ],
       "weight": 14
-    },
-    {
-      "memoryNeed": "세대 일정에 동기화된 Capacity와 Package",
-      "productAxis": "HBM",
-      "stage": "SCALE",
-      "gate": "세대별 물량 동기화율",
-      "technologies": [
-        "TPU"
-      ],
-      "accountCount": 6,
-      "accounts": [
-        "amd",
-        "google",
-        "intel",
-        "mediatek",
-        "nvidia",
-        "tsmc"
-      ],
-      "weight": 13
     },
     {
       "memoryNeed": "풀링 가능한 공유 용량 계층과 낮은 지연",
@@ -2910,6 +2869,24 @@
         "tsmc"
       ],
       "weight": 15
+    },
+    {
+      "memoryNeed": "세대 일정에 동기화된 Capacity와 Package",
+      "productAxis": "HBM",
+      "stage": "SCALE",
+      "gate": "세대별 물량 동기화율",
+      "technologies": [
+        "TPU"
+      ],
+      "accountCount": 5,
+      "accounts": [
+        "amd",
+        "intel",
+        "mediatek",
+        "nvidia",
+        "tsmc"
+      ],
+      "weight": 12
     },
     {
       "memoryNeed": "적층 구조와 인터페이스를 고객 로드맵과 함께 선정",

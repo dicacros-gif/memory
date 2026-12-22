@@ -1,8 +1,8 @@
 {
   "schemaVersion": "1.0",
   "clientArtifact": true,
-  "runId": "50997228559",
-  "generatedAt": "2026-12-22T07:27:42.880Z",
+  "runId": "51063559381",
+  "generatedAt": "2026-12-22T13:17:07.547Z",
   "automation": {
     "registry": "data/accounts.json",
     "companyFacts": "data/company-intelligence.json",
@@ -869,7 +869,7 @@
       "priorities": [],
       "capitalPlan": {
         "observed": {
-          "headline": "Semifive는 삼성이 주도하는 ASIC 푸시에서 Alchip의 힌트를 얻습니다.",
+          "headline": "Semifive takes cues from Alchip in Samsung-led ASIC push",
           "url": "https://www.digitimes.com/news/a20261221PD215/asic-alchip-design-chips-revenue.html",
           "date": "2026-12-21",
           "source": "digitimes.com",
@@ -1025,7 +1025,7 @@
       },
       "evidence": [
         {
-          "title": "Semifive는 삼성이 주도하는 ASIC 푸시에서 Alchip의 힌트를 얻음",
+          "title": "Semifive takes cues from Alchip in Samsung-led ASIC push",
           "source": "digitimes.com",
           "sourceClass": "authoritative-media",
           "url": "https://www.digitimes.com/news/a20261221pd215/asic-alchip-design-chips-revenue.html",
@@ -4601,11 +4601,11 @@
       },
       "evidence": [
         {
-          "title": "공개 근거",
-          "source": "AWS × NVIDIA Trainium4 and NVHBM",
-          "sourceClass": "public",
-          "url": "https://nvidianews.nvidia.com/news/aws-and-nvidia-to-deliver-2-million-additional-gpus-and-next-generation-infrastructure-for-agentic-and-physical-ai",
-          "date": "2026-05-20"
+          "title": "Solidigm",
+          "source": "amazon.com",
+          "sourceClass": "general-media",
+          "url": "https://www.amazon.com/stores/solidigm/page/fa106b42-cf81-45d7-93e4-cbf31a482ad5",
+          "date": "2026-12-17"
         }
       ],
       "sources": [
@@ -6556,23 +6556,6 @@
           "url": "https://www.digitimes.com/news/a20261130VL209/google-design-mediatek-hbm-accelerator.html"
         },
         {
-          "technology": "TPU",
-          "systemShift": "자체 실리콘 세대 Ramp가 외부 조달과 병행",
-          "memoryNeed": "세대 일정에 동기화된 Capacity와 Package",
-          "productAxis": "HBM",
-          "stage": "SCALE",
-          "gate": "세대별 물량 동기화율",
-          "hold": "관측",
-          "firstSeen": "2026-12-19",
-          "lastSeen": "2026-12-19",
-          "evidenceCount": 1,
-          "evidenceIds": [
-            "1nnkrt9"
-          ],
-          "source": "finance.technews.tw",
-          "url": "https://finance.technews.tw/2026/12/19/why-google-tpus-getting-smaller-ai-agent-era/"
-        },
-        {
           "technology": "Custom HBM",
           "systemShift": "XPU별 PPA 목표가 표준 스택으로 충족되지 않음",
           "memoryNeed": "Base Die 단계부터 고객 사양에 맞춘 공동 설계",
@@ -6609,149 +6592,11 @@
           "url": "https://www.digitimes.com/news/a20261123VL200/weekly-news-roundup-tsmc-sk-hynix-chips-equipment-investment.html"
         }
       ],
-      "silicon": {
-        "programs": [],
-        "coversTraining": true,
-        "coversInference": true,
-        "designers": [
-          "Google"
-        ]
-      },
       "painPoints": [
         {
-          "id": "inference-kv-cache",
-          "pain": "Google · 추론 축에서 KV 캐시와 롱컨텍스트가 HBM 용량을 먼저 소진",
-          "cause": "에이전틱·멀티스텝 워크로드가 사용자당 컴퓨트를 늘려, 제약이 FLOPS가 아니라 메모리 용량으로 이동",
-          "answer": "HBM 증설 대신 DRAM·CXL·eSSD 계층으로 KV 캐시를 분산",
-          "products": [
-            "Custom HBM",
-            "CXL 메모리 풀링",
-            "고용량 eSSD"
-          ],
-          "newBiz": "Memory-centric AI architecture · 계층 설계 컨설팅",
-          "metric": "$/query · Capacity/$",
-          "basis": "프로그램 · TPU / 추론 실리콘 관측"
-        },
-        {
-          "id": "training-bandwidth",
-          "pain": "Google · 학습 축에서 대역폭과 Collective 처리량이 스텝 시간을 지배",
-          "cause": "모델 규모가 커질수록 GPU 수보다 GPU 간 데이터 이동이 먼저 한계에 도달",
-          "answer": "HBM4·HBM4E 매칭 스택 확보 · iHBM 열관리 · Hybrid Bonding R&D를 상용화 단계와 분리",
-          "products": [
-            "HBM4",
-            "HBM4E",
-            "iHBM 열관리",
-            "Hybrid Bonding · R&D"
-          ],
-          "newBiz": "세대 Ramp 선행 물량 약정 · 공동 개발",
-          "metric": "Bandwidth/$ · 스텝당 시간",
-          "basis": "프로그램 · TPU / 학습 실리콘 관측"
-        },
-        {
-          "id": "dual-axis",
-          "pain": "Google · 학습칩과 추론칩의 메모리 구성이 달라 단일 사양으로 대응 불가",
-          "cause": "같은 계정 안에서 대역폭이 지배하는 축과 용량·단가가 지배하는 축이 동시에 존재",
-          "answer": "프로그램 단위로 사양을 분리해 학습에는 대역폭, 추론에는 용량·Cost/Token으로 각각 제안",
-          "products": [
-            "Custom HBM",
-            "AI-DRAM",
-            "AI-NAND"
-          ],
-          "newBiz": "프로그램별 맞춤 메모리 컨설팅 · 복수 사양 동시 수주",
-          "metric": "프로그램별 ASP · Capacity/$",
-          "basis": "프로그램 · TPU / 학습 실리콘 관측 / 추론 실리콘 관측"
-        }
-      ],
-      "strategyOpportunities": [
-        {
-          "id": "google:hbm5:inference-kv-cache",
-          "accountId": "google",
-          "account": "Google",
-          "layer": "end-customer",
-          "status": "validated",
-          "statusLabel": "반복 근거",
-          "signal": "HBM5 · 반복",
-          "systemShift": "차차세대 논의가 시작되며 구조 선택지가 다시 열림",
-          "painPoint": "Google · 추론 축에서 KV 캐시와 롱컨텍스트가 HBM 용량을 먼저 소진",
-          "memoryRequirement": "적층 구조와 인터페이스를 고객 로드맵과 함께 선정",
-          "productAxis": "HBM",
-          "solution": "HBM 증설 대신 DRAM·CXL·eSSD 계층으로 KV 캐시를 분산",
-          "products": [
-            "Custom HBM",
-            "CXL 메모리 풀링",
-            "고용량 eSSD"
-          ],
-          "newBiz": "Memory-centric AI architecture · 계층 설계 컨설팅",
-          "economics": "$/query · Capacity/$",
-          "executionGate": "Architecture Freeze 전 공동 정의",
-          "stage": "EXPLORE",
-          "evidence": {
-            "title": "Google은 맞춤형 HBM5 디자인을 위해 MediaTek을 활용할 수 있습니다.",
-            "source": "digitimes.com",
-            "url": "https://www.digitimes.com/news/a20261130VL209/google-design-mediatek-hbm-accelerator.html",
-            "asOf": "2026-11-30",
-            "count": 3
-          }
-        },
-        {
-          "id": "google:custom-hbm:inference-kv-cache",
-          "accountId": "google",
-          "account": "Google",
-          "layer": "end-customer",
-          "status": "watch",
-          "statusLabel": "추가 검증",
-          "signal": "Custom HBM · 관측",
-          "systemShift": "XPU별 PPA 목표가 표준 스택으로 충족되지 않음",
-          "painPoint": "Google · 추론 축에서 KV 캐시와 롱컨텍스트가 HBM 용량을 먼저 소진",
-          "memoryRequirement": "Base Die 단계부터 고객 사양에 맞춘 공동 설계",
-          "productAxis": "Custom HBM",
-          "solution": "HBM 증설 대신 DRAM·CXL·eSSD 계층으로 KV 캐시를 분산",
-          "products": [
-            "Custom HBM",
-            "CXL 메모리 풀링",
-            "고용량 eSSD"
-          ],
-          "newBiz": "Memory-centric AI architecture · 계층 설계 컨설팅",
-          "economics": "$/query · Capacity/$",
-          "executionGate": "NRE 회수 · 확정 물량 · Margin",
-          "stage": "QUALIFY",
-          "evidence": {
-            "title": "Google은 맞춤형 HBM5 디자인을 위해 MediaTek을 활용할 수 있습니다.",
-            "source": "digitimes.com",
-            "url": "https://www.digitimes.com/news/a20261130VL209/google-design-mediatek-hbm-accelerator.html",
-            "asOf": "2026-11-30",
-            "count": 1
-          }
-        },
-        {
-          "id": "google:hbm4:dual-axis",
-          "accountId": "google",
-          "account": "Google",
-          "layer": "end-customer",
-          "status": "watch",
-          "statusLabel": "추가 검증",
-          "signal": "HBM4 · 관측",
-          "systemShift": "가속기 세대 전환으로 스택당 대역폭과 적층 높이가 함께 상승",
-          "painPoint": "Google · 학습칩과 추론칩의 메모리 구성이 달라 단일 사양으로 대응 불가",
-          "memoryRequirement": "대역폭·용량·열·수율을 같은 일정으로 동시 확보",
-          "productAxis": "HBM",
-          "solution": "프로그램 단위로 사양을 분리해 학습에는 대역폭, 추론에는 용량·Cost/Token으로 각각 제안",
-          "products": [
-            "Custom HBM",
-            "AI-DRAM",
-            "AI-NAND"
-          ],
-          "newBiz": "프로그램별 맞춤 메모리 컨설팅 · 복수 사양 동시 수주",
-          "economics": "프로그램별 ASP · Capacity/$",
-          "executionGate": "Time-to-qualification · Design Win",
-          "stage": "SCALE",
-          "evidence": {
-            "title": "주간 뉴스 정리: 새로운 미국 규정을 준수하는 TSMC; 머스크, 장비 확보 위해 한국 기업에 접근",
-            "source": "digitimes.com",
-            "url": "https://www.digitimes.com/news/a20261123VL200/weekly-news-roundup-tsmc-sk-hynix-chips-equipment-investment.html",
-            "asOf": "2026-11-23",
-            "count": 1
-          }
+          "id": "google-memory-lens",
+          "pain": "HBM 용량 확대와 MXU Feeding·Pod 전력을 동시 최적화 · 칩 수 증가만으로 메모리 수요 판단 불가",
+          "basis": "memory-lens"
         }
       ],
       "org": {
@@ -11807,7 +11652,7 @@
       "priorities": [],
       "capitalPlan": {
         "observed": {
-          "headline": "Semifive는 삼성이 주도하는 ASIC 푸시에서 Alchip의 힌트를 얻습니다.",
+          "headline": "Semifive takes cues from Alchip in Samsung-led ASIC push",
           "url": "https://www.digitimes.com/news/a20261221PD215/asic-alchip-design-chips-revenue.html",
           "date": "2026-12-21",
           "source": "digitimes.com",
@@ -12027,7 +11872,7 @@
           "date": "2026-12-22"
         },
         {
-          "title": "Semifive는 삼성이 주도하는 ASIC 푸시에서 Alchip의 힌트를 얻음",
+          "title": "Semifive takes cues from Alchip in Samsung-led ASIC push",
           "source": "digitimes.com",
           "sourceClass": "authoritative-media",
           "url": "https://www.digitimes.com/news/a20261221pd215/asic-alchip-design-chips-revenue.html",
@@ -12170,6 +12015,15 @@
         ],
         "painAxes": [
           {
+            "id": "power-thermal",
+            "label": "전력·열",
+            "mentions": 1,
+            "trend": "down",
+            "productIds": [
+              "ai-d-o"
+            ]
+          },
+          {
             "id": "package-foundry",
             "label": "패키징·파운드리",
             "mentions": 1,
@@ -12218,6 +12072,7 @@
       "executiveLens": {
         "question": "Node Slot · Yield · Package Allocation",
         "painSignals": [
+          "전력·열",
           "패키징·파운드리"
         ],
         "riskSignals": [],
@@ -13043,6 +12898,13 @@
           "sourceClass": "authoritative-media",
           "url": "https://www.digitimes.com/news/a20261222pd218/tsmc-china-automotive-chipmakers-production-2027.html",
           "date": "2026-12-22"
+        },
+        {
+          "title": "IEDM 2026 하이라이트: 삼성의 16단 3D DRAM, SKHY의 Capacitorless 4F² DRAM, TSMC의 A14",
+          "source": "TrendForce",
+          "sourceClass": "news",
+          "url": "https://www.trendforce.com/news/2026/12/16/news-iedm-2026-highlights-samsungs-16-layer-3d-dram-sk-hynixs-capacitorless-4f%c2%b2-dram-and-tsmcs-a14",
+          "date": "2026-12-16"
         }
       ],
       "sources": [
@@ -15191,6 +15053,18 @@
         ],
         "stances": [
           {
+            "key": "stance:삼성전자와 애플이 메모리와 수율 문제로 2027년 폴더블폰 출하량 전망을 하향 조정했다.",
+            "statement": "삼성전자와 애플이 메모리와 수율 문제로 2027년 폴더블폰 출하량 전망을 하향 조정했다.",
+            "verb": "전망",
+            "headline": "삼성전자와 애플이 메모리와 수율 문제로 2027년 폴더블폰 출하량 전망을 하향 조정했다.",
+            "url": "https://finance.technews.tw/2026/12/22/foldable-phone-memory-yield/",
+            "source": "finance.technews.tw",
+            "asOf": "2026-12-22",
+            "firstSeen": "2026-12-22",
+            "lastSeen": "2026-12-22",
+            "seenCount": 1
+          },
+          {
             "key": "stance:2030년에도 전 세계 메모리 공급 부족할 것, 삼성전자, ai 추론 시대 구조적 위기 경고",
             "statement": "2030년에도 전 세계 메모리 공급 부족할 것, 삼성전자, AI 추론 시대 구조적 위기 경고",
             "verb": "경고",
@@ -15237,46 +15111,10 @@
             "firstSeen": "2026-10-19",
             "lastSeen": "2026-10-19",
             "seenCount": 1
-          },
-          {
-            "key": "stance:삼성전자·skhy, 하반기 엔비디아에 8단 hbm4 메모리 공급 늘릴 계획",
-            "statement": "삼성전자·SKHY, 하반기 엔비디아에 8단 HBM4 메모리 공급 늘릴 계획",
-            "verb": "계획",
-            "headline": "삼성전자·SKHY, 하반기 엔비디아에 8단 HBM4 메모리 공급 늘릴 계획",
-            "url": "https://finance.sina.com.cn/roll/2026-08-26/doc-iniprivu5578350.shtml",
-            "source": "新浪财经",
-            "asOf": "2026-08-26",
-            "firstSeen": "2026-08-26",
-            "lastSeen": "2026-08-26",
-            "seenCount": 1
           }
         ]
       },
       "derivedDemand": [
-        {
-          "technology": "HBM4E",
-          "systemShift": "세대 내 개선으로 사양 확정 시점이 앞당겨짐",
-          "memoryNeed": "Base Die·Bonding·Package Capacity를 사양과 동시에 잠금",
-          "productAxis": "HBM",
-          "stage": "SCALE",
-          "gate": "Thermal · Yield · Qualification Schedule",
-          "hold": "지속",
-          "firstSeen": "2026-08-24",
-          "lastSeen": "2026-12-22",
-          "evidenceCount": 8,
-          "evidenceIds": [
-            "0m4djqm",
-            "0fyqwvp",
-            "0ykarzn",
-            "0ff1erm",
-            "03uosok",
-            "1y2amca",
-            "0h5ellf",
-            "0sias9q"
-          ],
-          "source": "finance.technews.tw",
-          "url": "https://finance.technews.tw/2026/12/22/samsung-plans-massive-hbm4e-memory-production-expansion-for-2027/"
-        },
         {
           "technology": "HBM4",
           "systemShift": "가속기 세대 전환으로 스택당 대역폭과 적층 높이가 함께 상승",
@@ -15402,6 +15240,24 @@
           "evidence": "삼성, TSMC에 도전할 광학엔진 공개",
           "source": "digitimes.com",
           "url": "https://www.digitimes.com/news/a20261222VL217/samsung-tsmc-photonics-data-silicon.html"
+        },
+        {
+          "technology": "HBM4E",
+          "systemShift": "세대 내 개선으로 사양 확정 시점이 앞당겨짐",
+          "memoryNeed": "Base Die·Bonding·Package Capacity를 사양과 동시에 잠금",
+          "productAxis": "HBM",
+          "stage": "SCALE",
+          "gate": "Thermal · Yield · Qualification Schedule",
+          "hold": "반복",
+          "firstSeen": "2026-12-22",
+          "lastSeen": "2026-12-22",
+          "evidenceCount": 2,
+          "evidenceIds": [
+            "0h5ellf",
+            "0sias9q"
+          ],
+          "source": "finance.technews.tw",
+          "url": "https://finance.technews.tw/2026/12/22/samsung-plans-massive-hbm4e-memory-production-expansion-for-2027/"
         },
         {
           "technology": "LPDDR",
