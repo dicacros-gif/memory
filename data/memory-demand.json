@@ -1,12 +1,12 @@
 {
   "schemaVersion": "1.0",
   "clientArtifact": true,
-  "runId": "51266387846",
-  "generatedAt": "2026-12-23T06:50:38.510Z",
+  "runId": "51331064581",
+  "generatedAt": "2026-12-23T12:37:29.885Z",
   "coverage": {
     "companiesObserved": 37,
     "companiesWithDerivedDemand": 31,
-    "derivedRequirements": 126,
+    "derivedRequirements": 125,
     "rules": 40,
     "unmappedTechnologies": []
   },
@@ -1198,23 +1198,6 @@
           "evidence": "삼성, TSMC에 도전할 광학엔진 공개",
           "source": "digitimes.com",
           "url": "https://www.digitimes.com/news/a20261222VL217/samsung-tsmc-photonics-data-silicon.html"
-        },
-        {
-          "technology": "HBM4E",
-          "systemShift": "세대 내 개선으로 사양 확정 시점이 앞당겨짐",
-          "memoryNeed": "Base Die·Bonding·Package Capacity를 사양과 동시에 잠금",
-          "productAxis": "HBM",
-          "stage": "SCALE",
-          "gate": "Thermal · Yield · Qualification Schedule",
-          "hold": "관측",
-          "firstSeen": "2026-12-22",
-          "lastSeen": "2026-12-22",
-          "evidenceCount": 1,
-          "evidenceIds": [
-            "0h5ellf"
-          ],
-          "source": "finance.technews.tw",
-          "url": "https://finance.technews.tw/2026/12/22/samsung-plans-massive-hbm4e-memory-production-expansion-for-2027/"
         },
         {
           "technology": "KV Cache",
@@ -2781,25 +2764,6 @@
       "weight": 16
     },
     {
-      "memoryNeed": "Base Die·Bonding·Package Capacity를 사양과 동시에 잠금",
-      "productAxis": "HBM",
-      "stage": "SCALE",
-      "gate": "Thermal · Yield · Qualification Schedule",
-      "technologies": [
-        "HBM4E"
-      ],
-      "accountCount": 6,
-      "accounts": [
-        "aws",
-        "intel",
-        "micron",
-        "nvidia",
-        "samsung",
-        "skhynix"
-      ],
-      "weight": 29
-    },
-    {
       "memoryNeed": "HBM 매칭 스택을 패키지 일정과 하나로 묶어 확보",
       "productAxis": "HBM · Package",
       "stage": "SCALE",
@@ -2836,6 +2800,24 @@
         "supermicro"
       ],
       "weight": 10
+    },
+    {
+      "memoryNeed": "Base Die·Bonding·Package Capacity를 사양과 동시에 잠금",
+      "productAxis": "HBM",
+      "stage": "SCALE",
+      "gate": "Thermal · Yield · Qualification Schedule",
+      "technologies": [
+        "HBM4E"
+      ],
+      "accountCount": 5,
+      "accounts": [
+        "aws",
+        "intel",
+        "micron",
+        "nvidia",
+        "skhynix"
+      ],
+      "weight": 28
     },
     {
       "memoryNeed": "Hot·Warm·Cold 수명별 용량 계층",
