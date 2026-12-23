@@ -1,8 +1,8 @@
 {
   "schemaVersion": "1.0",
   "clientArtifact": true,
-  "runId": "51331064581",
-  "generatedAt": "2026-12-23T12:37:29.885Z",
+  "runId": "51402940790",
+  "generatedAt": "2026-12-23T18:27:41.959Z",
   "automation": {
     "registry": "data/accounts.json",
     "companyFacts": "data/company-intelligence.json",
@@ -298,6 +298,17 @@
         "quotes": [],
         "tech": [
           {
+            "key": "tech:CXL",
+            "label": "CXL",
+            "headline": "AMD가 Panmnesia의 CXL 대열에 합류했습니다.",
+            "url": "https://www.blocksandfiles.com/flash/2026/12/23/amd-joins-panmnesias-cxl-bandwagon/5318279",
+            "source": "blocksandfiles.com",
+            "asOf": "2026-12-23",
+            "firstSeen": "2026-11-11",
+            "lastSeen": "2026-12-23",
+            "seenCount": 2
+          },
+          {
             "key": "tech:2nm",
             "label": "2nm",
             "headline": "Apple, AMD, Broadcom 및 Qualcomm은 TSMC의 2nm 텍사스 팹을 응원합니다. 엔비디아가 빠졌네요",
@@ -317,17 +328,6 @@
             "asOf": "2026-12-10",
             "firstSeen": "2026-12-10",
             "lastSeen": "2026-12-10",
-            "seenCount": 1
-          },
-          {
-            "key": "tech:CXL",
-            "label": "CXL",
-            "headline": "AMD가 6세대 EPYC 서버 프로세서를 공식 출시했습니다. 출시될 첫 번째 제품은 AI 데이터 센터와 엔터프라이즈 컴퓨팅 시장에 초점을 맞춘 SP7 플랫폼입니다.",
-            "url": "https://www.ithome.com.tw/news/180416",
-            "source": "ithome.com.tw",
-            "asOf": "2026-11-11",
-            "firstSeen": "2026-11-11",
-            "lastSeen": "2026-11-11",
             "seenCount": 1
           },
           {
@@ -415,6 +415,25 @@
       },
       "derivedDemand": [
         {
+          "technology": "CXL",
+          "systemShift": "가속기가 데이터 전송 지연으로 대기하는 유휴시간이 발생",
+          "memoryNeed": "풀링 가능한 공유 용량 계층과 낮은 지연",
+          "productAxis": "AI-DRAM · CXL",
+          "stage": "POC",
+          "gate": "Latency · Pool 활용률 · 상호운용성",
+          "hold": "반복",
+          "firstSeen": "2026-11-11",
+          "lastSeen": "2026-12-23",
+          "evidenceCount": 2,
+          "evidenceIds": [
+            "0mnguxi",
+            "01qsbl9"
+          ],
+          "evidence": "AMD가 Panmnesia의 CXL 대열에 합류했습니다.",
+          "source": "blocksandfiles.com",
+          "url": "https://www.blocksandfiles.com/flash/2026/12/23/amd-joins-panmnesias-cxl-bandwagon/5318279"
+        },
+        {
           "technology": "2nm",
           "systemShift": "선단 공정 전환으로 로직 측 전력·면적 예산이 변화",
           "memoryNeed": "Base Die 공정 선택과 메모리 인터페이스 전력의 재조정",
@@ -449,24 +468,6 @@
           "evidence": "AMD는 AI 고객이 맞춤형 실리콘을 추구함에 따라 칩렛 유연성에 베팅합니다.",
           "source": "digitimes.com",
           "url": "https://www.digitimes.com/news/a20261210VL203/amd-data-center-chips-packaging-2027.html"
-        },
-        {
-          "technology": "CXL",
-          "systemShift": "가속기가 데이터 전송 지연으로 대기하는 유휴시간이 발생",
-          "memoryNeed": "풀링 가능한 공유 용량 계층과 낮은 지연",
-          "productAxis": "AI-DRAM · CXL",
-          "stage": "POC",
-          "gate": "Latency · Pool 활용률 · 상호운용성",
-          "hold": "관측",
-          "firstSeen": "2026-11-11",
-          "lastSeen": "2026-11-11",
-          "evidenceCount": 1,
-          "evidenceIds": [
-            "0mnguxi"
-          ],
-          "evidence": "AMD가 6세대 EPYC 서버 프로세서를 공식 출시했습니다. 출시될 첫 번째 제품은 AI 데이터 센터와 엔터프라이즈 컴퓨팅 시장에 초점을 맞춘 SP7 플랫폼입니다.",
-          "source": "ithome.com.tw",
-          "url": "https://www.ithome.com.tw/news/180416"
         },
         {
           "technology": "MRDIMM",
@@ -4600,13 +4601,6 @@
           "sourceClass": "public",
           "url": "https://nvidianews.nvidia.com/news/aws-and-nvidia-to-deliver-2-million-additional-gpus-and-next-generation-infrastructure-for-agentic-and-physical-ai",
           "date": "2026-05-20"
-        },
-        {
-          "title": "Solidigm",
-          "source": "amazon.com",
-          "sourceClass": "general-media",
-          "url": "https://www.amazon.com/stores/solidigm/page/fa106b42-cf81-45d7-93e4-cbf31a482ad5",
-          "date": "2026-12-17"
         }
       ],
       "sources": [
