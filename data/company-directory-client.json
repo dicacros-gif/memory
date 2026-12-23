@@ -1,8 +1,8 @@
 {
   "schemaVersion": "1.0",
   "clientArtifact": true,
-  "runId": "51210182596",
-  "generatedAt": "2026-12-23T00:58:24.345Z",
+  "runId": "51266387846",
+  "generatedAt": "2026-12-23T06:50:38.510Z",
   "automation": {
     "registry": "data/accounts.json",
     "companyFacts": "data/company-intelligence.json",
@@ -1141,7 +1141,27 @@
             "sourceId": "broadcom-ai"
           }
         ],
-        "painAxes": [],
+        "painAxes": [
+          {
+            "id": "capacity",
+            "label": "용량",
+            "mentions": 1,
+            "trend": "up",
+            "productIds": [
+              "ai-d-b",
+              "ai-n-d"
+            ]
+          },
+          {
+            "id": "package-foundry",
+            "label": "패키징·파운드리",
+            "mentions": 1,
+            "trend": "up",
+            "productIds": [
+              "custom-hbm"
+            ]
+          }
+        ],
         "supplierRelations": [
           {
             "supplierId": "samsung",
@@ -1219,7 +1239,10 @@
       },
       "executiveLens": {
         "question": "3자 Co-Design · Package Yield · NRE",
-        "painSignals": [],
+        "painSignals": [
+          "용량",
+          "패키징·파운드리"
+        ],
         "riskSignals": [],
         "recommendedProducts": [],
         "actions": [
@@ -1752,7 +1775,15 @@
           }
         ]
       },
-      "evidence": [],
+      "evidence": [
+        {
+          "title": "삼성전자, 브로드컴과 손잡고 AI 패키징 분야 TSMC에 도전",
+          "source": "digitimes.com",
+          "sourceClass": "authoritative-media",
+          "url": "https://www.digitimes.com/news/a20261223vl211/samsung-broadcom-packaging-tsmc-production.html",
+          "date": "2026-12-23"
+        }
+      ],
       "sources": [
         {
           "id": "broadcom-ai",
@@ -2881,7 +2912,15 @@
           }
         ]
       },
-      "evidence": [],
+      "evidence": [
+        {
+          "title": "Jensen Huang이 NVIDIA로 복귀, HBM 매진 | 칩 관찰자",
+          "source": "TechInsights",
+          "sourceClass": "news",
+          "url": "https://www.techinsights.com/chip-observer/november-2026",
+          "date": "2026-11-23"
+        }
+      ],
       "sources": [
         {
           "id": "marvell-custom-asic",
@@ -4562,7 +4601,15 @@
           }
         ]
       },
-      "evidence": [],
+      "evidence": [
+        {
+          "title": "공개 근거",
+          "source": "AWS × NVIDIA Trainium4 and NVHBM",
+          "sourceClass": "public",
+          "url": "https://nvidianews.nvidia.com/news/aws-and-nvidia-to-deliver-2-million-additional-gpus-and-next-generation-infrastructure-for-agentic-and-physical-ai",
+          "date": "2026-05-20"
+        }
+      ],
       "sources": [
         {
           "id": "aws-nvidia-trainium4-nvhbm-2026",
@@ -5626,15 +5673,7 @@
         ],
         "statements": []
       },
-      "evidence": [
-        {
-          "title": "Micron (MU) 2027년 1분기 실적 통화 내용 | 가지각색의 바보",
-          "source": "fool.com",
-          "sourceClass": "general-media",
-          "url": "https://www.fool.com/earnings/call-transcripts/2026/12/18/micron-mu-q1-2027-earnings-call-transcript",
-          "date": "2026-12-22"
-        }
-      ],
+      "evidence": [],
       "sources": [
         {
           "id": "apple-ai-infra",
@@ -7434,7 +7473,9 @@
       "executiveLens": {
         "question": "Model Portability · Region Ramp · TCO",
         "painSignals": [],
-        "riskSignals": [],
+        "riskSignals": [
+          "가격 정책"
+        ],
         "recommendedProducts": [],
         "actions": [
           {
@@ -7832,7 +7873,15 @@
           }
         ]
       },
-      "evidence": [],
+      "evidence": [
+        {
+          "title": "NemesIIS 해결(CVE-2026-142748): 업그레이드 지침 및 Azure WAF ...",
+          "source": "techcommunity.microsoft.com",
+          "sourceClass": "official",
+          "url": "https://techcommunity.microsoft.com/blog/azurenetworksecurityblog/addressing-nemesiis-cve-2026-142748-upgrade-guidance-and-azure-waf-mitigations/4580359",
+          "date": "2026-12-23"
+        }
+      ],
       "sources": [
         {
           "id": "microsoft-ai-infra",
@@ -9518,11 +9567,11 @@
           "date": "2026-07-25"
         },
         {
-          "title": "Micron: HBM4, 고객 계약, 미국 Fab 및 그 한계",
-          "source": "insidedeeptech.com",
-          "sourceClass": "general-media",
-          "url": "https://www.insidedeeptech.com/micron-hbm4-strategic-customer-agreements-us-fabs-full-guide",
-          "date": "2026-12-22"
+          "title": "Jensen Huang이 NVIDIA로 복귀, HBM 매진 | 칩 관찰자",
+          "source": "TechInsights",
+          "sourceClass": "news",
+          "url": "https://www.techinsights.com/chip-observer/november-2026",
+          "date": "2026-11-23"
         }
       ],
       "sources": [
@@ -11489,17 +11538,7 @@
             "sourceId": "nvidia-coherent-2026"
           }
         ],
-        "painAxes": [
-          {
-            "id": "package-foundry",
-            "label": "패키징·파운드리",
-            "mentions": 1,
-            "trend": "up",
-            "productIds": [
-              "custom-hbm"
-            ]
-          }
-        ],
+        "painAxes": [],
         "supplierRelations": [],
         "decisionFocus": []
       },
@@ -11523,9 +11562,7 @@
       },
       "executiveLens": {
         "question": "Bandwidth/W · Yield · US Capacity · Qualification",
-        "painSignals": [
-          "패키징·파운드리"
-        ],
+        "painSignals": [],
         "riskSignals": [],
         "recommendedProducts": [],
         "actions": [
@@ -11818,13 +11855,6 @@
           "sourceClass": "public",
           "url": "https://nvidianews.nvidia.com/news/nvidia-and-coherent-announce-strategic-partnership-to-develop-optics-technology-to-scale-next-generation-data-center-architecture",
           "date": "2026-03-02"
-        },
-        {
-          "title": "삼성, TSMC에 도전할 광학엔진 공개",
-          "source": "digitimes.com",
-          "sourceClass": "authoritative-media",
-          "url": "https://www.digitimes.com/news/a20261222vl217/samsung-tsmc-photonics-data-silicon.html",
-          "date": "2026-12-22"
         }
       ],
       "sources": [
@@ -11963,6 +11993,16 @@
         ],
         "painAxes": [
           {
+            "id": "capacity",
+            "label": "용량",
+            "mentions": 1,
+            "trend": "up",
+            "productIds": [
+              "ai-d-b",
+              "ai-n-d"
+            ]
+          },
+          {
             "id": "power-thermal",
             "label": "전력·열",
             "mentions": 1,
@@ -12020,6 +12060,7 @@
       "executiveLens": {
         "question": "Node Slot · Yield · Package Allocation",
         "painSignals": [
+          "용량",
           "전력·열",
           "패키징·파운드리"
         ],
@@ -12834,11 +12875,11 @@
       },
       "evidence": [
         {
-          "title": "삼성, TSMC에 도전할 광학엔진 공개",
+          "title": "삼성전자, 브로드컴과 손잡고 AI 패키징 분야 TSMC에 도전",
           "source": "digitimes.com",
           "sourceClass": "authoritative-media",
-          "url": "https://www.digitimes.com/news/a20261222vl217/samsung-tsmc-photonics-data-silicon.html",
-          "date": "2026-12-22"
+          "url": "https://www.digitimes.com/news/a20261223vl211/samsung-broadcom-packaging-tsmc-production.html",
+          "date": "2026-12-23"
         },
         {
           "title": "IEDM 2026 하이라이트: 삼성의 16단 3D DRAM, SKHY의 Capacitorless 4F² DRAM, TSMC의 A14",
