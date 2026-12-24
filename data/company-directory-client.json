@@ -1,8 +1,8 @@
 {
   "schemaVersion": "1.0",
   "clientArtifact": true,
-  "runId": "51468555757",
-  "generatedAt": "2026-12-24T00:19:41.483Z",
+  "runId": "51521210040",
+  "generatedAt": "2026-12-24T06:06:23.531Z",
   "automation": {
     "registry": "data/accounts.json",
     "companyFacts": "data/company-intelligence.json",
@@ -300,13 +300,13 @@
           {
             "key": "tech:CXL",
             "label": "CXL",
-            "headline": "AMD가 Panmnesia의 CXL 대열에 합류했습니다.",
-            "url": "https://www.blocksandfiles.com/flash/2026/12/23/amd-joins-panmnesias-cxl-bandwagon/5318279",
-            "source": "blocksandfiles.com",
-            "asOf": "2026-12-23",
+            "headline": "AMD는 Panmnesia와 협력하여 크로스 랙 CXL 3.2 메모리 풀링을 탐색하여 개방형 표준으로 AI 컴퓨팅 성능 병목 현상을 극복했습니다.",
+            "url": "https://technews.tw/2026/12/24/amd-panmnesia-cross-rack-cxl-memory-pooling/",
+            "source": "technews.tw",
+            "asOf": "2026-12-24",
             "firstSeen": "2026-11-11",
-            "lastSeen": "2026-12-23",
-            "seenCount": 2
+            "lastSeen": "2026-12-24",
+            "seenCount": 4
           },
           {
             "key": "tech:2nm",
@@ -423,15 +423,17 @@
           "gate": "Latency · Pool 활용률 · 상호운용성",
           "hold": "반복",
           "firstSeen": "2026-11-11",
-          "lastSeen": "2026-12-23",
-          "evidenceCount": 2,
+          "lastSeen": "2026-12-24",
+          "evidenceCount": 4,
           "evidenceIds": [
             "0mnguxi",
-            "01qsbl9"
+            "01qsbl9",
+            "1bdmpct",
+            "0zpk9z0"
           ],
-          "evidence": "AMD가 Panmnesia의 CXL 대열에 합류했습니다.",
-          "source": "blocksandfiles.com",
-          "url": "https://www.blocksandfiles.com/flash/2026/12/23/amd-joins-panmnesias-cxl-bandwagon/5318279"
+          "evidence": "AMD는 Panmnesia와 협력하여 크로스 랙 CXL 3.2 메모리 풀링을 탐색하여 개방형 표준으로 AI 컴퓨팅 성능 병목 현상을 극복했습니다.",
+          "source": "technews.tw",
+          "url": "https://technews.tw/2026/12/24/amd-panmnesia-cross-rack-cxl-memory-pooling/"
         },
         {
           "technology": "2nm",
@@ -1142,27 +1144,7 @@
             "sourceId": "broadcom-ai"
           }
         ],
-        "painAxes": [
-          {
-            "id": "capacity",
-            "label": "용량",
-            "mentions": 1,
-            "trend": "up",
-            "productIds": [
-              "ai-d-b",
-              "ai-n-d"
-            ]
-          },
-          {
-            "id": "package-foundry",
-            "label": "패키징·파운드리",
-            "mentions": 1,
-            "trend": "up",
-            "productIds": [
-              "custom-hbm"
-            ]
-          }
-        ],
+        "painAxes": [],
         "supplierRelations": [
           {
             "supplierId": "samsung",
@@ -1240,10 +1222,7 @@
       },
       "executiveLens": {
         "question": "3자 Co-Design · Package Yield · NRE",
-        "painSignals": [
-          "용량",
-          "패키징·파운드리"
-        ],
+        "painSignals": [],
         "riskSignals": [],
         "recommendedProducts": [],
         "actions": [
@@ -1776,15 +1755,7 @@
           }
         ]
       },
-      "evidence": [
-        {
-          "title": "삼성전자, 브로드컴과 손잡고 AI 패키징 분야 TSMC에 도전",
-          "source": "digitimes.com",
-          "sourceClass": "authoritative-media",
-          "url": "https://www.digitimes.com/news/a20261223vl211/samsung-broadcom-packaging-tsmc-production.html",
-          "date": "2026-12-23"
-        }
-      ],
+      "evidence": [],
       "sources": [
         {
           "id": "broadcom-ai",
@@ -5427,7 +5398,9 @@
       "executiveLens": {
         "question": "Workload Placement · Energy/Task · Privacy · On-device 용량",
         "painSignals": [],
-        "riskSignals": [],
+        "riskSignals": [
+          "의도적 다변화"
+        ],
         "recommendedProducts": [],
         "actions": [
           {
@@ -5666,7 +5639,15 @@
         ],
         "statements": []
       },
-      "evidence": [],
+      "evidence": [
+        {
+          "title": "BOE, 애플로부터 아이패드 에어 OLED 패널 공급 승인 획득",
+          "source": "digitimes.com",
+          "sourceClass": "authoritative-media",
+          "url": "https://www.digitimes.com/news/a20261224vl214/boe-apple-ipad-air-production-supplier.html",
+          "date": "2026-12-24"
+        }
+      ],
       "sources": [
         {
           "id": "apple-ai-infra",
@@ -7466,9 +7447,7 @@
       "executiveLens": {
         "question": "Model Portability · Region Ramp · TCO",
         "painSignals": [],
-        "riskSignals": [
-          "가격 정책"
-        ],
+        "riskSignals": [],
         "recommendedProducts": [],
         "actions": [
           {
@@ -7866,15 +7845,7 @@
           }
         ]
       },
-      "evidence": [
-        {
-          "title": "NemesIIS 해결(CVE-2026-142748): 업그레이드 지침 및 Azure WAF ...",
-          "source": "techcommunity.microsoft.com",
-          "sourceClass": "official",
-          "url": "https://techcommunity.microsoft.com/blog/azurenetworksecurityblog/addressing-nemesiis-cve-2026-142748-upgrade-guidance-and-azure-waf-mitigations/4580359",
-          "date": "2026-12-23"
-        }
-      ],
+      "evidence": [],
       "sources": [
         {
           "id": "microsoft-ai-infra",
@@ -11986,31 +11957,12 @@
         ],
         "painAxes": [
           {
-            "id": "capacity",
-            "label": "용량",
-            "mentions": 1,
-            "trend": "up",
-            "productIds": [
-              "ai-d-b",
-              "ai-n-d"
-            ]
-          },
-          {
             "id": "power-thermal",
             "label": "전력·열",
             "mentions": 1,
             "trend": "down",
             "productIds": [
               "ai-d-o"
-            ]
-          },
-          {
-            "id": "package-foundry",
-            "label": "패키징·파운드리",
-            "mentions": 1,
-            "trend": "up",
-            "productIds": [
-              "custom-hbm"
             ]
           }
         ],
@@ -12053,9 +12005,7 @@
       "executiveLens": {
         "question": "Node Slot · Yield · Package Allocation",
         "painSignals": [
-          "용량",
-          "전력·열",
-          "패키징·파운드리"
+          "전력·열"
         ],
         "riskSignals": [],
         "recommendedProducts": [],
@@ -12867,13 +12817,6 @@
         "basis": "기준선"
       },
       "evidence": [
-        {
-          "title": "삼성전자, 브로드컴과 손잡고 AI 패키징 분야 TSMC에 도전",
-          "source": "digitimes.com",
-          "sourceClass": "authoritative-media",
-          "url": "https://www.digitimes.com/news/a20261223vl211/samsung-broadcom-packaging-tsmc-production.html",
-          "date": "2026-12-23"
-        },
         {
           "title": "IEDM 2026 하이라이트: 삼성의 16단 3D DRAM, SKHY의 Capacitorless 4F² DRAM, TSMC의 A14",
           "source": "TrendForce",
@@ -16177,7 +16120,21 @@
         "commentBasis": "기준선"
       },
       "signals": {
-        "capex": [],
+        "capex": [
+          {
+            "key": "capex:us$10 billion",
+            "amount": "US$10 billion",
+            "context": "SK Hynix commits US$10 billion to AI and chip fund",
+            "attributionVersion": 1,
+            "headline": "SK Hynix commits US$10 billion to AI and chip fund",
+            "url": "https://www.digitimes.com/news/a20261224VL212/sk-hynix-investment-2027-manufacturing-demand.html",
+            "source": "digitimes.com",
+            "asOf": "2026-12-24",
+            "firstSeen": "2026-12-24",
+            "lastSeen": "2026-12-24",
+            "seenCount": 1
+          }
+        ],
         "quotes": [],
         "tech": [
           {
@@ -16315,6 +16272,30 @@
         ],
         "stances": [
           {
+            "key": "stance:skhy, ai·반도체 배치 위해 2027년 100억 달러 투자 발표",
+            "statement": "SKHY, AI·반도체 배치 위해 2027년 100억 달러 투자 발표",
+            "verb": "발표",
+            "headline": "SKHY, AI·반도체 배치 위해 2027년 100억 달러 투자 발표",
+            "url": "https://technews.tw/2026/12/24/sk-hynix-says-it-will-invest-10-billion-in-ai-semiconductors/",
+            "source": "technews.tw",
+            "asOf": "2026-12-24",
+            "firstSeen": "2026-12-24",
+            "lastSeen": "2026-12-24",
+            "seenCount": 1
+          },
+          {
+            "key": "stance:sk hynix commits us$10 billion to ai and chip fund",
+            "statement": "SK Hynix commits US$10 billion to AI and chip fund",
+            "verb": "commits",
+            "headline": "SK Hynix commits US$10 billion to AI and chip fund",
+            "url": "https://www.digitimes.com/news/a20261224VL212/sk-hynix-investment-2027-manufacturing-demand.html",
+            "source": "digitimes.com",
+            "asOf": "2026-12-24",
+            "firstSeen": "2026-12-24",
+            "lastSeen": "2026-12-24",
+            "seenCount": 1
+          },
+          {
             "key": "stance:sk hynix reportedly plans silicon valley ai chip test platform",
             "statement": "SK Hynix reportedly plans Silicon Valley AI chip test platform",
             "verb": "plans",
@@ -16348,30 +16329,6 @@
             "asOf": "2026-12-15",
             "firstSeen": "2026-12-15",
             "lastSeen": "2026-12-15",
-            "seenCount": 1
-          },
-          {
-            "key": "stance:skhy는 차세대 hbm 아키텍처를 재편하고 ai 컴퓨팅을 베이스 다이에 삽입할 계획이라는 소문이 돌았습니다.",
-            "statement": "SKHY는 차세대 HBM 아키텍처를 재편하고 AI 컴퓨팅을 베이스 다이에 삽입할 계획이라는 소문이 돌았습니다.",
-            "verb": "계획",
-            "headline": "SKHY는 차세대 HBM 아키텍처를 재편하고 AI 컴퓨팅을 베이스 다이에 삽입할 계획이라는 소문이 돌았습니다.",
-            "url": "https://technews.tw/2026/12/09/sk-hynix-ai-memory/",
-            "source": "technews.tw",
-            "asOf": "2026-12-09",
-            "firstSeen": "2026-12-09",
-            "lastSeen": "2026-12-09",
-            "seenCount": 1
-          },
-          {
-            "key": "stance:skhy, 2027년 조직 개편 발표: 미국 기술 대기업 전담팀 구성, 미국·일본·대만 ai r&d 레이아웃 확대",
-            "statement": "SKHY, 2027년 조직 개편 발표: 미국 기술 대기업 전담팀 구성, 미국·일본·대만 AI R&D 레이아웃 확대",
-            "verb": "발표",
-            "headline": "SKHY, 2027년 조직 개편 발표: 미국 기술 대기업 전담팀 구성, 미국·일본·대만 AI R&D 레이아웃 확대",
-            "url": "https://finance.technews.tw/2026/12/04/sk-hynix-organizational-restructuring/",
-            "source": "finance.technews.tw",
-            "asOf": "2026-12-04",
-            "firstSeen": "2026-12-04",
-            "lastSeen": "2026-12-04",
             "seenCount": 1
           }
         ]
