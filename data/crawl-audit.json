@@ -1,61 +1,60 @@
 {
   "schemaVersion": "1.0",
-  "runId": "51729666886",
-  "generatedAt": "2026-12-25T05:26:02.239Z",
+  "runId": "51774092805",
+  "generatedAt": "2026-12-25T11:16:06.387Z",
   "status": "verified",
   "methodologyVersion": "4.0-source-provenance",
   "promoted": {
-    "news": 61,
+    "news": 57,
     "priceRows": 41,
-    "communitySignals": 9,
-    "benchmarkSignals": 6,
+    "communitySignals": 10,
+    "benchmarkSignals": 3,
     "intelligenceBriefs": 7,
     "factEvents": 0,
     "sourceChannels": 9
   },
   "referenceOnly": {
-    "news": 3185,
+    "news": 3195,
     "communitySignals": 66,
     "benchmarkSignals": 8,
-    "benchmarkDiscoveries": 4
+    "benchmarkDiscoveries": 0
   },
   "quarantined": {
-    "news": 9,
+    "news": 8,
     "reasonCounts": {
-      "source_summary_missing": 8,
-      "source_not_observed_this_run": 7,
+      "source_summary_missing": 7,
+      "source_not_observed_this_run": 6,
       "retail_deal": 1
     }
   },
   "sourceClasses": {
-    "authoritative-media": 58,
-    "general-media": 1,
-    "official": 2
+    "authoritative-media": 56,
+    "general-media": 1
   },
   "origins": {
-    "live-crawl": 61
+    "live-crawl": 57
   },
   "translation": {
-    "verified": 49,
-    "unverified": 14,
+    "verified": 48,
+    "unverified": 15,
     "attempted": 63,
-    "sourceOriginal": 14,
+    "sourceOriginal": 15,
     "selfHealing": {
       "retryPolicy": "unverified rows are not cached and are retried first on the next run",
-      "requests": 17,
+      "requests": 16,
       "retries": 0,
-      "cacheHits": 58,
-      "translated": 14,
-      "qualityRejected": 78,
+      "cacheHits": 66,
+      "translated": 2,
+      "qualityRejected": 77,
       "markerFallbacks": 0,
-      "batches": 17,
+      "batches": 16,
       "singleFallbackRequests": 0,
       "rateLimited": 0,
       "transientFailures": 0,
       "networkErrors": 0,
       "nonRetryableFailures": 0,
       "deadlineSkipped": 0,
-      "pending": 78
+      "pending": 77
     },
     "averageTokenMatchPct": 85.7
   },
@@ -73,28 +72,24 @@
     "discoveryQueries": 117,
     "healthChecks": 94,
     "connectedHealthChecks": 77,
-    "observedSources": 10,
+    "observedSources": 8,
     "freshObservedSources": 5,
-    "staleObservedSources": 5,
+    "staleObservedSources": 3,
     "staleSourceIds": [
       "blocksandfiles-feed",
-      "ithome-tw-feed",
       "servethehome-feed",
-      "solidot-feed",
       "tomshardware-feed"
     ],
-    "observationCoveragePct": 6.8,
+    "observationCoveragePct": 5.4,
     "officialConfigured": 123,
-    "officialObserved": 1,
-    "officialFreshObserved": 1,
+    "officialObserved": 0,
+    "officialFreshObserved": 0,
     "observedSourceIds": [
       "blocksandfiles-feed",
       "digitimes-en-feed",
       "eetimes-japan-feed",
       "ithome-tw-feed",
       "servethehome-feed",
-      "solidigm-newsroom",
-      "solidot-feed",
       "technews-tw-feed",
       "technews-tw-finance-feed",
       "tomshardware-feed"
@@ -102,7 +97,7 @@
     "freshSourceIds": [
       "digitimes-en-feed",
       "eetimes-japan-feed",
-      "solidigm-newsroom",
+      "ithome-tw-feed",
       "technews-tw-feed",
       "technews-tw-finance-feed"
     ],
@@ -116,8 +111,7 @@
       "industry-research": 11
     },
     "observedByTier": {
-      "primary-company": 1,
-      "authoritative-media": 9
+      "authoritative-media": 8
     },
     "roleCoverage": {
       "technology": 108,
@@ -444,11 +438,11 @@
     }
   },
   "channelAsOf": {
-    "prices": "2026-12-25T05:17:31.563Z",
-    "news": "2026-12-25T05:26:02.239Z",
-    "community": "2026-12-25T05:17:45.283Z",
-    "brokerResearch": "2026-12-25T05:23:34.986Z",
-    "markets": "2026-12-25T05:22:24.690Z"
+    "prices": "2026-12-25T11:07:33.732Z",
+    "news": "2026-12-25T11:16:06.387Z",
+    "community": "2026-12-25T11:07:45.694Z",
+    "brokerResearch": "2026-12-25T11:13:13.436Z",
+    "markets": "2026-12-25T11:12:11.693Z"
   },
   "checks": [
     {
@@ -462,21 +456,21 @@
       "id": "news_total",
       "critical": true,
       "passed": true,
-      "observed": 61,
+      "observed": 57,
       "threshold": 24
     },
     {
       "id": "news_english",
       "critical": true,
       "passed": true,
-      "observed": 39,
+      "observed": 36,
       "threshold": 6
     },
     {
       "id": "news_chinese",
       "critical": false,
       "passed": true,
-      "observed": 11,
+      "observed": 10,
       "threshold": 4
     },
     {
@@ -504,35 +498,35 @@
       "id": "news_live_only",
       "critical": true,
       "passed": true,
-      "observed": 61,
-      "threshold": 61
+      "observed": 57,
+      "threshold": 57
     },
     {
       "id": "news_current",
       "critical": true,
       "passed": true,
-      "observed": 61,
+      "observed": 57,
       "threshold": 12
     },
     {
       "id": "news_observed_this_run",
       "critical": true,
       "passed": true,
-      "observed": 61,
+      "observed": 57,
       "threshold": 12
     },
     {
       "id": "news_observed_english",
       "critical": true,
       "passed": true,
-      "observed": 39,
+      "observed": 36,
       "threshold": 6
     },
     {
       "id": "news_observed_chinese",
       "critical": false,
       "passed": true,
-      "observed": 11,
+      "observed": 10,
       "threshold": 2
     },
     {
@@ -546,22 +540,22 @@
       "id": "community_signals",
       "critical": true,
       "passed": true,
-      "observed": 9,
+      "observed": 10,
       "threshold": 5
     },
     {
       "id": "community_live_only",
       "critical": true,
       "passed": true,
-      "observed": 9,
-      "threshold": 9
+      "observed": 10,
+      "threshold": 10
     },
     {
       "id": "benchmark_live_only",
       "critical": true,
       "passed": true,
-      "observed": 6,
-      "threshold": 6
+      "observed": 3,
+      "threshold": 3
     },
     {
       "id": "decision_briefs",
@@ -602,7 +596,7 @@
       "id": "source_catalog_observed",
       "critical": false,
       "passed": true,
-      "observed": 10,
+      "observed": 8,
       "threshold": 4
     },
     {
