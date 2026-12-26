@@ -1,14 +1,14 @@
 {
   "schemaVersion": "1.1",
-  "runId": "51936928711",
-  "generatedAt": "2026-12-26T11:10:01.045Z",
-  "expiresAt": "2026-12-27T13:09:58.943Z",
+  "runId": "51977005344",
+  "generatedAt": "2026-12-26T16:58:03.873Z",
+  "expiresAt": "2026-12-27T18:58:02.522Z",
   "clientArtifact": true,
   "decisionIntelligence": {
     "schemaVersion": "1.3",
     "status": "pass",
-    "generatedAt": "2026-12-26T11:08:32.349Z",
-    "runId": "51936928711",
+    "generatedAt": "2026-12-26T16:56:41.328Z",
+    "runId": "51977005344",
     "refreshTrigger": "full",
     "metrics": [
       {
@@ -121,45 +121,6 @@
       }
     ],
     "eventTriggers": [
-      {
-        "id": "dad3a53a6132871be11a",
-        "ruleId": "capacity-commitment",
-        "label": "CapEx·Capacity·장기 물량",
-        "priority": "quarterly",
-        "sourceId": "vllm-kv-offloading",
-        "source": "vLLM KV Offloading",
-        "sourceClass": "official",
-        "title": "KV Offloading Usage Guide - vLLM",
-        "url": "https://docs.vllm.ai/en/latest/features/kv_offloading_usage",
-        "publishedAt": "2026-01-08",
-        "changed": true
-      },
-      {
-        "id": "c906b30f99afe3f2a80a",
-        "ruleId": "partner-codesign",
-        "label": "Customer·Foundry Co-Design",
-        "priority": "immediate",
-        "sourceId": "vllm-kv-offloading",
-        "source": "vLLM KV Offloading",
-        "sourceClass": "official",
-        "title": "KV Offloading Usage Guide - vLLM",
-        "url": "https://docs.vllm.ai/en/latest/features/kv_offloading_usage",
-        "publishedAt": "2026-01-08",
-        "changed": true
-      },
-      {
-        "id": "31b0fe662fe8988a3cfe",
-        "ruleId": "customer-silicon-roadmap",
-        "label": "Customer Silicon · Memory Requirement",
-        "priority": "immediate",
-        "sourceId": "vllm-kv-offloading",
-        "source": "vLLM KV Offloading",
-        "sourceClass": "official",
-        "title": "KV Offloading Usage Guide - vLLM",
-        "url": "https://docs.vllm.ai/en/latest/features/kv_offloading_usage",
-        "publishedAt": "2026-01-08",
-        "changed": true
-      },
       {
         "id": "55d48898d9431904fcdf",
         "ruleId": "earnings-release",
@@ -276,13 +237,52 @@
         "url": "https://news.skhynix.com/en/fab-facility-investment-2026",
         "publishedAt": "2026-08-07",
         "changed": false
+      },
+      {
+        "id": "0b3bb5c557df92f72dea",
+        "ruleId": "customer-silicon-roadmap",
+        "label": "Customer Silicon · Memory Requirement",
+        "priority": "immediate",
+        "sourceId": "marvell-custom-hbm",
+        "source": "Marvell Custom HBM Compute",
+        "sourceClass": "official",
+        "title": "Accelerating AI Infrastructure with Marvell Structera A and SK hynix CXL Memory: Enabling Efficient Near-Memory Processing",
+        "url": "https://www.marvell.com/blogs/accelerating-ai-infrastructure-marvell-structera-sk-hynix-cxl-memory.html",
+        "publishedAt": "2026-08-05",
+        "changed": false
+      },
+      {
+        "id": "4906727cdb233c39d0bb",
+        "ruleId": "hbf-standardization-stage",
+        "label": "HBF Standard → Lighthouse PoC",
+        "priority": "immediate",
+        "sourceId": "skhynix-newsroom",
+        "source": "SK hynix Newsroom",
+        "sourceClass": "official",
+        "title": "SK hynix Unveils First HBF Standard Specifications with Sandisk, Presenting AI Memory Solutions at ‘FMS 2026’",
+        "url": "https://news.skhynix.com/en/hbf-at-fms-2026",
+        "publishedAt": "2026-08-04",
+        "changed": false
+      },
+      {
+        "id": "12accdfd6e76576ee155",
+        "ruleId": "partner-codesign",
+        "label": "Customer·Foundry Co-Design",
+        "priority": "immediate",
+        "sourceId": "skhynix-newsroom",
+        "source": "SK hynix Newsroom",
+        "sourceClass": "official",
+        "title": "SK hynix Unveils First HBF Standard Specifications with Sandisk, Presenting AI Memory Solutions at ‘FMS 2026’",
+        "url": "https://news.skhynix.com/en/hbf-at-fms-2026",
+        "publishedAt": "2026-08-04",
+        "changed": false
       }
     ],
     "claimEvents": {
       "schemaVersion": "1.1",
-      "generatedAt": "2026-12-26T11:08:32.349Z",
+      "generatedAt": "2026-12-26T16:56:41.328Z",
       "stats": {
-        "eligibleDocuments": 47,
+        "eligibleDocuments": 48,
         "structuredEvents": 43,
         "verifiedEvents": 38,
         "currentStages": 34,
@@ -826,7 +826,7 @@
       ],
       "state": "DECISION_READY",
       "funnel": {
-        "sourceDocuments": 171,
+        "sourceDocuments": 172,
         "structuredEvents": 43,
         "verifiedEvents": 38,
         "decisionReadyBriefs": 4,
@@ -856,8 +856,8 @@
             "refreshMode": "poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-26T11:08:27.857Z",
-            "lastUsefulObservationAt": "2026-12-26T11:08:27.857Z",
+            "lastSuccessAt": "2026-12-26T16:56:35.796Z",
+            "lastUsefulObservationAt": "2026-12-26T16:56:35.796Z",
             "usefulObservation": true,
             "eventYield": 4
           },
@@ -868,8 +868,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-26T11:08:27.857Z",
-            "lastUsefulObservationAt": "2026-12-26T11:08:27.857Z",
+            "lastSuccessAt": "2026-12-26T16:56:35.796Z",
+            "lastUsefulObservationAt": "2026-12-26T16:56:35.796Z",
             "usefulObservation": true,
             "eventYield": 0
           },
@@ -880,7 +880,7 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-26T11:08:27.857Z",
+            "lastSuccessAt": "2026-12-26T16:56:35.796Z",
             "usefulObservation": false,
             "eventYield": 0
           },
@@ -891,8 +891,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-26T11:08:27.857Z",
-            "lastUsefulObservationAt": "2026-12-26T11:08:27.857Z",
+            "lastSuccessAt": "2026-12-26T16:56:35.796Z",
+            "lastUsefulObservationAt": "2026-12-26T16:56:35.796Z",
             "usefulObservation": true,
             "eventYield": 1
           },
@@ -903,8 +903,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-26T11:08:27.857Z",
-            "lastUsefulObservationAt": "2026-12-26T11:08:27.857Z",
+            "lastSuccessAt": "2026-12-26T16:56:35.796Z",
+            "lastUsefulObservationAt": "2026-12-26T16:56:35.796Z",
             "usefulObservation": true,
             "eventYield": 2
           },
@@ -915,8 +915,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-26T11:08:27.857Z",
-            "lastUsefulObservationAt": "2026-12-26T11:08:27.857Z",
+            "lastSuccessAt": "2026-12-26T16:56:35.796Z",
+            "lastUsefulObservationAt": "2026-12-26T16:56:35.796Z",
             "usefulObservation": true,
             "eventYield": 1
           },
@@ -927,7 +927,7 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-26T11:08:27.857Z",
+            "lastSuccessAt": "2026-12-26T16:56:35.796Z",
             "usefulObservation": false,
             "eventYield": 0
           },
@@ -938,8 +938,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-26T11:08:27.857Z",
-            "lastUsefulObservationAt": "2026-12-26T11:08:27.857Z",
+            "lastSuccessAt": "2026-12-26T16:56:35.796Z",
+            "lastUsefulObservationAt": "2026-12-26T16:56:35.796Z",
             "usefulObservation": true,
             "eventYield": 3
           },
@@ -950,8 +950,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-26T11:08:27.857Z",
-            "lastUsefulObservationAt": "2026-12-26T11:08:27.857Z",
+            "lastSuccessAt": "2026-12-26T16:56:35.796Z",
+            "lastUsefulObservationAt": "2026-12-26T16:56:35.796Z",
             "usefulObservation": true,
             "eventYield": 1
           },
@@ -962,8 +962,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-26T11:08:27.857Z",
-            "lastUsefulObservationAt": "2026-12-26T11:08:27.857Z",
+            "lastSuccessAt": "2026-12-26T16:56:35.796Z",
+            "lastUsefulObservationAt": "2026-12-26T16:56:35.796Z",
             "usefulObservation": true,
             "eventYield": 1
           },
@@ -974,8 +974,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-26T11:08:27.857Z",
-            "lastUsefulObservationAt": "2026-12-26T11:08:27.857Z",
+            "lastSuccessAt": "2026-12-26T16:56:35.796Z",
+            "lastUsefulObservationAt": "2026-12-26T16:56:35.796Z",
             "usefulObservation": true,
             "eventYield": 2
           },
@@ -986,8 +986,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-26T11:08:27.857Z",
-            "lastUsefulObservationAt": "2026-12-26T11:08:27.857Z",
+            "lastSuccessAt": "2026-12-26T16:56:35.796Z",
+            "lastUsefulObservationAt": "2026-12-26T16:56:35.796Z",
             "usefulObservation": true,
             "eventYield": 2
           },
@@ -998,8 +998,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-26T11:08:27.857Z",
-            "lastUsefulObservationAt": "2026-12-26T11:08:27.857Z",
+            "lastSuccessAt": "2026-12-26T16:56:35.796Z",
+            "lastUsefulObservationAt": "2026-12-26T16:56:35.796Z",
             "usefulObservation": true,
             "eventYield": 3
           },
@@ -1010,8 +1010,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-26T11:08:27.857Z",
-            "lastUsefulObservationAt": "2026-12-26T11:08:27.857Z",
+            "lastSuccessAt": "2026-12-26T16:56:35.796Z",
+            "lastUsefulObservationAt": "2026-12-26T16:56:35.796Z",
             "usefulObservation": true,
             "eventYield": 1
           },
@@ -1022,8 +1022,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-26T11:08:27.857Z",
-            "lastUsefulObservationAt": "2026-12-26T11:08:27.857Z",
+            "lastSuccessAt": "2026-12-26T16:56:35.796Z",
+            "lastUsefulObservationAt": "2026-12-26T16:56:35.796Z",
             "usefulObservation": true,
             "eventYield": 1
           },
@@ -1034,7 +1034,7 @@
             "refreshMode": "poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-26T11:08:27.857Z",
+            "lastSuccessAt": "2026-12-26T16:56:35.796Z",
             "usefulObservation": false,
             "eventYield": 0
           },
@@ -1045,8 +1045,8 @@
             "refreshMode": "poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-26T11:08:27.857Z",
-            "lastUsefulObservationAt": "2026-12-26T11:08:27.857Z",
+            "lastSuccessAt": "2026-12-26T16:56:35.796Z",
+            "lastUsefulObservationAt": "2026-12-26T16:56:35.796Z",
             "usefulObservation": true,
             "eventYield": 2
           },
@@ -1057,8 +1057,8 @@
             "refreshMode": "poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-26T11:08:27.857Z",
-            "lastUsefulObservationAt": "2026-12-26T11:08:27.857Z",
+            "lastSuccessAt": "2026-12-26T16:56:35.796Z",
+            "lastUsefulObservationAt": "2026-12-26T16:56:35.796Z",
             "usefulObservation": true,
             "eventYield": 1
           },
@@ -1069,8 +1069,8 @@
             "refreshMode": "poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-26T11:08:27.857Z",
-            "lastUsefulObservationAt": "2026-12-26T11:08:27.857Z",
+            "lastSuccessAt": "2026-12-26T16:56:35.796Z",
+            "lastUsefulObservationAt": "2026-12-26T16:56:35.796Z",
             "usefulObservation": true,
             "eventYield": 0
           },
@@ -1081,8 +1081,8 @@
             "refreshMode": "poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-26T11:08:27.857Z",
-            "lastUsefulObservationAt": "2026-12-26T11:08:27.857Z",
+            "lastSuccessAt": "2026-12-26T16:56:35.796Z",
+            "lastUsefulObservationAt": "2026-12-26T16:56:35.796Z",
             "usefulObservation": true,
             "eventYield": 0
           },
@@ -1093,8 +1093,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-26T11:08:27.857Z",
-            "lastUsefulObservationAt": "2026-12-26T11:08:27.857Z",
+            "lastSuccessAt": "2026-12-26T16:56:35.796Z",
+            "lastUsefulObservationAt": "2026-12-26T16:56:35.796Z",
             "usefulObservation": true,
             "eventYield": 1
           },
@@ -1105,8 +1105,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-26T11:08:27.857Z",
-            "lastUsefulObservationAt": "2026-12-26T11:08:27.857Z",
+            "lastSuccessAt": "2026-12-26T16:56:35.796Z",
+            "lastUsefulObservationAt": "2026-12-26T16:56:35.796Z",
             "usefulObservation": true,
             "eventYield": 1
           },
@@ -1117,7 +1117,7 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-26T11:08:27.857Z",
+            "lastSuccessAt": "2026-12-26T16:56:35.796Z",
             "usefulObservation": false,
             "eventYield": 0
           },
@@ -1128,8 +1128,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-26T11:08:27.857Z",
-            "lastUsefulObservationAt": "2026-12-26T11:08:27.857Z",
+            "lastSuccessAt": "2026-12-26T16:56:35.796Z",
+            "lastUsefulObservationAt": "2026-12-26T16:56:35.796Z",
             "usefulObservation": true,
             "eventYield": 1
           },
@@ -1140,8 +1140,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-26T11:08:27.857Z",
-            "lastUsefulObservationAt": "2026-12-26T11:08:27.857Z",
+            "lastSuccessAt": "2026-12-26T16:56:35.796Z",
+            "lastUsefulObservationAt": "2026-12-26T16:56:35.796Z",
             "usefulObservation": true,
             "eventYield": 1
           },
@@ -1162,8 +1162,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-26T11:08:27.857Z",
-            "lastUsefulObservationAt": "2026-12-26T11:08:27.857Z",
+            "lastSuccessAt": "2026-12-26T16:56:35.796Z",
+            "lastUsefulObservationAt": "2026-12-26T16:56:35.796Z",
             "usefulObservation": true,
             "eventYield": 1
           },
@@ -1174,7 +1174,7 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched-metadata",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-26T11:08:27.857Z",
+            "lastSuccessAt": "2026-12-26T16:56:35.796Z",
             "usefulObservation": false,
             "eventYield": 0
           },
@@ -1185,8 +1185,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-26T11:08:27.857Z",
-            "lastUsefulObservationAt": "2026-12-26T11:08:27.857Z",
+            "lastSuccessAt": "2026-12-26T16:56:35.796Z",
+            "lastUsefulObservationAt": "2026-12-26T16:56:35.796Z",
             "usefulObservation": true,
             "eventYield": 1
           },
@@ -1197,7 +1197,7 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-26T11:08:27.857Z",
+            "lastSuccessAt": "2026-12-26T16:56:35.796Z",
             "usefulObservation": false,
             "eventYield": 0
           },
@@ -1208,8 +1208,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-26T11:08:27.857Z",
-            "lastUsefulObservationAt": "2026-12-26T11:08:27.857Z",
+            "lastSuccessAt": "2026-12-26T16:56:35.796Z",
+            "lastUsefulObservationAt": "2026-12-26T16:56:35.796Z",
             "usefulObservation": true,
             "eventYield": 1
           },
@@ -1220,8 +1220,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-26T11:08:27.857Z",
-            "lastUsefulObservationAt": "2026-12-26T11:08:27.857Z",
+            "lastSuccessAt": "2026-12-26T16:56:35.796Z",
+            "lastUsefulObservationAt": "2026-12-26T16:56:35.796Z",
             "usefulObservation": true,
             "eventYield": 1
           },
@@ -1232,8 +1232,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-26T11:08:27.857Z",
-            "lastUsefulObservationAt": "2026-12-26T11:08:27.857Z",
+            "lastSuccessAt": "2026-12-26T16:56:35.796Z",
+            "lastUsefulObservationAt": "2026-12-26T16:56:35.796Z",
             "usefulObservation": true,
             "eventYield": 0
           },
@@ -1244,8 +1244,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-26T11:08:27.857Z",
-            "lastUsefulObservationAt": "2026-12-26T11:08:27.857Z",
+            "lastSuccessAt": "2026-12-26T16:56:35.796Z",
+            "lastUsefulObservationAt": "2026-12-26T16:56:35.796Z",
             "usefulObservation": true,
             "eventYield": 1
           },
@@ -1256,8 +1256,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-26T11:08:27.857Z",
-            "lastUsefulObservationAt": "2026-12-26T11:08:27.857Z",
+            "lastSuccessAt": "2026-12-26T16:56:35.796Z",
+            "lastUsefulObservationAt": "2026-12-26T16:56:35.796Z",
             "usefulObservation": true,
             "eventYield": 0
           },
@@ -1268,8 +1268,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-26T11:08:27.857Z",
-            "lastUsefulObservationAt": "2026-12-26T11:08:27.857Z",
+            "lastSuccessAt": "2026-12-26T16:56:35.796Z",
+            "lastUsefulObservationAt": "2026-12-26T16:56:35.796Z",
             "usefulObservation": true,
             "eventYield": 1
           },
@@ -1280,8 +1280,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-26T11:08:27.857Z",
-            "lastUsefulObservationAt": "2026-12-26T11:08:27.857Z",
+            "lastSuccessAt": "2026-12-26T16:56:35.796Z",
+            "lastUsefulObservationAt": "2026-12-26T16:56:35.796Z",
             "usefulObservation": true,
             "eventYield": 2
           },
@@ -1292,7 +1292,7 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-26T11:08:27.857Z",
+            "lastSuccessAt": "2026-12-26T16:56:35.796Z",
             "usefulObservation": false,
             "eventYield": 0
           },
@@ -1327,7 +1327,7 @@
           "decisionStage": "CUSTOMER_QUALIFICATION",
           "deliverable": "Customer Fact Base · Pain Map · Requirement Matrix · Memory Proposal",
           "status": "DECISION_READY",
-          "updatedAt": "2026-12-26T11:08:32.349Z",
+          "updatedAt": "2026-12-26T16:56:41.328Z",
           "whatChanged": "HBM4 상업화 신호를 고객별 Custom Qualification·계약 Gate로 전환할 것인가",
           "latestSignal": "Memory industry · AI Memory · ROADMAP",
           "sourceStage": "ROADMAP",
@@ -1453,7 +1453,7 @@
           "decisionStage": "ARCHITECTURE_BENCHMARK",
           "deliverable": "Workload Trace · Bottleneck Tree · Architecture Benchmark · TCO",
           "status": "DECISION_READY",
-          "updatedAt": "2026-12-26T11:08:32.349Z",
+          "updatedAt": "2026-12-26T16:56:41.328Z",
           "whatChanged": "KV Cache 지배 병목을 HBM·Host DRAM/CXL·eSSD 계층화로 낮출 것인가",
           "latestSignal": "뉴스 아카이브 | 솔리다임 뉴스룸",
           "sourceStage": "COMMERCIAL_SHIPMENT",
@@ -1581,7 +1581,7 @@
           "decisionStage": "BUSINESS_CASE",
           "deliverable": "Tech/Market Insight · Opportunity Thesis · Partner Screen · Business Case",
           "status": "DECISION_READY",
-          "updatedAt": "2026-12-26T11:08:32.349Z",
+          "updatedAt": "2026-12-26T16:56:41.328Z",
           "whatChanged": "RAG·Agentic AI의 Memory Tier를 CXL Pool·AI-N/HBF 서비스로 확장할 것인가",
           "latestSignal": "뉴스 아카이브 | 솔리다임 뉴스룸",
           "sourceStage": "DISCLOSED",
@@ -1707,7 +1707,7 @@
           "decisionStage": "SCALE_GATE",
           "deliverable": "Partner Model · Execution Roadmap · RACI · KPI/Trigger/Kill Dashboard",
           "status": "DECISION_READY",
-          "updatedAt": "2026-12-26T11:08:32.349Z",
+          "updatedAt": "2026-12-26T16:56:41.328Z",
           "whatChanged": "전력·냉각·Fabric·Storage Gate를 통과한 Rack Cell만 파트너와 확장할 것인가",
           "latestSignal": "OpenAI and Broadcom unveil LLM-optimized inference chip | OpenAI",
           "sourceStage": "ANNOUNCED",
@@ -1832,12 +1832,12 @@
       ],
       "catalogCoverage": {
         "configured": 147,
-        "observed": 7,
-        "fresh": 3,
-        "observationRatePct": 4.8,
+        "observed": 8,
+        "fresh": 5,
+        "observationRatePct": 5.4,
         "officialConfigured": 123,
-        "officialObserved": 0,
-        "officialFresh": 0,
+        "officialObserved": 1,
+        "officialFresh": 1,
         "targetPct": 90
       }
     },
@@ -2092,11 +2092,11 @@
     "retrieval": {
       "mode": "incremental-extractive",
       "stats": {
-        "documents": 171,
-        "chunks": 616,
-        "added": 0,
-        "changed": 1,
-        "unchanged": 46,
+        "documents": 172,
+        "chunks": 617,
+        "added": 1,
+        "changed": 0,
+        "unchanged": 47,
         "retained": 124,
         "reindexed": 1
       },
@@ -2494,7 +2494,7 @@
         "sourceChangeDetectedAt": "2026-12-26T11:08:27.857Z",
         "indexedAt": "2026-12-26T11:08:32.349Z"
       },
-      "generatedAt": "2026-12-26T11:08:32.349Z"
+      "generatedAt": "2026-12-26T16:56:41.328Z"
     },
     "evaluation": {
       "framework": "grounded-retrieval-quality-loop",
@@ -2504,7 +2504,7 @@
       "metrics": {
         "citationCoveragePct": 100,
         "trackCoveragePct": 100,
-        "freshDocumentPct": 83,
+        "freshDocumentPct": 83.1,
         "primaryOrResearchPct": 100,
         "conflictDisclosurePct": 100,
         "unsupportedClaimPct": 0
@@ -2513,7 +2513,7 @@
   },
   "strategyBoard": {
     "schemaVersion": "1.0",
-    "generatedAt": "2026-12-26T11:10:01.045Z",
+    "generatedAt": "2026-12-26T16:58:03.873Z",
     "status": "evidence-connected",
     "tech": {
       "eyebrow": "TECH & MARKET INSIGHTS",
@@ -3654,9 +3654,9 @@
             },
             "servesAccounts": [],
             "buyingCriteria": [],
-            "mentions": 1,
-            "sourceCount": 1,
-            "officialEvidenceCount": 0,
+            "mentions": 2,
+            "sourceCount": 2,
+            "officialEvidenceCount": 1,
             "weekly": [
               {
                 "week": "2026-11-02",
@@ -3688,7 +3688,7 @@
               },
               {
                 "week": "2026-12-21",
-                "count": 1
+                "count": 2
               }
             ],
             "painAxes": [
@@ -4122,6 +4122,13 @@
               "generations": []
             },
             "evidenceStream": [
+              {
+                "title": "Addressing the Exchange Server December 2026 vulnerability CVE-2026 ...",
+                "source": "techcommunity.microsoft.com",
+                "sourceClass": "official",
+                "url": "https://techcommunity.microsoft.com/blog/exchange/addressing-the-exchange-server-december-2026-vulnerability-cve-2026-145693/4579588",
+                "date": "2026-12-26"
+              },
               {
                 "title": "Microsoft, 기본 NVMe 드라이버를 Windows 11에 도입하여 SSD 성능을 대폭 향상하고 CPU 사용량을 줄임",
                 "source": "tomshardware.com",
@@ -12853,9 +12860,9 @@
           },
           "servesAccounts": [],
           "buyingCriteria": [],
-          "mentions": 1,
-          "sourceCount": 1,
-          "officialEvidenceCount": 0,
+          "mentions": 2,
+          "sourceCount": 2,
+          "officialEvidenceCount": 1,
           "weekly": [
             {
               "week": "2026-11-02",
@@ -12887,7 +12894,7 @@
             },
             {
               "week": "2026-12-21",
-              "count": 1
+              "count": 2
             }
           ],
           "painAxes": [
@@ -13321,6 +13328,13 @@
             "generations": []
           },
           "evidenceStream": [
+            {
+              "title": "Addressing the Exchange Server December 2026 vulnerability CVE-2026 ...",
+              "source": "techcommunity.microsoft.com",
+              "sourceClass": "official",
+              "url": "https://techcommunity.microsoft.com/blog/exchange/addressing-the-exchange-server-december-2026-vulnerability-cve-2026-145693/4579588",
+              "date": "2026-12-26"
+            },
             {
               "title": "Microsoft, 기본 NVMe 드라이버를 Windows 11에 도입하여 SSD 성능을 대폭 향상하고 CPU 사용량을 줄임",
               "source": "tomshardware.com",
@@ -22357,7 +22371,7 @@
       "competitiveDynamics": {
         "eyebrow": "COMPETITIVE DYNAMICS · VALUE CHAIN",
         "description": "AI 수요 → 가속기 → ASIC → 파운드리·패키징 → 네트워크 → 메모리 → OEM/ODM · 공식 원문 관계만",
-        "updatedAt": "2026-12-26T11:10:01.045Z",
+        "updatedAt": "2026-12-26T16:58:03.873Z",
         "defaultView": "skhynixVerified",
         "views": {
           "skhynixVerified": {
@@ -22682,7 +22696,7 @@
                   "detail": "주요 주주·Azure 우선 파트너·차세대 Silicon 공동 실행",
                   "status": "주요 주주",
                   "effectiveAt": "2026-04-27",
-                  "ageMonths": 7,
+                  "ageMonths": 8,
                   "freshnessBand": "recent",
                   "evidenceGrade": "OFFICIAL",
                   "sourceClass": "official",
@@ -23055,13 +23069,13 @@
                 "demandClass": "asic",
                 "servesAccounts": [],
                 "latestSignal": {
-                  "title": "Microsoft, 기본 NVMe 드라이버를 Windows 11에 도입하여 SSD 성능을 대폭 향상하고 CPU 사용량을 줄임",
-                  "source": "tomshardware.com",
-                  "sourceClass": "authoritative-media",
-                  "url": "https://www.tomshardware.com/pc-components/ssds/microsoft-to-bring-native-nvme-driver-to-windows-11-dramatically-improving-ssd-performance-and-reducing-cpu-usage-new-driver-ships-alongside-improvements-for-slc-drives-to-windows-insiders",
-                  "date": "2026-12-24"
+                  "title": "Addressing the Exchange Server December 2026 vulnerability CVE-2026 ...",
+                  "source": "techcommunity.microsoft.com",
+                  "sourceClass": "official",
+                  "url": "https://techcommunity.microsoft.com/blog/exchange/addressing-the-exchange-server-december-2026-vulnerability-cve-2026-145693/4579588",
+                  "date": "2026-12-26"
                 },
-                "evidenceCount": 1,
+                "evidenceCount": 2,
                 "accent": "#3085A5",
                 "logo": "https://www.google.com/s2/favicons?domain_url=https%3A%2F%2Fmicrosoft.com&sz=128",
                 "source": {
@@ -24534,13 +24548,13 @@
             "demandClass": "asic",
             "servesAccounts": [],
             "latestSignal": {
-              "title": "Microsoft, 기본 NVMe 드라이버를 Windows 11에 도입하여 SSD 성능을 대폭 향상하고 CPU 사용량을 줄임",
-              "source": "tomshardware.com",
-              "sourceClass": "authoritative-media",
-              "url": "https://www.tomshardware.com/pc-components/ssds/microsoft-to-bring-native-nvme-driver-to-windows-11-dramatically-improving-ssd-performance-and-reducing-cpu-usage-new-driver-ships-alongside-improvements-for-slc-drives-to-windows-insiders",
-              "date": "2026-12-24"
+              "title": "Addressing the Exchange Server December 2026 vulnerability CVE-2026 ...",
+              "source": "techcommunity.microsoft.com",
+              "sourceClass": "official",
+              "url": "https://techcommunity.microsoft.com/blog/exchange/addressing-the-exchange-server-december-2026-vulnerability-cve-2026-145693/4579588",
+              "date": "2026-12-26"
             },
-            "evidenceCount": 1,
+            "evidenceCount": 2,
             "accent": "#3085A5",
             "logo": "https://www.google.com/s2/favicons?domain_url=https%3A%2F%2Fmicrosoft.com&sz=128",
             "source": {
@@ -26053,7 +26067,7 @@
             "sourceClass": "official",
             "evidenceGrade": "OFFICIAL",
             "effectiveAt": "2026-04-27",
-            "ageMonths": 7,
+            "ageMonths": 8,
             "freshnessBand": "recent",
             "status": "공식 개정 파트너십",
             "source": {
@@ -26072,7 +26086,7 @@
                 "detail": "주요 주주·Azure 우선 파트너·차세대 Silicon 공동 실행",
                 "status": "주요 주주",
                 "effectiveAt": "2026-04-27",
-                "ageMonths": 7,
+                "ageMonths": 8,
                 "freshnessBand": "recent",
                 "evidenceGrade": "OFFICIAL",
                 "sourceClass": "official",
@@ -27006,7 +27020,7 @@
             "sourceClass": "official",
             "evidenceGrade": "OFFICIAL",
             "effectiveAt": "2025-02-25",
-            "ageMonths": 21,
+            "ageMonths": 22,
             "freshnessBand": "history",
             "status": "공식 사전 호환성 검증",
             "source": {
@@ -27736,6 +27750,13 @@
           "supplierAlerts": [],
           "whatChanged": [],
           "evidence": [
+            {
+              "title": "Addressing the Exchange Server December 2026 vulnerability CVE-2026 ...",
+              "source": "techcommunity.microsoft.com",
+              "sourceClass": "official",
+              "url": "https://techcommunity.microsoft.com/blog/exchange/addressing-the-exchange-server-december-2026-vulnerability-cve-2026-145693/4579588",
+              "date": "2026-12-26"
+            },
             {
               "title": "Microsoft, 기본 NVMe 드라이버를 Windows 11에 도입하여 SSD 성능을 대폭 향상하고 CPU 사용량을 줄임",
               "source": "tomshardware.com",
@@ -29841,9 +29862,9 @@
           },
           "servesAccounts": [],
           "buyingCriteria": [],
-          "mentions": 1,
-          "sourceCount": 1,
-          "officialEvidenceCount": 0,
+          "mentions": 2,
+          "sourceCount": 2,
+          "officialEvidenceCount": 1,
           "weekly": [
             {
               "week": "2026-11-02",
@@ -29875,7 +29896,7 @@
             },
             {
               "week": "2026-12-21",
-              "count": 1
+              "count": 2
             }
           ],
           "painAxes": [
@@ -30309,6 +30330,13 @@
             "generations": []
           },
           "evidenceStream": [
+            {
+              "title": "Addressing the Exchange Server December 2026 vulnerability CVE-2026 ...",
+              "source": "techcommunity.microsoft.com",
+              "sourceClass": "official",
+              "url": "https://techcommunity.microsoft.com/blog/exchange/addressing-the-exchange-server-december-2026-vulnerability-cve-2026-145693/4579588",
+              "date": "2026-12-26"
+            },
             {
               "title": "Microsoft, 기본 NVMe 드라이버를 Windows 11에 도입하여 SSD 성능을 대폭 향상하고 CPU 사용량을 줄임",
               "source": "tomshardware.com",
@@ -38672,8 +38700,8 @@
             "minMentions": 2,
             "minSources": 2
           },
-          "mentions": 1,
-          "sourceCount": 1,
+          "mentions": 0,
+          "sourceCount": 0,
           "weekly": [
             {
               "week": "2026-11-02",
@@ -38705,20 +38733,9 @@
             },
             {
               "week": "2026-12-21",
-              "count": 1
+              "count": 0
             }
           ],
-          "latest": {
-            "id": "19aca27f604b8a37493d",
-            "title": "China-aligned hacking group reportedly deploys agentic AI attacks against chipmakers and government agencies in the US",
-            "summary": "더 이상 공식적으로 사용할 수 없음에도 불구하고 ARTEX는 계속해서 큰 혼란을 일으키고 있음",
-            "text": "tomshardware.com aidemand china-aligned hacking group reportedly deploys agentic ai attacks against chipmakers and government agencies in the us even though it's no longer officially available, artex continues to wreak havoc china-aligned hacking group reportedly deploys agentic ai attacks against chipmakers and government agencies in the us 더 이상 공식적으로 사용할 수 없음에도 불구하고 artex는 계속해서 큰 혼란을 일으키고 있음",
-            "source": "tomshardware.com",
-            "sourceClass": "authoritative-media",
-            "origin": "live-crawl",
-            "url": "https://www.tomshardware.com/tech-industry/cyber-security/china-aligned-hacking-group-reportedly-deploys-agentic-ai-attacks-against-chipmakers-and-government-agencies-in-the-us-artex-pentesting-tool-exploits-poor-security-policies-to-gain-access-at-a-range-of-institutions",
-            "date": "2026-12-23"
-          },
           "status": "monitoring",
           "evidenceStatus": "insufficient",
           "evidenceLabel": "MONITORING",
@@ -39211,7 +39228,7 @@
       ],
       "whatChanged": {
         "windowDays": 7,
-        "generatedAt": "2026-12-26T11:08:32.809Z",
+        "generatedAt": "2026-12-26T16:56:41.607Z",
         "items": [],
         "newItems": [],
         "newCount": 0,
@@ -39346,7 +39363,7 @@
           }
         ],
         "freshness": "fresh",
-        "ageDays": 5
+        "ageDays": 6
       },
       {
         "title": "2026년 검토: HBM4E 경쟁이 뜨거워지면서 삼성은 SKHY와의 격차를 줄였음",
@@ -39363,7 +39380,7 @@
           }
         ],
         "freshness": "fresh",
-        "ageDays": 0
+        "ageDays": 1
       },
       {
         "title": "삼성·SKHY, 하이엔드 메모리 생산능력 확보 위해 동남아시아 주목",
@@ -39380,7 +39397,7 @@
           }
         ],
         "freshness": "fresh",
-        "ageDays": 0
+        "ageDays": 1
       },
       {
         "title": "2026년 리뷰: 메모리 위기가 휴대폰 시장을 어떻게 재편하고 있는지",
@@ -39397,7 +39414,7 @@
           }
         ],
         "freshness": "fresh",
-        "ageDays": 1
+        "ageDays": 2
       },
       {
         "title": "Nvidia 앱 버그로 인해 소비자 SSD에 비정상적인 쓰기가 발생하고 단일 시작 시 애플리케이션의 쓰기 볼륨이 157GB에 도달",
@@ -39414,7 +39431,7 @@
           }
         ],
         "freshness": "fresh",
-        "ageDays": 1
+        "ageDays": 2
       },
       {
         "title": "미국이 칩 통제를 강화해 레드체인의 생산 확대를 방해하고, 대만 메모리 제조업체의 경제 안개가 가라앉는다",
@@ -39431,7 +39448,7 @@
           }
         ],
         "freshness": "fresh",
-        "ageDays": 1
+        "ageDays": 2
       }
     ],
     "reportPolicy": {
@@ -39576,12 +39593,12 @@
           "microsoft-ai-infra"
         ],
         "currentSignal": {
-          "title": "China-aligned hacking group reportedly deploys agentic AI attacks against chipmakers and government agencies in…",
+          "title": "China's US$541mn indium phosphide bet on AI has a 'Beijing problem'",
           "decision": "출하량과 대당 탑재량을 분리하고 고객 CapEx·전력·패키징 제약을 반영해 제품군 시나리오를 갱신",
-          "source": "tomshardware.com",
-          "url": "https://www.tomshardware.com/tech-industry/cyber-security/china-aligned-hacking-group-reportedly-deploys-agentic-ai-attacks-against-chipmakers-and-government-agencies-in-the-us-artex-pentesting-tool-exploits-poor-security-policies-to-gain-access-at-a-range-of-institutions",
-          "publishedAt": "2026-12-23",
-          "evidenceLevel": "Watch"
+          "source": "digitimes.com",
+          "url": "https://www.digitimes.com/news/a20261224VL213/beijing-capacity-inp-data-2026.html",
+          "publishedAt": "2026-12-24",
+          "evidenceLevel": "Reported"
         }
       },
       {
@@ -39675,7 +39692,7 @@
           "decision": "GSM·HBM Business·MSR과 외부 파트너의 결정을 LTA·Qualification·Capacity·90일 실행으로 연결",
           "source": "Broadcom × Meta MTIA",
           "url": "https://investors.broadcom.com/node/64236/pdf",
-          "publishedAt": "2026-12-26T11:10:01.045Z",
+          "publishedAt": "2026-12-26T16:58:03.873Z",
           "evidenceLevel": "Official baseline"
         }
       }
@@ -39718,8 +39735,8 @@
       },
       "enabled": true
     },
-    "runId": "51936928711",
-    "generatedAt": "2026-12-26T11:10:01.045Z",
+    "runId": "51977005344",
+    "generatedAt": "2026-12-26T16:58:03.873Z",
     "liveEvidenceCount": 3,
     "automation": {
       "taxonomy": "three-pillar-mece",
@@ -40057,8 +40074,8 @@
         "gate": "Thermal · Reliability · Density · Supply · Commercial Ramp"
       }
     ],
-    "runId": "51936928711",
-    "generatedAt": "2026-12-26T11:10:01.045Z",
+    "runId": "51977005344",
+    "generatedAt": "2026-12-26T16:58:03.873Z",
     "sources": [
       {
         "id": "skhynix-dtf-2026",
@@ -40830,8 +40847,8 @@
       "scheduleHours": 6,
       "failClosed": true
     },
-    "generatedAt": "2026-12-26T11:10:01.045Z",
-    "runId": "51936928711"
+    "generatedAt": "2026-12-26T16:58:03.873Z",
+    "runId": "51977005344"
   },
   "workloadOptimization": {
     "title": "Data Center Workload Optimization · Bottleneck-to-PoC",
@@ -41214,8 +41231,8 @@
       }
     ],
     "currentSignals": [],
-    "generatedAt": "2026-12-26T11:10:01.045Z",
-    "runId": "51936928711"
+    "generatedAt": "2026-12-26T16:58:03.873Z",
+    "runId": "51977005344"
   },
   "agentCouncil": {
     "title": "AI Infra Planning Agent Council",
@@ -41243,7 +41260,7 @@
           "pending": true,
           "title": "HBM·AI 서버",
           "summary": "고객별 Workload 요구를 HBM·Base-Die·Package·Capacity 공동설계와 수익성으로 어떻게 연결할 것인가?",
-          "publishedAt": "2026-12-26T11:10:01.045Z",
+          "publishedAt": "2026-12-26T16:58:03.873Z",
           "evidenceLevel": "Watch",
           "sourceClass": "unclassified"
         },
@@ -41354,7 +41371,6 @@
         "phase": "NEXT",
         "tabLabel": "Agentic Inference",
         "title": "Data Center Workload Optimization · Agentic AI",
-        "subtitle": "tomshardware.com · 2026-12-23",
         "answerTitle": "Agentic Inference를 Serving SW × Data Placement로 판단",
         "recommendation": "BOTTLENECK-FIRST PoC",
         "question": "Compute·Memory·Network·Serving SW 가운데 무엇이 SLO-constrained Goodput을 제한하며, 어떤 조합이 고객 경제성을 개선하는가?",
@@ -41366,22 +41382,13 @@
         },
         "stop": "공식 출하 전망 또는 고객 CapEx가 기준 시나리오 대비 10% 이상 변경",
         "latest": {
-          "pending": false,
-          "title": "China-aligned hacking group reportedly deploys agentic AI attacks against chipmakers and government agencies in the US",
-          "summary": "더 이상 공식적으로 사용할 수 없음에도 불구하고 ARTEX는 계속해서 큰 혼란을 일으키고 있음",
-          "source": "tomshardware.com",
-          "url": "https://www.tomshardware.com/tech-industry/cyber-security/china-aligned-hacking-group-reportedly-deploys-agentic-ai-attacks-against-chipmakers-and-government-agencies-in-the-us-artex-pentesting-tool-exploits-poor-security-policies-to-gain-access-at-a-range-of-institutions",
-          "publishedAt": "2026-12-23",
-          "evidenceLevel": "Watch",
-          "sourceClass": "authoritative-media"
+          "pending": true,
+          "title": "Agentic Inference를 Serving SW × Data Placement로 판단",
+          "summary": "Compute·Memory·Network·Serving SW 가운데 무엇이 SLO-constrained Goodput을 제한하며, 어떤 조합이 고객 경제성을 개선하는가?",
+          "publishedAt": "2026-12-26T16:58:03.873Z"
         },
-        "evidenceCount": 6,
+        "evidenceCount": 4,
         "signals": [
-          [
-            "Watch · AUTHORITATIVE-MEDIA",
-            "China-aligned hacking group reportedly deploys agentic AI attacks against chipmakers and government agencies in the US",
-            "더 이상 공식적으로 사용할 수 없음에도 불구하고 ARTEX는 계속해서 큰 혼란을 일으키고 있음"
-          ],
           [
             "EXECUTIVE DECISION",
             "Agentic Inference를 Serving SW × Data Placement로 판단",
@@ -41466,11 +41473,6 @@
         "useCase": "MODELED STRATEGY CASE · Agentic AI Serving · Bottleneck Trace → SW/Placement PoC → Qualification Gate",
         "sources": [
           [
-            "Watch",
-            "tomshardware.com · 2026-12-23",
-            "https://www.tomshardware.com/tech-industry/cyber-security/china-aligned-hacking-group-reportedly-deploys-agentic-ai-attacks-against-chipmakers-and-government-agencies-in-the-us-artex-pentesting-tool-exploits-poor-security-policies-to-gain-access-at-a-range-of-institutions"
-          ],
-          [
             "CONTROL",
             "고객 Trace·계약·Qualification은 내부 검증 전 공개 원문과 분리",
             ""
@@ -41505,9 +41507,9 @@
           "pending": true,
           "title": "eSSD를 AI 추론의 독립 성장축으로 운영",
           "summary": "RAG의 Index·Cache·Document 경로에서 DRAM/CXL과 TLC/QLC eSSD를 어떻게 배치해야 P99 · 신뢰성·Cost/Query가 개선되는가?",
-          "publishedAt": "2026-12-26T11:10:01.045Z"
+          "publishedAt": "2026-12-26T16:58:03.873Z"
         },
-        "evidenceCount": 10,
+        "evidenceCount": 8,
         "signals": [
           [
             "EXECUTIVE DECISION",
@@ -41614,7 +41616,6 @@
         "phase": "OPTION",
         "tabLabel": "On-device Memory",
         "title": "AI Application & HW/SW · On-device",
-        "subtitle": "tomshardware.com · 2026-12-23",
         "answerTitle": "AI 경험·Memory Footprint·BOM을 SKU별로 재설계",
         "recommendation": "PORTFOLIO GATE",
         "question": "AI 서버 수요와 공급 제약이 모바일·PC 메모리 원가로 전이될 때 어떤 고객·SKU·용량 구간을 우선 방어할 것인가?",
@@ -41626,22 +41627,15 @@
         },
         "stop": "DDR5 Spot 누적 하락 뒤 계약가 하락이 확인되거나 CXMT 매출 점유율이 2%p 이상 변동",
         "latest": {
-          "pending": false,
-          "title": "TrendForce forecasts mild NAND flash oversupply and improving DRAM supply in 2027",
-          "summary": "반도체 분석 회사인 TrendForce는 미국 산업 보안국이 미국 가속기에 원격으로 액세스하는 중국 AI 연구소에 대한 단속으로 인해 서버 수요가 감소하여 2027년에 DRAM 및 NAND 가격이 잠재적으로 하락할 것이라고 밝혔음",
-          "source": "tomshardware.com",
-          "url": "https://www.tomshardware.com/pc-components/ddr5/trendforce-forecasts-mild-nand-flash-oversupply-and-improving-dram-supply-in-2027-stricter-us-government-rules-against-remote-ai-gpu-access-from-china-squeeze-cloud-service-provider-revenues-tightening-spending-plans",
-          "publishedAt": "2026-12-23",
+          "pending": true,
+          "title": "DRAM·범용 가격",
+          "summary": "DDR4 16Gb (2Gx8) 3200의 누적 변동률은 관측 구간 또는 이상치 검증이 필요해 의사결정 수치로 사용하지 않음",
+          "publishedAt": "2026-12-26T16:58:03.873Z",
           "evidenceLevel": "Watch",
-          "sourceClass": "authoritative-media"
+          "sourceClass": "unclassified"
         },
         "evidenceCount": 5,
         "signals": [
-          [
-            "Watch · AUTHORITATIVE-MEDIA",
-            "TrendForce forecasts mild NAND flash oversupply and improving DRAM supply in 2027",
-            "반도체 분석 회사인 TrendForce는 미국 산업 보안국이 미국 가속기에 원격으로 액세스하는 중국 AI 연구소에 대한 단속으로 인해 서버 수요가 감소하여 2027년에 DRAM 및 NAND 가격이 잠재적으로 하락할 것이라고 밝혔음"
-          ],
           [
             "EXECUTIVE DECISION",
             "AI 경험·Memory Footprint·BOM을 SKU별로 재설계",
@@ -41725,11 +41719,6 @@
         "useCase": "MODELED STRATEGY CASE · Device OEM · AI Feature Footprint → SKU 재설계 → 가격·Allocation 실행",
         "sources": [
           [
-            "Watch",
-            "tomshardware.com · 2026-12-23",
-            "https://www.tomshardware.com/pc-components/ddr5/trendforce-forecasts-mild-nand-flash-oversupply-and-improving-dram-supply-in-2027-stricter-us-government-rules-against-remote-ai-gpu-access-from-china-squeeze-cloud-service-provider-revenues-tightening-spending-plans"
-          ],
-          [
             "CONTROL",
             "고객 Trace·계약·Qualification은 내부 검증 전 공개 원문과 분리",
             ""
@@ -41750,7 +41739,7 @@
         "phase": "SCALE",
         "tabLabel": "AI Factory System",
         "title": "AI Factory · System Co-Optimization",
-        "subtitle": "tomshardware.com · 2026-12-23",
+        "subtitle": "digitimes.com · 2026-12-24",
         "answerTitle": "Useful AI Work/MW/원을 단일 North Star로 운영",
         "recommendation": "MODULAR CELL → SCALE",
         "question": "전력·냉각·Fabric·Storage·Scheduler·Serving·Memory 가운데 어느 병목을 먼저 제거해야 고객 SLO와 단위경제성이 동시에 개선되는가?",
@@ -41763,20 +41752,20 @@
         "stop": "공식 출하 전망 또는 고객 CapEx가 기준 시나리오 대비 10% 이상 변경",
         "latest": {
           "pending": false,
-          "title": "China-aligned hacking group reportedly deploys agentic AI attacks against chipmakers and government agencies in the US",
-          "summary": "더 이상 공식적으로 사용할 수 없음에도 불구하고 ARTEX는 계속해서 큰 혼란을 일으키고 있음",
-          "source": "tomshardware.com",
-          "url": "https://www.tomshardware.com/tech-industry/cyber-security/china-aligned-hacking-group-reportedly-deploys-agentic-ai-attacks-against-chipmakers-and-government-agencies-in-the-us-artex-pentesting-tool-exploits-poor-security-policies-to-gain-access-at-a-range-of-institutions",
-          "publishedAt": "2026-12-23",
-          "evidenceLevel": "Watch",
+          "title": "China's US$541mn indium phosphide bet on AI has a 'Beijing problem'",
+          "summary": "Yunnan Lincang Xinyuan Germanium Industry는 AI 데이터 센터를 통해 데이터를 이동하는 고속 레이저 및 광검출기의 웨이퍼 재료인 인듐 인화물(InP)의 생산을 확대하기 위해 최대 36억 2500만 위안(약 5억 4100만 달러)을 모금할 계획 · 수요는 당장의 문제가 아님 · 좋은 웨이퍼를 충분히 만들고 중국의 수출 허가를 받는 것이 더 어려울 수 있음",
+          "source": "digitimes.com",
+          "url": "https://www.digitimes.com/news/a20261224VL213/beijing-capacity-inp-data-2026.html",
+          "publishedAt": "2026-12-24",
+          "evidenceLevel": "Reported",
           "sourceClass": "authoritative-media"
         },
-        "evidenceCount": 6,
+        "evidenceCount": 4,
         "signals": [
           [
-            "Watch · AUTHORITATIVE-MEDIA",
-            "China-aligned hacking group reportedly deploys agentic AI attacks against chipmakers and government agencies in the US",
-            "더 이상 공식적으로 사용할 수 없음에도 불구하고 ARTEX는 계속해서 큰 혼란을 일으키고 있음"
+            "Reported · AUTHORITATIVE-MEDIA",
+            "China's US$541mn indium phosphide bet on AI has a 'Beijing problem'",
+            "Yunnan Lincang Xinyuan Germanium Industry는 AI 데이터 센터를 통해 데이터를 이동하는 고속 레이저 및 광검출기의 웨이퍼 재료인 인듐 인화물(InP)의 생산을 확대하기 위해 최대 36억 2500만 위안(약 5억 4100만 달러)을 모금할 계획 · 수요는 당장의 문제가 아님 · 좋은 웨이퍼를 충분히 만들고 중국의 수출 허가를 받는 것이 더 어려울 수 있음"
           ],
           [
             "EXECUTIVE DECISION",
@@ -41864,9 +41853,9 @@
         "useCase": "MODELED STRATEGY CASE · AI Factory · Physical Readiness → Workload Benchmark → Production Cell → Modular Scale-out",
         "sources": [
           [
-            "Watch",
-            "tomshardware.com · 2026-12-23",
-            "https://www.tomshardware.com/tech-industry/cyber-security/china-aligned-hacking-group-reportedly-deploys-agentic-ai-attacks-against-chipmakers-and-government-agencies-in-the-us-artex-pentesting-tool-exploits-poor-security-policies-to-gain-access-at-a-range-of-institutions"
+            "Reported",
+            "digitimes.com · 2026-12-24",
+            "https://www.digitimes.com/news/a20261224VL213/beijing-capacity-inp-data-2026.html"
           ],
           [
             "CONTROL",
@@ -41903,9 +41892,9 @@
           "pending": true,
           "title": "검증 결과를 반복 가능한 공동사업 패키지로 전환",
           "summary": "AI 개발사·데이터센터·OEM·컨설팅 파트너를 어떤 RACI로 묶어 Pain 진단부터 Qualification·반복주문까지 연결할 것인가?",
-          "publishedAt": "2026-12-26T11:10:01.045Z"
+          "publishedAt": "2026-12-26T16:58:03.873Z"
         },
-        "evidenceCount": 6,
+        "evidenceCount": 4,
         "signals": [
           [
             "EXECUTIVE DECISION",
