@@ -1,8 +1,8 @@
 {
   "schemaVersion": "1.0",
   "clientArtifact": true,
-  "runId": "51899722542",
-  "generatedAt": "2026-12-26T05:17:27.005Z",
+  "runId": "51936928711",
+  "generatedAt": "2026-12-26T11:10:01.045Z",
   "automation": {
     "registry": "data/accounts.json",
     "companyFacts": "data/company-intelligence.json",
@@ -5405,9 +5405,7 @@
       "executiveLens": {
         "question": "Workload Placement · Energy/Task · Privacy · On-device 용량",
         "painSignals": [],
-        "riskSignals": [
-          "의도적 다변화"
-        ],
+        "riskSignals": [],
         "recommendedProducts": [],
         "actions": [
           {
@@ -5646,15 +5644,7 @@
         ],
         "statements": []
       },
-      "evidence": [
-        {
-          "title": "BOE reportedly wins Apple's approval to supply iPad Air OLED panels",
-          "source": "digitimes.com",
-          "sourceClass": "authoritative-media",
-          "url": "https://www.digitimes.com/news/a20261224vl214/boe-apple-ipad-air-production-supplier.html",
-          "date": "2026-12-24"
-        }
-      ],
+      "evidence": [],
       "sources": [
         {
           "id": "apple-ai-infra",
@@ -13898,6 +13888,17 @@
         "quotes": [],
         "tech": [
           {
+            "key": "tech:HBM4E",
+            "label": "HBM4E",
+            "headline": "2026년 검토: HBM4E 경쟁이 뜨거워지면서 삼성은 SKHY와의 격차를 줄였습니다.",
+            "url": "https://www.digitimes.com/news/a20261223VL221/samsung-sk-hynix-hbm-2026-hbm4.html",
+            "source": "digitimes.com",
+            "asOf": "2026-12-26",
+            "firstSeen": "2026-10-31",
+            "lastSeen": "2026-12-26",
+            "seenCount": 6
+          },
+          {
             "key": "tech:HBM4",
             "label": "HBM4",
             "headline": "Micron: HBM4, 고객 계약, 미국 Fab 및 그 한계",
@@ -13907,17 +13908,6 @@
             "firstSeen": "2026-08-26",
             "lastSeen": "2026-12-22",
             "seenCount": 6
-          },
-          {
-            "key": "tech:HBM4E",
-            "label": "HBM4E",
-            "headline": "NVHBM: Micron’s NVIDIA custom base die specs and 15% power cut",
-            "url": "https://troy-technical.com/2026/10/04/nvhbm-microns-nvidia-custom-base-die-specs-and-15-power-cut/",
-            "source": "troy-technical.com",
-            "asOf": "2026-11-22",
-            "firstSeen": "2026-10-31",
-            "lastSeen": "2026-11-22",
-            "seenCount": 5
           },
           {
             "key": "tech:Custom HBM",
@@ -14073,6 +14063,29 @@
       },
       "derivedDemand": [
         {
+          "technology": "HBM4E",
+          "systemShift": "세대 내 개선으로 사양 확정 시점이 앞당겨짐",
+          "memoryNeed": "Base Die·Bonding·Package Capacity를 사양과 동시에 잠금",
+          "productAxis": "HBM",
+          "stage": "SCALE",
+          "gate": "Thermal · Yield · Qualification Schedule",
+          "hold": "지속",
+          "firstSeen": "2026-10-31",
+          "lastSeen": "2026-12-26",
+          "evidenceCount": 6,
+          "evidenceIds": [
+            "1tnrry0",
+            "1xylrhd",
+            "1xom5se",
+            "1wuncph",
+            "1u2xmrp",
+            "139rkyu"
+          ],
+          "evidence": "2026년 검토: HBM4E 경쟁이 뜨거워지면서 삼성은 SKHY와의 격차를 줄였습니다.",
+          "source": "digitimes.com",
+          "url": "https://www.digitimes.com/news/a20261223VL221/samsung-sk-hynix-hbm-2026-hbm4.html"
+        },
+        {
           "technology": "HBM4",
           "systemShift": "가속기 세대 전환으로 스택당 대역폭과 적층 높이가 함께 상승",
           "memoryNeed": "대역폭·용량·열·수율을 같은 일정으로 동시 확보",
@@ -14094,28 +14107,6 @@
           "evidence": "Micron: HBM4, 고객 계약, 미국 Fab 및 그 한계",
           "source": "insidedeeptech.com",
           "url": "https://www.insidedeeptech.com/micron-hbm4-strategic-customer-agreements-us-fabs-full-guide/"
-        },
-        {
-          "technology": "HBM4E",
-          "systemShift": "세대 내 개선으로 사양 확정 시점이 앞당겨짐",
-          "memoryNeed": "Base Die·Bonding·Package Capacity를 사양과 동시에 잠금",
-          "productAxis": "HBM",
-          "stage": "SCALE",
-          "gate": "Thermal · Yield · Qualification Schedule",
-          "hold": "지속",
-          "firstSeen": "2026-10-31",
-          "lastSeen": "2026-11-22",
-          "evidenceCount": 5,
-          "evidenceIds": [
-            "1tnrry0",
-            "1xylrhd",
-            "1xom5se",
-            "1wuncph",
-            "1u2xmrp"
-          ],
-          "evidence": "NVHBM: Micron’s NVIDIA custom base die specs and 15% power cut",
-          "source": "troy-technical.com",
-          "url": "https://troy-technical.com/2026/10/04/nvhbm-microns-nvidia-custom-base-die-specs-and-15-power-cut/"
         },
         {
           "technology": "Custom HBM",
@@ -14866,13 +14857,13 @@
           {
             "key": "tech:HBM4",
             "label": "HBM4",
-            "headline": "삼성HBM 점유율 추격, SKHY와의 격차는 한 자릿수로 좁혀져",
-            "url": "https://technews.tw/2026/12/14/samsung-narrows-hbm-market-share-gap-with-sk-hynix-to-single-digits/",
-            "source": "technews.tw",
-            "asOf": "2026-12-14",
+            "headline": "2026년 검토: HBM4E 경쟁이 뜨거워지면서 삼성은 SKHY와의 격차를 줄였습니다.",
+            "url": "https://www.digitimes.com/news/a20261223VL221/samsung-sk-hynix-hbm-2026-hbm4.html",
+            "source": "digitimes.com",
+            "asOf": "2026-12-26",
             "firstSeen": "2026-08-26",
-            "lastSeen": "2026-12-14",
-            "seenCount": 19
+            "lastSeen": "2026-12-26",
+            "seenCount": 20
           },
           {
             "key": "tech:2nm",
@@ -14961,6 +14952,17 @@
             "firstSeen": "2026-08-26",
             "lastSeen": "2026-08-26",
             "seenCount": 2
+          },
+          {
+            "key": "tech:HBM4E",
+            "label": "HBM4E",
+            "headline": "2026년 검토: HBM4E 경쟁이 뜨거워지면서 삼성은 SKHY와의 격차를 줄였습니다.",
+            "url": "https://www.digitimes.com/news/a20261223VL221/samsung-sk-hynix-hbm-2026-hbm4.html",
+            "source": "digitimes.com",
+            "asOf": "2026-12-26",
+            "firstSeen": "2026-12-26",
+            "lastSeen": "2026-12-26",
+            "seenCount": 1
           },
           {
             "key": "tech:CPO",
@@ -15058,8 +15060,8 @@
           "gate": "Time-to-qualification · Design Win",
           "hold": "지속",
           "firstSeen": "2026-08-26",
-          "lastSeen": "2026-12-14",
-          "evidenceCount": 19,
+          "lastSeen": "2026-12-26",
+          "evidenceCount": 20,
           "evidenceIds": [
             "0fyqwvp",
             "1nzsr90",
@@ -15079,11 +15081,12 @@
             "1jbhf4u",
             "0ff1erm",
             "1w1o6uw",
-            "0jzjccb"
+            "0jzjccb",
+            "139rkyu"
           ],
-          "evidence": "삼성HBM 점유율 추격, SKHY와의 격차는 한 자릿수로 좁혀져",
-          "source": "technews.tw",
-          "url": "https://technews.tw/2026/12/14/samsung-narrows-hbm-market-share-gap-with-sk-hynix-to-single-digits/"
+          "evidence": "2026년 검토: HBM4E 경쟁이 뜨거워지면서 삼성은 SKHY와의 격차를 줄였습니다.",
+          "source": "digitimes.com",
+          "url": "https://www.digitimes.com/news/a20261223VL221/samsung-sk-hynix-hbm-2026-hbm4.html"
         },
         {
           "technology": "2nm",
@@ -15251,6 +15254,24 @@
           "evidence": "삼성전자 세계 최초 LPDD RPMIM 메모리, 휴대폰 AI 성능 2.3배 급증",
           "source": "新浪财经",
           "url": "https://finance.sina.com.cn/tech/roll/2026-08-26/doc-iniprqcu2268156.shtml"
+        },
+        {
+          "technology": "HBM4E",
+          "systemShift": "세대 내 개선으로 사양 확정 시점이 앞당겨짐",
+          "memoryNeed": "Base Die·Bonding·Package Capacity를 사양과 동시에 잠금",
+          "productAxis": "HBM",
+          "stage": "SCALE",
+          "gate": "Thermal · Yield · Qualification Schedule",
+          "hold": "관측",
+          "firstSeen": "2026-12-26",
+          "lastSeen": "2026-12-26",
+          "evidenceCount": 1,
+          "evidenceIds": [
+            "139rkyu"
+          ],
+          "evidence": "2026년 검토: HBM4E 경쟁이 뜨거워지면서 삼성은 SKHY와의 격차를 줄였습니다.",
+          "source": "digitimes.com",
+          "url": "https://www.digitimes.com/news/a20261223VL221/samsung-sk-hynix-hbm-2026-hbm4.html"
         },
         {
           "technology": "CPO",
@@ -16152,6 +16173,17 @@
         "quotes": [],
         "tech": [
           {
+            "key": "tech:HBM4",
+            "label": "HBM4",
+            "headline": "2026년 검토: HBM4E 경쟁이 뜨거워지면서 삼성은 SKHY와의 격차를 줄였습니다.",
+            "url": "https://www.digitimes.com/news/a20261223VL221/samsung-sk-hynix-hbm-2026-hbm4.html",
+            "source": "digitimes.com",
+            "asOf": "2026-12-26",
+            "firstSeen": "2026-08-26",
+            "lastSeen": "2026-12-26",
+            "seenCount": 12
+          },
+          {
             "key": "tech:HBF",
             "label": "HBF",
             "headline": "SK Hynix faces hurdles in bringing HBF to market",
@@ -16163,26 +16195,15 @@
             "seenCount": 12
           },
           {
-            "key": "tech:HBM4",
-            "label": "HBM4",
-            "headline": "삼성HBM 점유율 추격, SKHY와의 격차는 한 자릿수로 좁혀져",
-            "url": "https://technews.tw/2026/12/14/samsung-narrows-hbm-market-share-gap-with-sk-hynix-to-single-digits/",
-            "source": "technews.tw",
-            "asOf": "2026-12-14",
-            "firstSeen": "2026-08-26",
-            "lastSeen": "2026-12-14",
-            "seenCount": 11
-          },
-          {
             "key": "tech:HBM4E",
             "label": "HBM4E",
-            "headline": "삼성, 150억 달러 규모 HBM4E 확장 기대",
-            "url": "https://www.digitimes.com/news/a20261222VL212/samsung-dram-expansion-production-capacity.html",
+            "headline": "2026년 검토: HBM4E 경쟁이 뜨거워지면서 삼성은 SKHY와의 격차를 줄였습니다.",
+            "url": "https://www.digitimes.com/news/a20261223VL221/samsung-sk-hynix-hbm-2026-hbm4.html",
             "source": "digitimes.com",
-            "asOf": "2026-12-22",
+            "asOf": "2026-12-26",
             "firstSeen": "2026-08-24",
-            "lastSeen": "2026-12-22",
-            "seenCount": 6
+            "lastSeen": "2026-12-26",
+            "seenCount": 7
           },
           {
             "key": "tech:eSSD",
@@ -16349,29 +16370,6 @@
       },
       "derivedDemand": [
         {
-          "technology": "HBM4E",
-          "systemShift": "세대 내 개선으로 사양 확정 시점이 앞당겨짐",
-          "memoryNeed": "Base Die·Bonding·Package Capacity를 사양과 동시에 잠금",
-          "productAxis": "HBM",
-          "stage": "SCALE",
-          "gate": "Thermal · Yield · Qualification Schedule",
-          "hold": "지속",
-          "firstSeen": "2026-08-24",
-          "lastSeen": "2026-12-22",
-          "evidenceCount": 6,
-          "evidenceIds": [
-            "105urmn",
-            "0m4djqm",
-            "0fyqwvp",
-            "0ykarzn",
-            "0ff1erm",
-            "0sias9q"
-          ],
-          "evidence": "삼성, 150억 달러 규모 HBM4E 확장 기대",
-          "source": "digitimes.com",
-          "url": "https://www.digitimes.com/news/a20261222VL212/samsung-dram-expansion-production-capacity.html"
-        },
-        {
           "technology": "HBM4",
           "systemShift": "가속기 세대 전환으로 스택당 대역폭과 적층 높이가 함께 상승",
           "memoryNeed": "대역폭·용량·열·수율을 같은 일정으로 동시 확보",
@@ -16380,8 +16378,8 @@
           "gate": "Time-to-qualification · Design Win",
           "hold": "지속",
           "firstSeen": "2026-08-26",
-          "lastSeen": "2026-12-14",
-          "evidenceCount": 11,
+          "lastSeen": "2026-12-26",
+          "evidenceCount": 12,
           "evidenceIds": [
             "0fyqwvp",
             "026p40z",
@@ -16393,11 +16391,36 @@
             "11j8bad",
             "0ff1erm",
             "1w1o6uw",
-            "0jzjccb"
+            "0jzjccb",
+            "139rkyu"
           ],
-          "evidence": "삼성HBM 점유율 추격, SKHY와의 격차는 한 자릿수로 좁혀져",
-          "source": "technews.tw",
-          "url": "https://technews.tw/2026/12/14/samsung-narrows-hbm-market-share-gap-with-sk-hynix-to-single-digits/"
+          "evidence": "2026년 검토: HBM4E 경쟁이 뜨거워지면서 삼성은 SKHY와의 격차를 줄였습니다.",
+          "source": "digitimes.com",
+          "url": "https://www.digitimes.com/news/a20261223VL221/samsung-sk-hynix-hbm-2026-hbm4.html"
+        },
+        {
+          "technology": "HBM4E",
+          "systemShift": "세대 내 개선으로 사양 확정 시점이 앞당겨짐",
+          "memoryNeed": "Base Die·Bonding·Package Capacity를 사양과 동시에 잠금",
+          "productAxis": "HBM",
+          "stage": "SCALE",
+          "gate": "Thermal · Yield · Qualification Schedule",
+          "hold": "지속",
+          "firstSeen": "2026-08-24",
+          "lastSeen": "2026-12-26",
+          "evidenceCount": 7,
+          "evidenceIds": [
+            "105urmn",
+            "0m4djqm",
+            "0fyqwvp",
+            "0ykarzn",
+            "0ff1erm",
+            "0sias9q",
+            "139rkyu"
+          ],
+          "evidence": "2026년 검토: HBM4E 경쟁이 뜨거워지면서 삼성은 SKHY와의 격차를 줄였습니다.",
+          "source": "digitimes.com",
+          "url": "https://www.digitimes.com/news/a20261223VL221/samsung-sk-hynix-hbm-2026-hbm4.html"
         },
         {
           "technology": "HBF",
