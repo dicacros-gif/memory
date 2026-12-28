@@ -1,8 +1,8 @@
 {
   "schemaVersion": "1.0",
   "clientArtifact": true,
-  "runId": "52177101403",
-  "generatedAt": "2026-12-27T22:10:45.221Z",
+  "runId": "52218832839",
+  "generatedAt": "2026-12-28T03:59:03.215Z",
   "automation": {
     "registry": "data/accounts.json",
     "companyFacts": "data/company-intelligence.json",
@@ -651,7 +651,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-07-31",
-        "ageDays": 149
+        "ageDays": 150
       }
     },
     {
@@ -1026,7 +1026,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-08-29",
-        "ageDays": 120
+        "ageDays": 121
       }
     },
     {
@@ -1832,7 +1832,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-09-02",
-        "ageDays": 116
+        "ageDays": 117
       }
     },
     {
@@ -2116,7 +2116,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-08-29",
-        "ageDays": 120
+        "ageDays": 121
       }
     },
     {
@@ -2950,7 +2950,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-08-27",
-        "ageDays": 122
+        "ageDays": 123
       }
     },
     {
@@ -3545,7 +3545,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-08-29",
-        "ageDays": 120
+        "ageDays": 121
       }
     },
     {
@@ -3681,7 +3681,28 @@
             "sourceId": "nvidia-nvhbm-2026"
           }
         ],
-        "painAxes": [],
+        "painAxes": [
+          {
+            "id": "bandwidth",
+            "label": "대역폭",
+            "mentions": 1,
+            "trend": "up",
+            "productIds": [
+              "custom-hbm",
+              "ai-n-b"
+            ]
+          },
+          {
+            "id": "capacity",
+            "label": "용량",
+            "mentions": 1,
+            "trend": "up",
+            "productIds": [
+              "ai-d-b",
+              "ai-n-d"
+            ]
+          }
+        ],
         "supplierRelations": [
           {
             "supplierId": "skhynix",
@@ -3785,9 +3806,17 @@
       },
       "executiveLens": {
         "question": "NVHBM Qualification · NVLink/MGX Interop · Rack Power/TCO",
-        "painSignals": [],
+        "painSignals": [
+          "대역폭",
+          "용량"
+        ],
         "riskSignals": [],
-        "recommendedProducts": [],
+        "recommendedProducts": [
+          "custom-hbm",
+          "ai-n-b",
+          "ai-d-b",
+          "ai-n-d"
+        ],
         "actions": [
           {
             "phase": "DIAGNOSE",
@@ -4572,7 +4601,22 @@
           }
         ]
       },
-      "evidence": [],
+      "evidence": [
+        {
+          "title": "공개 근거",
+          "source": "AWS × NVIDIA Trainium4 and NVHBM",
+          "sourceClass": "public",
+          "url": "https://nvidianews.nvidia.com/news/aws-and-nvidia-to-deliver-2-million-additional-gpus-and-next-generation-infrastructure-for-agentic-and-physical-ai",
+          "date": "2026-05-20"
+        },
+        {
+          "title": "Google, Amazon은 2027년에 AI ASIC을 GPU를 능가할 예정",
+          "source": "digitimes.com",
+          "sourceClass": "authoritative-media",
+          "url": "https://www.digitimes.com/news/a20261228pd203/google-2027-chips-amazon-hbm.html",
+          "date": "2026-12-28"
+        }
+      ],
       "sources": [
         {
           "id": "aws-nvidia-trainium4-nvhbm-2026",
@@ -4646,7 +4690,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-08-27",
-        "ageDays": 122
+        "ageDays": 123
       }
     },
     {
@@ -5208,7 +5252,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-08-27",
-        "ageDays": 122
+        "ageDays": 123
       }
     },
     {
@@ -5636,7 +5680,15 @@
         ],
         "statements": []
       },
-      "evidence": [],
+      "evidence": [
+        {
+          "title": "오픈 소스 추론 엔진 Inferrax는 필요에 따라 MoE 가중치를 로드하며 Mac 실행 950억 매개변수 모델의 메모리는 약 46% 감소",
+          "source": "ithome.com.tw",
+          "sourceClass": "authoritative-media",
+          "url": "https://www.ithome.com.tw/news/181682",
+          "date": "2026-12-26"
+        }
+      ],
       "sources": [
         {
           "id": "apple-ai-infra",
@@ -5681,7 +5733,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-07-08",
-        "ageDays": 172
+        "ageDays": 173
       }
     },
     {
@@ -5917,7 +5969,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-08-29",
-        "ageDays": 120
+        "ageDays": 121
       }
     },
     {
@@ -6035,7 +6087,28 @@
             "sourceId": "google-cloud-next26-tpu8"
           }
         ],
-        "painAxes": [],
+        "painAxes": [
+          {
+            "id": "bandwidth",
+            "label": "대역폭",
+            "mentions": 1,
+            "trend": "up",
+            "productIds": [
+              "custom-hbm",
+              "ai-n-b"
+            ]
+          },
+          {
+            "id": "capacity",
+            "label": "용량",
+            "mentions": 1,
+            "trend": "up",
+            "productIds": [
+              "ai-d-b",
+              "ai-n-d"
+            ]
+          }
+        ],
         "supplierRelations": [
           {
             "supplierId": "samsung",
@@ -6185,9 +6258,17 @@
       },
       "executiveLens": {
         "question": "칩당 HBM × 인증 물량 × 공급 배분으로 기회 산정 · v10 Compute KGD·I/O·HBM·패키징의 책임과 수율 확정",
-        "painSignals": [],
+        "painSignals": [
+          "대역폭",
+          "용량"
+        ],
         "riskSignals": [],
-        "recommendedProducts": [],
+        "recommendedProducts": [
+          "custom-hbm",
+          "ai-n-b",
+          "ai-d-b",
+          "ai-n-d"
+        ],
         "actions": [
           {
             "phase": "DIAGNOSE",
@@ -6673,7 +6754,15 @@
           }
         ]
       },
-      "evidence": [],
+      "evidence": [
+        {
+          "title": "Google, Amazon은 2027년에 AI ASIC을 GPU를 능가할 예정",
+          "source": "digitimes.com",
+          "sourceClass": "authoritative-media",
+          "url": "https://www.digitimes.com/news/a20261228pd203/google-2027-chips-amazon-hbm.html",
+          "date": "2026-12-28"
+        }
+      ],
       "sources": [
         {
           "id": "google-cloud-tpu",
@@ -6752,7 +6841,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-08-27",
-        "ageDays": 122
+        "ageDays": 123
       }
     },
     {
@@ -7273,7 +7362,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-08-27",
-        "ageDays": 122
+        "ageDays": 123
       }
     },
     {
@@ -7840,7 +7929,7 @@
           "source": "techcommunity.microsoft.com",
           "sourceClass": "official",
           "url": "https://techcommunity.microsoft.com/blog/exchange/addressing-the-exchange-server-december-2026-vulnerability-cve-2026-145693/4579588",
-          "date": "2026-12-27"
+          "date": "2026-12-28"
         }
       ],
       "sources": [
@@ -7879,7 +7968,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-08-27",
-        "ageDays": 122
+        "ageDays": 123
       }
     },
     {
@@ -9533,13 +9622,6 @@
           "sourceClass": "authoritative-media",
           "url": "https://www.digitimes.com/news/a20261224vl208/nvidia-industrial-alliance-commercial-spacex.html",
           "date": "2026-12-27"
-        },
-        {
-          "title": "Nvidia 앱 버그로 인해 소비자 SSD에 비정상적인 쓰기가 발생하고 단일 시작 시 애플리케이션의 쓰기 볼륨이 157GB에 도달",
-          "source": "ithome.com.tw",
-          "sourceClass": "authoritative-media",
-          "url": "https://www.ithome.com.tw/news/181675",
-          "date": "2026-12-25"
         }
       ],
       "sources": [
@@ -9694,7 +9776,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-10-13",
-        "ageDays": 75
+        "ageDays": 76
       }
     },
     {
@@ -10385,7 +10467,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-08-27",
-        "ageDays": 122
+        "ageDays": 123
       }
     },
     {
@@ -10663,7 +10745,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-09-10",
-        "ageDays": 108
+        "ageDays": 109
       }
     },
     {
@@ -11056,7 +11138,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-08-27",
-        "ageDays": 122
+        "ageDays": 123
       }
     },
     {
@@ -11385,7 +11467,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-08-27",
-        "ageDays": 122
+        "ageDays": 123
       }
     },
     {
@@ -11830,7 +11912,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-08-29",
-        "ageDays": 120
+        "ageDays": 121
       }
     },
     {
@@ -11955,7 +12037,7 @@
           {
             "id": "package-foundry",
             "label": "패키징·파운드리",
-            "mentions": 2,
+            "mentions": 1,
             "trend": "up",
             "productIds": [
               "custom-hbm"
@@ -12309,6 +12391,18 @@
         ],
         "stances": [
           {
+            "key": "stance:주간 뉴스 정리: 삼성이 tsmc에 1.4nm 도전을 계획함에 따라 ai 수요가 대만 파운드리를 채웁니다.",
+            "statement": "주간 뉴스 정리: 삼성이 TSMC에 1.4nm 도전을 계획함에 따라 AI 수요가 대만 파운드리를 채웁니다.",
+            "verb": "계획",
+            "headline": "주간 뉴스 정리: 삼성이 TSMC에 1.4nm 도전을 계획함에 따라 AI 수요가 대만 파운드리를 채웁니다.",
+            "url": "https://www.digitimes.com/news/a20261228VL200/2026-tsmc-infrastructure-demand-2027.html",
+            "source": "digitimes.com",
+            "asOf": "2026-12-28",
+            "firstSeen": "2026-12-28",
+            "lastSeen": "2026-12-28",
+            "seenCount": 1
+          },
+          {
             "key": "stance:tsmc, ai 붐으로 경쟁사 압도하면서 파운드리 선두 확대",
             "statement": "TSMC, AI 붐으로 경쟁사 압도하면서 파운드리 선두 확대",
             "verb": "확대",
@@ -12349,18 +12443,6 @@
             "statement": "TSMC는 AI 수요 급증으로 인해 첨단 반도체 용량 공급이 여전히 부족하다고 밝혔습니다.",
             "verb": "밝혔",
             "headline": "TSMC는 AI 수요 급증으로 인해 첨단 반도체 용량 공급이 여전히 부족하다고 밝혔습니다.",
-            "url": "https://www.digitimes.com/news/a20261123PD239/market-taiwan-demand-tsmc-capacity.html",
-            "source": "digitimes.com",
-            "asOf": "2026-11-23",
-            "firstSeen": "2026-11-23",
-            "lastSeen": "2026-11-23",
-            "seenCount": 1
-          },
-          {
-            "key": "stance:tsmc says advanced semiconductor capacity remains in short supply amid",
-            "statement": "TSMC says advanced semiconductor capacity remains in short supply amid booming AI demand",
-            "verb": "says",
-            "headline": "TSMC says advanced semiconductor capacity remains in short supply amid booming AI demand",
             "url": "https://www.digitimes.com/news/a20261123PD239/market-taiwan-demand-tsmc-capacity.html",
             "source": "digitimes.com",
             "asOf": "2026-11-23",
@@ -12814,18 +12896,11 @@
       },
       "evidence": [
         {
-          "title": "TSMC, AI 붐으로 경쟁사 압도하면서 파운드리 선두 확대",
+          "title": "주간 뉴스 정리: 삼성이 TSMC에 1.4nm 도전을 계획함에 따라 AI 수요가 대만 파운드리를 채웁니다",
           "source": "digitimes.com",
           "sourceClass": "authoritative-media",
-          "url": "https://www.digitimes.com/news/a20261224vl227/revenue-tsmc-taiwan-market-2026.html",
-          "date": "2026-12-25"
-        },
-        {
-          "title": "삼성전자, 2027년 1.4나노 파일럿 라인으로 TSMC에 도전할 계획",
-          "source": "digitimes.com",
-          "sourceClass": "authoritative-media",
-          "url": "https://www.digitimes.com/news/a20261224vl223/samsung-2027-1.4nm-tsmc-production.html",
-          "date": "2026-12-24"
+          "url": "https://www.digitimes.com/news/a20261228vl200/2026-tsmc-infrastructure-demand-2027.html",
+          "date": "2026-12-28"
         }
       ],
       "sources": [
@@ -12864,7 +12939,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-10-13",
-        "ageDays": 75
+        "ageDays": 76
       }
     },
     {
@@ -13417,7 +13492,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-08-29",
-        "ageDays": 120
+        "ageDays": 121
       }
     },
     {
@@ -14412,7 +14487,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-10-13",
-        "ageDays": 75
+        "ageDays": 76
       }
     },
     {
@@ -14909,6 +14984,17 @@
             "seenCount": 3
           },
           {
+            "key": "tech:HBM4E",
+            "label": "HBM4E",
+            "headline": "SKHY, 삼성전자의 입지 확보로 HBM4E 조기 생산 시작",
+            "url": "https://www.digitimes.com/news/a20261228VL208/sk-hynix-production-samsung-hbm-micron.html",
+            "source": "digitimes.com",
+            "asOf": "2026-12-28",
+            "firstSeen": "2026-12-26",
+            "lastSeen": "2026-12-28",
+            "seenCount": 2
+          },
+          {
             "key": "tech:Silicon Photonics",
             "label": "Silicon Photonics",
             "headline": "삼성, TSMC에 도전할 광학엔진 공개",
@@ -14951,17 +15037,6 @@
             "firstSeen": "2026-08-26",
             "lastSeen": "2026-08-26",
             "seenCount": 2
-          },
-          {
-            "key": "tech:HBM4E",
-            "label": "HBM4E",
-            "headline": "2026년 검토: HBM4E 경쟁이 뜨거워지면서 삼성은 SKHY와의 격차를 줄였습니다.",
-            "url": "https://www.digitimes.com/news/a20261223VL221/samsung-sk-hynix-hbm-2026-hbm4.html",
-            "source": "digitimes.com",
-            "asOf": "2026-12-26",
-            "firstSeen": "2026-12-26",
-            "lastSeen": "2026-12-26",
-            "seenCount": 1
           },
           {
             "key": "tech:CPO",
@@ -15159,6 +15234,25 @@
           "url": "https://www.digitimes.com/news/a20261023PD235/tsmc-3nm-demand-samsung-hbm.html"
         },
         {
+          "technology": "HBM4E",
+          "systemShift": "세대 내 개선으로 사양 확정 시점이 앞당겨짐",
+          "memoryNeed": "Base Die·Bonding·Package Capacity를 사양과 동시에 잠금",
+          "productAxis": "HBM",
+          "stage": "SCALE",
+          "gate": "Thermal · Yield · Qualification Schedule",
+          "hold": "반복",
+          "firstSeen": "2026-12-26",
+          "lastSeen": "2026-12-28",
+          "evidenceCount": 2,
+          "evidenceIds": [
+            "139rkyu",
+            "1o2dmis"
+          ],
+          "evidence": "SKHY, 삼성전자의 입지 확보로 HBM4E 조기 생산 시작",
+          "source": "digitimes.com",
+          "url": "https://www.digitimes.com/news/a20261228VL208/sk-hynix-production-samsung-hbm-micron.html"
+        },
+        {
           "technology": "Silicon Photonics",
           "systemShift": "데이터 이동 방식이 전기에서 광으로 이동",
           "memoryNeed": "이동 비용이 낮아진 만큼 용량 계층의 위치가 재조정",
@@ -15253,24 +15347,6 @@
           "evidence": "삼성전자 세계 최초 LPDD RPMIM 메모리, 휴대폰 AI 성능 2.3배 급증",
           "source": "新浪财经",
           "url": "https://finance.sina.com.cn/tech/roll/2026-08-26/doc-iniprqcu2268156.shtml"
-        },
-        {
-          "technology": "HBM4E",
-          "systemShift": "세대 내 개선으로 사양 확정 시점이 앞당겨짐",
-          "memoryNeed": "Base Die·Bonding·Package Capacity를 사양과 동시에 잠금",
-          "productAxis": "HBM",
-          "stage": "SCALE",
-          "gate": "Thermal · Yield · Qualification Schedule",
-          "hold": "관측",
-          "firstSeen": "2026-12-26",
-          "lastSeen": "2026-12-26",
-          "evidenceCount": 1,
-          "evidenceIds": [
-            "139rkyu"
-          ],
-          "evidence": "2026년 검토: HBM4E 경쟁이 뜨거워지면서 삼성은 SKHY와의 격차를 줄였습니다.",
-          "source": "digitimes.com",
-          "url": "https://www.digitimes.com/news/a20261223VL221/samsung-sk-hynix-hbm-2026-hbm4.html"
         },
         {
           "technology": "CPO",
@@ -15476,7 +15552,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-10-08",
-        "ageDays": 80
+        "ageDays": 81
       }
     },
     {
@@ -16174,13 +16250,13 @@
           {
             "key": "tech:HBM4",
             "label": "HBM4",
-            "headline": "2026년 검토: HBM4E 경쟁이 뜨거워지면서 삼성은 SKHY와의 격차를 줄였습니다.",
-            "url": "https://www.digitimes.com/news/a20261223VL221/samsung-sk-hynix-hbm-2026-hbm4.html",
-            "source": "digitimes.com",
-            "asOf": "2026-12-26",
+            "headline": "SKHY, HBM4E 조기 양산, 전세대 대비 에너지 효율 20% 이상 향상",
+            "url": "https://www.ithome.com.tw/news/181691",
+            "source": "ithome.com.tw",
+            "asOf": "2026-12-28",
             "firstSeen": "2026-08-26",
-            "lastSeen": "2026-12-26",
-            "seenCount": 12
+            "lastSeen": "2026-12-28",
+            "seenCount": 13
           },
           {
             "key": "tech:HBF",
@@ -16196,13 +16272,13 @@
           {
             "key": "tech:HBM4E",
             "label": "HBM4E",
-            "headline": "SKHY, 예정보다 앞당겨 HBM4E 양산…국내 메모리 듀오 경쟁 가열",
-            "url": "https://finance.technews.tw/2026/12/27/skhynix-hbm4e/",
-            "source": "finance.technews.tw",
-            "asOf": "2026-12-27",
+            "headline": "SKHY, HBM4E 조기 양산, 전세대 대비 에너지 효율 20% 이상 향상",
+            "url": "https://www.ithome.com.tw/news/181691",
+            "source": "ithome.com.tw",
+            "asOf": "2026-12-28",
             "firstSeen": "2026-08-24",
-            "lastSeen": "2026-12-27",
-            "seenCount": 8
+            "lastSeen": "2026-12-28",
+            "seenCount": 10
           },
           {
             "key": "tech:eSSD",
@@ -16369,31 +16445,6 @@
       },
       "derivedDemand": [
         {
-          "technology": "HBM4E",
-          "systemShift": "세대 내 개선으로 사양 확정 시점이 앞당겨짐",
-          "memoryNeed": "Base Die·Bonding·Package Capacity를 사양과 동시에 잠금",
-          "productAxis": "HBM",
-          "stage": "SCALE",
-          "gate": "Thermal · Yield · Qualification Schedule",
-          "hold": "지속",
-          "firstSeen": "2026-08-24",
-          "lastSeen": "2026-12-27",
-          "evidenceCount": 8,
-          "evidenceIds": [
-            "105urmn",
-            "0m4djqm",
-            "0fyqwvp",
-            "0ykarzn",
-            "0ff1erm",
-            "0sias9q",
-            "139rkyu",
-            "0gvjs0r"
-          ],
-          "evidence": "SKHY, 예정보다 앞당겨 HBM4E 양산…국내 메모리 듀오 경쟁 가열",
-          "source": "finance.technews.tw",
-          "url": "https://finance.technews.tw/2026/12/27/skhynix-hbm4e/"
-        },
-        {
           "technology": "HBM4",
           "systemShift": "가속기 세대 전환으로 스택당 대역폭과 적층 높이가 함께 상승",
           "memoryNeed": "대역폭·용량·열·수율을 같은 일정으로 동시 확보",
@@ -16402,8 +16453,8 @@
           "gate": "Time-to-qualification · Design Win",
           "hold": "지속",
           "firstSeen": "2026-08-26",
-          "lastSeen": "2026-12-26",
-          "evidenceCount": 12,
+          "lastSeen": "2026-12-28",
+          "evidenceCount": 13,
           "evidenceIds": [
             "0fyqwvp",
             "026p40z",
@@ -16416,11 +16467,39 @@
             "0ff1erm",
             "1w1o6uw",
             "0jzjccb",
-            "139rkyu"
+            "139rkyu",
+            "0l2ujb7"
           ],
-          "evidence": "2026년 검토: HBM4E 경쟁이 뜨거워지면서 삼성은 SKHY와의 격차를 줄였습니다.",
-          "source": "digitimes.com",
-          "url": "https://www.digitimes.com/news/a20261223VL221/samsung-sk-hynix-hbm-2026-hbm4.html"
+          "evidence": "SKHY, HBM4E 조기 양산, 전세대 대비 에너지 효율 20% 이상 향상",
+          "source": "ithome.com.tw",
+          "url": "https://www.ithome.com.tw/news/181691"
+        },
+        {
+          "technology": "HBM4E",
+          "systemShift": "세대 내 개선으로 사양 확정 시점이 앞당겨짐",
+          "memoryNeed": "Base Die·Bonding·Package Capacity를 사양과 동시에 잠금",
+          "productAxis": "HBM",
+          "stage": "SCALE",
+          "gate": "Thermal · Yield · Qualification Schedule",
+          "hold": "지속",
+          "firstSeen": "2026-08-24",
+          "lastSeen": "2026-12-28",
+          "evidenceCount": 10,
+          "evidenceIds": [
+            "105urmn",
+            "0m4djqm",
+            "0fyqwvp",
+            "0ykarzn",
+            "0ff1erm",
+            "0sias9q",
+            "139rkyu",
+            "0gvjs0r",
+            "0l2ujb7",
+            "1o2dmis"
+          ],
+          "evidence": "SKHY, HBM4E 조기 양산, 전세대 대비 에너지 효율 20% 이상 향상",
+          "source": "ithome.com.tw",
+          "url": "https://www.ithome.com.tw/news/181691"
         },
         {
           "technology": "HBF",
@@ -16653,6 +16732,15 @@
         ],
         "statements": [
           {
+            "key": "s:sk hynix said on december 27 that it had begun mass production of hbm4",
+            "text": "SK Hynix said on December 27 that it had begun mass production of HBM4E, its next-generation high-bandwidth memory (HBM), ahead of schedule, prioritizing eight-layer chips as artificial intelligence (AI) accelerator developers seek to secure more HBM amid tight supplies.",
+            "kind": "보도",
+            "attributionVersion": 1,
+            "date": "2026-12-28",
+            "url": "https://www.digitimes.com/news/a20261228VL208/sk-hynix-production-samsung-hbm-micron.html",
+            "source": "digitimes.com"
+          },
+          {
             "key": "s:sk hynix reportedly plans silicon valley ai chip test platform",
             "text": "SK Hynix reportedly plans Silicon Valley AI chip test platform",
             "kind": "보도",
@@ -16686,15 +16774,6 @@
             "attributionVersion": 1,
             "date": "2026-11-20",
             "url": "https://www.digitimes.com/news/a20261120VL212/sk-hynix-hbm-equipment-dutch-production.html",
-            "source": "digitimes.com"
-          },
-          {
-            "key": "s:us chip curbs on china complicate sk hynix's us$45 billion nand plan",
-            "text": "US chip curbs on China complicate SK Hynix's US$45 billion NAND plan",
-            "kind": "보도",
-            "attributionVersion": 1,
-            "date": "2026-11-04",
-            "url": "https://www.digitimes.com/news/a20261104VL214/sk-hynix-nand-investment-equipment-dalian.html",
             "source": "digitimes.com"
           }
         ]
@@ -16867,7 +16946,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-10-13",
-        "ageDays": 75
+        "ageDays": 76
       }
     },
     {
@@ -17337,7 +17416,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-09-09",
-        "ageDays": 109
+        "ageDays": 110
       }
     },
     {
@@ -17633,7 +17712,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-09-02",
-        "ageDays": 116
+        "ageDays": 117
       }
     },
     {
@@ -17877,7 +17956,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-08-29",
-        "ageDays": 120
+        "ageDays": 121
       }
     },
     {
@@ -18196,7 +18275,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-08-11",
-        "ageDays": 138
+        "ageDays": 139
       }
     },
     {
@@ -18453,7 +18532,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-08-29",
-        "ageDays": 120
+        "ageDays": 121
       }
     },
     {
@@ -18681,7 +18760,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-05-26",
-        "ageDays": 215
+        "ageDays": 216
       }
     },
     {
@@ -18891,7 +18970,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-03-16",
-        "ageDays": 286
+        "ageDays": 287
       }
     },
     {
@@ -19144,7 +19223,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-08-24",
-        "ageDays": 125
+        "ageDays": 126
       }
     },
     {
@@ -19467,7 +19546,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-06-01",
-        "ageDays": 209
+        "ageDays": 210
       }
     },
     {
@@ -19690,7 +19769,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-07-31",
-        "ageDays": 149
+        "ageDays": 150
       }
     },
     {
@@ -19992,7 +20071,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-10-13",
-        "ageDays": 75
+        "ageDays": 76
       }
     },
     {
@@ -20267,7 +20346,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-07-31",
-        "ageDays": 149
+        "ageDays": 150
       }
     },
     {
@@ -20476,7 +20555,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-07-31",
-        "ageDays": 149
+        "ageDays": 150
       }
     },
     {
@@ -20739,7 +20818,7 @@
       "publication": {
         "status": "verified",
         "checkedAt": "2026-07-31",
-        "ageDays": 149
+        "ageDays": 150
       }
     }
   ],
