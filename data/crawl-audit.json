@@ -1,63 +1,63 @@
 {
   "schemaVersion": "1.0",
-  "runId": "52438977505",
-  "generatedAt": "2026-12-29T03:28:48.967Z",
+  "runId": "52486799995",
+  "generatedAt": "2026-12-29T09:17:57.907Z",
   "status": "verified",
   "methodologyVersion": "4.0-source-provenance",
   "promoted": {
-    "news": 54,
+    "news": 64,
     "priceRows": 41,
-    "communitySignals": 8,
-    "benchmarkSignals": 7,
+    "communitySignals": 6,
+    "benchmarkSignals": 12,
     "intelligenceBriefs": 6,
     "factEvents": 0,
     "sourceChannels": 9
   },
   "referenceOnly": {
-    "news": 3254,
+    "news": 3270,
     "communitySignals": 66,
     "benchmarkSignals": 8,
-    "benchmarkDiscoveries": 3
+    "benchmarkDiscoveries": 4
   },
   "quarantined": {
-    "news": 9,
+    "news": 7,
     "reasonCounts": {
-      "source_summary_missing": 8,
-      "source_not_observed_this_run": 8,
+      "source_summary_missing": 6,
+      "source_not_observed_this_run": 6,
       "retail_deal": 1
     }
   },
   "sourceClasses": {
-    "authoritative-media": 46,
-    "official": 7,
-    "general-media": 1
+    "authoritative-media": 57,
+    "general-media": 4,
+    "official": 3
   },
   "origins": {
-    "live-crawl": 54
+    "live-crawl": 64
   },
   "translation": {
-    "verified": 51,
+    "verified": 52,
     "unverified": 11,
-    "attempted": 62,
+    "attempted": 63,
     "sourceOriginal": 11,
     "selfHealing": {
       "retryPolicy": "unverified rows are not cached and are retried first on the next run",
-      "requests": 19,
+      "requests": 13,
       "retries": 0,
-      "cacheHits": 40,
-      "translated": 38,
-      "qualityRejected": 75,
+      "cacheHits": 53,
+      "translated": 26,
+      "qualityRejected": 69,
       "markerFallbacks": 0,
-      "batches": 19,
+      "batches": 13,
       "singleFallbackRequests": 0,
       "rateLimited": 0,
       "transientFailures": 0,
       "networkErrors": 0,
       "nonRetryableFailures": 0,
       "deadlineSkipped": 0,
-      "pending": 75
+      "pending": 69
     },
-    "averageTokenMatchPct": 87.1
+    "averageTokenMatchPct": 84.1
   },
   "priceVerification": {
     "sourceCount": 0,
@@ -72,35 +72,35 @@
     "configuredSources": 147,
     "discoveryQueries": 117,
     "healthChecks": 94,
-    "connectedHealthChecks": 74,
+    "connectedHealthChecks": 77,
     "observedSources": 9,
-    "freshObservedSources": 5,
-    "staleObservedSources": 4,
+    "freshObservedSources": 6,
+    "staleObservedSources": 3,
     "staleSourceIds": [
+      "blocksandfiles-feed",
       "eetimes-japan-feed",
-      "ithome-tw-feed",
-      "servethehome-feed",
       "tomshardware-feed"
     ],
     "observationCoveragePct": 6.1,
     "officialConfigured": 123,
-    "officialObserved": 2,
-    "officialFreshObserved": 2,
+    "officialObserved": 1,
+    "officialFreshObserved": 1,
     "observedSourceIds": [
+      "blocksandfiles-feed",
       "digitimes-en-feed",
       "eetimes-japan-feed",
       "ithome-tw-feed",
-      "microsoft-ai-infra",
-      "sandisk-newsroom",
       "servethehome-feed",
+      "solidigm-newsroom",
       "technews-tw-feed",
       "technews-tw-finance-feed",
       "tomshardware-feed"
     ],
     "freshSourceIds": [
       "digitimes-en-feed",
-      "microsoft-ai-infra",
-      "sandisk-newsroom",
+      "ithome-tw-feed",
+      "servethehome-feed",
+      "solidigm-newsroom",
       "technews-tw-feed",
       "technews-tw-finance-feed"
     ],
@@ -114,9 +114,8 @@
       "industry-research": 11
     },
     "observedByTier": {
-      "primary-customer": 1,
       "primary-company": 1,
-      "authoritative-media": 7
+      "authoritative-media": 8
     },
     "roleCoverage": {
       "technology": 108,
@@ -443,11 +442,11 @@
     }
   },
   "channelAsOf": {
-    "prices": "2026-12-29T03:21:20.169Z",
-    "news": "2026-12-29T03:28:48.967Z",
-    "community": "2026-12-29T03:21:32.135Z",
-    "brokerResearch": "2026-12-29T03:26:49.968Z",
-    "markets": "2026-12-29T03:25:53.380Z"
+    "prices": "2026-12-29T09:09:11.559Z",
+    "news": "2026-12-29T09:17:57.907Z",
+    "community": "2026-12-29T09:09:22.854Z",
+    "brokerResearch": "2026-12-29T09:14:51.063Z",
+    "markets": "2026-12-29T09:13:49.607Z"
   },
   "checks": [
     {
@@ -461,21 +460,21 @@
       "id": "news_total",
       "critical": true,
       "passed": true,
-      "observed": 54,
+      "observed": 64,
       "threshold": 24
     },
     {
       "id": "news_english",
       "critical": true,
       "passed": true,
-      "observed": 26,
+      "observed": 35,
       "threshold": 6
     },
     {
       "id": "news_chinese",
       "critical": false,
       "passed": true,
-      "observed": 16,
+      "observed": 17,
       "threshold": 4
     },
     {
@@ -503,35 +502,35 @@
       "id": "news_live_only",
       "critical": true,
       "passed": true,
-      "observed": 54,
-      "threshold": 54
+      "observed": 64,
+      "threshold": 64
     },
     {
       "id": "news_current",
       "critical": true,
       "passed": true,
-      "observed": 54,
+      "observed": 64,
       "threshold": 12
     },
     {
       "id": "news_observed_this_run",
       "critical": true,
       "passed": true,
-      "observed": 54,
+      "observed": 64,
       "threshold": 12
     },
     {
       "id": "news_observed_english",
       "critical": true,
       "passed": true,
-      "observed": 26,
+      "observed": 35,
       "threshold": 6
     },
     {
       "id": "news_observed_chinese",
       "critical": false,
       "passed": true,
-      "observed": 16,
+      "observed": 17,
       "threshold": 2
     },
     {
@@ -545,22 +544,22 @@
       "id": "community_signals",
       "critical": true,
       "passed": true,
-      "observed": 8,
+      "observed": 6,
       "threshold": 5
     },
     {
       "id": "community_live_only",
       "critical": true,
       "passed": true,
-      "observed": 8,
-      "threshold": 8
+      "observed": 6,
+      "threshold": 6
     },
     {
       "id": "benchmark_live_only",
       "critical": true,
       "passed": true,
-      "observed": 7,
-      "threshold": 7
+      "observed": 12,
+      "threshold": 12
     },
     {
       "id": "decision_briefs",
