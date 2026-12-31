@@ -1,14 +1,14 @@
 {
   "schemaVersion": "1.1",
-  "runId": "52974775778",
-  "generatedAt": "2026-12-31T14:01:48.853Z",
-  "expiresAt": "2027-01-01T16:01:46.422Z",
+  "runId": "53026152760",
+  "generatedAt": "2026-12-31T19:57:20.680Z",
+  "expiresAt": "2027-01-01T21:57:19.102Z",
   "clientArtifact": true,
   "decisionIntelligence": {
     "schemaVersion": "1.3",
     "status": "pass",
-    "generatedAt": "2026-12-31T14:00:19.323Z",
-    "runId": "52974775778",
+    "generatedAt": "2026-12-31T19:56:50.219Z",
+    "runId": "53026152760",
     "refreshTrigger": "full",
     "metrics": [
       {
@@ -122,7 +122,7 @@
     ],
     "eventTriggers": [
       {
-        "id": "bb9683c9ad1430a76882",
+        "id": "cd712496a583ba567d4b",
         "ruleId": "capacity-commitment",
         "label": "CapEx·Capacity·장기 물량",
         "priority": "quarterly",
@@ -135,7 +135,7 @@
         "changed": true
       },
       {
-        "id": "b3e7f04e965357c6d6b1",
+        "id": "066a2a7b5c8f8402af63",
         "ruleId": "customer-silicon-roadmap",
         "label": "Customer Silicon · Memory Requirement",
         "priority": "immediate",
@@ -148,7 +148,7 @@
         "changed": true
       },
       {
-        "id": "b5c220fc2be400d4fcc5",
+        "id": "2a0e9085873f64364b69",
         "ruleId": "contract-structure",
         "label": "LTA · Prepayment · Committed Volume",
         "priority": "immediate",
@@ -158,6 +158,30 @@
         "title": "Tight DRAM Supply Gives Suppliers Greater Pricing Power in HBM, with HBM Contract Prices Expected to Surge Multiples Higher in 2027, Says TrendForce",
         "url": "https://www.trendforce.com/presscenter/news/20260602-13074.html",
         "publishedAt": "2026-06-02",
+        "changed": true
+      },
+      {
+        "id": "d64fbf603ababbadf9db",
+        "ruleId": "partner-codesign",
+        "label": "Customer·Foundry Co-Design",
+        "priority": "immediate",
+        "sourceId": "llm-serving-systems-research",
+        "source": "LLM Serving Systems Research",
+        "sourceClass": "research",
+        "title": "[2309.06180] Efficient Memory Management for Large Language Model Serving with PagedAttention",
+        "url": "https://arxiv.org/abs/2309.06180",
+        "changed": true
+      },
+      {
+        "id": "f2244202b7970aae5354",
+        "ruleId": "customer-silicon-roadmap",
+        "label": "Customer Silicon · Memory Requirement",
+        "priority": "immediate",
+        "sourceId": "llm-serving-systems-research",
+        "source": "LLM Serving Systems Research",
+        "sourceClass": "research",
+        "title": "[2309.06180] Efficient Memory Management for Large Language Model Serving with PagedAttention",
+        "url": "https://arxiv.org/abs/2309.06180",
         "changed": true
       },
       {
@@ -250,43 +274,17 @@
         "url": "https://news.skhynix.com/en/dtf-2026",
         "publishedAt": "2026-08-26",
         "changed": false
-      },
-      {
-        "id": "d0a9d630319f93ff2d58",
-        "ruleId": "hbf-standardization-stage",
-        "label": "HBF Standard → Lighthouse PoC",
-        "priority": "immediate",
-        "sourceId": "trendforce.com",
-        "source": "Trendforce",
-        "sourceClass": "research",
-        "title": "Sandisk, 첫 번째 HBF 제품 출시, 2027년 샘플 및 2028년 생산 목표",
-        "url": "https://www.trendforce.com/news/2026/08/14/news-sandisk-reportedly-tapes-out-first-hbf-product-targets-2027-samples-and-2028-production",
-        "publishedAt": "2026-08-14",
-        "changed": false
-      },
-      {
-        "id": "a95f02be2fca583d1d49",
-        "ruleId": "capacity-commitment",
-        "label": "CapEx·Capacity·장기 물량",
-        "priority": "quarterly",
-        "sourceId": "skhynix-newsroom",
-        "source": "SK hynix Newsroom",
-        "sourceClass": "official",
-        "title": "SK hynix Invests 54 Trillion Won in Yongin Y2 and Cheongju M17 to Secure Mid-to-Long-Term Production Base for AI Memory Demand",
-        "url": "https://news.skhynix.com/en/fab-facility-investment-2026",
-        "publishedAt": "2026-08-07",
-        "changed": false
       }
     ],
     "claimEvents": {
       "schemaVersion": "1.1",
-      "generatedAt": "2026-12-31T14:00:19.323Z",
+      "generatedAt": "2026-12-31T19:56:50.219Z",
       "stats": {
-        "eligibleDocuments": 46,
+        "eligibleDocuments": 52,
         "structuredEvents": 41,
         "verifiedEvents": 37,
         "currentStages": 32,
-        "newEvents": 0,
+        "newEvents": 1,
         "contradictionReviews": 0
       },
       "events": [
@@ -699,40 +697,6 @@
           "isCurrentStage": true
         },
         {
-          "id": "01c89b9521e41dbbc40d",
-          "ruleId": "customer-silicon-roadmap",
-          "eventType": "customer-roadmap",
-          "label": "Customer Silicon · Memory Requirement",
-          "entity": {
-            "id": "sk-hynix",
-            "label": "SK hynix"
-          },
-          "product": {
-            "id": "cxl",
-            "label": "CXL"
-          },
-          "stage": {
-            "id": "DISCLOSED",
-            "rank": 25
-          },
-          "metrics": [
-            "512 GB",
-            "32 GB"
-          ],
-          "evidenceSpan": "The CMM-Ax Applied LLM inference System was tested against standard GPU and CPU-offloading baselines using the Llama3-8B-1048K model1 across 128K–1024K token sequences, with accuracy validated by the RULER benchmark.2 Reported metrics reflect a projected 512 GB per-device configuration (scaled from the 32 GB prototype), focusing on decode throughput (tokens/s) as the primary efficiency metric",
-          "source": "Marvell Custom HBM Compute",
-          "sourceId": "marvell-custom-hbm",
-          "sourceClass": "official",
-          "sourceUrl": "https://www.marvell.com/blogs/accelerating-ai-infrastructure-marvell-structera-sk-hynix-cxl-memory.html",
-          "publishedAt": "2026-08-05",
-          "confidence": "confirmed-primary",
-          "claimType": "verified-fact",
-          "asOf": "2026-08-05",
-          "promotionStatus": "verified-primary",
-          "contradictionStatus": "clear",
-          "isCurrentStage": true
-        },
-        {
           "id": "cf015c32d7166653e4c8",
           "ruleId": "customer-silicon-roadmap",
           "eventType": "customer-roadmap",
@@ -793,6 +757,37 @@
           "promotionStatus": "verified-primary",
           "contradictionStatus": "clear",
           "isCurrentStage": true
+        },
+        {
+          "id": "2bba443d461375820020",
+          "ruleId": "memory-centric-compute",
+          "eventType": "memory-centric-architecture",
+          "label": "PIM · CXL Pooling · 3D Stacked DRAM",
+          "entity": {
+            "id": "sk-hynix",
+            "label": "SK hynix"
+          },
+          "product": {
+            "id": "ai-memory",
+            "label": "AI Memory"
+          },
+          "stage": {
+            "id": "DISCLOSED",
+            "rank": 25
+          },
+          "metrics": [],
+          "evidenceSpan": "Utilizing hybrid bonding technology that connects chips without bumps, SoIC widens data processing bandwidth and reduces chip size, making it an essential technology for next generation AI semiconductor production",
+          "source": "SK hynix Newsroom",
+          "sourceId": "skhynix-newsroom",
+          "sourceClass": "official",
+          "sourceUrl": "https://news.skhynix.com/en/tsmc-technology-symposium-2026",
+          "publishedAt": "2026-04-23",
+          "confidence": "confirmed-primary",
+          "claimType": "verified-fact",
+          "asOf": "2026-04-23",
+          "promotionStatus": "verified-primary",
+          "contradictionStatus": "clear",
+          "isCurrentStage": true
         }
       ]
     },
@@ -826,7 +821,7 @@
       ],
       "state": "DECISION_READY",
       "funnel": {
-        "sourceDocuments": 177,
+        "sourceDocuments": 181,
         "structuredEvents": 41,
         "verifiedEvents": 37,
         "decisionReadyBriefs": 4,
@@ -856,8 +851,8 @@
             "refreshMode": "poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-31T14:00:12.824Z",
-            "lastUsefulObservationAt": "2026-12-31T14:00:12.824Z",
+            "lastSuccessAt": "2026-12-31T19:56:47.457Z",
+            "lastUsefulObservationAt": "2026-12-31T19:56:47.457Z",
             "usefulObservation": true,
             "eventYield": 3
           },
@@ -868,8 +863,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-31T14:00:12.824Z",
-            "lastUsefulObservationAt": "2026-12-31T14:00:12.824Z",
+            "lastSuccessAt": "2026-12-31T19:56:47.457Z",
+            "lastUsefulObservationAt": "2026-12-31T19:56:47.457Z",
             "usefulObservation": true,
             "eventYield": 0
           },
@@ -880,7 +875,7 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-31T14:00:12.824Z",
+            "lastSuccessAt": "2026-12-31T19:56:47.457Z",
             "usefulObservation": false,
             "eventYield": 0
           },
@@ -891,8 +886,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-31T14:00:12.824Z",
-            "lastUsefulObservationAt": "2026-12-31T14:00:12.824Z",
+            "lastSuccessAt": "2026-12-31T19:56:47.457Z",
+            "lastUsefulObservationAt": "2026-12-31T19:56:47.457Z",
             "usefulObservation": true,
             "eventYield": 1
           },
@@ -903,8 +898,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-31T14:00:12.824Z",
-            "lastUsefulObservationAt": "2026-12-31T14:00:12.824Z",
+            "lastSuccessAt": "2026-12-31T19:56:47.457Z",
+            "lastUsefulObservationAt": "2026-12-31T19:56:47.457Z",
             "usefulObservation": true,
             "eventYield": 2
           },
@@ -915,8 +910,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-31T14:00:12.824Z",
-            "lastUsefulObservationAt": "2026-12-31T14:00:12.824Z",
+            "lastSuccessAt": "2026-12-31T19:56:47.457Z",
+            "lastUsefulObservationAt": "2026-12-31T19:56:47.457Z",
             "usefulObservation": true,
             "eventYield": 1
           },
@@ -927,7 +922,7 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-31T14:00:12.824Z",
+            "lastSuccessAt": "2026-12-31T19:56:47.457Z",
             "usefulObservation": false,
             "eventYield": 0
           },
@@ -938,8 +933,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-31T14:00:12.824Z",
-            "lastUsefulObservationAt": "2026-12-31T14:00:12.824Z",
+            "lastSuccessAt": "2026-12-31T19:56:47.457Z",
+            "lastUsefulObservationAt": "2026-12-31T19:56:47.457Z",
             "usefulObservation": true,
             "eventYield": 3
           },
@@ -950,8 +945,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-31T14:00:12.824Z",
-            "lastUsefulObservationAt": "2026-12-31T14:00:12.824Z",
+            "lastSuccessAt": "2026-12-31T19:56:47.457Z",
+            "lastUsefulObservationAt": "2026-12-31T19:56:47.457Z",
             "usefulObservation": true,
             "eventYield": 1
           },
@@ -962,8 +957,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-31T14:00:12.824Z",
-            "lastUsefulObservationAt": "2026-12-31T14:00:12.824Z",
+            "lastSuccessAt": "2026-12-31T19:56:47.457Z",
+            "lastUsefulObservationAt": "2026-12-31T19:56:47.457Z",
             "usefulObservation": true,
             "eventYield": 1
           },
@@ -974,8 +969,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-31T14:00:12.824Z",
-            "lastUsefulObservationAt": "2026-12-31T14:00:12.824Z",
+            "lastSuccessAt": "2026-12-31T19:56:47.457Z",
+            "lastUsefulObservationAt": "2026-12-31T19:56:47.457Z",
             "usefulObservation": true,
             "eventYield": 2
           },
@@ -986,8 +981,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-31T14:00:12.824Z",
-            "lastUsefulObservationAt": "2026-12-31T14:00:12.824Z",
+            "lastSuccessAt": "2026-12-31T19:56:47.457Z",
+            "lastUsefulObservationAt": "2026-12-31T19:56:47.457Z",
             "usefulObservation": true,
             "eventYield": 2
           },
@@ -998,8 +993,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-31T14:00:12.824Z",
-            "lastUsefulObservationAt": "2026-12-31T14:00:12.824Z",
+            "lastSuccessAt": "2026-12-31T19:56:47.457Z",
+            "lastUsefulObservationAt": "2026-12-31T19:56:47.457Z",
             "usefulObservation": true,
             "eventYield": 3
           },
@@ -1010,8 +1005,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-31T14:00:12.824Z",
-            "lastUsefulObservationAt": "2026-12-31T14:00:12.824Z",
+            "lastSuccessAt": "2026-12-31T19:56:47.457Z",
+            "lastUsefulObservationAt": "2026-12-31T19:56:47.457Z",
             "usefulObservation": true,
             "eventYield": 1
           },
@@ -1022,8 +1017,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-31T14:00:12.824Z",
-            "lastUsefulObservationAt": "2026-12-31T14:00:12.824Z",
+            "lastSuccessAt": "2026-12-31T19:56:47.457Z",
+            "lastUsefulObservationAt": "2026-12-31T19:56:47.457Z",
             "usefulObservation": true,
             "eventYield": 1
           },
@@ -1034,7 +1029,7 @@
             "refreshMode": "poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-31T14:00:12.824Z",
+            "lastSuccessAt": "2026-12-31T19:56:47.457Z",
             "usefulObservation": false,
             "eventYield": 0
           },
@@ -1045,8 +1040,8 @@
             "refreshMode": "poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-31T14:00:12.824Z",
-            "lastUsefulObservationAt": "2026-12-31T14:00:12.824Z",
+            "lastSuccessAt": "2026-12-31T19:56:47.457Z",
+            "lastUsefulObservationAt": "2026-12-31T19:56:47.457Z",
             "usefulObservation": true,
             "eventYield": 2
           },
@@ -1055,11 +1050,12 @@
             "sourceId": "vllm-kv-offloading",
             "latencyClass": "knowledge",
             "refreshMode": "poll",
-            "transportStatus": "unavailable",
-            "attempts": 0,
-            "lastUsefulObservationAt": "2026-12-31T14:00:19.323Z",
+            "transportStatus": "fetched",
+            "attempts": 1,
+            "lastSuccessAt": "2026-12-31T19:56:47.457Z",
+            "lastUsefulObservationAt": "2026-12-31T19:56:47.457Z",
             "usefulObservation": true,
-            "eventYield": 0
+            "eventYield": 1
           },
           {
             "id": "llm-serving-systems-research",
@@ -1068,8 +1064,8 @@
             "refreshMode": "poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-31T14:00:12.824Z",
-            "lastUsefulObservationAt": "2026-12-31T14:00:12.824Z",
+            "lastSuccessAt": "2026-12-31T19:56:47.457Z",
+            "lastUsefulObservationAt": "2026-12-31T19:56:47.457Z",
             "usefulObservation": true,
             "eventYield": 0
           },
@@ -1080,8 +1076,8 @@
             "refreshMode": "poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-31T14:00:12.824Z",
-            "lastUsefulObservationAt": "2026-12-31T14:00:12.824Z",
+            "lastSuccessAt": "2026-12-31T19:56:47.457Z",
+            "lastUsefulObservationAt": "2026-12-31T19:56:47.457Z",
             "usefulObservation": true,
             "eventYield": 0
           },
@@ -1092,8 +1088,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-31T14:00:12.824Z",
-            "lastUsefulObservationAt": "2026-12-31T14:00:12.824Z",
+            "lastSuccessAt": "2026-12-31T19:56:47.457Z",
+            "lastUsefulObservationAt": "2026-12-31T19:56:47.457Z",
             "usefulObservation": true,
             "eventYield": 1
           },
@@ -1104,8 +1100,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-31T14:00:12.824Z",
-            "lastUsefulObservationAt": "2026-12-31T14:00:12.824Z",
+            "lastSuccessAt": "2026-12-31T19:56:47.457Z",
+            "lastUsefulObservationAt": "2026-12-31T19:56:47.457Z",
             "usefulObservation": true,
             "eventYield": 1
           },
@@ -1116,7 +1112,7 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-31T14:00:12.824Z",
+            "lastSuccessAt": "2026-12-31T19:56:47.457Z",
             "usefulObservation": false,
             "eventYield": 0
           },
@@ -1127,8 +1123,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-31T14:00:12.824Z",
-            "lastUsefulObservationAt": "2026-12-31T14:00:12.824Z",
+            "lastSuccessAt": "2026-12-31T19:56:47.457Z",
+            "lastUsefulObservationAt": "2026-12-31T19:56:47.457Z",
             "usefulObservation": true,
             "eventYield": 1
           },
@@ -1139,8 +1135,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-31T14:00:12.824Z",
-            "lastUsefulObservationAt": "2026-12-31T14:00:12.824Z",
+            "lastSuccessAt": "2026-12-31T19:56:47.457Z",
+            "lastUsefulObservationAt": "2026-12-31T19:56:47.457Z",
             "usefulObservation": true,
             "eventYield": 1
           },
@@ -1161,8 +1157,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-31T14:00:12.824Z",
-            "lastUsefulObservationAt": "2026-12-31T14:00:12.824Z",
+            "lastSuccessAt": "2026-12-31T19:56:47.457Z",
+            "lastUsefulObservationAt": "2026-12-31T19:56:47.457Z",
             "usefulObservation": true,
             "eventYield": 1
           },
@@ -1173,7 +1169,7 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched-metadata",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-31T14:00:12.824Z",
+            "lastSuccessAt": "2026-12-31T19:56:47.457Z",
             "usefulObservation": false,
             "eventYield": 0
           },
@@ -1184,8 +1180,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-31T14:00:12.824Z",
-            "lastUsefulObservationAt": "2026-12-31T14:00:12.824Z",
+            "lastSuccessAt": "2026-12-31T19:56:47.457Z",
+            "lastUsefulObservationAt": "2026-12-31T19:56:47.457Z",
             "usefulObservation": true,
             "eventYield": 1
           },
@@ -1196,7 +1192,7 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-31T14:00:12.824Z",
+            "lastSuccessAt": "2026-12-31T19:56:47.457Z",
             "usefulObservation": false,
             "eventYield": 0
           },
@@ -1207,8 +1203,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-31T14:00:12.824Z",
-            "lastUsefulObservationAt": "2026-12-31T14:00:12.824Z",
+            "lastSuccessAt": "2026-12-31T19:56:47.457Z",
+            "lastUsefulObservationAt": "2026-12-31T19:56:47.457Z",
             "usefulObservation": true,
             "eventYield": 1
           },
@@ -1219,8 +1215,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-31T14:00:12.824Z",
-            "lastUsefulObservationAt": "2026-12-31T14:00:12.824Z",
+            "lastSuccessAt": "2026-12-31T19:56:47.457Z",
+            "lastUsefulObservationAt": "2026-12-31T19:56:47.457Z",
             "usefulObservation": true,
             "eventYield": 1
           },
@@ -1231,8 +1227,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-31T14:00:12.824Z",
-            "lastUsefulObservationAt": "2026-12-31T14:00:12.824Z",
+            "lastSuccessAt": "2026-12-31T19:56:47.457Z",
+            "lastUsefulObservationAt": "2026-12-31T19:56:47.457Z",
             "usefulObservation": true,
             "eventYield": 0
           },
@@ -1241,12 +1237,11 @@
             "sourceId": "marvell-custom-hbm",
             "latencyClass": "technology-validation",
             "refreshMode": "event+poll",
-            "transportStatus": "fetched",
-            "attempts": 1,
-            "lastSuccessAt": "2026-12-31T14:00:12.824Z",
-            "lastUsefulObservationAt": "2026-12-31T14:00:12.824Z",
+            "transportStatus": "unavailable",
+            "attempts": 0,
+            "lastUsefulObservationAt": "2026-12-31T19:56:50.219Z",
             "usefulObservation": true,
-            "eventYield": 1
+            "eventYield": 0
           },
           {
             "id": "openai-jalapeno-2026",
@@ -1255,8 +1250,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-31T14:00:12.824Z",
-            "lastUsefulObservationAt": "2026-12-31T14:00:12.824Z",
+            "lastSuccessAt": "2026-12-31T19:56:47.457Z",
+            "lastUsefulObservationAt": "2026-12-31T19:56:47.457Z",
             "usefulObservation": true,
             "eventYield": 0
           },
@@ -1267,8 +1262,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-31T14:00:12.824Z",
-            "lastUsefulObservationAt": "2026-12-31T14:00:12.824Z",
+            "lastSuccessAt": "2026-12-31T19:56:47.457Z",
+            "lastUsefulObservationAt": "2026-12-31T19:56:47.457Z",
             "usefulObservation": true,
             "eventYield": 1
           },
@@ -1279,8 +1274,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-31T14:00:12.824Z",
-            "lastUsefulObservationAt": "2026-12-31T14:00:12.824Z",
+            "lastSuccessAt": "2026-12-31T19:56:47.457Z",
+            "lastUsefulObservationAt": "2026-12-31T19:56:47.457Z",
             "usefulObservation": true,
             "eventYield": 2
           },
@@ -1291,7 +1286,7 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-31T14:00:12.824Z",
+            "lastSuccessAt": "2026-12-31T19:56:47.457Z",
             "usefulObservation": false,
             "eventYield": 0
           },
@@ -1326,7 +1321,7 @@
           "decisionStage": "CUSTOMER_QUALIFICATION",
           "deliverable": "Customer Fact Base · Pain Map · Requirement Matrix · Memory Proposal",
           "status": "DECISION_READY",
-          "updatedAt": "2026-12-31T14:00:19.323Z",
+          "updatedAt": "2026-12-31T19:56:50.219Z",
           "whatChanged": "HBM4 상업화 신호를 고객별 Custom Qualification·계약 Gate로 전환할 것인가",
           "latestSignal": "Memory industry · AI Memory · ROADMAP",
           "sourceStage": "ROADMAP",
@@ -1452,7 +1447,7 @@
           "decisionStage": "ARCHITECTURE_BENCHMARK",
           "deliverable": "Workload Trace · Bottleneck Tree · Architecture Benchmark · TCO",
           "status": "DECISION_READY",
-          "updatedAt": "2026-12-31T14:00:19.323Z",
+          "updatedAt": "2026-12-31T19:56:50.219Z",
           "whatChanged": "KV Cache 지배 병목을 HBM·Host DRAM/CXL·eSSD 계층화로 낮출 것인가",
           "latestSignal": "뉴스 아카이브 | 솔리다임 뉴스룸",
           "sourceStage": "COMMERCIAL_SHIPMENT",
@@ -1580,9 +1575,9 @@
           "decisionStage": "BUSINESS_CASE",
           "deliverable": "Tech/Market Insight · Opportunity Thesis · Partner Screen · Business Case",
           "status": "DECISION_READY",
-          "updatedAt": "2026-12-31T14:00:19.323Z",
+          "updatedAt": "2026-12-31T19:56:50.219Z",
           "whatChanged": "RAG·Agentic AI의 Memory Tier를 CXL Pool·AI-N/HBF 서비스로 확장할 것인가",
-          "latestSignal": "Solidigm Storage Tool™: SSD Management Software Download",
+          "latestSignal": "Solidigm Storage Tool™: SSD 관리 소프트웨어 다운로드",
           "sourceStage": "DISCLOSED",
           "stage": "BUSINESS_CASE",
           "confidence": "verified-primary",
@@ -1623,17 +1618,17 @@
             {
               "score": 1.75,
               "chunkId": "5d75c87ccaa6d020ef96",
-              "title": "Solidigm Storage Tool™: SSD Management Software Download",
+              "title": "Solidigm Storage Tool™: SSD 관리 소프트웨어 다운로드",
               "excerpt": "Solidigm Storage Tool™: SSD Management Software Download The Solidigm Storage Tool Assists with the Management of Solidigm SSDs",
               "sourceId": "solidigm-newsroom",
               "source": "solidigm.com",
               "sourceClass": "official",
               "url": "https://www.solidigm.com/support-page/drivers-downloads/ka-00085.html",
-              "publishedAt": "2026-12-28",
+              "publishedAt": "2026-12-29",
               "indexedAt": "2026-12-04T13:05:12.294Z",
               "sourceChangeDetectedAt": "2026-12-04T13:03:33.758Z",
               "freshnessDays": 180,
-              "documentStatus": "retained-last-verified"
+              "documentStatus": "current"
             },
             {
               "score": 1.75,
@@ -1706,7 +1701,7 @@
           "decisionStage": "SCALE_GATE",
           "deliverable": "Partner Model · Execution Roadmap · RACI · KPI/Trigger/Kill Dashboard",
           "status": "DECISION_READY",
-          "updatedAt": "2026-12-31T14:00:19.323Z",
+          "updatedAt": "2026-12-31T19:56:50.219Z",
           "whatChanged": "전력·냉각·Fabric·Storage Gate를 통과한 Rack Cell만 파트너와 확장할 것인가",
           "latestSignal": "OpenAI and Broadcom unveil LLM-optimized inference chip | OpenAI",
           "sourceStage": "ANNOUNCED",
@@ -1832,11 +1827,11 @@
       "catalogCoverage": {
         "configured": 147,
         "observed": 8,
-        "fresh": 4,
+        "fresh": 6,
         "observationRatePct": 5.4,
         "officialConfigured": 123,
-        "officialObserved": 0,
-        "officialFresh": 0,
+        "officialObserved": 2,
+        "officialFresh": 2,
         "targetPct": 90
       }
     },
@@ -1953,7 +1948,7 @@
         "id": "vllm-kv-offloading",
         "sourceId": "vllm-kv-offloading",
         "kind": "knowledge",
-        "status": "unavailable"
+        "status": "fetched"
       },
       {
         "id": "llm-serving-systems-research",
@@ -2049,7 +2044,7 @@
         "id": "marvell-cmm-ax-pnm-2026",
         "sourceId": "marvell-custom-hbm",
         "kind": "event",
-        "status": "fetched"
+        "status": "unavailable"
       },
       {
         "id": "openai-jalapeno-2026",
@@ -2091,13 +2086,13 @@
     "retrieval": {
       "mode": "incremental-extractive",
       "stats": {
-        "documents": 177,
-        "chunks": 622,
-        "added": 0,
-        "changed": 1,
-        "unchanged": 45,
-        "retained": 131,
-        "reindexed": 1
+        "documents": 181,
+        "chunks": 626,
+        "added": 4,
+        "changed": 2,
+        "unchanged": 46,
+        "retained": 129,
+        "reindexed": 6
       },
       "packs": [
         {
@@ -2191,7 +2186,7 @@
               "publishedAt": "2026-08-05",
               "indexedAt": "2026-12-08T17:18:08.978Z",
               "sourceChangeDetectedAt": "2026-12-08T17:18:01.175Z",
-              "stale": false
+              "stale": true
             },
             {
               "title": "Accelerating AI Infrastructure with Marvell Structera A and SK hynix CXL Memory: Enabling Efficient Near-Memory Processing",
@@ -2201,7 +2196,7 @@
               "publishedAt": "2026-08-05",
               "indexedAt": "2026-12-08T17:18:08.978Z",
               "sourceChangeDetectedAt": "2026-12-08T17:18:01.175Z",
-              "stale": false
+              "stale": true
             }
           ]
         },
@@ -2293,8 +2288,8 @@
               "source": "LLM Serving Systems Research",
               "sourceClass": "research",
               "url": "https://arxiv.org/abs/2309.06180",
-              "indexedAt": "2026-12-31T08:06:30.367Z",
-              "sourceChangeDetectedAt": "2026-12-31T08:06:24.825Z",
+              "indexedAt": "2026-12-31T19:56:50.219Z",
+              "sourceChangeDetectedAt": "2026-12-31T19:56:47.457Z",
               "stale": false
             }
           ]
@@ -2314,7 +2309,7 @@
               "publishedAt": "2026-01-08",
               "indexedAt": "2026-12-31T02:15:37.163Z",
               "sourceChangeDetectedAt": "2026-12-31T02:15:31.297Z",
-              "stale": true
+              "stale": false
             },
             {
               "title": "Overview | NVIDIA Reference Architectures",
@@ -2326,14 +2321,14 @@
               "stale": false
             },
             {
-              "title": "Solidigm Storage Tool™: SSD Management Software Download",
+              "title": "Solidigm Storage Tool™: SSD 관리 소프트웨어 다운로드",
               "source": "solidigm.com",
               "sourceClass": "official",
               "url": "https://www.solidigm.com/support-page/drivers-downloads/ka-00085.html",
-              "publishedAt": "2026-12-28",
+              "publishedAt": "2026-12-29",
               "indexedAt": "2026-12-04T13:05:12.294Z",
               "sourceChangeDetectedAt": "2026-12-04T13:03:33.758Z",
-              "stale": true
+              "stale": false
             }
           ]
         },
@@ -2449,7 +2444,7 @@
               "publishedAt": "2026-01-08",
               "indexedAt": "2026-12-31T02:15:37.163Z",
               "sourceChangeDetectedAt": "2026-12-31T02:15:31.297Z",
-              "stale": true
+              "stale": false
             }
           ]
         }
@@ -2457,7 +2452,7 @@
     },
     "freshness": {
       "framework": "evidence-freshness-v1",
-      "score": 88.4,
+      "score": 88.9,
       "status": "current",
       "label": "최신",
       "revalidationRequired": false,
@@ -2472,28 +2467,28 @@
         "coverageDrift": 0.2
       },
       "components": {
-        "contentAge": 95.6,
+        "contentAge": 95.8,
         "embeddingLag": 100,
-        "staleRetrievalRate": 59.6,
+        "staleRetrievalRate": 61.5,
         "coverageDrift": 100
       },
       "diagnostics": {
-        "staleRetrievalRatePct": 40.4,
+        "staleRetrievalRatePct": 38.5,
         "feedCoveragePct": 85.4,
         "trackCoveragePct": 100,
         "metricCoveragePct": 100,
         "coverageDropPctPoint": 0,
-        "activeDocumentCount": 24
+        "activeDocumentCount": 25
       },
       "coverage": {
         "currentPct": 95.1,
         "previousPct": 95.1
       },
       "timestamps": {
-        "sourceChangeDetectedAt": "2026-12-31T14:00:12.824Z",
-        "indexedAt": "2026-12-31T14:00:19.323Z"
+        "sourceChangeDetectedAt": "2026-12-31T19:56:47.457Z",
+        "indexedAt": "2026-12-31T19:56:50.219Z"
       },
-      "generatedAt": "2026-12-31T14:00:19.323Z"
+      "generatedAt": "2026-12-31T19:56:50.219Z"
     },
     "evaluation": {
       "framework": "grounded-retrieval-quality-loop",
@@ -2503,7 +2498,7 @@
       "metrics": {
         "citationCoveragePct": 100,
         "trackCoveragePct": 100,
-        "freshDocumentPct": 79.7,
+        "freshDocumentPct": 80.1,
         "primaryOrResearchPct": 100,
         "conflictDisclosurePct": 100,
         "unsupportedClaimPct": 0
@@ -2512,7 +2507,7 @@
   },
   "strategyBoard": {
     "schemaVersion": "1.0",
-    "generatedAt": "2026-12-31T14:01:48.853Z",
+    "generatedAt": "2026-12-31T19:57:20.680Z",
     "status": "evidence-connected",
     "tech": {
       "eyebrow": "TECH & MARKET INSIGHTS",
@@ -3653,9 +3648,9 @@
             },
             "servesAccounts": [],
             "buyingCriteria": [],
-            "mentions": 1,
-            "sourceCount": 1,
-            "officialEvidenceCount": 0,
+            "mentions": 5,
+            "sourceCount": 3,
+            "officialEvidenceCount": 5,
             "weekly": [
               {
                 "week": "2026-11-09",
@@ -3683,11 +3678,11 @@
               },
               {
                 "week": "2026-12-21",
-                "count": 0
+                "count": 1
               },
               {
                 "week": "2026-12-28",
-                "count": 1
+                "count": 4
               }
             ],
             "painAxes": [
@@ -3980,11 +3975,12 @@
                 "delta": 1,
                 "risingTwoWeeks": false,
                 "latest": {
-                  "id": "2026-12-31:65",
+                  "id": "5d477b5e44e2f20dfb3e",
                   "title": "NemesIIS 해결(CVE-2026-142748): 업그레이드 지침 및 Azure WAF ...",
-                  "text": "techcommunity.microsoft.com addressing nemesiis (cve-2026-142748): upgrade guidance and azure waf ... on december 8, 2026, cve-2026-142748 , a critical remote code execution (rce) vulnerability affecting asp.net on .net framework, was publicly disclosed. under specific conditions, specially crafted characters in an http request path can inject attacker-controlled code into the source that asp.net generates during dynamic compilation, potentially allowing unauthenticated attackers to execute arbitrary code. nemesiis 해결(cve-2026-142748): 업그레이드 지침 및 azure waf ...",
+                  "summary": "On December 8, 2026, CVE-2026-142748 , a critical remote code execution (RCE) vulnerability affecting ASP.NET on .NET Framework, was publicly disclosed. Under specific conditions, specially crafted characters in an HTTP request path can inject attacker-controlled code into the source that ASP.NET generates during dynamic compilation, potentially allowing unauthenticated attackers to execute arbitrary code",
+                  "text": "techcommunity.microsoft.com aidemand addressing nemesiis (cve-2026-142748): upgrade guidance and azure waf ... on december 8, 2026, cve-2026-142748 , a critical remote code execution (rce) vulnerability affecting asp.net on .net framework, was publicly disclosed. under specific conditions, specially crafted characters in an http request path can inject attacker-controlled code into the source that asp.net generates during dynamic compilation, potentially allowing unauthenticated attackers to execute arbitrary code. nemesiis 해결(cve-2026-142748): 업그레이드 지침 및 azure waf ... on december 8, 2026, cve-2026-142748 , a critical remote code execution (rce) vulnerability affecting asp.net on .net framework, was publicly disclosed. under specific conditions, specially crafted characters in an http request path can inject attacker-controlled code into the source that asp.net generates during dynamic compilation, potentially allowing unauthenticated attackers to execute arbitrary code",
                   "source": "techcommunity.microsoft.com",
-                  "sourceClass": "news",
+                  "sourceClass": "official",
                   "origin": "live-crawl",
                   "url": "https://techcommunity.microsoft.com/blog/azurenetworksecurityblog/addressing-nemesiis-cve-2026-142748-upgrade-guidance-and-azure-waf-mitigations/4580359",
                   "date": "2026-12-31"
@@ -4134,9 +4130,30 @@
               {
                 "title": "NemesIIS 해결(CVE-2026-142748): 업그레이드 지침 및 Azure WAF ...",
                 "source": "techcommunity.microsoft.com",
-                "sourceClass": "news",
+                "sourceClass": "official",
                 "url": "https://techcommunity.microsoft.com/blog/azurenetworksecurityblog/addressing-nemesiis-cve-2026-142748-upgrade-guidance-and-azure-waf-mitigations/4580359",
                 "date": "2026-12-31"
+              },
+              {
+                "title": "How do I fix a high memory/ram issue windows 11 - Microsoft Q&A",
+                "source": "learn.microsoft.com",
+                "sourceClass": "official",
+                "url": "https://learn.microsoft.com/en-us/answers/questions/3969772/how-do-i-fix-a-high-memory-ram-issue-windows-11",
+                "date": "2026-12-31"
+              },
+              {
+                "title": "how to clear memory - Microsoft Q&A",
+                "source": "learn.microsoft.com",
+                "sourceClass": "official",
+                "url": "https://learn.microsoft.com/en-us/answers/questions/5763421/how-to-clear-memory",
+                "date": "2026-12-30"
+              },
+              {
+                "title": "All about computer memory | Microsoft Support",
+                "source": "support.microsoft.com",
+                "sourceClass": "official",
+                "url": "https://support.microsoft.com/en-us/windows/experience/compatibility/all-about-computer-memory",
+                "date": "2026-12-30"
               }
             ],
             "chipStage": "Region 배포",
@@ -4903,8 +4920,8 @@
             },
             "servesAccounts": [],
             "buyingCriteria": [],
-            "mentions": 2,
-            "sourceCount": 1,
+            "mentions": 3,
+            "sourceCount": 2,
             "officialEvidenceCount": 0,
             "weekly": [
               {
@@ -4937,7 +4954,7 @@
               },
               {
                 "week": "2026-12-28",
-                "count": 2
+                "count": 3
               }
             ],
             "painAxes": [
@@ -5394,6 +5411,13 @@
                 "sourceClass": "authoritative-media",
                 "url": "https://technews.tw/2026/12/31/the-cheap-smartphone-is-dead",
                 "date": "2026-12-31"
+              },
+              {
+                "title": "Pentagon removes Chinese RAM manufacturer CXMT from its blacklist",
+                "source": "engadget.com",
+                "sourceClass": "general-media",
+                "url": "https://www.engadget.com/2358525/pentagon-removes-cxmt-blacklist",
+                "date": "2026-12-29"
               }
             ],
             "chipStage": "공식 인프라 공개",
@@ -5806,8 +5830,9 @@
                 "risingTwoWeeks": false,
                 "latest": {
                   "id": "952703a66568a058b128",
-                  "title": "Elon Musk denies that SpaceXSI gets discounts from Nvidia on AI hardware",
-                  "text": "tomshardware.com aidemand elon musk denies that spacexsi gets discounts from nvidia on ai hardware the spacex founder says that nvidia is ‘rigorous about consistent pricing.’ elon musk denies that spacexsi gets discounts from nvidia on ai hardware",
+                  "title": "Elon Musk는 SpaceXSI가 AI 하드웨어에 대해 Nvidia로부터 할인을 받는다는 사실을 부인 · CEO는 '우리는 다른 모든 사람과 동일한 가격을 지불하고 있습니다'라고 말하지만 다른 가능한 특전은 언급하지 않음",
+                  "summary": "SpaceX 창립자는 Nvidia가 '일관된 가격 책정에 대해 엄격하다'고 말함",
+                  "text": "tomshardware.com aidemand elon musk denies that spacexsi gets discounts from nvidia on ai hardware the spacex founder says that nvidia is ‘rigorous about consistent pricing.’ elon musk는 spacexsi가 ai 하드웨어에 대해 nvidia로부터 할인을 받는다는 사실을 부인 · ceo는 '우리는 다른 모든 사람과 동일한 가격을 지불하고 있습니다'라고 말하지만 다른 가능한 특전은 언급하지 않음 · spacex 창립자는 nvidia가 '일관된 가격 책정에 대해 엄격하다'고 말함",
                   "source": "tomshardware.com",
                   "sourceClass": "authoritative-media",
                   "origin": "live-crawl",
@@ -5957,7 +5982,7 @@
             },
             "evidenceStream": [
               {
-                "title": "Elon Musk denies that SpaceXSI gets discounts from Nvidia on AI hardware",
+                "title": "Elon Musk는 SpaceXSI가 AI 하드웨어에 대해 Nvidia로부터 할인을 받는다는 사실을 부인 · CEO는 '우리는 다른 모든 사람과 동일한 가격을 지불하고 있습니다'라고 말하지만 다른 가능한 특전은 언급하지 않음",
                 "source": "tomshardware.com",
                 "sourceClass": "authoritative-media",
                 "url": "https://www.tomshardware.com/tech-industry/data-centers/elon-musk-denies-that-spacexsi-gets-discounts-from-nvidia-on-ai-hardware-were-paying-the-same-price-as-everyone-else-says-ceo-but-doesnt-address-other-possible-perks",
@@ -11409,8 +11434,9 @@
               "risingTwoWeeks": false,
               "latest": {
                 "id": "952703a66568a058b128",
-                "title": "Elon Musk denies that SpaceXSI gets discounts from Nvidia on AI hardware",
-                "text": "tomshardware.com aidemand elon musk denies that spacexsi gets discounts from nvidia on ai hardware the spacex founder says that nvidia is ‘rigorous about consistent pricing.’ elon musk denies that spacexsi gets discounts from nvidia on ai hardware",
+                "title": "Elon Musk는 SpaceXSI가 AI 하드웨어에 대해 Nvidia로부터 할인을 받는다는 사실을 부인 · CEO는 '우리는 다른 모든 사람과 동일한 가격을 지불하고 있습니다'라고 말하지만 다른 가능한 특전은 언급하지 않음",
+                "summary": "SpaceX 창립자는 Nvidia가 '일관된 가격 책정에 대해 엄격하다'고 말함",
+                "text": "tomshardware.com aidemand elon musk denies that spacexsi gets discounts from nvidia on ai hardware the spacex founder says that nvidia is ‘rigorous about consistent pricing.’ elon musk는 spacexsi가 ai 하드웨어에 대해 nvidia로부터 할인을 받는다는 사실을 부인 · ceo는 '우리는 다른 모든 사람과 동일한 가격을 지불하고 있습니다'라고 말하지만 다른 가능한 특전은 언급하지 않음 · spacex 창립자는 nvidia가 '일관된 가격 책정에 대해 엄격하다'고 말함",
                 "source": "tomshardware.com",
                 "sourceClass": "authoritative-media",
                 "origin": "live-crawl",
@@ -11560,7 +11586,7 @@
           },
           "evidenceStream": [
             {
-              "title": "Elon Musk denies that SpaceXSI gets discounts from Nvidia on AI hardware",
+              "title": "Elon Musk는 SpaceXSI가 AI 하드웨어에 대해 Nvidia로부터 할인을 받는다는 사실을 부인 · CEO는 '우리는 다른 모든 사람과 동일한 가격을 지불하고 있습니다'라고 말하지만 다른 가능한 특전은 언급하지 않음",
               "source": "tomshardware.com",
               "sourceClass": "authoritative-media",
               "url": "https://www.tomshardware.com/tech-industry/data-centers/elon-musk-denies-that-spacexsi-gets-discounts-from-nvidia-on-ai-hardware-were-paying-the-same-price-as-everyone-else-says-ceo-but-doesnt-address-other-possible-perks",
@@ -12937,9 +12963,9 @@
           },
           "servesAccounts": [],
           "buyingCriteria": [],
-          "mentions": 1,
-          "sourceCount": 1,
-          "officialEvidenceCount": 0,
+          "mentions": 5,
+          "sourceCount": 3,
+          "officialEvidenceCount": 5,
           "weekly": [
             {
               "week": "2026-11-09",
@@ -12967,11 +12993,11 @@
             },
             {
               "week": "2026-12-21",
-              "count": 0
+              "count": 1
             },
             {
               "week": "2026-12-28",
-              "count": 1
+              "count": 4
             }
           ],
           "painAxes": [
@@ -13264,11 +13290,12 @@
               "delta": 1,
               "risingTwoWeeks": false,
               "latest": {
-                "id": "2026-12-31:65",
+                "id": "5d477b5e44e2f20dfb3e",
                 "title": "NemesIIS 해결(CVE-2026-142748): 업그레이드 지침 및 Azure WAF ...",
-                "text": "techcommunity.microsoft.com addressing nemesiis (cve-2026-142748): upgrade guidance and azure waf ... on december 8, 2026, cve-2026-142748 , a critical remote code execution (rce) vulnerability affecting asp.net on .net framework, was publicly disclosed. under specific conditions, specially crafted characters in an http request path can inject attacker-controlled code into the source that asp.net generates during dynamic compilation, potentially allowing unauthenticated attackers to execute arbitrary code. nemesiis 해결(cve-2026-142748): 업그레이드 지침 및 azure waf ...",
+                "summary": "On December 8, 2026, CVE-2026-142748 , a critical remote code execution (RCE) vulnerability affecting ASP.NET on .NET Framework, was publicly disclosed. Under specific conditions, specially crafted characters in an HTTP request path can inject attacker-controlled code into the source that ASP.NET generates during dynamic compilation, potentially allowing unauthenticated attackers to execute arbitrary code",
+                "text": "techcommunity.microsoft.com aidemand addressing nemesiis (cve-2026-142748): upgrade guidance and azure waf ... on december 8, 2026, cve-2026-142748 , a critical remote code execution (rce) vulnerability affecting asp.net on .net framework, was publicly disclosed. under specific conditions, specially crafted characters in an http request path can inject attacker-controlled code into the source that asp.net generates during dynamic compilation, potentially allowing unauthenticated attackers to execute arbitrary code. nemesiis 해결(cve-2026-142748): 업그레이드 지침 및 azure waf ... on december 8, 2026, cve-2026-142748 , a critical remote code execution (rce) vulnerability affecting asp.net on .net framework, was publicly disclosed. under specific conditions, specially crafted characters in an http request path can inject attacker-controlled code into the source that asp.net generates during dynamic compilation, potentially allowing unauthenticated attackers to execute arbitrary code",
                 "source": "techcommunity.microsoft.com",
-                "sourceClass": "news",
+                "sourceClass": "official",
                 "origin": "live-crawl",
                 "url": "https://techcommunity.microsoft.com/blog/azurenetworksecurityblog/addressing-nemesiis-cve-2026-142748-upgrade-guidance-and-azure-waf-mitigations/4580359",
                 "date": "2026-12-31"
@@ -13418,9 +13445,30 @@
             {
               "title": "NemesIIS 해결(CVE-2026-142748): 업그레이드 지침 및 Azure WAF ...",
               "source": "techcommunity.microsoft.com",
-              "sourceClass": "news",
+              "sourceClass": "official",
               "url": "https://techcommunity.microsoft.com/blog/azurenetworksecurityblog/addressing-nemesiis-cve-2026-142748-upgrade-guidance-and-azure-waf-mitigations/4580359",
               "date": "2026-12-31"
+            },
+            {
+              "title": "How do I fix a high memory/ram issue windows 11 - Microsoft Q&A",
+              "source": "learn.microsoft.com",
+              "sourceClass": "official",
+              "url": "https://learn.microsoft.com/en-us/answers/questions/3969772/how-do-i-fix-a-high-memory-ram-issue-windows-11",
+              "date": "2026-12-31"
+            },
+            {
+              "title": "how to clear memory - Microsoft Q&A",
+              "source": "learn.microsoft.com",
+              "sourceClass": "official",
+              "url": "https://learn.microsoft.com/en-us/answers/questions/5763421/how-to-clear-memory",
+              "date": "2026-12-30"
+            },
+            {
+              "title": "All about computer memory | Microsoft Support",
+              "source": "support.microsoft.com",
+              "sourceClass": "official",
+              "url": "https://support.microsoft.com/en-us/windows/experience/compatibility/all-about-computer-memory",
+              "date": "2026-12-30"
             }
           ],
           "chipStage": "Region 배포",
@@ -16225,8 +16273,9 @@
               "risingTwoWeeks": false,
               "latest": {
                 "id": "952703a66568a058b128",
-                "title": "Elon Musk denies that SpaceXSI gets discounts from Nvidia on AI hardware",
-                "text": "tomshardware.com aidemand elon musk denies that spacexsi gets discounts from nvidia on ai hardware the spacex founder says that nvidia is ‘rigorous about consistent pricing.’ elon musk denies that spacexsi gets discounts from nvidia on ai hardware",
+                "title": "Elon Musk는 SpaceXSI가 AI 하드웨어에 대해 Nvidia로부터 할인을 받는다는 사실을 부인 · CEO는 '우리는 다른 모든 사람과 동일한 가격을 지불하고 있습니다'라고 말하지만 다른 가능한 특전은 언급하지 않음",
+                "summary": "SpaceX 창립자는 Nvidia가 '일관된 가격 책정에 대해 엄격하다'고 말함",
+                "text": "tomshardware.com aidemand elon musk denies that spacexsi gets discounts from nvidia on ai hardware the spacex founder says that nvidia is ‘rigorous about consistent pricing.’ elon musk는 spacexsi가 ai 하드웨어에 대해 nvidia로부터 할인을 받는다는 사실을 부인 · ceo는 '우리는 다른 모든 사람과 동일한 가격을 지불하고 있습니다'라고 말하지만 다른 가능한 특전은 언급하지 않음 · spacex 창립자는 nvidia가 '일관된 가격 책정에 대해 엄격하다'고 말함",
                 "source": "tomshardware.com",
                 "sourceClass": "authoritative-media",
                 "origin": "live-crawl",
@@ -16376,7 +16425,7 @@
           },
           "evidenceStream": [
             {
-              "title": "Elon Musk denies that SpaceXSI gets discounts from Nvidia on AI hardware",
+              "title": "Elon Musk는 SpaceXSI가 AI 하드웨어에 대해 Nvidia로부터 할인을 받는다는 사실을 부인 · CEO는 '우리는 다른 모든 사람과 동일한 가격을 지불하고 있습니다'라고 말하지만 다른 가능한 특전은 언급하지 않음",
               "source": "tomshardware.com",
               "sourceClass": "authoritative-media",
               "url": "https://www.tomshardware.com/tech-industry/data-centers/elon-musk-denies-that-spacexsi-gets-discounts-from-nvidia-on-ai-hardware-were-paying-the-same-price-as-everyone-else-says-ceo-but-doesnt-address-other-possible-perks",
@@ -16520,8 +16569,8 @@
           },
           "servesAccounts": [],
           "buyingCriteria": [],
-          "mentions": 2,
-          "sourceCount": 1,
+          "mentions": 3,
+          "sourceCount": 2,
           "officialEvidenceCount": 0,
           "weekly": [
             {
@@ -16554,7 +16603,7 @@
             },
             {
               "week": "2026-12-28",
-              "count": 2
+              "count": 3
             }
           ],
           "painAxes": [
@@ -17011,6 +17060,13 @@
               "sourceClass": "authoritative-media",
               "url": "https://technews.tw/2026/12/31/the-cheap-smartphone-is-dead",
               "date": "2026-12-31"
+            },
+            {
+              "title": "Pentagon removes Chinese RAM manufacturer CXMT from its blacklist",
+              "source": "engadget.com",
+              "sourceClass": "general-media",
+              "url": "https://www.engadget.com/2358525/pentagon-removes-cxmt-blacklist",
+              "date": "2026-12-29"
             }
           ],
           "chipStage": "공식 인프라 공개",
@@ -20449,8 +20505,8 @@
             "source": "TSMC 3DFabric",
             "url": "https://3dfabric.tsmc.com/english/dedicatedFoundry/technology/3DFabric.htm"
           },
-          "mentions": 1,
-          "sourceCount": 1,
+          "mentions": 0,
+          "sourceCount": 0,
           "officialEvidenceCount": 0,
           "weekly": [
             {
@@ -20483,69 +20539,10 @@
             },
             {
               "week": "2026-12-28",
-              "count": 1
+              "count": 0
             }
           ],
           "painAxes": [
-            {
-              "id": "package-foundry",
-              "index": "4",
-              "label": "패키징·파운드리",
-              "accent": "#B48E46",
-              "productIds": [
-                "custom-hbm"
-              ],
-              "mentions": 1,
-              "sourceCount": 1,
-              "weekly": [
-                {
-                  "week": "2026-11-09",
-                  "count": 0
-                },
-                {
-                  "week": "2026-11-16",
-                  "count": 0
-                },
-                {
-                  "week": "2026-11-23",
-                  "count": 0
-                },
-                {
-                  "week": "2026-11-30",
-                  "count": 0
-                },
-                {
-                  "week": "2026-12-07",
-                  "count": 0
-                },
-                {
-                  "week": "2026-12-14",
-                  "count": 0
-                },
-                {
-                  "week": "2026-12-21",
-                  "count": 0
-                },
-                {
-                  "week": "2026-12-28",
-                  "count": 1
-                }
-              ],
-              "trend": "up",
-              "delta": 1,
-              "risingTwoWeeks": false,
-              "latest": {
-                "id": "87443900dfd3f13ac48d",
-                "title": "AI는 1,090억 달러 규모의 파운드리 붐을 일으키고 있지만 업계에 대한 TSMC의 지배력은 더욱 강화될 뿐",
-                "summary": "AI 붐의 도래는 점점 더 다양해지는 기술 요구 사항을 통해 반도체 산업을 발전시켰고, 고급 노드 제조의 기존 매개변수를 넘어서 글로벌 기술 환경의 경쟁 역학을 재편",
-                "text": "digitimes.com aidemand ai fuels a us$109 billion foundry boom, yet tsmc's grip on the industry only tightens the advent of the ai boom has propelled the semiconductor industry forward through an increasingly diversified set of technological requirements, reshaping the competitive dynamics of the global technology landscape beyond the conventional parameters of advanced-node manufacturing. ai는 1,090억 달러 규모의 파운드리 붐을 일으키고 있지만 업계에 대한 tsmc의 지배력은 더욱 강화될 뿐 · ai 붐의 도래는 점점 더 다양해지는 기술 요구 사항을 통해 반도체 산업을 발전시켰고, 고급 노드 제조의 기존 매개변수를 넘어서 글로벌 기술 환경의 경쟁 역학을 재편",
-                "source": "digitimes.com",
-                "sourceClass": "authoritative-media",
-                "origin": "live-crawl",
-                "url": "https://www.digitimes.com/news/a20261230vl209/tsmc-manufacturing-revenue-commercial-industrial.html",
-                "date": "2026-12-30"
-              }
-            },
             {
               "id": "bandwidth",
               "index": "1",
@@ -20651,6 +20648,54 @@
               "accent": "#30A59D",
               "productIds": [
                 "ai-d-o"
+              ],
+              "mentions": 0,
+              "sourceCount": 0,
+              "weekly": [
+                {
+                  "week": "2026-11-09",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-16",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-23",
+                  "count": 0
+                },
+                {
+                  "week": "2026-11-30",
+                  "count": 0
+                },
+                {
+                  "week": "2026-12-07",
+                  "count": 0
+                },
+                {
+                  "week": "2026-12-14",
+                  "count": 0
+                },
+                {
+                  "week": "2026-12-21",
+                  "count": 0
+                },
+                {
+                  "week": "2026-12-28",
+                  "count": 0
+                }
+              ],
+              "trend": "flat",
+              "delta": 0,
+              "risingTwoWeeks": false
+            },
+            {
+              "id": "package-foundry",
+              "index": "4",
+              "label": "패키징·파운드리",
+              "accent": "#B48E46",
+              "productIds": [
+                "custom-hbm"
               ],
               "mentions": 0,
               "sourceCount": 0,
@@ -20927,15 +20972,7 @@
             "status": "insufficient",
             "generations": []
           },
-          "evidenceStream": [
-            {
-              "title": "AI는 1,090억 달러 규모의 파운드리 붐을 일으키고 있지만 업계에 대한 TSMC의 지배력은 더욱 강화될 뿐",
-              "source": "digitimes.com",
-              "sourceClass": "authoritative-media",
-              "url": "https://www.digitimes.com/news/a20261230vl209/tsmc-manufacturing-revenue-commercial-industrial.html",
-              "date": "2026-12-30"
-            }
-          ],
+          "evidenceStream": [],
           "chipStage": "공식 플랫폼",
           "chipPortfolio": [],
           "stageLedger": {
@@ -22517,7 +22554,7 @@
       "competitiveDynamics": {
         "eyebrow": "COMPETITIVE DYNAMICS · VALUE CHAIN",
         "description": "AI 수요 → 가속기 → ASIC → 파운드리·패키징 → 네트워크 → 메모리 → OEM/ODM · 공식 원문 관계만",
-        "updatedAt": "2026-12-31T14:01:48.853Z",
+        "updatedAt": "2026-12-31T19:57:20.680Z",
         "defaultView": "skhynixVerified",
         "views": {
           "skhynixVerified": {
@@ -23217,11 +23254,11 @@
                 "latestSignal": {
                   "title": "NemesIIS 해결(CVE-2026-142748): 업그레이드 지침 및 Azure WAF ...",
                   "source": "techcommunity.microsoft.com",
-                  "sourceClass": "news",
+                  "sourceClass": "official",
                   "url": "https://techcommunity.microsoft.com/blog/azurenetworksecurityblog/addressing-nemesiis-cve-2026-142748-upgrade-guidance-and-azure-waf-mitigations/4580359",
                   "date": "2026-12-31"
                 },
-                "evidenceCount": 1,
+                "evidenceCount": 4,
                 "accent": "#3085A5",
                 "logo": "https://www.google.com/s2/favicons?domain_url=https%3A%2F%2Fmicrosoft.com&sz=128",
                 "source": {
@@ -23422,7 +23459,7 @@
                 "demandClass": "multi-platform-ai-lab",
                 "servesAccounts": [],
                 "latestSignal": {
-                  "title": "Elon Musk denies that SpaceXSI gets discounts from Nvidia on AI hardware",
+                  "title": "Elon Musk는 SpaceXSI가 AI 하드웨어에 대해 Nvidia로부터 할인을 받는다는 사실을 부인 · CEO는 '우리는 다른 모든 사람과 동일한 가격을 지불하고 있습니다'라고 말하지만 다른 가능한 특전은 언급하지 않음",
                   "source": "tomshardware.com",
                   "sourceClass": "authoritative-media",
                   "url": "https://www.tomshardware.com/tech-industry/data-centers/elon-musk-denies-that-spacexsi-gets-discounts-from-nvidia-on-ai-hardware-were-paying-the-same-price-as-everyone-else-says-ceo-but-doesnt-address-other-possible-perks",
@@ -23500,7 +23537,7 @@
                   "url": "https://technews.tw/2026/12/31/apple-accepts-samsung-dram-price-hike-ai-costs",
                   "date": "2026-12-31"
                 },
-                "evidenceCount": 2,
+                "evidenceCount": 3,
                 "accent": "#647785",
                 "logo": "https://www.google.com/s2/favicons?domain_url=https%3A%2F%2Fapple.com&sz=128",
                 "source": {
@@ -23681,7 +23718,7 @@
                 "demandClass": "gpu",
                 "servesAccounts": [],
                 "latestSignal": {
-                  "title": "Elon Musk denies that SpaceXSI gets discounts from Nvidia on AI hardware",
+                  "title": "Elon Musk는 SpaceXSI가 AI 하드웨어에 대해 Nvidia로부터 할인을 받는다는 사실을 부인 · CEO는 '우리는 다른 모든 사람과 동일한 가격을 지불하고 있습니다'라고 말하지만 다른 가능한 특전은 언급하지 않음",
                   "source": "tomshardware.com",
                   "sourceClass": "authoritative-media",
                   "url": "https://www.tomshardware.com/tech-industry/data-centers/elon-musk-denies-that-spacexsi-gets-discounts-from-nvidia-on-ai-hardware-were-paying-the-same-price-as-everyone-else-says-ceo-but-doesnt-address-other-possible-perks",
@@ -23959,14 +23996,7 @@
                   "Broadcom",
                   "Marvell"
                 ],
-                "latestSignal": {
-                  "title": "AI는 1,090억 달러 규모의 파운드리 붐을 일으키고 있지만 업계에 대한 TSMC의 지배력은 더욱 강화될 뿐",
-                  "source": "digitimes.com",
-                  "sourceClass": "authoritative-media",
-                  "url": "https://www.digitimes.com/news/a20261230vl209/tsmc-manufacturing-revenue-commercial-industrial.html",
-                  "date": "2026-12-30"
-                },
-                "evidenceCount": 1,
+                "evidenceCount": 0,
                 "accent": "#647785",
                 "logo": "https://www.google.com/s2/favicons?domain_url=https%3A%2F%2Ftsmc.com&sz=128",
                 "source": {
@@ -24570,7 +24600,7 @@
             "demandClass": "gpu",
             "servesAccounts": [],
             "latestSignal": {
-              "title": "Elon Musk denies that SpaceXSI gets discounts from Nvidia on AI hardware",
+              "title": "Elon Musk는 SpaceXSI가 AI 하드웨어에 대해 Nvidia로부터 할인을 받는다는 사실을 부인 · CEO는 '우리는 다른 모든 사람과 동일한 가격을 지불하고 있습니다'라고 말하지만 다른 가능한 특전은 언급하지 않음",
               "source": "tomshardware.com",
               "sourceClass": "authoritative-media",
               "url": "https://www.tomshardware.com/tech-industry/data-centers/elon-musk-denies-that-spacexsi-gets-discounts-from-nvidia-on-ai-hardware-were-paying-the-same-price-as-everyone-else-says-ceo-but-doesnt-address-other-possible-perks",
@@ -24717,11 +24747,11 @@
             "latestSignal": {
               "title": "NemesIIS 해결(CVE-2026-142748): 업그레이드 지침 및 Azure WAF ...",
               "source": "techcommunity.microsoft.com",
-              "sourceClass": "news",
+              "sourceClass": "official",
               "url": "https://techcommunity.microsoft.com/blog/azurenetworksecurityblog/addressing-nemesiis-cve-2026-142748-upgrade-guidance-and-azure-waf-mitigations/4580359",
               "date": "2026-12-31"
             },
-            "evidenceCount": 1,
+            "evidenceCount": 4,
             "accent": "#3085A5",
             "logo": "https://www.google.com/s2/favicons?domain_url=https%3A%2F%2Fmicrosoft.com&sz=128",
             "source": {
@@ -24922,7 +24952,7 @@
             "demandClass": "multi-platform-ai-lab",
             "servesAccounts": [],
             "latestSignal": {
-              "title": "Elon Musk denies that SpaceXSI gets discounts from Nvidia on AI hardware",
+              "title": "Elon Musk는 SpaceXSI가 AI 하드웨어에 대해 Nvidia로부터 할인을 받는다는 사실을 부인 · CEO는 '우리는 다른 모든 사람과 동일한 가격을 지불하고 있습니다'라고 말하지만 다른 가능한 특전은 언급하지 않음",
               "source": "tomshardware.com",
               "sourceClass": "authoritative-media",
               "url": "https://www.tomshardware.com/tech-industry/data-centers/elon-musk-denies-that-spacexsi-gets-discounts-from-nvidia-on-ai-hardware-were-paying-the-same-price-as-everyone-else-says-ceo-but-doesnt-address-other-possible-perks",
@@ -25000,7 +25030,7 @@
               "url": "https://technews.tw/2026/12/31/apple-accepts-samsung-dram-price-hike-ai-costs",
               "date": "2026-12-31"
             },
-            "evidenceCount": 2,
+            "evidenceCount": 3,
             "accent": "#647785",
             "logo": "https://www.google.com/s2/favicons?domain_url=https%3A%2F%2Fapple.com&sz=128",
             "source": {
@@ -25309,14 +25339,7 @@
               "Broadcom",
               "Marvell"
             ],
-            "latestSignal": {
-              "title": "AI는 1,090억 달러 규모의 파운드리 붐을 일으키고 있지만 업계에 대한 TSMC의 지배력은 더욱 강화될 뿐",
-              "source": "digitimes.com",
-              "sourceClass": "authoritative-media",
-              "url": "https://www.digitimes.com/news/a20261230vl209/tsmc-manufacturing-revenue-commercial-industrial.html",
-              "date": "2026-12-30"
-            },
-            "evidenceCount": 1,
+            "evidenceCount": 0,
             "accent": "#647785",
             "logo": "https://www.google.com/s2/favicons?domain_url=https%3A%2F%2Ftsmc.com&sz=128",
             "source": {
@@ -26120,7 +26143,7 @@
             "sourceClass": "official",
             "evidenceGrade": "OFFICIAL",
             "effectiveAt": "2025-10-01",
-            "ageMonths": 14,
+            "ageMonths": 15,
             "freshnessBand": "recent",
             "status": "공식 전략 파트너십·LOI",
             "source": {
@@ -26147,7 +26170,7 @@
             "sourceClass": "official",
             "evidenceGrade": "OFFICIAL",
             "effectiveAt": "2025-10-01",
-            "ageMonths": 14,
+            "ageMonths": 15,
             "freshnessBand": "recent",
             "status": "공식 전략 파트너십·LOI",
             "source": {
@@ -27477,7 +27500,7 @@
             "sourceClass": "official",
             "evidenceGrade": "OFFICIAL",
             "effectiveAt": "2025-10-01",
-            "ageMonths": 14,
+            "ageMonths": 15,
             "freshnessBand": "recent",
             "status": "공식 시스템 실증",
             "source": {
@@ -27889,8 +27912,9 @@
               "risingTwoWeeks": false,
               "latest": {
                 "id": "952703a66568a058b128",
-                "title": "Elon Musk denies that SpaceXSI gets discounts from Nvidia on AI hardware",
-                "text": "tomshardware.com aidemand elon musk denies that spacexsi gets discounts from nvidia on ai hardware the spacex founder says that nvidia is ‘rigorous about consistent pricing.’ elon musk denies that spacexsi gets discounts from nvidia on ai hardware",
+                "title": "Elon Musk는 SpaceXSI가 AI 하드웨어에 대해 Nvidia로부터 할인을 받는다는 사실을 부인 · CEO는 '우리는 다른 모든 사람과 동일한 가격을 지불하고 있습니다'라고 말하지만 다른 가능한 특전은 언급하지 않음",
+                "summary": "SpaceX 창립자는 Nvidia가 '일관된 가격 책정에 대해 엄격하다'고 말함",
+                "text": "tomshardware.com aidemand elon musk denies that spacexsi gets discounts from nvidia on ai hardware the spacex founder says that nvidia is ‘rigorous about consistent pricing.’ elon musk는 spacexsi가 ai 하드웨어에 대해 nvidia로부터 할인을 받는다는 사실을 부인 · ceo는 '우리는 다른 모든 사람과 동일한 가격을 지불하고 있습니다'라고 말하지만 다른 가능한 특전은 언급하지 않음 · spacex 창립자는 nvidia가 '일관된 가격 책정에 대해 엄격하다'고 말함",
                 "source": "tomshardware.com",
                 "sourceClass": "authoritative-media",
                 "origin": "live-crawl",
@@ -27909,7 +27933,7 @@
           "whatChanged": [],
           "evidence": [
             {
-              "title": "Elon Musk denies that SpaceXSI gets discounts from Nvidia on AI hardware",
+              "title": "Elon Musk는 SpaceXSI가 AI 하드웨어에 대해 Nvidia로부터 할인을 받는다는 사실을 부인 · CEO는 '우리는 다른 모든 사람과 동일한 가격을 지불하고 있습니다'라고 말하지만 다른 가능한 특전은 언급하지 않음",
               "source": "tomshardware.com",
               "sourceClass": "authoritative-media",
               "url": "https://www.tomshardware.com/tech-industry/data-centers/elon-musk-denies-that-spacexsi-gets-discounts-from-nvidia-on-ai-hardware-were-paying-the-same-price-as-everyone-else-says-ceo-but-doesnt-address-other-possible-perks",
@@ -28030,11 +28054,12 @@
               "delta": 1,
               "risingTwoWeeks": false,
               "latest": {
-                "id": "2026-12-31:65",
+                "id": "5d477b5e44e2f20dfb3e",
                 "title": "NemesIIS 해결(CVE-2026-142748): 업그레이드 지침 및 Azure WAF ...",
-                "text": "techcommunity.microsoft.com addressing nemesiis (cve-2026-142748): upgrade guidance and azure waf ... on december 8, 2026, cve-2026-142748 , a critical remote code execution (rce) vulnerability affecting asp.net on .net framework, was publicly disclosed. under specific conditions, specially crafted characters in an http request path can inject attacker-controlled code into the source that asp.net generates during dynamic compilation, potentially allowing unauthenticated attackers to execute arbitrary code. nemesiis 해결(cve-2026-142748): 업그레이드 지침 및 azure waf ...",
+                "summary": "On December 8, 2026, CVE-2026-142748 , a critical remote code execution (RCE) vulnerability affecting ASP.NET on .NET Framework, was publicly disclosed. Under specific conditions, specially crafted characters in an HTTP request path can inject attacker-controlled code into the source that ASP.NET generates during dynamic compilation, potentially allowing unauthenticated attackers to execute arbitrary code",
+                "text": "techcommunity.microsoft.com aidemand addressing nemesiis (cve-2026-142748): upgrade guidance and azure waf ... on december 8, 2026, cve-2026-142748 , a critical remote code execution (rce) vulnerability affecting asp.net on .net framework, was publicly disclosed. under specific conditions, specially crafted characters in an http request path can inject attacker-controlled code into the source that asp.net generates during dynamic compilation, potentially allowing unauthenticated attackers to execute arbitrary code. nemesiis 해결(cve-2026-142748): 업그레이드 지침 및 azure waf ... on december 8, 2026, cve-2026-142748 , a critical remote code execution (rce) vulnerability affecting asp.net on .net framework, was publicly disclosed. under specific conditions, specially crafted characters in an http request path can inject attacker-controlled code into the source that asp.net generates during dynamic compilation, potentially allowing unauthenticated attackers to execute arbitrary code",
                 "source": "techcommunity.microsoft.com",
-                "sourceClass": "news",
+                "sourceClass": "official",
                 "origin": "live-crawl",
                 "url": "https://techcommunity.microsoft.com/blog/azurenetworksecurityblog/addressing-nemesiis-cve-2026-142748-upgrade-guidance-and-azure-waf-mitigations/4580359",
                 "date": "2026-12-31"
@@ -28053,9 +28078,30 @@
             {
               "title": "NemesIIS 해결(CVE-2026-142748): 업그레이드 지침 및 Azure WAF ...",
               "source": "techcommunity.microsoft.com",
-              "sourceClass": "news",
+              "sourceClass": "official",
               "url": "https://techcommunity.microsoft.com/blog/azurenetworksecurityblog/addressing-nemesiis-cve-2026-142748-upgrade-guidance-and-azure-waf-mitigations/4580359",
               "date": "2026-12-31"
+            },
+            {
+              "title": "How do I fix a high memory/ram issue windows 11 - Microsoft Q&A",
+              "source": "learn.microsoft.com",
+              "sourceClass": "official",
+              "url": "https://learn.microsoft.com/en-us/answers/questions/3969772/how-do-i-fix-a-high-memory-ram-issue-windows-11",
+              "date": "2026-12-31"
+            },
+            {
+              "title": "how to clear memory - Microsoft Q&A",
+              "source": "learn.microsoft.com",
+              "sourceClass": "official",
+              "url": "https://learn.microsoft.com/en-us/answers/questions/5763421/how-to-clear-memory",
+              "date": "2026-12-30"
+            },
+            {
+              "title": "All about computer memory | Microsoft Support",
+              "source": "support.microsoft.com",
+              "sourceClass": "official",
+              "url": "https://support.microsoft.com/en-us/windows/experience/compatibility/all-about-computer-memory",
+              "date": "2026-12-30"
             }
           ]
         },
@@ -28180,8 +28226,9 @@
               "risingTwoWeeks": false,
               "latest": {
                 "id": "952703a66568a058b128",
-                "title": "Elon Musk denies that SpaceXSI gets discounts from Nvidia on AI hardware",
-                "text": "tomshardware.com aidemand elon musk denies that spacexsi gets discounts from nvidia on ai hardware the spacex founder says that nvidia is ‘rigorous about consistent pricing.’ elon musk denies that spacexsi gets discounts from nvidia on ai hardware",
+                "title": "Elon Musk는 SpaceXSI가 AI 하드웨어에 대해 Nvidia로부터 할인을 받는다는 사실을 부인 · CEO는 '우리는 다른 모든 사람과 동일한 가격을 지불하고 있습니다'라고 말하지만 다른 가능한 특전은 언급하지 않음",
+                "summary": "SpaceX 창립자는 Nvidia가 '일관된 가격 책정에 대해 엄격하다'고 말함",
+                "text": "tomshardware.com aidemand elon musk denies that spacexsi gets discounts from nvidia on ai hardware the spacex founder says that nvidia is ‘rigorous about consistent pricing.’ elon musk는 spacexsi가 ai 하드웨어에 대해 nvidia로부터 할인을 받는다는 사실을 부인 · ceo는 '우리는 다른 모든 사람과 동일한 가격을 지불하고 있습니다'라고 말하지만 다른 가능한 특전은 언급하지 않음 · spacex 창립자는 nvidia가 '일관된 가격 책정에 대해 엄격하다'고 말함",
                 "source": "tomshardware.com",
                 "sourceClass": "authoritative-media",
                 "origin": "live-crawl",
@@ -28200,7 +28247,7 @@
           "whatChanged": [],
           "evidence": [
             {
-              "title": "Elon Musk denies that SpaceXSI gets discounts from Nvidia on AI hardware",
+              "title": "Elon Musk는 SpaceXSI가 AI 하드웨어에 대해 Nvidia로부터 할인을 받는다는 사실을 부인 · CEO는 '우리는 다른 모든 사람과 동일한 가격을 지불하고 있습니다'라고 말하지만 다른 가능한 특전은 언급하지 않음",
               "source": "tomshardware.com",
               "sourceClass": "authoritative-media",
               "url": "https://www.tomshardware.com/tech-industry/data-centers/elon-musk-denies-that-spacexsi-gets-discounts-from-nvidia-on-ai-hardware-were-paying-the-same-price-as-everyone-else-says-ceo-but-doesnt-address-other-possible-perks",
@@ -28293,6 +28340,13 @@
               "sourceClass": "authoritative-media",
               "url": "https://technews.tw/2026/12/31/the-cheap-smartphone-is-dead",
               "date": "2026-12-31"
+            },
+            {
+              "title": "Pentagon removes Chinese RAM manufacturer CXMT from its blacklist",
+              "source": "engadget.com",
+              "sourceClass": "general-media",
+              "url": "https://www.engadget.com/2358525/pentagon-removes-cxmt-blacklist",
+              "date": "2026-12-29"
             }
           ]
         },
@@ -28899,8 +28953,9 @@
               "risingTwoWeeks": false,
               "latest": {
                 "id": "952703a66568a058b128",
-                "title": "Elon Musk denies that SpaceXSI gets discounts from Nvidia on AI hardware",
-                "text": "tomshardware.com aidemand elon musk denies that spacexsi gets discounts from nvidia on ai hardware the spacex founder says that nvidia is ‘rigorous about consistent pricing.’ elon musk denies that spacexsi gets discounts from nvidia on ai hardware",
+                "title": "Elon Musk는 SpaceXSI가 AI 하드웨어에 대해 Nvidia로부터 할인을 받는다는 사실을 부인 · CEO는 '우리는 다른 모든 사람과 동일한 가격을 지불하고 있습니다'라고 말하지만 다른 가능한 특전은 언급하지 않음",
+                "summary": "SpaceX 창립자는 Nvidia가 '일관된 가격 책정에 대해 엄격하다'고 말함",
+                "text": "tomshardware.com aidemand elon musk denies that spacexsi gets discounts from nvidia on ai hardware the spacex founder says that nvidia is ‘rigorous about consistent pricing.’ elon musk는 spacexsi가 ai 하드웨어에 대해 nvidia로부터 할인을 받는다는 사실을 부인 · ceo는 '우리는 다른 모든 사람과 동일한 가격을 지불하고 있습니다'라고 말하지만 다른 가능한 특전은 언급하지 않음 · spacex 창립자는 nvidia가 '일관된 가격 책정에 대해 엄격하다'고 말함",
                 "source": "tomshardware.com",
                 "sourceClass": "authoritative-media",
                 "origin": "live-crawl",
@@ -29050,7 +29105,7 @@
           },
           "evidenceStream": [
             {
-              "title": "Elon Musk denies that SpaceXSI gets discounts from Nvidia on AI hardware",
+              "title": "Elon Musk는 SpaceXSI가 AI 하드웨어에 대해 Nvidia로부터 할인을 받는다는 사실을 부인 · CEO는 '우리는 다른 모든 사람과 동일한 가격을 지불하고 있습니다'라고 말하지만 다른 가능한 특전은 언급하지 않음",
               "source": "tomshardware.com",
               "sourceClass": "authoritative-media",
               "url": "https://www.tomshardware.com/tech-industry/data-centers/elon-musk-denies-that-spacexsi-gets-discounts-from-nvidia-on-ai-hardware-were-paying-the-same-price-as-everyone-else-says-ceo-but-doesnt-address-other-possible-perks",
@@ -30427,9 +30482,9 @@
           },
           "servesAccounts": [],
           "buyingCriteria": [],
-          "mentions": 1,
-          "sourceCount": 1,
-          "officialEvidenceCount": 0,
+          "mentions": 5,
+          "sourceCount": 3,
+          "officialEvidenceCount": 5,
           "weekly": [
             {
               "week": "2026-11-09",
@@ -30457,11 +30512,11 @@
             },
             {
               "week": "2026-12-21",
-              "count": 0
+              "count": 1
             },
             {
               "week": "2026-12-28",
-              "count": 1
+              "count": 4
             }
           ],
           "painAxes": [
@@ -30754,11 +30809,12 @@
               "delta": 1,
               "risingTwoWeeks": false,
               "latest": {
-                "id": "2026-12-31:65",
+                "id": "5d477b5e44e2f20dfb3e",
                 "title": "NemesIIS 해결(CVE-2026-142748): 업그레이드 지침 및 Azure WAF ...",
-                "text": "techcommunity.microsoft.com addressing nemesiis (cve-2026-142748): upgrade guidance and azure waf ... on december 8, 2026, cve-2026-142748 , a critical remote code execution (rce) vulnerability affecting asp.net on .net framework, was publicly disclosed. under specific conditions, specially crafted characters in an http request path can inject attacker-controlled code into the source that asp.net generates during dynamic compilation, potentially allowing unauthenticated attackers to execute arbitrary code. nemesiis 해결(cve-2026-142748): 업그레이드 지침 및 azure waf ...",
+                "summary": "On December 8, 2026, CVE-2026-142748 , a critical remote code execution (RCE) vulnerability affecting ASP.NET on .NET Framework, was publicly disclosed. Under specific conditions, specially crafted characters in an HTTP request path can inject attacker-controlled code into the source that ASP.NET generates during dynamic compilation, potentially allowing unauthenticated attackers to execute arbitrary code",
+                "text": "techcommunity.microsoft.com aidemand addressing nemesiis (cve-2026-142748): upgrade guidance and azure waf ... on december 8, 2026, cve-2026-142748 , a critical remote code execution (rce) vulnerability affecting asp.net on .net framework, was publicly disclosed. under specific conditions, specially crafted characters in an http request path can inject attacker-controlled code into the source that asp.net generates during dynamic compilation, potentially allowing unauthenticated attackers to execute arbitrary code. nemesiis 해결(cve-2026-142748): 업그레이드 지침 및 azure waf ... on december 8, 2026, cve-2026-142748 , a critical remote code execution (rce) vulnerability affecting asp.net on .net framework, was publicly disclosed. under specific conditions, specially crafted characters in an http request path can inject attacker-controlled code into the source that asp.net generates during dynamic compilation, potentially allowing unauthenticated attackers to execute arbitrary code",
                 "source": "techcommunity.microsoft.com",
-                "sourceClass": "news",
+                "sourceClass": "official",
                 "origin": "live-crawl",
                 "url": "https://techcommunity.microsoft.com/blog/azurenetworksecurityblog/addressing-nemesiis-cve-2026-142748-upgrade-guidance-and-azure-waf-mitigations/4580359",
                 "date": "2026-12-31"
@@ -30908,9 +30964,30 @@
             {
               "title": "NemesIIS 해결(CVE-2026-142748): 업그레이드 지침 및 Azure WAF ...",
               "source": "techcommunity.microsoft.com",
-              "sourceClass": "news",
+              "sourceClass": "official",
               "url": "https://techcommunity.microsoft.com/blog/azurenetworksecurityblog/addressing-nemesiis-cve-2026-142748-upgrade-guidance-and-azure-waf-mitigations/4580359",
               "date": "2026-12-31"
+            },
+            {
+              "title": "How do I fix a high memory/ram issue windows 11 - Microsoft Q&A",
+              "source": "learn.microsoft.com",
+              "sourceClass": "official",
+              "url": "https://learn.microsoft.com/en-us/answers/questions/3969772/how-do-i-fix-a-high-memory-ram-issue-windows-11",
+              "date": "2026-12-31"
+            },
+            {
+              "title": "how to clear memory - Microsoft Q&A",
+              "source": "learn.microsoft.com",
+              "sourceClass": "official",
+              "url": "https://learn.microsoft.com/en-us/answers/questions/5763421/how-to-clear-memory",
+              "date": "2026-12-30"
+            },
+            {
+              "title": "All about computer memory | Microsoft Support",
+              "source": "support.microsoft.com",
+              "sourceClass": "official",
+              "url": "https://support.microsoft.com/en-us/windows/experience/compatibility/all-about-computer-memory",
+              "date": "2026-12-30"
             }
           ],
           "chipStage": "Region 배포",
@@ -33715,8 +33792,9 @@
               "risingTwoWeeks": false,
               "latest": {
                 "id": "952703a66568a058b128",
-                "title": "Elon Musk denies that SpaceXSI gets discounts from Nvidia on AI hardware",
-                "text": "tomshardware.com aidemand elon musk denies that spacexsi gets discounts from nvidia on ai hardware the spacex founder says that nvidia is ‘rigorous about consistent pricing.’ elon musk denies that spacexsi gets discounts from nvidia on ai hardware",
+                "title": "Elon Musk는 SpaceXSI가 AI 하드웨어에 대해 Nvidia로부터 할인을 받는다는 사실을 부인 · CEO는 '우리는 다른 모든 사람과 동일한 가격을 지불하고 있습니다'라고 말하지만 다른 가능한 특전은 언급하지 않음",
+                "summary": "SpaceX 창립자는 Nvidia가 '일관된 가격 책정에 대해 엄격하다'고 말함",
+                "text": "tomshardware.com aidemand elon musk denies that spacexsi gets discounts from nvidia on ai hardware the spacex founder says that nvidia is ‘rigorous about consistent pricing.’ elon musk는 spacexsi가 ai 하드웨어에 대해 nvidia로부터 할인을 받는다는 사실을 부인 · ceo는 '우리는 다른 모든 사람과 동일한 가격을 지불하고 있습니다'라고 말하지만 다른 가능한 특전은 언급하지 않음 · spacex 창립자는 nvidia가 '일관된 가격 책정에 대해 엄격하다'고 말함",
                 "source": "tomshardware.com",
                 "sourceClass": "authoritative-media",
                 "origin": "live-crawl",
@@ -33866,7 +33944,7 @@
           },
           "evidenceStream": [
             {
-              "title": "Elon Musk denies that SpaceXSI gets discounts from Nvidia on AI hardware",
+              "title": "Elon Musk는 SpaceXSI가 AI 하드웨어에 대해 Nvidia로부터 할인을 받는다는 사실을 부인 · CEO는 '우리는 다른 모든 사람과 동일한 가격을 지불하고 있습니다'라고 말하지만 다른 가능한 특전은 언급하지 않음",
               "source": "tomshardware.com",
               "sourceClass": "authoritative-media",
               "url": "https://www.tomshardware.com/tech-industry/data-centers/elon-musk-denies-that-spacexsi-gets-discounts-from-nvidia-on-ai-hardware-were-paying-the-same-price-as-everyone-else-says-ceo-but-doesnt-address-other-possible-perks",
@@ -34010,8 +34088,8 @@
           },
           "servesAccounts": [],
           "buyingCriteria": [],
-          "mentions": 2,
-          "sourceCount": 1,
+          "mentions": 3,
+          "sourceCount": 2,
           "officialEvidenceCount": 0,
           "weekly": [
             {
@@ -34044,7 +34122,7 @@
             },
             {
               "week": "2026-12-28",
-              "count": 2
+              "count": 3
             }
           ],
           "painAxes": [
@@ -34501,6 +34579,13 @@
               "sourceClass": "authoritative-media",
               "url": "https://technews.tw/2026/12/31/the-cheap-smartphone-is-dead",
               "date": "2026-12-31"
+            },
+            {
+              "title": "Pentagon removes Chinese RAM manufacturer CXMT from its blacklist",
+              "source": "engadget.com",
+              "sourceClass": "general-media",
+              "url": "https://www.engadget.com/2358525/pentagon-removes-cxmt-blacklist",
+              "date": "2026-12-29"
             }
           ],
           "chipStage": "공식 인프라 공개",
@@ -38858,7 +38943,7 @@
             "minMentions": 2,
             "minSources": 2
           },
-          "mentions": 3,
+          "mentions": 2,
           "sourceCount": 1,
           "weekly": [
             {
@@ -38891,19 +38976,19 @@
             },
             {
               "week": "2026-12-28",
-              "count": 1
+              "count": 0
             }
           ],
           "latest": {
-            "id": "e0ead270dd4a27a83e7a",
-            "title": "미국, 해외 공급업체에 의존하는 중국의 첨단 패키징재에 대한 제재",
-            "summary": "The US Congress passed the Export Controls Modernization Act of 2026 on December 21, incorporating provisions of the Multilateral Alignment of Technology Controls on Hardware (MATCH) Act. The legislation explicitly includes advanced packaging equipment such as through-silicon via (TSV) deposition and etching, hybrid bonding, and thermocompression bonding (TCB) systems in a statutory review of critical semiconductor manufacturing equipment for the first time",
-            "text": "digitimes.com equipment us curbs on china's advanced packaging hinge on foreign suppliers the us congress passed the export controls modernization act of 2026 on december 21, incorporating provisions of the multilateral alignment of technology controls on hardware (match) act. the legislation explicitly includes advanced packaging equipment such as through-silicon via (tsv) deposition and etching, hybrid bonding, and thermocompression bonding (tcb) systems in a statutory review of critical semiconductor manufacturing equipment for the first time. 미국, 해외 공급업체에 의존하는 중국의 첨단 패키징재에 대한 제재 the us congress passed the export controls modernization act of 2026 on december 21, incorporating provisions of the multilateral alignment of technology controls on hardware (match) act. the legislation explicitly includes advanced packaging equipment such as through-silicon via (tsv) deposition and etching, hybrid bonding, and thermocompression bonding (tcb) systems in a statutory review of critical semiconductor manufacturing equipment for the first time",
+            "id": "broker-barclays-amd는-ai-고객이-맞춤형-실리콘을-추구함에-따라-칩렛-유연성에-베팅",
+            "title": "AMD는 AI 고객이 맞춤형 실리콘을 추구함에 따라 칩렛 유연성에 베팅",
+            "summary": "Demand for AMD's data center chips and racks exceeds what the company can currently build, and its executives say growth in 2027 will be limited by how much wafer, memory, and packaging capacity the company can secure. Speaking at the Barclays 24th Annual G",
+            "text": "digitimes.com amd는 ai 고객이 맞춤형 실리콘을 추구함에 따라 칩렛 유연성에 베팅 · amd는 ai 고객이 맞춤형 실리콘을 추구함에 따라 칩렛 유연성에 베팅 · demand for amd's data center chips and racks exceeds what the company can currently build, and its executives say growth in 2027 will be limited by how much wafer, memory, and packaging capacity the company can secure. speaking at the barclays 24th annual g",
             "source": "digitimes.com",
-            "sourceClass": "authoritative-media",
+            "sourceClass": "news",
             "origin": "live-crawl",
-            "url": "https://www.digitimes.com/news/a20261230pd241/packaging-equipment-2026.html",
-            "date": "2026-12-30"
+            "url": "https://www.digitimes.com/news/a20261210VL203/amd-data-center-chips-packaging-2027.html",
+            "date": "2026-12-10"
           },
           "status": "monitoring",
           "evidenceStatus": "insufficient",
@@ -39859,7 +39944,7 @@
       ],
       "whatChanged": {
         "windowDays": 7,
-        "generatedAt": "2026-12-31T14:00:19.733Z",
+        "generatedAt": "2026-12-31T19:56:50.499Z",
         "items": [],
         "newItems": [],
         "newCount": 0,
@@ -39977,11 +40062,32 @@
     "disclosure": "전략 플레이북 · 실제 고객 성과가 아닌 공개 근거 기반 검증 가설",
     "reports": [
       {
-        "title": "카운터포인트는 AI 서버 ASIC에 대한 HBM 수요가 2028년까지 2024년 수준의 35배에 도달할 것이라고 밝혔음",
-        "summary": "카운터포인트리서치에 따르면 AI 서버용 ASIC(주문형 집적회로)에 사용되는 고대역폭 메모리(HBM) 수요는 2028년까지 2024년 수준의 약 35배에 이를 것으로 예상 · AI 추론이 성장함에 따라 HBM 시장의 경쟁도 점차 데이터 전송 속도에서 메모리 용량으로 전환될 것으로 예상",
-        "url": "https://www.digitimes.com/news/a20261231PD202/demand-hbm-capacity-2028-ai-inference.html",
+        "title": "Solidigm Storage Tool™: SSD 관리 소프트웨어 다운로드",
+        "summary": "Solidigm Storage Tool은 Solidigm SSD 관리를 지원",
+        "url": "https://www.solidigm.com/support-page/drivers-downloads/ka-00085.html",
+        "source": "solidigm.com",
+        "publishedAt": "2026-12-29",
+        "sourceClass": "official",
+        "evidenceLevel": "Watch",
+        "topics": [
+          {
+            "id": "rag",
+            "label": "RAG / VECTOR"
+          },
+          {
+            "id": "accelerator",
+            "label": "ACCELERATOR / MEMORY"
+          }
+        ],
+        "freshness": "fresh",
+        "ageDays": 3
+      },
+      {
+        "title": "SK Hynix looks beyond bandwidth to improve AI inference efficiency",
+        "summary": "As the artificial intelligence (AI) inference market expands, faster memory access does not necessarily translate into greater energy efficiency. Semiconductor development is movi…",
+        "url": "https://www.digitimes.com/news/a20261228PD212/ai-inference-efficiency-sk-hynix-bandwidth-market.html",
         "source": "digitimes.com",
-        "publishedAt": "2026-12-30",
+        "publishedAt": "2026-12-31",
         "sourceClass": "authoritative-media",
         "evidenceLevel": "Watch",
         "topics": [
@@ -39995,30 +40101,27 @@
           }
         ],
         "freshness": "fresh",
-        "ageDays": 2
+        "ageDays": 1
       },
       {
-        "title": "Kioxia's orbital SSD: Storage physician, cure thyself",
-        "url": "https://www.blocksandfiles.com/flash/2026/12/21/kioxias-orbital-ssd-storage-physician-cure-thyself/5317899",
-        "source": "blocksandfiles.com",
-        "publishedAt": "2026-12-21",
+        "title": "Lexar NQ780 2TB SSD review: Fast enough, but steep pricing",
+        "summary": "Sufficient for everyday use, held back by hardware",
+        "url": "https://www.tomshardware.com/pc-components/ssds/lexar-nq780-2tb-ssd-review",
+        "source": "tomshardware.com",
+        "publishedAt": "2026-12-31",
         "sourceClass": "authoritative-media",
         "evidenceLevel": "Watch",
         "topics": [
-          {
-            "id": "rag",
-            "label": "RAG / VECTOR"
-          },
           {
             "id": "accelerator",
             "label": "ACCELERATOR / MEMORY"
           }
         ],
         "freshness": "fresh",
-        "ageDays": 11
+        "ageDays": 1
       },
       {
-        "title": "Micron swaps eight-year-old 2TB SATA SSD for a 4TB PCIe 5.0 Crucial T710 worth $794 — customer endures 57-day RMA ordeal and co…",
+        "title": "Micron swaps eight-year-old 2TB SATA SSD for a 4TB PCIe 5.0 Crucial T710 worth $794",
         "summary": "소비자로서의 권리를 주장하는 교훈",
         "url": "https://www.tomshardware.com/pc-components/storage/micron-swaps-eight-year-old-2tb-sata-ssd-for-a-4tb-pcie-5-0-crucial-t710-worth-usd794-customer-endures-57-day-rma-ordeal-and-contacts-regulators-to-get-warranty-honored",
         "source": "tomshardware.com",
@@ -40056,23 +40159,6 @@
         "summary": "카운터포인트리서치(Counterpoint Research)에 따르면, 삼성전자와 SKHY는 차세대 메모리 칩을 뒷받침할 수 있는 산화물 트랜지스터 개발에 앞서 있으며, 수직으로 적층된 메모리 셀을 갖춘 최초의 3D DRAM이 2029년경에 등장할 것으로 예상",
         "url": "https://www.digitimes.com/news/a20261231VL219/dram-samsung-sk-hynix-3d-hbm.html",
         "source": "digitimes.com",
-        "publishedAt": "2026-12-31",
-        "sourceClass": "authoritative-media",
-        "evidenceLevel": "Watch",
-        "topics": [
-          {
-            "id": "accelerator",
-            "label": "ACCELERATOR / MEMORY"
-          }
-        ],
-        "freshness": "fresh",
-        "ageDays": 1
-      },
-      {
-        "title": "삼성전자의 모바일 D램 가격 30% 인상이 애플의 승인을 받은 것으로 전해진다 · 아이폰과 맥은 2027년에도 다시 상승할 가능성이 높다",
-        "summary": "애플의 메모리 조달비용이 다시 오를 수도 있음 · 서울경제는 시장조사업체 시그마인텔을 인용해 모바일 D램 공급 부족으로 인해 삼성전자가 애플에 공급가격을 약 30% 인상해 줄 것을 요청했고, 애플이 이를 받아들인 것으로 전해졌다 · 또 다른 주요 제조사인 SKHY도 현재 고객들과 모바일 D램 공급 계약을 협상 중이다 ·…",
-        "url": "https://technews.tw/2026/12/31/apple-accepts-samsung-dram-price-hike-ai-costs/",
-        "source": "technews.tw",
         "publishedAt": "2026-12-31",
         "sourceClass": "authoritative-media",
         "evidenceLevel": "Watch",
@@ -40228,12 +40314,12 @@
           "microsoft-ai-infra"
         ],
         "currentSignal": {
-          "title": "카운터포인트는 AI 서버 ASIC에 대한 HBM 수요가 2028년까지 2024년 수준의 35배에 도달할 것이라고 밝혔음",
+          "title": "SK hynix Starts Mass Production of 8-High HBM4E",
           "decision": "고객 인증·공급 일정·베이스 다이·패키징 병목을 함께 확인한 뒤 프리미엄 캐파를 배분",
-          "source": "digitimes.com",
-          "url": "https://www.digitimes.com/news/a20261231PD202/demand-hbm-capacity-2028-ai-inference.html",
-          "publishedAt": "2026-12-30",
-          "evidenceLevel": "Reported"
+          "source": "servethehome.com",
+          "url": "https://www.servethehome.com/sk-hynix-starts-mass-production-of-8-high-hbm4e/",
+          "publishedAt": "2026-12-29",
+          "evidenceLevel": "Watch"
         }
       },
       {
@@ -40275,12 +40361,12 @@
           "marvell-custom-hbm"
         ],
         "currentSignal": {
-          "title": "Kioxia adds lower-cost PCIe 5 client SSD with QLC flash",
-          "decision": "NAND 계약가·웨이퍼 가격·eSSD 고객 신호를 분리해 Dalian/Solidigm의 제품 믹스와 가격 방어를 결정",
-          "source": "blocksandfiles.com",
-          "url": "https://www.blocksandfiles.com/flash/2026/12/16/kioxia-adds-lower-cost-pcie-5-client-ssd-with-qlc-flash/5316981",
-          "publishedAt": "2026-12-16",
-          "evidenceLevel": "Watch"
+          "title": "SK hynix Newsroom · 공식 Baseline",
+          "decision": "AI Application/HW/SW 변화를 Custom HBM·AI-DRAM·AI-NAND/eSSD 제품 조합과 신규 Memory Business로 번역",
+          "source": "SK hynix Newsroom",
+          "url": "https://news.skhynix.com/",
+          "publishedAt": "2026-12-31T19:57:20.680Z",
+          "evidenceLevel": "Official baseline"
         }
       },
       {
@@ -40323,12 +40409,12 @@
           "microsoft-ai-infra"
         ],
         "currentSignal": {
-          "title": "AMD joins Panmnesia's CXL bandwagon",
-          "decision": "출하량과 대당 탑재량을 분리하고 고객 CapEx·전력·패키징 제약을 반영해 제품군 시나리오를 갱신",
-          "source": "blocksandfiles.com",
-          "url": "https://www.blocksandfiles.com/flash/2026/12/23/amd-joins-panmnesias-cxl-bandwagon/5318279",
-          "publishedAt": "2026-12-23",
-          "evidenceLevel": "Watch"
+          "title": "Broadcom × Meta MTIA · 공식 Baseline",
+          "decision": "GSM·HBM Business·MSR과 외부 파트너의 결정을 LTA·Qualification·Capacity·90일 실행으로 연결",
+          "source": "Broadcom × Meta MTIA",
+          "url": "https://investors.broadcom.com/node/64236/pdf",
+          "publishedAt": "2026-12-31T19:57:20.680Z",
+          "evidenceLevel": "Official baseline"
         }
       }
     ],
@@ -40370,8 +40456,8 @@
       },
       "enabled": true
     },
-    "runId": "52974775778",
-    "generatedAt": "2026-12-31T14:01:48.853Z",
+    "runId": "53026152760",
+    "generatedAt": "2026-12-31T19:57:20.680Z",
     "liveEvidenceCount": 3,
     "automation": {
       "taxonomy": "three-pillar-mece",
@@ -40709,8 +40795,8 @@
         "gate": "Thermal · Reliability · Density · Supply · Commercial Ramp"
       }
     ],
-    "runId": "52974775778",
-    "generatedAt": "2026-12-31T14:01:48.853Z",
+    "runId": "53026152760",
+    "generatedAt": "2026-12-31T19:57:20.680Z",
     "sources": [
       {
         "id": "skhynix-dtf-2026",
@@ -41482,8 +41568,8 @@
       "scheduleHours": 6,
       "failClosed": true
     },
-    "generatedAt": "2026-12-31T14:01:48.853Z",
-    "runId": "52974775778"
+    "generatedAt": "2026-12-31T19:57:20.680Z",
+    "runId": "53026152760"
   },
   "workloadOptimization": {
     "title": "Data Center Workload Optimization · Bottleneck-to-PoC",
@@ -41724,12 +41810,12 @@
         "근거 없는 답변율"
       ],
       "liveControl": {
-        "freshnessScore": 88.4,
+        "freshnessScore": 88.9,
         "freshnessStatus": "current",
         "retrievalStatus": "pass",
         "citationCoveragePct": 100,
         "trackCoveragePct": 100,
-        "indexedAt": "2026-12-31T14:00:19.323Z"
+        "indexedAt": "2026-12-31T19:56:50.219Z"
       }
     },
     "sources": [
@@ -41866,8 +41952,8 @@
       }
     ],
     "currentSignals": [],
-    "generatedAt": "2026-12-31T14:01:48.853Z",
-    "runId": "52974775778"
+    "generatedAt": "2026-12-31T19:57:20.680Z",
+    "runId": "53026152760"
   },
   "agentCouncil": {
     "title": "AI Infra Planning Agent Council",
@@ -41881,7 +41967,7 @@
         "phase": "NOW",
         "tabLabel": "Custom HBM",
         "title": "Customized Memory Consulting · Custom HBM",
-        "subtitle": "digitimes.com · 2026-12-30",
+        "subtitle": "servethehome.com · 2026-12-29",
         "answerTitle": "검증된 Ramp와 Custom Co-Design을 분리 운영",
         "recommendation": "TWO-TRACK",
         "question": "고객별 Workload 요구를 HBM·Base-Die·Package·Capacity 공동설계와 수익성으로 어떻게 연결할 것인가?",
@@ -41894,20 +41980,20 @@
         "stop": "고객별 HBM4 인증 일정, 패키징 할당 또는 양산 수율의 공식 변경",
         "latest": {
           "pending": false,
-          "title": "카운터포인트는 AI 서버 ASIC에 대한 HBM 수요가 2028년까지 2024년 수준의 35배에 도달할 것이라고 밝혔음",
-          "summary": "카운터포인트리서치에 따르면 AI 서버용 ASIC(주문형 집적회로)에 사용되는 고대역폭 메모리(HBM) 수요는 2028년까지 2024년 수준의 약 35배에 이를 것으로 예상 · AI 추론이 성장함에 따라 HBM 시장의 경쟁도 점차 데이터 전송 속도에서 메모리 용량으로 전환될 것으로 예상",
-          "source": "digitimes.com",
-          "url": "https://www.digitimes.com/news/a20261231PD202/demand-hbm-capacity-2028-ai-inference.html",
-          "publishedAt": "2026-12-30",
-          "evidenceLevel": "Reported",
+          "title": "SK hynix Starts Mass Production of 8-High HBM4E",
+          "summary": "SKHY는 HBM4E 개발을 완료하고 8단 HBM4E 32GB 스택을 양산 중이라고 밝혔음",
+          "source": "servethehome.com",
+          "url": "https://www.servethehome.com/sk-hynix-starts-mass-production-of-8-high-hbm4e/",
+          "publishedAt": "2026-12-29",
+          "evidenceLevel": "Watch",
           "sourceClass": "authoritative-media"
         },
-        "evidenceCount": 6,
+        "evidenceCount": 5,
         "signals": [
           [
-            "Reported · AUTHORITATIVE-MEDIA",
-            "카운터포인트는 AI 서버 ASIC에 대한 HBM 수요가 2028년까지 2024년 수준의 35배에 도달할 것이라고 밝혔음",
-            "카운터포인트리서치에 따르면 AI 서버용 ASIC(주문형 집적회로)에 사용되는 고대역폭 메모리(HBM) 수요는 2028년까지 2024년 수준의 약 35배에 이를 것으로 예상 · AI 추론이 성장함에 따라 HBM 시장의 경쟁도 점차 데이터 전송 속도에서 메모리 용량으로 전환될 것으로 예상"
+            "Watch · AUTHORITATIVE-MEDIA",
+            "SK hynix Starts Mass Production of 8-High HBM4E",
+            "SKHY는 HBM4E 개발을 완료하고 8단 HBM4E 32GB 스택을 양산 중이라고 밝혔음"
           ],
           [
             "EXECUTIVE DECISION",
@@ -41994,9 +42080,9 @@
         "useCase": "MODELED STRATEGY CASE · AI Accelerator · Workload Trace → Base-Die 공동설계 → Qualification → Capacity Gate",
         "sources": [
           [
-            "Reported",
-            "digitimes.com · 2026-12-30",
-            "https://www.digitimes.com/news/a20261231PD202/demand-hbm-capacity-2028-ai-inference.html"
+            "Watch",
+            "servethehome.com · 2026-12-29",
+            "https://www.servethehome.com/sk-hynix-starts-mass-production-of-8-high-hbm4e/"
           ],
           [
             "CONTROL",
@@ -42033,9 +42119,9 @@
           "pending": true,
           "title": "Agentic Inference를 Serving SW × Data Placement로 판단",
           "summary": "Compute·Memory·Network·Serving SW 가운데 무엇이 SLO-constrained Goodput을 제한하며, 어떤 조합이 고객 경제성을 개선하는가?",
-          "publishedAt": "2026-12-31T14:01:48.853Z"
+          "publishedAt": "2026-12-31T19:57:20.680Z"
         },
-        "evidenceCount": 3,
+        "evidenceCount": 2,
         "signals": [
           [
             "EXECUTIVE DECISION",
@@ -42155,9 +42241,9 @@
           "pending": true,
           "title": "eSSD를 AI 추론의 독립 성장축으로 운영",
           "summary": "RAG의 Index·Cache·Document 경로에서 DRAM/CXL과 TLC/QLC eSSD를 어떻게 배치해야 P99 · 신뢰성·Cost/Query가 개선되는가?",
-          "publishedAt": "2026-12-31T14:01:48.853Z"
+          "publishedAt": "2026-12-31T19:57:20.680Z"
         },
-        "evidenceCount": 9,
+        "evidenceCount": 8,
         "signals": [
           [
             "EXECUTIVE DECISION",
@@ -42278,11 +42364,11 @@
           "pending": true,
           "title": "DRAM·범용 가격",
           "summary": "DDR4 16Gb (2Gx8) 3200의 누적 변동률은 관측 구간 또는 이상치 검증이 필요해 의사결정 수치로 사용하지 않음",
-          "publishedAt": "2026-12-31T14:01:48.853Z",
+          "publishedAt": "2026-12-31T19:57:20.680Z",
           "evidenceLevel": "Watch",
           "sourceClass": "unclassified"
         },
-        "evidenceCount": 9,
+        "evidenceCount": 7,
         "signals": [
           [
             "EXECUTIVE DECISION",
@@ -42387,7 +42473,6 @@
         "phase": "SCALE",
         "tabLabel": "AI Factory System",
         "title": "AI Factory · System Co-Optimization",
-        "subtitle": "blocksandfiles.com · 2026-12-23",
         "answerTitle": "Useful AI Work/MW/원을 단일 North Star로 운영",
         "recommendation": "MODULAR CELL → SCALE",
         "question": "전력·냉각·Fabric·Storage·Scheduler·Serving·Memory 가운데 어느 병목을 먼저 제거해야 고객 SLO와 단위경제성이 동시에 개선되는가?",
@@ -42399,22 +42484,15 @@
         },
         "stop": "공식 출하 전망 또는 고객 CapEx가 기준 시나리오 대비 10% 이상 변경",
         "latest": {
-          "pending": false,
-          "title": "AMD joins Panmnesia's CXL bandwagon",
-          "summary": "한국 CXL 스타트업 판엠네시아(Panmnesia)가 AMD와 AI 데이터센터용 CXL 기반 메모리 확장에 협력",
-          "source": "blocksandfiles.com",
-          "url": "https://www.blocksandfiles.com/flash/2026/12/23/amd-joins-panmnesias-cxl-bandwagon/5318279",
-          "publishedAt": "2026-12-23",
+          "pending": true,
+          "title": "수요·고객",
+          "summary": "DDR5 RDIMM 32GB 4800/5600은 공개 누적 53개 관측에서 +225.00% 변동(직접 가격이 아닌 proxy)",
+          "publishedAt": "2026-12-31T19:57:20.680Z",
           "evidenceLevel": "Watch",
-          "sourceClass": "authoritative-media"
+          "sourceClass": "unclassified"
         },
-        "evidenceCount": 3,
+        "evidenceCount": 2,
         "signals": [
-          [
-            "Watch · AUTHORITATIVE-MEDIA",
-            "AMD joins Panmnesia's CXL bandwagon",
-            "한국 CXL 스타트업 판엠네시아(Panmnesia)가 AMD와 AI 데이터센터용 CXL 기반 메모리 확장에 협력"
-          ],
           [
             "EXECUTIVE DECISION",
             "Useful AI Work/MW/원을 단일 North Star로 운영",
@@ -42501,11 +42579,6 @@
         "useCase": "MODELED STRATEGY CASE · AI Factory · Physical Readiness → Workload Benchmark → Production Cell → Modular Scale-out",
         "sources": [
           [
-            "Watch",
-            "blocksandfiles.com · 2026-12-23",
-            "https://www.blocksandfiles.com/flash/2026/12/23/amd-joins-panmnesias-cxl-bandwagon/5318279"
-          ],
-          [
             "CONTROL",
             "고객 Trace·계약·Qualification은 내부 검증 전 공개 원문과 분리",
             ""
@@ -42540,9 +42613,9 @@
           "pending": true,
           "title": "검증 결과를 반복 가능한 공동사업 패키지로 전환",
           "summary": "AI 개발사·데이터센터·OEM·컨설팅 파트너를 어떤 RACI로 묶어 Pain 진단부터 Qualification·반복주문까지 연결할 것인가?",
-          "publishedAt": "2026-12-31T14:01:48.853Z"
+          "publishedAt": "2026-12-31T19:57:20.680Z"
         },
-        "evidenceCount": 3,
+        "evidenceCount": 2,
         "signals": [
           [
             "EXECUTIVE DECISION",
