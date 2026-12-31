@@ -1,14 +1,14 @@
 {
   "schemaVersion": "1.1",
-  "runId": "52926269520",
-  "generatedAt": "2026-12-31T08:07:56.002Z",
-  "expiresAt": "2027-01-01T10:07:54.262Z",
+  "runId": "52974775778",
+  "generatedAt": "2026-12-31T14:01:48.853Z",
+  "expiresAt": "2027-01-01T16:01:46.422Z",
   "clientArtifact": true,
   "decisionIntelligence": {
     "schemaVersion": "1.3",
     "status": "pass",
-    "generatedAt": "2026-12-31T08:06:30.367Z",
-    "runId": "52926269520",
+    "generatedAt": "2026-12-31T14:00:19.323Z",
+    "runId": "52974775778",
     "refreshTrigger": "full",
     "metrics": [
       {
@@ -122,27 +122,42 @@
     ],
     "eventTriggers": [
       {
-        "id": "dff57348873b43ac1df8",
-        "ruleId": "partner-codesign",
-        "label": "Customer·Foundry Co-Design",
-        "priority": "immediate",
-        "sourceId": "llm-serving-systems-research",
-        "source": "LLM Serving Systems Research",
+        "id": "bb9683c9ad1430a76882",
+        "ruleId": "capacity-commitment",
+        "label": "CapEx·Capacity·장기 물량",
+        "priority": "quarterly",
+        "sourceId": "trendforce",
+        "source": "TrendForce",
         "sourceClass": "research",
-        "title": "[2309.06180] Efficient Memory Management for Large Language Model Serving with PagedAttention",
-        "url": "https://arxiv.org/abs/2309.06180",
+        "title": "Tight DRAM Supply Gives Suppliers Greater Pricing Power in HBM, with HBM Contract Prices Expected to Surge Multiples Higher in 2027, Says TrendForce",
+        "url": "https://www.trendforce.com/presscenter/news/20260602-13074.html",
+        "publishedAt": "2026-06-02",
         "changed": true
       },
       {
-        "id": "eb4f168190781a3a450f",
+        "id": "b3e7f04e965357c6d6b1",
         "ruleId": "customer-silicon-roadmap",
         "label": "Customer Silicon · Memory Requirement",
         "priority": "immediate",
-        "sourceId": "llm-serving-systems-research",
-        "source": "LLM Serving Systems Research",
+        "sourceId": "trendforce",
+        "source": "TrendForce",
         "sourceClass": "research",
-        "title": "[2309.06180] Efficient Memory Management for Large Language Model Serving with PagedAttention",
-        "url": "https://arxiv.org/abs/2309.06180",
+        "title": "Tight DRAM Supply Gives Suppliers Greater Pricing Power in HBM, with HBM Contract Prices Expected to Surge Multiples Higher in 2027, Says TrendForce",
+        "url": "https://www.trendforce.com/presscenter/news/20260602-13074.html",
+        "publishedAt": "2026-06-02",
+        "changed": true
+      },
+      {
+        "id": "b5c220fc2be400d4fcc5",
+        "ruleId": "contract-structure",
+        "label": "LTA · Prepayment · Committed Volume",
+        "priority": "immediate",
+        "sourceId": "trendforce",
+        "source": "TrendForce",
+        "sourceClass": "research",
+        "title": "Tight DRAM Supply Gives Suppliers Greater Pricing Power in HBM, with HBM Contract Prices Expected to Surge Multiples Higher in 2027, Says TrendForce",
+        "url": "https://www.trendforce.com/presscenter/news/20260602-13074.html",
+        "publishedAt": "2026-06-02",
         "changed": true
       },
       {
@@ -261,29 +276,16 @@
         "url": "https://news.skhynix.com/en/fab-facility-investment-2026",
         "publishedAt": "2026-08-07",
         "changed": false
-      },
-      {
-        "id": "0b3bb5c557df92f72dea",
-        "ruleId": "customer-silicon-roadmap",
-        "label": "Customer Silicon · Memory Requirement",
-        "priority": "immediate",
-        "sourceId": "marvell-custom-hbm",
-        "source": "Marvell Custom HBM Compute",
-        "sourceClass": "official",
-        "title": "Accelerating AI Infrastructure with Marvell Structera A and SK hynix CXL Memory: Enabling Efficient Near-Memory Processing",
-        "url": "https://www.marvell.com/blogs/accelerating-ai-infrastructure-marvell-structera-sk-hynix-cxl-memory.html",
-        "publishedAt": "2026-08-05",
-        "changed": false
       }
     ],
     "claimEvents": {
       "schemaVersion": "1.1",
-      "generatedAt": "2026-12-31T08:06:30.367Z",
+      "generatedAt": "2026-12-31T14:00:19.323Z",
       "stats": {
-        "eligibleDocuments": 47,
-        "structuredEvents": 42,
+        "eligibleDocuments": 46,
+        "structuredEvents": 41,
         "verifiedEvents": 37,
-        "currentStages": 33,
+        "currentStages": 32,
         "newEvents": 0,
         "contradictionReviews": 0
       },
@@ -825,7 +827,7 @@
       "state": "DECISION_READY",
       "funnel": {
         "sourceDocuments": 177,
-        "structuredEvents": 42,
+        "structuredEvents": 41,
         "verifiedEvents": 37,
         "decisionReadyBriefs": 4,
         "executionTrackingBriefs": 0
@@ -854,10 +856,10 @@
             "refreshMode": "poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-31T08:06:24.825Z",
-            "lastUsefulObservationAt": "2026-12-31T08:06:24.825Z",
+            "lastSuccessAt": "2026-12-31T14:00:12.824Z",
+            "lastUsefulObservationAt": "2026-12-31T14:00:12.824Z",
             "usefulObservation": true,
-            "eventYield": 4
+            "eventYield": 3
           },
           {
             "id": "samsung-hbm4-stage",
@@ -866,8 +868,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-31T08:06:24.825Z",
-            "lastUsefulObservationAt": "2026-12-31T08:06:24.825Z",
+            "lastSuccessAt": "2026-12-31T14:00:12.824Z",
+            "lastUsefulObservationAt": "2026-12-31T14:00:12.824Z",
             "usefulObservation": true,
             "eventYield": 0
           },
@@ -878,7 +880,7 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-31T08:06:24.825Z",
+            "lastSuccessAt": "2026-12-31T14:00:12.824Z",
             "usefulObservation": false,
             "eventYield": 0
           },
@@ -889,8 +891,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-31T08:06:24.825Z",
-            "lastUsefulObservationAt": "2026-12-31T08:06:24.825Z",
+            "lastSuccessAt": "2026-12-31T14:00:12.824Z",
+            "lastUsefulObservationAt": "2026-12-31T14:00:12.824Z",
             "usefulObservation": true,
             "eventYield": 1
           },
@@ -901,8 +903,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-31T08:06:24.825Z",
-            "lastUsefulObservationAt": "2026-12-31T08:06:24.825Z",
+            "lastSuccessAt": "2026-12-31T14:00:12.824Z",
+            "lastUsefulObservationAt": "2026-12-31T14:00:12.824Z",
             "usefulObservation": true,
             "eventYield": 2
           },
@@ -913,8 +915,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-31T08:06:24.825Z",
-            "lastUsefulObservationAt": "2026-12-31T08:06:24.825Z",
+            "lastSuccessAt": "2026-12-31T14:00:12.824Z",
+            "lastUsefulObservationAt": "2026-12-31T14:00:12.824Z",
             "usefulObservation": true,
             "eventYield": 1
           },
@@ -925,7 +927,7 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-31T08:06:24.825Z",
+            "lastSuccessAt": "2026-12-31T14:00:12.824Z",
             "usefulObservation": false,
             "eventYield": 0
           },
@@ -936,8 +938,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-31T08:06:24.825Z",
-            "lastUsefulObservationAt": "2026-12-31T08:06:24.825Z",
+            "lastSuccessAt": "2026-12-31T14:00:12.824Z",
+            "lastUsefulObservationAt": "2026-12-31T14:00:12.824Z",
             "usefulObservation": true,
             "eventYield": 3
           },
@@ -948,8 +950,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-31T08:06:24.825Z",
-            "lastUsefulObservationAt": "2026-12-31T08:06:24.825Z",
+            "lastSuccessAt": "2026-12-31T14:00:12.824Z",
+            "lastUsefulObservationAt": "2026-12-31T14:00:12.824Z",
             "usefulObservation": true,
             "eventYield": 1
           },
@@ -960,8 +962,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-31T08:06:24.825Z",
-            "lastUsefulObservationAt": "2026-12-31T08:06:24.825Z",
+            "lastSuccessAt": "2026-12-31T14:00:12.824Z",
+            "lastUsefulObservationAt": "2026-12-31T14:00:12.824Z",
             "usefulObservation": true,
             "eventYield": 1
           },
@@ -972,8 +974,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-31T08:06:24.825Z",
-            "lastUsefulObservationAt": "2026-12-31T08:06:24.825Z",
+            "lastSuccessAt": "2026-12-31T14:00:12.824Z",
+            "lastUsefulObservationAt": "2026-12-31T14:00:12.824Z",
             "usefulObservation": true,
             "eventYield": 2
           },
@@ -984,8 +986,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-31T08:06:24.825Z",
-            "lastUsefulObservationAt": "2026-12-31T08:06:24.825Z",
+            "lastSuccessAt": "2026-12-31T14:00:12.824Z",
+            "lastUsefulObservationAt": "2026-12-31T14:00:12.824Z",
             "usefulObservation": true,
             "eventYield": 2
           },
@@ -996,8 +998,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-31T08:06:24.825Z",
-            "lastUsefulObservationAt": "2026-12-31T08:06:24.825Z",
+            "lastSuccessAt": "2026-12-31T14:00:12.824Z",
+            "lastUsefulObservationAt": "2026-12-31T14:00:12.824Z",
             "usefulObservation": true,
             "eventYield": 3
           },
@@ -1008,8 +1010,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-31T08:06:24.825Z",
-            "lastUsefulObservationAt": "2026-12-31T08:06:24.825Z",
+            "lastSuccessAt": "2026-12-31T14:00:12.824Z",
+            "lastUsefulObservationAt": "2026-12-31T14:00:12.824Z",
             "usefulObservation": true,
             "eventYield": 1
           },
@@ -1020,8 +1022,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-31T08:06:24.825Z",
-            "lastUsefulObservationAt": "2026-12-31T08:06:24.825Z",
+            "lastSuccessAt": "2026-12-31T14:00:12.824Z",
+            "lastUsefulObservationAt": "2026-12-31T14:00:12.824Z",
             "usefulObservation": true,
             "eventYield": 1
           },
@@ -1032,7 +1034,7 @@
             "refreshMode": "poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-31T08:06:24.825Z",
+            "lastSuccessAt": "2026-12-31T14:00:12.824Z",
             "usefulObservation": false,
             "eventYield": 0
           },
@@ -1043,8 +1045,8 @@
             "refreshMode": "poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-31T08:06:24.825Z",
-            "lastUsefulObservationAt": "2026-12-31T08:06:24.825Z",
+            "lastSuccessAt": "2026-12-31T14:00:12.824Z",
+            "lastUsefulObservationAt": "2026-12-31T14:00:12.824Z",
             "usefulObservation": true,
             "eventYield": 2
           },
@@ -1055,7 +1057,7 @@
             "refreshMode": "poll",
             "transportStatus": "unavailable",
             "attempts": 0,
-            "lastUsefulObservationAt": "2026-12-31T08:06:30.367Z",
+            "lastUsefulObservationAt": "2026-12-31T14:00:19.323Z",
             "usefulObservation": true,
             "eventYield": 0
           },
@@ -1066,8 +1068,8 @@
             "refreshMode": "poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-31T08:06:24.825Z",
-            "lastUsefulObservationAt": "2026-12-31T08:06:24.825Z",
+            "lastSuccessAt": "2026-12-31T14:00:12.824Z",
+            "lastUsefulObservationAt": "2026-12-31T14:00:12.824Z",
             "usefulObservation": true,
             "eventYield": 0
           },
@@ -1078,8 +1080,8 @@
             "refreshMode": "poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-31T08:06:24.825Z",
-            "lastUsefulObservationAt": "2026-12-31T08:06:24.825Z",
+            "lastSuccessAt": "2026-12-31T14:00:12.824Z",
+            "lastUsefulObservationAt": "2026-12-31T14:00:12.824Z",
             "usefulObservation": true,
             "eventYield": 0
           },
@@ -1090,8 +1092,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-31T08:06:24.825Z",
-            "lastUsefulObservationAt": "2026-12-31T08:06:24.825Z",
+            "lastSuccessAt": "2026-12-31T14:00:12.824Z",
+            "lastUsefulObservationAt": "2026-12-31T14:00:12.824Z",
             "usefulObservation": true,
             "eventYield": 1
           },
@@ -1102,8 +1104,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-31T08:06:24.825Z",
-            "lastUsefulObservationAt": "2026-12-31T08:06:24.825Z",
+            "lastSuccessAt": "2026-12-31T14:00:12.824Z",
+            "lastUsefulObservationAt": "2026-12-31T14:00:12.824Z",
             "usefulObservation": true,
             "eventYield": 1
           },
@@ -1114,7 +1116,7 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-31T08:06:24.825Z",
+            "lastSuccessAt": "2026-12-31T14:00:12.824Z",
             "usefulObservation": false,
             "eventYield": 0
           },
@@ -1125,8 +1127,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-31T08:06:24.825Z",
-            "lastUsefulObservationAt": "2026-12-31T08:06:24.825Z",
+            "lastSuccessAt": "2026-12-31T14:00:12.824Z",
+            "lastUsefulObservationAt": "2026-12-31T14:00:12.824Z",
             "usefulObservation": true,
             "eventYield": 1
           },
@@ -1137,8 +1139,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-31T08:06:24.825Z",
-            "lastUsefulObservationAt": "2026-12-31T08:06:24.825Z",
+            "lastSuccessAt": "2026-12-31T14:00:12.824Z",
+            "lastUsefulObservationAt": "2026-12-31T14:00:12.824Z",
             "usefulObservation": true,
             "eventYield": 1
           },
@@ -1159,8 +1161,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-31T08:06:24.825Z",
-            "lastUsefulObservationAt": "2026-12-31T08:06:24.825Z",
+            "lastSuccessAt": "2026-12-31T14:00:12.824Z",
+            "lastUsefulObservationAt": "2026-12-31T14:00:12.824Z",
             "usefulObservation": true,
             "eventYield": 1
           },
@@ -1171,7 +1173,7 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched-metadata",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-31T08:06:24.825Z",
+            "lastSuccessAt": "2026-12-31T14:00:12.824Z",
             "usefulObservation": false,
             "eventYield": 0
           },
@@ -1182,8 +1184,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-31T08:06:24.825Z",
-            "lastUsefulObservationAt": "2026-12-31T08:06:24.825Z",
+            "lastSuccessAt": "2026-12-31T14:00:12.824Z",
+            "lastUsefulObservationAt": "2026-12-31T14:00:12.824Z",
             "usefulObservation": true,
             "eventYield": 1
           },
@@ -1194,7 +1196,7 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-31T08:06:24.825Z",
+            "lastSuccessAt": "2026-12-31T14:00:12.824Z",
             "usefulObservation": false,
             "eventYield": 0
           },
@@ -1205,8 +1207,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-31T08:06:24.825Z",
-            "lastUsefulObservationAt": "2026-12-31T08:06:24.825Z",
+            "lastSuccessAt": "2026-12-31T14:00:12.824Z",
+            "lastUsefulObservationAt": "2026-12-31T14:00:12.824Z",
             "usefulObservation": true,
             "eventYield": 1
           },
@@ -1217,8 +1219,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-31T08:06:24.825Z",
-            "lastUsefulObservationAt": "2026-12-31T08:06:24.825Z",
+            "lastSuccessAt": "2026-12-31T14:00:12.824Z",
+            "lastUsefulObservationAt": "2026-12-31T14:00:12.824Z",
             "usefulObservation": true,
             "eventYield": 1
           },
@@ -1229,8 +1231,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-31T08:06:24.825Z",
-            "lastUsefulObservationAt": "2026-12-31T08:06:24.825Z",
+            "lastSuccessAt": "2026-12-31T14:00:12.824Z",
+            "lastUsefulObservationAt": "2026-12-31T14:00:12.824Z",
             "usefulObservation": true,
             "eventYield": 0
           },
@@ -1241,8 +1243,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-31T08:06:24.825Z",
-            "lastUsefulObservationAt": "2026-12-31T08:06:24.825Z",
+            "lastSuccessAt": "2026-12-31T14:00:12.824Z",
+            "lastUsefulObservationAt": "2026-12-31T14:00:12.824Z",
             "usefulObservation": true,
             "eventYield": 1
           },
@@ -1253,8 +1255,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-31T08:06:24.825Z",
-            "lastUsefulObservationAt": "2026-12-31T08:06:24.825Z",
+            "lastSuccessAt": "2026-12-31T14:00:12.824Z",
+            "lastUsefulObservationAt": "2026-12-31T14:00:12.824Z",
             "usefulObservation": true,
             "eventYield": 0
           },
@@ -1265,8 +1267,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-31T08:06:24.825Z",
-            "lastUsefulObservationAt": "2026-12-31T08:06:24.825Z",
+            "lastSuccessAt": "2026-12-31T14:00:12.824Z",
+            "lastUsefulObservationAt": "2026-12-31T14:00:12.824Z",
             "usefulObservation": true,
             "eventYield": 1
           },
@@ -1277,8 +1279,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-31T08:06:24.825Z",
-            "lastUsefulObservationAt": "2026-12-31T08:06:24.825Z",
+            "lastSuccessAt": "2026-12-31T14:00:12.824Z",
+            "lastUsefulObservationAt": "2026-12-31T14:00:12.824Z",
             "usefulObservation": true,
             "eventYield": 2
           },
@@ -1289,7 +1291,7 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-31T08:06:24.825Z",
+            "lastSuccessAt": "2026-12-31T14:00:12.824Z",
             "usefulObservation": false,
             "eventYield": 0
           },
@@ -1324,7 +1326,7 @@
           "decisionStage": "CUSTOMER_QUALIFICATION",
           "deliverable": "Customer Fact Base · Pain Map · Requirement Matrix · Memory Proposal",
           "status": "DECISION_READY",
-          "updatedAt": "2026-12-31T08:06:30.367Z",
+          "updatedAt": "2026-12-31T14:00:19.323Z",
           "whatChanged": "HBM4 상업화 신호를 고객별 Custom Qualification·계약 Gate로 전환할 것인가",
           "latestSignal": "Memory industry · AI Memory · ROADMAP",
           "sourceStage": "ROADMAP",
@@ -1450,7 +1452,7 @@
           "decisionStage": "ARCHITECTURE_BENCHMARK",
           "deliverable": "Workload Trace · Bottleneck Tree · Architecture Benchmark · TCO",
           "status": "DECISION_READY",
-          "updatedAt": "2026-12-31T08:06:30.367Z",
+          "updatedAt": "2026-12-31T14:00:19.323Z",
           "whatChanged": "KV Cache 지배 병목을 HBM·Host DRAM/CXL·eSSD 계층화로 낮출 것인가",
           "latestSignal": "뉴스 아카이브 | 솔리다임 뉴스룸",
           "sourceStage": "COMMERCIAL_SHIPMENT",
@@ -1578,7 +1580,7 @@
           "decisionStage": "BUSINESS_CASE",
           "deliverable": "Tech/Market Insight · Opportunity Thesis · Partner Screen · Business Case",
           "status": "DECISION_READY",
-          "updatedAt": "2026-12-31T08:06:30.367Z",
+          "updatedAt": "2026-12-31T14:00:19.323Z",
           "whatChanged": "RAG·Agentic AI의 Memory Tier를 CXL Pool·AI-N/HBF 서비스로 확장할 것인가",
           "latestSignal": "Solidigm Storage Tool™: SSD Management Software Download",
           "sourceStage": "DISCLOSED",
@@ -1704,7 +1706,7 @@
           "decisionStage": "SCALE_GATE",
           "deliverable": "Partner Model · Execution Roadmap · RACI · KPI/Trigger/Kill Dashboard",
           "status": "DECISION_READY",
-          "updatedAt": "2026-12-31T08:06:30.367Z",
+          "updatedAt": "2026-12-31T14:00:19.323Z",
           "whatChanged": "전력·냉각·Fabric·Storage Gate를 통과한 Rack Cell만 파트너와 확장할 것인가",
           "latestSignal": "OpenAI and Broadcom unveil LLM-optimized inference chip | OpenAI",
           "sourceStage": "ANNOUNCED",
@@ -1829,12 +1831,12 @@
       ],
       "catalogCoverage": {
         "configured": 147,
-        "observed": 10,
-        "fresh": 3,
-        "observationRatePct": 6.8,
+        "observed": 8,
+        "fresh": 4,
+        "observationRatePct": 5.4,
         "officialConfigured": 123,
-        "officialObserved": 1,
-        "officialFresh": 1,
+        "officialObserved": 0,
+        "officialFresh": 0,
         "targetPct": 90
       }
     },
@@ -2093,8 +2095,8 @@
         "chunks": 622,
         "added": 0,
         "changed": 1,
-        "unchanged": 46,
-        "retained": 130,
+        "unchanged": 45,
+        "retained": 131,
         "reindexed": 1
       },
       "packs": [
@@ -2455,7 +2457,7 @@
     },
     "freshness": {
       "framework": "evidence-freshness-v1",
-      "score": 88,
+      "score": 88.4,
       "status": "current",
       "label": "최신",
       "revalidationRequired": false,
@@ -2473,25 +2475,25 @@
         "contentAge": 95.6,
         "embeddingLag": 100,
         "staleRetrievalRate": 59.6,
-        "coverageDrift": 98.4
+        "coverageDrift": 100
       },
       "diagnostics": {
         "staleRetrievalRatePct": 40.4,
         "feedCoveragePct": 85.4,
         "trackCoveragePct": 100,
         "metricCoveragePct": 100,
-        "coverageDropPctPoint": 0.8,
+        "coverageDropPctPoint": 0,
         "activeDocumentCount": 24
       },
       "coverage": {
         "currentPct": 95.1,
-        "previousPct": 95.9
+        "previousPct": 95.1
       },
       "timestamps": {
-        "sourceChangeDetectedAt": "2026-12-31T08:06:24.825Z",
-        "indexedAt": "2026-12-31T08:06:30.367Z"
+        "sourceChangeDetectedAt": "2026-12-31T14:00:12.824Z",
+        "indexedAt": "2026-12-31T14:00:19.323Z"
       },
-      "generatedAt": "2026-12-31T08:06:30.367Z"
+      "generatedAt": "2026-12-31T14:00:19.323Z"
     },
     "evaluation": {
       "framework": "grounded-retrieval-quality-loop",
@@ -2510,7 +2512,7 @@
   },
   "strategyBoard": {
     "schemaVersion": "1.0",
-    "generatedAt": "2026-12-31T08:07:56.002Z",
+    "generatedAt": "2026-12-31T14:01:48.853Z",
     "status": "evidence-connected",
     "tech": {
       "eyebrow": "TECH & MARKET INSIGHTS",
@@ -3653,7 +3655,7 @@
             "buyingCriteria": [],
             "mentions": 1,
             "sourceCount": 1,
-            "officialEvidenceCount": 1,
+            "officialEvidenceCount": 0,
             "weekly": [
               {
                 "week": "2026-11-09",
@@ -3978,12 +3980,11 @@
                 "delta": 1,
                 "risingTwoWeeks": false,
                 "latest": {
-                  "id": "5d477b5e44e2f20dfb3e",
+                  "id": "2026-12-31:65",
                   "title": "NemesIIS 해결(CVE-2026-142748): 업그레이드 지침 및 Azure WAF ...",
-                  "summary": "On December 8, 2026, CVE-2026-142748 , a critical remote code execution (RCE) vulnerability affecting ASP.NET on .NET Framework, was publicly disclosed. Under specific conditions, specially crafted characters in an HTTP request path can inject attacker-controlled code into the source that ASP.NET generates during dynamic compilation, potentially allowing unauthenticated attackers to execute arbitrary code",
-                  "text": "techcommunity.microsoft.com hbm addressing nemesiis (cve-2026-142748): upgrade guidance and azure waf ... on december 8, 2026, cve-2026-142748 , a critical remote code execution (rce) vulnerability affecting asp.net on .net framework, was publicly disclosed. under specific conditions, specially crafted characters in an http request path can inject attacker-controlled code into the source that asp.net generates during dynamic compilation, potentially allowing unauthenticated attackers to execute arbitrary code. nemesiis 해결(cve-2026-142748): 업그레이드 지침 및 azure waf ... on december 8, 2026, cve-2026-142748 , a critical remote code execution (rce) vulnerability affecting asp.net on .net framework, was publicly disclosed. under specific conditions, specially crafted characters in an http request path can inject attacker-controlled code into the source that asp.net generates during dynamic compilation, potentially allowing unauthenticated attackers to execute arbitrary code",
+                  "text": "techcommunity.microsoft.com addressing nemesiis (cve-2026-142748): upgrade guidance and azure waf ... on december 8, 2026, cve-2026-142748 , a critical remote code execution (rce) vulnerability affecting asp.net on .net framework, was publicly disclosed. under specific conditions, specially crafted characters in an http request path can inject attacker-controlled code into the source that asp.net generates during dynamic compilation, potentially allowing unauthenticated attackers to execute arbitrary code. nemesiis 해결(cve-2026-142748): 업그레이드 지침 및 azure waf ...",
                   "source": "techcommunity.microsoft.com",
-                  "sourceClass": "official",
+                  "sourceClass": "news",
                   "origin": "live-crawl",
                   "url": "https://techcommunity.microsoft.com/blog/azurenetworksecurityblog/addressing-nemesiis-cve-2026-142748-upgrade-guidance-and-azure-waf-mitigations/4580359",
                   "date": "2026-12-31"
@@ -4133,7 +4134,7 @@
               {
                 "title": "NemesIIS 해결(CVE-2026-142748): 업그레이드 지침 및 Azure WAF ...",
                 "source": "techcommunity.microsoft.com",
-                "sourceClass": "official",
+                "sourceClass": "news",
                 "url": "https://techcommunity.microsoft.com/blog/azurenetworksecurityblog/addressing-nemesiis-cve-2026-142748-upgrade-guidance-and-azure-waf-mitigations/4580359",
                 "date": "2026-12-31"
               }
@@ -12938,7 +12939,7 @@
           "buyingCriteria": [],
           "mentions": 1,
           "sourceCount": 1,
-          "officialEvidenceCount": 1,
+          "officialEvidenceCount": 0,
           "weekly": [
             {
               "week": "2026-11-09",
@@ -13263,12 +13264,11 @@
               "delta": 1,
               "risingTwoWeeks": false,
               "latest": {
-                "id": "5d477b5e44e2f20dfb3e",
+                "id": "2026-12-31:65",
                 "title": "NemesIIS 해결(CVE-2026-142748): 업그레이드 지침 및 Azure WAF ...",
-                "summary": "On December 8, 2026, CVE-2026-142748 , a critical remote code execution (RCE) vulnerability affecting ASP.NET on .NET Framework, was publicly disclosed. Under specific conditions, specially crafted characters in an HTTP request path can inject attacker-controlled code into the source that ASP.NET generates during dynamic compilation, potentially allowing unauthenticated attackers to execute arbitrary code",
-                "text": "techcommunity.microsoft.com hbm addressing nemesiis (cve-2026-142748): upgrade guidance and azure waf ... on december 8, 2026, cve-2026-142748 , a critical remote code execution (rce) vulnerability affecting asp.net on .net framework, was publicly disclosed. under specific conditions, specially crafted characters in an http request path can inject attacker-controlled code into the source that asp.net generates during dynamic compilation, potentially allowing unauthenticated attackers to execute arbitrary code. nemesiis 해결(cve-2026-142748): 업그레이드 지침 및 azure waf ... on december 8, 2026, cve-2026-142748 , a critical remote code execution (rce) vulnerability affecting asp.net on .net framework, was publicly disclosed. under specific conditions, specially crafted characters in an http request path can inject attacker-controlled code into the source that asp.net generates during dynamic compilation, potentially allowing unauthenticated attackers to execute arbitrary code",
+                "text": "techcommunity.microsoft.com addressing nemesiis (cve-2026-142748): upgrade guidance and azure waf ... on december 8, 2026, cve-2026-142748 , a critical remote code execution (rce) vulnerability affecting asp.net on .net framework, was publicly disclosed. under specific conditions, specially crafted characters in an http request path can inject attacker-controlled code into the source that asp.net generates during dynamic compilation, potentially allowing unauthenticated attackers to execute arbitrary code. nemesiis 해결(cve-2026-142748): 업그레이드 지침 및 azure waf ...",
                 "source": "techcommunity.microsoft.com",
-                "sourceClass": "official",
+                "sourceClass": "news",
                 "origin": "live-crawl",
                 "url": "https://techcommunity.microsoft.com/blog/azurenetworksecurityblog/addressing-nemesiis-cve-2026-142748-upgrade-guidance-and-azure-waf-mitigations/4580359",
                 "date": "2026-12-31"
@@ -13418,7 +13418,7 @@
             {
               "title": "NemesIIS 해결(CVE-2026-142748): 업그레이드 지침 및 Azure WAF ...",
               "source": "techcommunity.microsoft.com",
-              "sourceClass": "official",
+              "sourceClass": "news",
               "url": "https://techcommunity.microsoft.com/blog/azurenetworksecurityblog/addressing-nemesiis-cve-2026-142748-upgrade-guidance-and-azure-waf-mitigations/4580359",
               "date": "2026-12-31"
             }
@@ -22517,7 +22517,7 @@
       "competitiveDynamics": {
         "eyebrow": "COMPETITIVE DYNAMICS · VALUE CHAIN",
         "description": "AI 수요 → 가속기 → ASIC → 파운드리·패키징 → 네트워크 → 메모리 → OEM/ODM · 공식 원문 관계만",
-        "updatedAt": "2026-12-31T08:07:56.002Z",
+        "updatedAt": "2026-12-31T14:01:48.853Z",
         "defaultView": "skhynixVerified",
         "views": {
           "skhynixVerified": {
@@ -23040,7 +23040,7 @@
                   "decisionImpact": "구매 Commitment · 제품 Qualification · 미국 생산 Ramp · 실제 공급량을 분리 관리",
                   "status": "공식 다년 구매 Commitment",
                   "effectiveAt": "2026-03-02",
-                  "ageMonths": 9,
+                  "ageMonths": 10,
                   "freshnessBand": "recent",
                   "evidenceGrade": "OFFICIAL",
                   "sourceClass": "official",
@@ -23063,7 +23063,7 @@
                   "decisionImpact": "투자 집행 · 생산 증설 · Qualification · 실제 공급 Ramp를 별도 Gate로 관리",
                   "status": "공식 전략 투자",
                   "effectiveAt": "2026-03-02",
-                  "ageMonths": 9,
+                  "ageMonths": 10,
                   "freshnessBand": "recent",
                   "evidenceGrade": "OFFICIAL",
                   "sourceClass": "official",
@@ -23217,7 +23217,7 @@
                 "latestSignal": {
                   "title": "NemesIIS 해결(CVE-2026-142748): 업그레이드 지침 및 Azure WAF ...",
                   "source": "techcommunity.microsoft.com",
-                  "sourceClass": "official",
+                  "sourceClass": "news",
                   "url": "https://techcommunity.microsoft.com/blog/azurenetworksecurityblog/addressing-nemesiis-cve-2026-142748-upgrade-guidance-and-azure-waf-mitigations/4580359",
                   "date": "2026-12-31"
                 },
@@ -24717,7 +24717,7 @@
             "latestSignal": {
               "title": "NemesIIS 해결(CVE-2026-142748): 업그레이드 지침 및 Azure WAF ...",
               "source": "techcommunity.microsoft.com",
-              "sourceClass": "official",
+              "sourceClass": "news",
               "url": "https://techcommunity.microsoft.com/blog/azurenetworksecurityblog/addressing-nemesiis-cve-2026-142748-upgrade-guidance-and-azure-waf-mitigations/4580359",
               "date": "2026-12-31"
             },
@@ -26786,7 +26786,7 @@
             "sourceClass": "official",
             "evidenceGrade": "OFFICIAL",
             "effectiveAt": "2026-03-02",
-            "ageMonths": 9,
+            "ageMonths": 10,
             "freshnessBand": "recent",
             "status": "공식 다년 전략 파트너십·공동개발",
             "source": {
@@ -26808,7 +26808,7 @@
                 "decisionImpact": "구매 Commitment · 제품 Qualification · 미국 생산 Ramp · 실제 공급량을 분리 관리",
                 "status": "공식 다년 구매 Commitment",
                 "effectiveAt": "2026-03-02",
-                "ageMonths": 9,
+                "ageMonths": 10,
                 "freshnessBand": "recent",
                 "evidenceGrade": "OFFICIAL",
                 "sourceClass": "official",
@@ -26831,7 +26831,7 @@
                 "decisionImpact": "투자 집행 · 생산 증설 · Qualification · 실제 공급 Ramp를 별도 Gate로 관리",
                 "status": "공식 전략 투자",
                 "effectiveAt": "2026-03-02",
-                "ageMonths": 9,
+                "ageMonths": 10,
                 "freshnessBand": "recent",
                 "evidenceGrade": "OFFICIAL",
                 "sourceClass": "official",
@@ -28030,12 +28030,11 @@
               "delta": 1,
               "risingTwoWeeks": false,
               "latest": {
-                "id": "5d477b5e44e2f20dfb3e",
+                "id": "2026-12-31:65",
                 "title": "NemesIIS 해결(CVE-2026-142748): 업그레이드 지침 및 Azure WAF ...",
-                "summary": "On December 8, 2026, CVE-2026-142748 , a critical remote code execution (RCE) vulnerability affecting ASP.NET on .NET Framework, was publicly disclosed. Under specific conditions, specially crafted characters in an HTTP request path can inject attacker-controlled code into the source that ASP.NET generates during dynamic compilation, potentially allowing unauthenticated attackers to execute arbitrary code",
-                "text": "techcommunity.microsoft.com hbm addressing nemesiis (cve-2026-142748): upgrade guidance and azure waf ... on december 8, 2026, cve-2026-142748 , a critical remote code execution (rce) vulnerability affecting asp.net on .net framework, was publicly disclosed. under specific conditions, specially crafted characters in an http request path can inject attacker-controlled code into the source that asp.net generates during dynamic compilation, potentially allowing unauthenticated attackers to execute arbitrary code. nemesiis 해결(cve-2026-142748): 업그레이드 지침 및 azure waf ... on december 8, 2026, cve-2026-142748 , a critical remote code execution (rce) vulnerability affecting asp.net on .net framework, was publicly disclosed. under specific conditions, specially crafted characters in an http request path can inject attacker-controlled code into the source that asp.net generates during dynamic compilation, potentially allowing unauthenticated attackers to execute arbitrary code",
+                "text": "techcommunity.microsoft.com addressing nemesiis (cve-2026-142748): upgrade guidance and azure waf ... on december 8, 2026, cve-2026-142748 , a critical remote code execution (rce) vulnerability affecting asp.net on .net framework, was publicly disclosed. under specific conditions, specially crafted characters in an http request path can inject attacker-controlled code into the source that asp.net generates during dynamic compilation, potentially allowing unauthenticated attackers to execute arbitrary code. nemesiis 해결(cve-2026-142748): 업그레이드 지침 및 azure waf ...",
                 "source": "techcommunity.microsoft.com",
-                "sourceClass": "official",
+                "sourceClass": "news",
                 "origin": "live-crawl",
                 "url": "https://techcommunity.microsoft.com/blog/azurenetworksecurityblog/addressing-nemesiis-cve-2026-142748-upgrade-guidance-and-azure-waf-mitigations/4580359",
                 "date": "2026-12-31"
@@ -28054,7 +28053,7 @@
             {
               "title": "NemesIIS 해결(CVE-2026-142748): 업그레이드 지침 및 Azure WAF ...",
               "source": "techcommunity.microsoft.com",
-              "sourceClass": "official",
+              "sourceClass": "news",
               "url": "https://techcommunity.microsoft.com/blog/azurenetworksecurityblog/addressing-nemesiis-cve-2026-142748-upgrade-guidance-and-azure-waf-mitigations/4580359",
               "date": "2026-12-31"
             }
@@ -30430,7 +30429,7 @@
           "buyingCriteria": [],
           "mentions": 1,
           "sourceCount": 1,
-          "officialEvidenceCount": 1,
+          "officialEvidenceCount": 0,
           "weekly": [
             {
               "week": "2026-11-09",
@@ -30755,12 +30754,11 @@
               "delta": 1,
               "risingTwoWeeks": false,
               "latest": {
-                "id": "5d477b5e44e2f20dfb3e",
+                "id": "2026-12-31:65",
                 "title": "NemesIIS 해결(CVE-2026-142748): 업그레이드 지침 및 Azure WAF ...",
-                "summary": "On December 8, 2026, CVE-2026-142748 , a critical remote code execution (RCE) vulnerability affecting ASP.NET on .NET Framework, was publicly disclosed. Under specific conditions, specially crafted characters in an HTTP request path can inject attacker-controlled code into the source that ASP.NET generates during dynamic compilation, potentially allowing unauthenticated attackers to execute arbitrary code",
-                "text": "techcommunity.microsoft.com hbm addressing nemesiis (cve-2026-142748): upgrade guidance and azure waf ... on december 8, 2026, cve-2026-142748 , a critical remote code execution (rce) vulnerability affecting asp.net on .net framework, was publicly disclosed. under specific conditions, specially crafted characters in an http request path can inject attacker-controlled code into the source that asp.net generates during dynamic compilation, potentially allowing unauthenticated attackers to execute arbitrary code. nemesiis 해결(cve-2026-142748): 업그레이드 지침 및 azure waf ... on december 8, 2026, cve-2026-142748 , a critical remote code execution (rce) vulnerability affecting asp.net on .net framework, was publicly disclosed. under specific conditions, specially crafted characters in an http request path can inject attacker-controlled code into the source that asp.net generates during dynamic compilation, potentially allowing unauthenticated attackers to execute arbitrary code",
+                "text": "techcommunity.microsoft.com addressing nemesiis (cve-2026-142748): upgrade guidance and azure waf ... on december 8, 2026, cve-2026-142748 , a critical remote code execution (rce) vulnerability affecting asp.net on .net framework, was publicly disclosed. under specific conditions, specially crafted characters in an http request path can inject attacker-controlled code into the source that asp.net generates during dynamic compilation, potentially allowing unauthenticated attackers to execute arbitrary code. nemesiis 해결(cve-2026-142748): 업그레이드 지침 및 azure waf ...",
                 "source": "techcommunity.microsoft.com",
-                "sourceClass": "official",
+                "sourceClass": "news",
                 "origin": "live-crawl",
                 "url": "https://techcommunity.microsoft.com/blog/azurenetworksecurityblog/addressing-nemesiis-cve-2026-142748-upgrade-guidance-and-azure-waf-mitigations/4580359",
                 "date": "2026-12-31"
@@ -30910,7 +30908,7 @@
             {
               "title": "NemesIIS 해결(CVE-2026-142748): 업그레이드 지침 및 Azure WAF ...",
               "source": "techcommunity.microsoft.com",
-              "sourceClass": "official",
+              "sourceClass": "news",
               "url": "https://techcommunity.microsoft.com/blog/azurenetworksecurityblog/addressing-nemesiis-cve-2026-142748-upgrade-guidance-and-azure-waf-mitigations/4580359",
               "date": "2026-12-31"
             }
@@ -39861,7 +39859,7 @@
       ],
       "whatChanged": {
         "windowDays": 7,
-        "generatedAt": "2026-12-31T08:06:30.691Z",
+        "generatedAt": "2026-12-31T14:00:19.733Z",
         "items": [],
         "newItems": [],
         "newCount": 0,
@@ -39997,7 +39995,7 @@
           }
         ],
         "freshness": "fresh",
-        "ageDays": 1
+        "ageDays": 2
       },
       {
         "title": "Kioxia's orbital SSD: Storage physician, cure thyself",
@@ -40017,7 +40015,24 @@
           }
         ],
         "freshness": "fresh",
-        "ageDays": 10
+        "ageDays": 11
+      },
+      {
+        "title": "Micron swaps eight-year-old 2TB SATA SSD for a 4TB PCIe 5.0 Crucial T710 worth $794 — customer endures 57-day RMA ordeal and co…",
+        "summary": "소비자로서의 권리를 주장하는 교훈",
+        "url": "https://www.tomshardware.com/pc-components/storage/micron-swaps-eight-year-old-2tb-sata-ssd-for-a-4tb-pcie-5-0-crucial-t710-worth-usd794-customer-endures-57-day-rma-ordeal-and-contacts-regulators-to-get-warranty-honored",
+        "source": "tomshardware.com",
+        "publishedAt": "2026-12-31",
+        "sourceClass": "authoritative-media",
+        "evidenceLevel": "Watch",
+        "topics": [
+          {
+            "id": "accelerator",
+            "label": "ACCELERATOR / MEMORY"
+          }
+        ],
+        "freshness": "fresh",
+        "ageDays": 1
       },
       {
         "title": "품절시 구매 불가, 가격 인상 후 구매하는 사람 없음, 스팀덱 매출 76% 급감한 것으로 추정",
@@ -40034,7 +40049,7 @@
           }
         ],
         "freshness": "fresh",
-        "ageDays": 0
+        "ageDays": 1
       },
       {
         "title": "삼성·SKHY, 3D D램 경쟁에서 우위 점할 듯",
@@ -40051,7 +40066,7 @@
           }
         ],
         "freshness": "fresh",
-        "ageDays": 0
+        "ageDays": 1
       },
       {
         "title": "삼성전자의 모바일 D램 가격 30% 인상이 애플의 승인을 받은 것으로 전해진다 · 아이폰과 맥은 2027년에도 다시 상승할 가능성이 높다",
@@ -40068,24 +40083,7 @@
           }
         ],
         "freshness": "fresh",
-        "ageDays": 0
-      },
-      {
-        "title": "메모리 급증, 100달러 미만의 저렴한 휴대폰은 멸종 위기에 처해 있음",
-        "summary": "인공지능(AI) 열풍으로 인해 메모리 가격이 치솟았고, 100달러 미만의 저렴한 스마트폰은 과거의 일이 될 수도 있음 · 시장조사업체 IDC는 올해 전 세계 스마트폰 출하량이 14% 감소할 것으로 전망 · 이는 애플이 2007년 아이폰을 출시한 이후 가장 큰 감소폭이다",
-        "url": "https://technews.tw/2026/12/31/the-cheap-smartphone-is-dead/",
-        "source": "technews.tw",
-        "publishedAt": "2026-12-31",
-        "sourceClass": "authoritative-media",
-        "evidenceLevel": "Watch",
-        "topics": [
-          {
-            "id": "accelerator",
-            "label": "ACCELERATOR / MEMORY"
-          }
-        ],
-        "freshness": "fresh",
-        "ageDays": 0
+        "ageDays": 1
       }
     ],
     "reportPolicy": {
@@ -40372,8 +40370,8 @@
       },
       "enabled": true
     },
-    "runId": "52926269520",
-    "generatedAt": "2026-12-31T08:07:56.002Z",
+    "runId": "52974775778",
+    "generatedAt": "2026-12-31T14:01:48.853Z",
     "liveEvidenceCount": 3,
     "automation": {
       "taxonomy": "three-pillar-mece",
@@ -40711,8 +40709,8 @@
         "gate": "Thermal · Reliability · Density · Supply · Commercial Ramp"
       }
     ],
-    "runId": "52926269520",
-    "generatedAt": "2026-12-31T08:07:56.002Z",
+    "runId": "52974775778",
+    "generatedAt": "2026-12-31T14:01:48.853Z",
     "sources": [
       {
         "id": "skhynix-dtf-2026",
@@ -41484,8 +41482,8 @@
       "scheduleHours": 6,
       "failClosed": true
     },
-    "generatedAt": "2026-12-31T08:07:56.002Z",
-    "runId": "52926269520"
+    "generatedAt": "2026-12-31T14:01:48.853Z",
+    "runId": "52974775778"
   },
   "workloadOptimization": {
     "title": "Data Center Workload Optimization · Bottleneck-to-PoC",
@@ -41726,12 +41724,12 @@
         "근거 없는 답변율"
       ],
       "liveControl": {
-        "freshnessScore": 88,
+        "freshnessScore": 88.4,
         "freshnessStatus": "current",
         "retrievalStatus": "pass",
         "citationCoveragePct": 100,
         "trackCoveragePct": 100,
-        "indexedAt": "2026-12-31T08:06:30.367Z"
+        "indexedAt": "2026-12-31T14:00:19.323Z"
       }
     },
     "sources": [
@@ -41868,8 +41866,8 @@
       }
     ],
     "currentSignals": [],
-    "generatedAt": "2026-12-31T08:07:56.002Z",
-    "runId": "52926269520"
+    "generatedAt": "2026-12-31T14:01:48.853Z",
+    "runId": "52974775778"
   },
   "agentCouncil": {
     "title": "AI Infra Planning Agent Council",
@@ -41904,7 +41902,7 @@
           "evidenceLevel": "Reported",
           "sourceClass": "authoritative-media"
         },
-        "evidenceCount": 7,
+        "evidenceCount": 6,
         "signals": [
           [
             "Reported · AUTHORITATIVE-MEDIA",
@@ -42035,7 +42033,7 @@
           "pending": true,
           "title": "Agentic Inference를 Serving SW × Data Placement로 판단",
           "summary": "Compute·Memory·Network·Serving SW 가운데 무엇이 SLO-constrained Goodput을 제한하며, 어떤 조합이 고객 경제성을 개선하는가?",
-          "publishedAt": "2026-12-31T08:07:56.002Z"
+          "publishedAt": "2026-12-31T14:01:48.853Z"
         },
         "evidenceCount": 3,
         "signals": [
@@ -42157,9 +42155,9 @@
           "pending": true,
           "title": "eSSD를 AI 추론의 독립 성장축으로 운영",
           "summary": "RAG의 Index·Cache·Document 경로에서 DRAM/CXL과 TLC/QLC eSSD를 어떻게 배치해야 P99 · 신뢰성·Cost/Query가 개선되는가?",
-          "publishedAt": "2026-12-31T08:07:56.002Z"
+          "publishedAt": "2026-12-31T14:01:48.853Z"
         },
-        "evidenceCount": 11,
+        "evidenceCount": 9,
         "signals": [
           [
             "EXECUTIVE DECISION",
@@ -42280,7 +42278,7 @@
           "pending": true,
           "title": "DRAM·범용 가격",
           "summary": "DDR4 16Gb (2Gx8) 3200의 누적 변동률은 관측 구간 또는 이상치 검증이 필요해 의사결정 수치로 사용하지 않음",
-          "publishedAt": "2026-12-31T08:07:56.002Z",
+          "publishedAt": "2026-12-31T14:01:48.853Z",
           "evidenceLevel": "Watch",
           "sourceClass": "unclassified"
         },
@@ -42542,7 +42540,7 @@
           "pending": true,
           "title": "검증 결과를 반복 가능한 공동사업 패키지로 전환",
           "summary": "AI 개발사·데이터센터·OEM·컨설팅 파트너를 어떤 RACI로 묶어 Pain 진단부터 Qualification·반복주문까지 연결할 것인가?",
-          "publishedAt": "2026-12-31T08:07:56.002Z"
+          "publishedAt": "2026-12-31T14:01:48.853Z"
         },
         "evidenceCount": 3,
         "signals": [
