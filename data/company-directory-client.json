@@ -1,8 +1,8 @@
 {
   "schemaVersion": "1.0",
   "clientArtifact": true,
-  "runId": "52882834688",
-  "generatedAt": "2026-12-31T02:17:00.274Z",
+  "runId": "52926269520",
+  "generatedAt": "2026-12-31T08:07:56.002Z",
   "automation": {
     "registry": "data/accounts.json",
     "companyFacts": "data/company-intelligence.json",
@@ -5398,7 +5398,9 @@
       "executiveLens": {
         "question": "Workload Placement · Energy/Task · Privacy · On-device 용량",
         "painSignals": [],
-        "riskSignals": [],
+        "riskSignals": [
+          "가격 정책"
+        ],
         "recommendedProducts": [],
         "actions": [
           {
@@ -5639,18 +5641,18 @@
       },
       "evidence": [
         {
-          "title": "Pentagon removes Chinese RAM manufacturer CXMT from its blacklist",
-          "source": "engadget.com",
-          "sourceClass": "general-media",
-          "url": "https://www.engadget.com/2358525/pentagon-removes-cxmt-blacklist",
-          "date": "2026-12-29"
+          "title": "삼성전자의 모바일 D램 가격 30% 인상이 애플의 승인을 받은 것으로 전해진다 · 아이폰과 맥은 2027년에도 다시 상승할 가능성이 높다",
+          "source": "technews.tw",
+          "sourceClass": "authoritative-media",
+          "url": "https://technews.tw/2026/12/31/apple-accepts-samsung-dram-price-hike-ai-costs",
+          "date": "2026-12-31"
         },
         {
-          "title": "CXMT의 깜짝 국방부 상장 폐지: Apple에 미치는 영향, 글로벌 메모리 소싱 및 성장 전망",
-          "source": "TrendForce",
-          "sourceClass": "news",
-          "url": "https://www.trendforce.com/news/2026/12/29/news-cxmts-surprise-pentagon-delisting-implications-for-apple-global-memory-sourcing-and-its-growth-prospects",
-          "date": "2026-12-29"
+          "title": "메모리 급증, 100달러 미만의 저렴한 휴대폰은 멸종 위기에 처해 있음",
+          "source": "technews.tw",
+          "sourceClass": "authoritative-media",
+          "url": "https://technews.tw/2026/12/31/the-cheap-smartphone-is-dead",
+          "date": "2026-12-31"
         }
       ],
       "sources": [
@@ -7858,7 +7860,7 @@
           "source": "techcommunity.microsoft.com",
           "sourceClass": "official",
           "url": "https://techcommunity.microsoft.com/blog/azurenetworksecurityblog/addressing-nemesiis-cve-2026-142748-upgrade-guidance-and-azure-waf-mitigations/4580359",
-          "date": "2026-12-30"
+          "date": "2026-12-31"
         }
       ],
       "sources": [
@@ -8016,17 +8018,7 @@
             "sourceId": "nvidia-newsroom"
           }
         ],
-        "painAxes": [
-          {
-            "id": "package-foundry",
-            "label": "패키징·파운드리",
-            "mentions": 1,
-            "trend": "up",
-            "productIds": [
-              "custom-hbm"
-            ]
-          }
-        ],
+        "painAxes": [],
         "supplierRelations": [
           {
             "supplierId": "skhynix",
@@ -8126,15 +8118,11 @@
       },
       "executiveLens": {
         "question": "Qualification · Ramp · Package Capacity",
-        "painSignals": [
-          "패키징·파운드리"
-        ],
+        "painSignals": [],
         "riskSignals": [
           "가격 정책"
         ],
-        "recommendedProducts": [
-          "custom-hbm"
-        ],
+        "recommendedProducts": [],
         "actions": [
           {
             "phase": "DIAGNOSE",
@@ -9562,14 +9550,7 @@
           "date": "2026-07-25"
         },
         {
-          "title": "Rapidus는 NVIDIA와 손을 잡고 AI 웨이퍼 팹을 마련하고 일본의 반도체 르네상스는 새로운 돌파구를 모색",
-          "source": "technews.tw",
-          "sourceClass": "authoritative-media",
-          "url": "https://technews.tw/2026/12/31/japans-rapidus-taps-nvidia-to-speed-up-chipmaking",
-          "date": "2026-12-31"
-        },
-        {
-          "title": "Elon Musk는 SpaceXSI가 AI 하드웨어에 대해 Nvidia로부터 할인을 받는다는 사실을 부인 · CEO는 '우리는 다른 모든 사람과 동일한 가격을 지불하고 있습니다'라고 말하지만 다른 가능한 특전은 언급하지 않음",
+          "title": "Elon Musk denies that SpaceXSI gets discounts from Nvidia on AI hardware",
           "source": "tomshardware.com",
           "sourceClass": "authoritative-media",
           "url": "https://www.tomshardware.com/tech-industry/data-centers/elon-musk-denies-that-spacexsi-gets-discounts-from-nvidia-on-ai-hardware-were-paying-the-same-price-as-everyone-else-says-ceo-but-doesnt-address-other-possible-perks",
@@ -9837,7 +9818,17 @@
             "sourceId": "openai-broadcom-10gw-2025"
           }
         ],
-        "painAxes": [],
+        "painAxes": [
+          {
+            "id": "power-thermal",
+            "label": "전력·열",
+            "mentions": 1,
+            "trend": "up",
+            "productIds": [
+              "ai-d-o"
+            ]
+          }
+        ],
         "supplierRelations": [],
         "decisionFocus": []
       },
@@ -9881,9 +9872,15 @@
       },
       "executiveLens": {
         "question": "Memory Balance · 2026년 말 초기 Rack · 연차별 GW Ramp · 2029년 말 완료",
-        "painSignals": [],
-        "riskSignals": [],
-        "recommendedProducts": [],
+        "painSignals": [
+          "전력·열"
+        ],
+        "riskSignals": [
+          "가격 정책"
+        ],
+        "recommendedProducts": [
+          "ai-d-o"
+        ],
         "actions": [
           {
             "phase": "DIAGNOSE",
@@ -10343,7 +10340,15 @@
           }
         ]
       },
-      "evidence": [],
+      "evidence": [
+        {
+          "title": "OpenAI는 자체 칩 팹 구축을 배제하지 않을 것",
+          "source": "digitimes.com",
+          "sourceClass": "authoritative-media",
+          "url": "https://www.digitimes.com/news/a20261231vl214/openai-plant-2026-cost-broadcom.html",
+          "date": "2026-12-31"
+        }
+      ],
       "sources": [
         {
           "id": "openai-infrastructure",
@@ -11078,7 +11083,7 @@
       },
       "evidence": [
         {
-          "title": "Elon Musk는 SpaceXSI가 AI 하드웨어에 대해 Nvidia로부터 할인을 받는다는 사실을 부인 · CEO는 '우리는 다른 모든 사람과 동일한 가격을 지불하고 있습니다'라고 말하지만 다른 가능한 특전은 언급하지 않음",
+          "title": "Elon Musk denies that SpaceXSI gets discounts from Nvidia on AI hardware",
           "source": "tomshardware.com",
           "sourceClass": "authoritative-media",
           "url": "https://www.tomshardware.com/tech-industry/data-centers/elon-musk-denies-that-spacexsi-gets-discounts-from-nvidia-on-ai-hardware-were-paying-the-same-price-as-everyone-else-says-ceo-but-doesnt-address-other-possible-perks",
@@ -12015,20 +12020,10 @@
           {
             "id": "package-foundry",
             "label": "패키징·파운드리",
-            "mentions": 2,
-            "trend": "up",
-            "productIds": [
-              "custom-hbm"
-            ]
-          },
-          {
-            "id": "capacity",
-            "label": "용량",
             "mentions": 1,
             "trend": "up",
             "productIds": [
-              "ai-d-b",
-              "ai-n-d"
+              "custom-hbm"
             ]
           }
         ],
@@ -12071,8 +12066,7 @@
       "executiveLens": {
         "question": "Node Slot · Yield · Package Allocation",
         "painSignals": [
-          "패키징·파운드리",
-          "용량"
+          "패키징·파운드리"
         ],
         "riskSignals": [],
         "recommendedProducts": [],
@@ -12890,13 +12884,6 @@
           "source": "digitimes.com",
           "sourceClass": "authoritative-media",
           "url": "https://www.digitimes.com/news/a20261230vl209/tsmc-manufacturing-revenue-commercial-industrial.html",
-          "date": "2026-12-30"
-        },
-        {
-          "title": "TSMC는 2027년에 고급 컴퓨팅 칩 패키징을 주도할 것 · ASE와 Amkor의 생산능력 확장",
-          "source": "digitimes.com",
-          "sourceClass": "authoritative-media",
-          "url": "https://www.digitimes.com/reports/item.php?id=20261230rs400",
           "date": "2026-12-30"
         }
       ],
