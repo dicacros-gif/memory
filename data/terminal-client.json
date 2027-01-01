@@ -1,9 +1,9 @@
 {
   "schemaVersion": "1.0",
   "clientArtifact": true,
-  "runId": "53026152760",
-  "generatedAt": "2026-12-31T19:57:20.680Z",
-  "expiresAt": "2027-01-01T21:57:19.102Z",
+  "runId": "53069279522",
+  "generatedAt": "2027-01-01T01:51:40.334Z",
+  "expiresAt": "2027-01-02T03:51:37.947Z",
   "collectedAt": "2026-12-02T02:45:24Z",
   "providers": {
     "openbb": {
@@ -67,7 +67,7 @@
     }
   ],
   "memo": {
-    "asOf": "2026-12-31",
+    "asOf": "2027-01-01",
     "verdict": {
       "sector": "글로벌 메모리 업종",
       "stance": {
@@ -104,7 +104,7 @@
       "change": {
         "direction": "flat",
         "prior": {
-          "asOf": "2026-12-30",
+          "asOf": "2026-12-31",
           "composite": 0.2,
           "stance": "underweight",
           "conviction": "low",
@@ -121,7 +121,7 @@
         "weight": 0.25,
         "score": 0,
         "weighted": 0,
-        "verdict": "현물가 90일 −4.4% · 30일 −8.4% → 보합 구간",
+        "verdict": "현물가 90일 −4.2% · 30일 −8.3% → 보합 구간",
         "soWhat": "가격 모멘텀 소진 · 이익 추정 상향 여지 제한"
       },
       {
@@ -167,7 +167,7 @@
         "weight": 0.1,
         "score": 0,
         "weighted": 0,
-        "verdict": "중국 신호 22 · 환율 위험 제한적",
+        "verdict": "중국 신호 35 · 환율 위험 제한적",
         "soWhat": "외생 위험이 판단을 바꿀 수준 아님"
       }
     ],
@@ -175,27 +175,27 @@
       {
         "id": "dram-spot-30d",
         "label": "DRAM 현물가 30일 변화",
-        "value": -18.19,
-        "display": "−18.2%",
+        "value": -17.46,
+        "display": "−17.5%",
         "warn": "< 0%",
         "kill": "≤ −5%",
         "status": "kill",
         "statusLabel": "폐기 조건",
         "rationale": "현물가 하락 전환은 계약가 둔화의 선행 신호",
-        "asOf": "2026-12-31",
+        "asOf": "2027-01-01",
         "source": "TrendForce 공개 테이블 자체 축적 히스토리"
       },
       {
         "id": "nand-spot-30d",
         "label": "NAND 현물가 30일 변화",
-        "value": 1.37,
-        "display": "+1.4%",
+        "value": 0.94,
+        "display": "+0.9%",
         "warn": "< 0%",
         "kill": "≤ −5%",
         "status": "ok",
         "statusLabel": "정상",
         "rationale": "NAND 레버리지 종목 이익 추정 하향 경로",
-        "asOf": "2026-12-31",
+        "asOf": "2027-01-01",
         "source": "TrendForce 공개 테이블 자체 축적 히스토리"
       },
       {
@@ -338,19 +338,19 @@
         "label": "Base",
         "title": "가격 상승 속도 둔화 · 이익 레벨 유지",
         "probability": 50,
-        "reference": "현물가 30일 DRAM −18.2% · NAND +1.4%",
+        "reference": "현물가 30일 DRAM −17.5% · NAND +0.9%",
         "watch": [
           {
             "id": "dram-spot-30d",
             "label": "DRAM 현물가 30일 변화",
-            "display": "−18.2%",
+            "display": "−17.5%",
             "status": "kill",
             "statusLabel": "폐기 조건"
           },
           {
             "id": "nand-spot-30d",
             "label": "NAND 현물가 30일 변화",
-            "display": "+1.4%",
+            "display": "+0.9%",
             "status": "ok",
             "statusLabel": "정상"
           },
@@ -380,7 +380,7 @@
           {
             "id": "dram-spot-30d",
             "label": "DRAM 현물가 30일 변화",
-            "display": "−18.2%",
+            "display": "−17.5%",
             "status": "kill",
             "statusLabel": "폐기 조건"
           },
@@ -459,12 +459,12 @@
         "priority": "분기 점검"
       },
       {
-        "date": "2026-08-04",
-        "label": "HBF Standard → Lighthouse PoC · Customer·Foundry Co-Design",
-        "title": "SK hynix Unveils First HBF Standard Specifications with Sandisk, Presenting AI Memory Solutions at ‘FMS 2026’",
-        "source": "SK hynix Newsroom",
+        "date": "2026-08-05",
+        "label": "Customer Silicon · Memory Requirement",
+        "title": "Accelerating AI Infrastructure with Marvell Structera A and SK hynix CXL Memory: Enabling Efficient Near-Memory Processing",
+        "source": "Marvell Custom HBM Compute",
         "sourceClass": "official",
-        "url": "https://news.skhynix.com/en/hbf-at-fms-2026",
+        "url": "https://www.marvell.com/blogs/accelerating-ai-infrastructure-marvell-structera-sk-hynix-cxl-memory.html",
         "priority": "즉시 반영"
       }
     ],
@@ -1054,6 +1054,14 @@
         "conviction": "low",
         "kills": 2,
         "warns": 1
+      },
+      {
+        "asOf": "2027-01-01",
+        "composite": 0.2,
+        "stance": "underweight",
+        "conviction": "low",
+        "kills": 2,
+        "warns": 1
       }
     ],
     "method": {
@@ -1405,18 +1413,18 @@
         "status": "unchecked"
       },
       "price": {
-        "last": 9281.54,
+        "last": 9339.92,
         "asOf": "2026-12-31",
         "status": "ok",
-        "ret1d": -2.21,
-        "ret1w": -5.59,
-        "ytd": 31.04,
-        "ret1m": -6.1,
-        "ret3m": -29.3,
-        "ret6m": -28.1,
-        "ret1y": 31,
-        "fromHigh52": -36.6,
-        "vsMa200": -16.6,
+        "ret1d": -1.6,
+        "ret1w": -5,
+        "ytd": 31.86,
+        "ret1m": -5.5,
+        "ret3m": -28.9,
+        "ret6m": -27.6,
+        "ret1y": 31.9,
+        "fromHigh52": -36.2,
+        "vsMa200": -16.1,
         "volatility": 70.2,
         "maxDrawdown": -46.5,
         "volume": 0,
@@ -1483,7 +1491,7 @@
           9831.27,
           9825.07,
           9491.35,
-          9281.54
+          9339.92
         ]
       },
       "signal": {
@@ -1547,7 +1555,7 @@
       },
       "shareStats": null,
       "scan": {
-        "rsi": 45.1,
+        "rsi": 45.8,
         "flags": []
       },
       "backtest": null,
@@ -1595,8 +1603,8 @@
           2144015.5,
           1809564.88,
           2042013,
-          1730120.5,
-          1794853,
+          1730120.63,
+          1794852.88,
           1725216.5,
           1520230.63,
           1296609.63,
@@ -1605,10 +1613,10 @@
           1394689,
           1397631.38,
           1562404.75,
-          1630079.5,
-          1658522.63,
+          1630079.63,
+          1658522.5,
           1638906.75,
-          1655580.13,
+          1655580.25,
           1621604,
           1660844.25,
           1565686.63,
@@ -39864,12 +39872,12 @@
       "label": "DDR5 16Gb 현물",
       "group": "DRAM",
       "kind": "현물",
-      "last": 47.729,
+      "last": 48.398,
       "asOf": "2026-12-31",
-      "ageDays": 0,
-      "chg30": -19.69,
-      "chg90": -17.47,
-      "chg365": 69.1,
+      "ageDays": 1,
+      "chg30": -19.34,
+      "chg90": -16.31,
+      "chg365": 71.47,
       "spark": [
         57.833,
         57.833,
@@ -39930,7 +39938,7 @@
         49.167,
         49.141,
         48.398,
-        47.729
+        48.398
       ],
       "sourceUrl": "https://www.trendforce.com/price/dram/dram_spot"
     },
@@ -39939,12 +39947,12 @@
       "label": "DDR4 16Gb 현물",
       "group": "DRAM",
       "kind": "현물",
-      "last": 60.625,
+      "last": 61.75,
       "asOf": "2026-12-31",
-      "ageDays": 0,
-      "chg30": -19.97,
-      "chg90": -27.53,
-      "chg365": -2.82,
+      "ageDays": 1,
+      "chg30": -18.88,
+      "chg90": -26.19,
+      "chg365": -1.02,
       "spark": [
         83.66,
         83.66,
@@ -40005,7 +40013,7 @@
         64.5,
         63.625,
         61.75,
-        60.625
+        61.75
       ],
       "sourceUrl": "https://www.trendforce.com/price/dram/dram_spot"
     },
@@ -40014,12 +40022,12 @@
       "label": "DDR4 8Gb 현물",
       "group": "DRAM",
       "kind": "현물",
-      "last": 37.4,
+      "last": 37.6,
       "asOf": "2026-12-31",
-      "ageDays": 0,
-      "chg30": -11.09,
-      "chg90": -19.26,
-      "chg365": 60.8,
+      "ageDays": 1,
+      "chg30": -11.38,
+      "chg90": -18.83,
+      "chg365": 61.66,
       "spark": [
         46.214,
         46.321,
@@ -40080,7 +40088,7 @@
         38.1,
         37.9,
         37.6,
-        37.4
+        37.6
       ],
       "sourceUrl": "https://www.trendforce.com/price/dram/dram_spot"
     },
@@ -40160,11 +40168,11 @@
       "group": "DRAM",
       "kind": "현물",
       "last": 1235,
-      "asOf": "2026-12-21",
-      "ageDays": 11,
-      "chg30": -33.78,
-      "chg90": -41.19,
-      "chg365": 225,
+      "asOf": "2026-12-31",
+      "ageDays": 1,
+      "chg30": -21.09,
+      "chg90": -42.92,
+      "chg365": 175.98,
       "spark": [
         380,
         380,
@@ -40218,6 +40226,7 @@
         1565,
         1365,
         1320,
+        1235,
         1235
       ],
       "sourceUrl": "https://www.trendforce.com/price/dram/dram_spot"
@@ -40228,13 +40237,12 @@
       "group": "DRAM",
       "kind": "현물",
       "last": 12.731,
-      "asOf": "2026-12-21",
-      "ageDays": 11,
-      "chg30": 1.54,
-      "chg90": 7.49,
-      "chg365": 243.34,
+      "asOf": "2026-12-31",
+      "ageDays": 1,
+      "chg30": 1.35,
+      "chg90": 3.61,
+      "chg365": 143.84,
       "spark": [
-        2.613,
         2.608,
         2.613,
         2.613,
@@ -40293,6 +40301,7 @@
         12.562,
         12.585,
         12.683,
+        12.731,
         12.731
       ],
       "sourceUrl": "https://www.trendforce.com/price/dram/dram_spot"
@@ -40303,13 +40312,12 @@
       "group": "NAND",
       "kind": "현물",
       "last": 9.236,
-      "asOf": "2026-12-21",
-      "ageDays": 11,
-      "chg30": -35.13,
-      "chg90": -54.15,
-      "chg365": -3.86,
+      "asOf": "2026-12-31",
+      "ageDays": 1,
+      "chg30": -27.04,
+      "chg90": -53.55,
+      "chg365": -19.81,
       "spark": [
-        2.96,
         3.121,
         4.576,
         4.576,
@@ -40368,6 +40376,7 @@
         12.659,
         10.069,
         9.375,
+        9.236,
         9.236
       ],
       "sourceUrl": "https://www.trendforce.com/price/flash/flash_spot"
@@ -40378,13 +40387,12 @@
       "group": "NAND",
       "kind": "현물",
       "last": 10.893,
-      "asOf": "2026-12-21",
-      "ageDays": 11,
-      "chg30": -39.96,
-      "chg90": -35.19,
-      "chg365": 109.8,
+      "asOf": "2026-12-31",
+      "ageDays": 1,
+      "chg30": -34.56,
+      "chg90": -39.09,
+      "chg365": 80.35,
       "spark": [
-        1.656,
         1.74,
         2.368,
         2.368,
@@ -40443,6 +40451,7 @@
         16.646,
         12.696,
         11.571,
+        10.893,
         10.893
       ],
       "sourceUrl": "https://www.trendforce.com/price/flash/flash_spot"
@@ -40454,7 +40463,7 @@
       "kind": "계약",
       "last": 28.17,
       "asOf": "2026-11-30",
-      "ageDays": 31,
+      "ageDays": 32,
       "chg30": -7.97,
       "chg90": -7.56,
       "chg365": 442.77,
@@ -41106,10 +41115,10 @@
       "id": "USDKRW",
       "label": "USD/KRW",
       "unit": "KRW",
-      "last": 1329.83,
+      "last": 1333.61,
       "asOf": "2026-12-31",
-      "chg1m": 0.44,
-      "chg1y": -7.52,
+      "chg1m": 0.73,
+      "chg1y": -7.25,
       "changeKind": "pct",
       "spark": [],
       "source": "환율 일별 (크롤러)",
@@ -41119,10 +41128,10 @@
       "id": "USDTWD",
       "label": "USD/TWD",
       "unit": "TWD",
-      "last": 33.11,
+      "last": 33.07,
       "asOf": "2026-12-31",
-      "chg1m": 0.73,
-      "chg1y": 5.99,
+      "chg1m": 0.61,
+      "chg1y": 5.86,
       "changeKind": "pct",
       "spark": [],
       "source": "환율 일별 (크롤러)",
@@ -41132,10 +41141,10 @@
       "id": "SOX",
       "label": "필라델피아 반도체 지수",
       "unit": "",
-      "last": 9281.54,
+      "last": 9339.92,
       "asOf": "2026-12-31",
-      "chg1m": -6.1,
-      "chg1y": 31,
+      "chg1m": -5.5,
+      "chg1y": 31.9,
       "changeKind": "pct",
       "spark": [
         9647.21,
@@ -41227,7 +41236,7 @@
         9831.27,
         9825.07,
         9491.35,
-        9281.54
+        9339.92
       ],
       "source": "Yahoo Finance history · Nasdaq official latest",
       "url": "https://indexes.nasdaq.com/Index/Overview/SOX"
@@ -47754,11 +47763,11 @@
   "news": {
     "verified": [
       {
-        "date": "2026-12-31",
-        "title": "SK Hynix looks beyond bandwidth to improve AI inference efficiency",
-        "source": "digitimes.com",
-        "url": "https://www.digitimes.com/news/a20261228PD212/ai-inference-efficiency-sk-hynix-bandwidth-market.html",
-        "category": "hbm",
+        "date": "2027-01-01",
+        "title": "전 세계 31개 장비 제조업체가 284억 달러의 손실을 입을 수 있습니다! 미국과 새로운 법률로 인해 유럽과 일본이 150일 이내에 어느 한쪽의 입장을 취하게 되어 중국의 첨단 패키징 및 메모리 사업 기회가 차단되었음",
+        "source": "technews.tw",
+        "url": "https://technews.tw/2027/01/01/accton-technology-among-victims-of-us-chip-export-controls/",
+        "category": "aidemand",
         "lang": "ko"
       },
       {
@@ -47766,6 +47775,14 @@
         "title": "NemesIIS 해결(CVE-2026-142748): 업그레이드 지침 및 Azure WAF ..",
         "source": "techcommunity.microsoft.com",
         "url": "https://techcommunity.microsoft.com/blog/azurenetworksecurityblog/addressing-nemesiis-cve-2026-142748-upgrade-guidance-and-azure-waf-mitigations/4580359",
+        "category": "hbm",
+        "lang": "ko"
+      },
+      {
+        "date": "2026-12-31",
+        "title": "Lexar NQ780 2TB SSD 리뷰: 충분히 빠르지만 가격이 가파르다",
+        "source": "tomshardware.com",
+        "url": "https://www.tomshardware.com/pc-components/ssds/lexar-nq780-2tb-ssd-review",
         "category": "aidemand",
         "lang": "ko"
       },
@@ -47791,22 +47808,6 @@
         "source": "digitimes.com",
         "url": "https://www.digitimes.com/news/a20261231VL219/dram-samsung-sk-hynix-3d-hbm.html",
         "category": "dram",
-        "lang": "ko"
-      },
-      {
-        "date": "2026-12-31",
-        "title": "삼성전자의 모바일 D램 가격 30% 인상이 애플의 승인을 받은 것으로 전해진다. 아이폰과 맥은 2027년에도 다시 상승할 가능성이 높다",
-        "source": "technews.tw",
-        "url": "https://technews.tw/2026/12/31/apple-accepts-samsung-dram-price-hike-ai-costs/",
-        "category": "dram",
-        "lang": "ko"
-      },
-      {
-        "date": "2026-12-31",
-        "title": "메모리 급증, 100달러 미만의 저렴한 휴대폰은 멸종 위기에 처해 있음",
-        "source": "technews.tw",
-        "url": "https://technews.tw/2026/12/31/the-cheap-smartphone-is-dead/",
-        "category": "aidemand",
         "lang": "ko"
       },
       {
@@ -47867,14 +47868,6 @@
       },
       {
         "date": "2026-12-30",
-        "title": "솔리다임 채용",
-        "source": "careers.smartrecruiters.com",
-        "url": "https://careers.smartrecruiters.com/Solidigm",
-        "category": "nand",
-        "lang": "ko"
-      },
-      {
-        "date": "2026-12-30",
         "title": "중국의 Innosilicon은 32TB/s의 대역폭을 갖춘 DRAM-on-Logic 칩을 출시하고 HBM4 16개 스택과 일치함",
         "source": "tomshardware.com",
         "url": "https://www.tomshardware.com/pc-components/dram/chinas-innosilicon-demos-shipping-dram-on-logic-chip-with-32-tb-s-of-bandwidth-matches-16-stacks-of-hbm4-mystery-client-and-application-kept-under-wraps",
@@ -47887,14 +47880,6 @@
         "source": "finance.technews.tw",
         "url": "https://finance.technews.tw/2026/12/30/sk-hynix-prepares-stacked-shbm-memory-and-explores-intel-processor-tie-up/",
         "category": "dram",
-        "lang": "ko"
-      },
-      {
-        "date": "2026-12-29",
-        "title": "Solidigm Storage Tool™: SSD 관리 소프트웨어 다운로드",
-        "source": "solidigm.com",
-        "url": "https://www.solidigm.com/support-page/drivers-downloads/ka-00085.html",
-        "category": "nand",
         "lang": "ko"
       },
       {
@@ -47923,7 +47908,7 @@
       },
       {
         "date": "2026-12-29",
-        "title": "Kioxia Exceria G3 4TB SSD review: PCIe 5.0 Speed, QLC Limits",
+        "title": "Kioxia Exceria G3 4TB SSD 검토: PCIe 5.0 속도, QLC 한계",
         "source": "tomshardware.com",
         "url": "https://www.tomshardware.com/pc-components/ssds/kioxia-exceria-g3-4tb-ssd-review",
         "category": "nand",
@@ -47931,7 +47916,7 @@
       },
       {
         "date": "2026-12-29",
-        "title": "Researchers stand 48 DRAM dies on edge, aim to put 336GB of memory directly atop a GPU",
+        "title": "연구원들은 48개의 DRAM 다이를 가장자리에 두고 GPU 위에 직접 336GB 메모리를 탑재하는 것을 목표로 하고 있음",
         "source": "tomshardware.com",
         "url": "https://www.tomshardware.com/pc-components/dram/researchers-stand-48-dram-dies-on-edge-aim-to-put-336gb-of-memory-directly-atop-a-gpu-rivals-hbm4e-without-tsvs-targets-84gb-and-3-1-tb-s-per-stack-at-less-than-half-the-energy",
         "category": "aidemand",
@@ -47939,18 +47924,58 @@
       },
       {
         "date": "2026-12-29",
-        "title": "Pentagon removes Chinese RAM manufacturer CXMT from its blacklist",
-        "source": "engadget.com",
-        "url": "https://www.engadget.com/2358525/pentagon-removes-cxmt-blacklist/",
+        "title": "Pentagon removes Chinese chipmaker CXMT from military blacklist - Yahoo",
+        "source": "yahoo.com",
+        "url": "https://dpa-international.com/economics/urn:newsml:dpa.com:20090101:261229-930-212168/",
         "category": "dram",
         "lang": "ko"
       },
       {
-        "date": "2026-12-22",
-        "title": "[Article] Memory problems - Microsoft Q&A",
-        "source": "learn.microsoft.com",
-        "url": "https://learn.microsoft.com/en-us/answers/questions/4376459/article-memory-problems",
+        "date": "2026-12-28",
+        "title": "TechPowerUpU.S. Government Removes CXMT from Restricted Chinese ...",
+        "source": "techpowerup.com",
+        "url": "https://www.techpowerup.com/356192/u-s-government-removes-cxmt-from-restricted-chinese-companies-list",
+        "category": "dram",
+        "lang": "ko"
+      },
+      {
+        "date": "2026-12-23",
+        "title": "AMD joins Panmnesia's CXL bandwagon",
+        "source": "blocksandfiles.com",
+        "url": "https://www.blocksandfiles.com/flash/2026/12/23/amd-joins-panmnesias-cxl-bandwagon/5318279",
+        "category": "cxl",
+        "lang": "ko"
+      },
+      {
+        "date": "2026-12-21",
+        "title": "Kioxia's orbital SSD: Storage physician, cure thyself",
+        "source": "blocksandfiles.com",
+        "url": "https://www.blocksandfiles.com/flash/2026/12/21/kioxias-orbital-ssd-storage-physician-cure-thyself/5317899",
         "category": "aidemand",
+        "lang": "ko"
+      },
+      {
+        "date": "2026-12-18",
+        "title": "Tight DRAM and NAND supply powers strong Micron Q1",
+        "source": "blocksandfiles.com",
+        "url": "https://www.blocksandfiles.com/flash/2026/12/18/tight-dram-and-nand-supply-powers-strong-micron-q1/5317680",
+        "category": "nand",
+        "lang": "ko"
+      },
+      {
+        "date": "2026-12-16",
+        "title": "Kioxia adds lower-cost PCIe 5 client SSD with QLC flash",
+        "source": "blocksandfiles.com",
+        "url": "https://www.blocksandfiles.com/flash/2026/12/16/kioxia-adds-lower-cost-pcie-5-client-ssd-with-qlc-flash/5316981",
+        "category": "nand",
+        "lang": "ko"
+      },
+      {
+        "date": "2026-12-16",
+        "title": "University of Tokyo researchers put HBM on edge",
+        "source": "blocksandfiles.com",
+        "url": "https://www.blocksandfiles.com/ai-ml/2026/12/16/university-of-tokyo-researchers-put-hbm-on-edge/5316934",
+        "category": "hbm",
         "lang": "ko"
       },
       {
@@ -47959,6 +47984,14 @@
         "source": "tomshardware.com",
         "url": "https://www.tomshardware.com/pc-components/dram/the-cxl-state-of-play-in-2026-ddr4-returns-to-servers-no-certified-switches-yet-and-memory-pooling-limited-to-one-confirmed-deployment",
         "category": "cxl",
+        "lang": "ko"
+      },
+      {
+        "date": "2026-12-07",
+        "title": "Reinventing Nasuni - Scale-out, Peer-to-Peer, and in-memory",
+        "source": "blocksandfiles.com",
+        "url": "https://www.blocksandfiles.com/file/2026/12/07/reinventing-nasuni-scale-out-peer-to-peer-and-in-memory-1/5313379",
+        "category": "aidemand",
         "lang": "ko"
       }
     ],

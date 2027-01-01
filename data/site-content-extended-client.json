@@ -1,14 +1,14 @@
 {
   "schemaVersion": "1.1",
-  "runId": "53026152760",
-  "generatedAt": "2026-12-31T19:57:20.680Z",
-  "expiresAt": "2027-01-01T21:57:19.102Z",
+  "runId": "53069279522",
+  "generatedAt": "2027-01-01T01:51:40.334Z",
+  "expiresAt": "2027-01-02T03:51:37.947Z",
   "clientArtifact": true,
   "decisionIntelligence": {
     "schemaVersion": "1.3",
     "status": "pass",
-    "generatedAt": "2026-12-31T19:56:50.219Z",
-    "runId": "53026152760",
+    "generatedAt": "2027-01-01T01:50:11.219Z",
+    "runId": "53069279522",
     "refreshTrigger": "full",
     "metrics": [
       {
@@ -122,46 +122,72 @@
     ],
     "eventTriggers": [
       {
-        "id": "cd712496a583ba567d4b",
+        "id": "f85a5941e9ff2f56223d",
+        "ruleId": "earnings-release",
+        "label": "분기 실적·어닝콜",
+        "priority": "immediate",
+        "sourceId": "sec-edgar",
+        "source": "SEC EDGAR",
+        "sourceClass": "official",
+        "title": "SEC EDGAR",
+        "url": "https://data.sec.gov/submissions/CIK0000723125.json",
+        "publishedAt": "2026-12-31",
+        "changed": true
+      },
+      {
+        "id": "f21b2e78f04487292e9d",
+        "ruleId": "hbm4-production-stage",
+        "label": "HBM4 Sample → Qualification → Ramp",
+        "priority": "immediate",
+        "sourceId": "sec-edgar",
+        "source": "SEC EDGAR",
+        "sourceClass": "official",
+        "title": "SEC EDGAR",
+        "url": "https://data.sec.gov/submissions/CIK0000723125.json",
+        "publishedAt": "2026-12-31",
+        "changed": true
+      },
+      {
+        "id": "beabf2b475a42ddac0e2",
         "ruleId": "capacity-commitment",
         "label": "CapEx·Capacity·장기 물량",
         "priority": "quarterly",
-        "sourceId": "trendforce",
-        "source": "TrendForce",
-        "sourceClass": "research",
-        "title": "Tight DRAM Supply Gives Suppliers Greater Pricing Power in HBM, with HBM Contract Prices Expected to Surge Multiples Higher in 2027, Says TrendForce",
-        "url": "https://www.trendforce.com/presscenter/news/20260602-13074.html",
-        "publishedAt": "2026-06-02",
+        "sourceId": "sec-edgar",
+        "source": "SEC EDGAR",
+        "sourceClass": "official",
+        "title": "SEC EDGAR",
+        "url": "https://data.sec.gov/submissions/CIK0000723125.json",
+        "publishedAt": "2026-12-31",
         "changed": true
       },
       {
-        "id": "066a2a7b5c8f8402af63",
+        "id": "fbf66071e018e5d159fa",
+        "ruleId": "capacity-commitment",
+        "label": "CapEx·Capacity·장기 물량",
+        "priority": "quarterly",
+        "sourceId": "anthropic-spacex-compute-2026",
+        "source": "Anthropic × SpaceX Compute Partnership",
+        "sourceClass": "official",
+        "title": "Higher usage limits and a SpaceX compute deal \\ Anthropic",
+        "url": "https://www.anthropic.com/news/higher-limits-spacex",
+        "publishedAt": "2026-05-06",
+        "changed": true
+      },
+      {
+        "id": "8a819f8378aadd0b4aa9",
         "ruleId": "customer-silicon-roadmap",
         "label": "Customer Silicon · Memory Requirement",
         "priority": "immediate",
-        "sourceId": "trendforce",
-        "source": "TrendForce",
-        "sourceClass": "research",
-        "title": "Tight DRAM Supply Gives Suppliers Greater Pricing Power in HBM, with HBM Contract Prices Expected to Surge Multiples Higher in 2027, Says TrendForce",
-        "url": "https://www.trendforce.com/presscenter/news/20260602-13074.html",
-        "publishedAt": "2026-06-02",
+        "sourceId": "anthropic-spacex-compute-2026",
+        "source": "Anthropic × SpaceX Compute Partnership",
+        "sourceClass": "official",
+        "title": "Higher usage limits and a SpaceX compute deal \\ Anthropic",
+        "url": "https://www.anthropic.com/news/higher-limits-spacex",
+        "publishedAt": "2026-05-06",
         "changed": true
       },
       {
-        "id": "2a0e9085873f64364b69",
-        "ruleId": "contract-structure",
-        "label": "LTA · Prepayment · Committed Volume",
-        "priority": "immediate",
-        "sourceId": "trendforce",
-        "source": "TrendForce",
-        "sourceClass": "research",
-        "title": "Tight DRAM Supply Gives Suppliers Greater Pricing Power in HBM, with HBM Contract Prices Expected to Surge Multiples Higher in 2027, Says TrendForce",
-        "url": "https://www.trendforce.com/presscenter/news/20260602-13074.html",
-        "publishedAt": "2026-06-02",
-        "changed": true
-      },
-      {
-        "id": "d64fbf603ababbadf9db",
+        "id": "dff57348873b43ac1df8",
         "ruleId": "partner-codesign",
         "label": "Customer·Foundry Co-Design",
         "priority": "immediate",
@@ -173,7 +199,7 @@
         "changed": true
       },
       {
-        "id": "f2244202b7970aae5354",
+        "id": "eb4f168190781a3a450f",
         "ruleId": "customer-silicon-roadmap",
         "label": "Customer Silicon · Memory Requirement",
         "priority": "immediate",
@@ -183,19 +209,6 @@
         "title": "[2309.06180] Efficient Memory Management for Large Language Model Serving with PagedAttention",
         "url": "https://arxiv.org/abs/2309.06180",
         "changed": true
-      },
-      {
-        "id": "86f2be3bf053fb4e81e4",
-        "ruleId": "earnings-release",
-        "label": "분기 실적·어닝콜",
-        "priority": "immediate",
-        "sourceId": "sec-edgar",
-        "source": "SEC EDGAR",
-        "sourceClass": "official",
-        "title": "SEC EDGAR",
-        "url": "https://data.sec.gov/submissions/CIK0000723125.json",
-        "publishedAt": "2026-12-29",
-        "changed": false
       },
       {
         "id": "6cf3cf44c472c11749b3",
@@ -261,26 +274,13 @@
         "url": "https://news.skhynix.com/en/dtf-2026",
         "publishedAt": "2026-08-26",
         "changed": false
-      },
-      {
-        "id": "3d55735cb93d74bab26e",
-        "ruleId": "oem-rack-roadmap",
-        "label": "Server OEM · Rack Platform Roadmap",
-        "priority": "immediate",
-        "sourceId": "skhynix-newsroom",
-        "source": "SK hynix Newsroom",
-        "sourceClass": "official",
-        "title": "SK hynix Presents a Full Lineup of Memory Solutions Optimized for AI Infrastructure at DTF 2026",
-        "url": "https://news.skhynix.com/en/dtf-2026",
-        "publishedAt": "2026-08-26",
-        "changed": false
       }
     ],
     "claimEvents": {
       "schemaVersion": "1.1",
-      "generatedAt": "2026-12-31T19:56:50.219Z",
+      "generatedAt": "2027-01-01T01:50:11.219Z",
       "stats": {
-        "eligibleDocuments": 52,
+        "eligibleDocuments": 47,
         "structuredEvents": 41,
         "verifiedEvents": 37,
         "currentStages": 32,
@@ -697,6 +697,40 @@
           "isCurrentStage": true
         },
         {
+          "id": "01c89b9521e41dbbc40d",
+          "ruleId": "customer-silicon-roadmap",
+          "eventType": "customer-roadmap",
+          "label": "Customer Silicon · Memory Requirement",
+          "entity": {
+            "id": "sk-hynix",
+            "label": "SK hynix"
+          },
+          "product": {
+            "id": "cxl",
+            "label": "CXL"
+          },
+          "stage": {
+            "id": "DISCLOSED",
+            "rank": 25
+          },
+          "metrics": [
+            "512 GB",
+            "32 GB"
+          ],
+          "evidenceSpan": "The CMM-Ax Applied LLM inference System was tested against standard GPU and CPU-offloading baselines using the Llama3-8B-1048K model1 across 128K–1024K token sequences, with accuracy validated by the RULER benchmark.2 Reported metrics reflect a projected 512 GB per-device configuration (scaled from the 32 GB prototype), focusing on decode throughput (tokens/s) as the primary efficiency metric",
+          "source": "Marvell Custom HBM Compute",
+          "sourceId": "marvell-custom-hbm",
+          "sourceClass": "official",
+          "sourceUrl": "https://www.marvell.com/blogs/accelerating-ai-infrastructure-marvell-structera-sk-hynix-cxl-memory.html",
+          "publishedAt": "2026-08-05",
+          "confidence": "confirmed-primary",
+          "claimType": "verified-fact",
+          "asOf": "2026-08-05",
+          "promotionStatus": "verified-primary",
+          "contradictionStatus": "clear",
+          "isCurrentStage": true
+        },
+        {
           "id": "cf015c32d7166653e4c8",
           "ruleId": "customer-silicon-roadmap",
           "eventType": "customer-roadmap",
@@ -754,37 +788,6 @@
           "confidence": "confirmed-primary",
           "claimType": "verified-fact",
           "asOf": "2026-05-20",
-          "promotionStatus": "verified-primary",
-          "contradictionStatus": "clear",
-          "isCurrentStage": true
-        },
-        {
-          "id": "2bba443d461375820020",
-          "ruleId": "memory-centric-compute",
-          "eventType": "memory-centric-architecture",
-          "label": "PIM · CXL Pooling · 3D Stacked DRAM",
-          "entity": {
-            "id": "sk-hynix",
-            "label": "SK hynix"
-          },
-          "product": {
-            "id": "ai-memory",
-            "label": "AI Memory"
-          },
-          "stage": {
-            "id": "DISCLOSED",
-            "rank": 25
-          },
-          "metrics": [],
-          "evidenceSpan": "Utilizing hybrid bonding technology that connects chips without bumps, SoIC widens data processing bandwidth and reduces chip size, making it an essential technology for next generation AI semiconductor production",
-          "source": "SK hynix Newsroom",
-          "sourceId": "skhynix-newsroom",
-          "sourceClass": "official",
-          "sourceUrl": "https://news.skhynix.com/en/tsmc-technology-symposium-2026",
-          "publishedAt": "2026-04-23",
-          "confidence": "confirmed-primary",
-          "claimType": "verified-fact",
-          "asOf": "2026-04-23",
           "promotionStatus": "verified-primary",
           "contradictionStatus": "clear",
           "isCurrentStage": true
@@ -851,8 +854,8 @@
             "refreshMode": "poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-31T19:56:47.457Z",
-            "lastUsefulObservationAt": "2026-12-31T19:56:47.457Z",
+            "lastSuccessAt": "2027-01-01T01:50:05.854Z",
+            "lastUsefulObservationAt": "2027-01-01T01:50:05.854Z",
             "usefulObservation": true,
             "eventYield": 3
           },
@@ -863,8 +866,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-31T19:56:47.457Z",
-            "lastUsefulObservationAt": "2026-12-31T19:56:47.457Z",
+            "lastSuccessAt": "2027-01-01T01:50:05.854Z",
+            "lastUsefulObservationAt": "2027-01-01T01:50:05.854Z",
             "usefulObservation": true,
             "eventYield": 0
           },
@@ -875,7 +878,7 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-31T19:56:47.457Z",
+            "lastSuccessAt": "2027-01-01T01:50:05.854Z",
             "usefulObservation": false,
             "eventYield": 0
           },
@@ -886,8 +889,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-31T19:56:47.457Z",
-            "lastUsefulObservationAt": "2026-12-31T19:56:47.457Z",
+            "lastSuccessAt": "2027-01-01T01:50:05.854Z",
+            "lastUsefulObservationAt": "2027-01-01T01:50:05.854Z",
             "usefulObservation": true,
             "eventYield": 1
           },
@@ -898,8 +901,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-31T19:56:47.457Z",
-            "lastUsefulObservationAt": "2026-12-31T19:56:47.457Z",
+            "lastSuccessAt": "2027-01-01T01:50:05.854Z",
+            "lastUsefulObservationAt": "2027-01-01T01:50:05.854Z",
             "usefulObservation": true,
             "eventYield": 2
           },
@@ -910,8 +913,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-31T19:56:47.457Z",
-            "lastUsefulObservationAt": "2026-12-31T19:56:47.457Z",
+            "lastSuccessAt": "2027-01-01T01:50:05.854Z",
+            "lastUsefulObservationAt": "2027-01-01T01:50:05.854Z",
             "usefulObservation": true,
             "eventYield": 1
           },
@@ -922,7 +925,7 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-31T19:56:47.457Z",
+            "lastSuccessAt": "2027-01-01T01:50:05.854Z",
             "usefulObservation": false,
             "eventYield": 0
           },
@@ -933,8 +936,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-31T19:56:47.457Z",
-            "lastUsefulObservationAt": "2026-12-31T19:56:47.457Z",
+            "lastSuccessAt": "2027-01-01T01:50:05.854Z",
+            "lastUsefulObservationAt": "2027-01-01T01:50:05.854Z",
             "usefulObservation": true,
             "eventYield": 3
           },
@@ -945,8 +948,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-31T19:56:47.457Z",
-            "lastUsefulObservationAt": "2026-12-31T19:56:47.457Z",
+            "lastSuccessAt": "2027-01-01T01:50:05.854Z",
+            "lastUsefulObservationAt": "2027-01-01T01:50:05.854Z",
             "usefulObservation": true,
             "eventYield": 1
           },
@@ -957,8 +960,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-31T19:56:47.457Z",
-            "lastUsefulObservationAt": "2026-12-31T19:56:47.457Z",
+            "lastSuccessAt": "2027-01-01T01:50:05.854Z",
+            "lastUsefulObservationAt": "2027-01-01T01:50:05.854Z",
             "usefulObservation": true,
             "eventYield": 1
           },
@@ -969,8 +972,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-31T19:56:47.457Z",
-            "lastUsefulObservationAt": "2026-12-31T19:56:47.457Z",
+            "lastSuccessAt": "2027-01-01T01:50:05.854Z",
+            "lastUsefulObservationAt": "2027-01-01T01:50:05.854Z",
             "usefulObservation": true,
             "eventYield": 2
           },
@@ -981,8 +984,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-31T19:56:47.457Z",
-            "lastUsefulObservationAt": "2026-12-31T19:56:47.457Z",
+            "lastSuccessAt": "2027-01-01T01:50:05.854Z",
+            "lastUsefulObservationAt": "2027-01-01T01:50:05.854Z",
             "usefulObservation": true,
             "eventYield": 2
           },
@@ -993,8 +996,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-31T19:56:47.457Z",
-            "lastUsefulObservationAt": "2026-12-31T19:56:47.457Z",
+            "lastSuccessAt": "2027-01-01T01:50:05.854Z",
+            "lastUsefulObservationAt": "2027-01-01T01:50:05.854Z",
             "usefulObservation": true,
             "eventYield": 3
           },
@@ -1005,8 +1008,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-31T19:56:47.457Z",
-            "lastUsefulObservationAt": "2026-12-31T19:56:47.457Z",
+            "lastSuccessAt": "2027-01-01T01:50:05.854Z",
+            "lastUsefulObservationAt": "2027-01-01T01:50:05.854Z",
             "usefulObservation": true,
             "eventYield": 1
           },
@@ -1017,8 +1020,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-31T19:56:47.457Z",
-            "lastUsefulObservationAt": "2026-12-31T19:56:47.457Z",
+            "lastSuccessAt": "2027-01-01T01:50:05.854Z",
+            "lastUsefulObservationAt": "2027-01-01T01:50:05.854Z",
             "usefulObservation": true,
             "eventYield": 1
           },
@@ -1029,7 +1032,7 @@
             "refreshMode": "poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-31T19:56:47.457Z",
+            "lastSuccessAt": "2027-01-01T01:50:05.854Z",
             "usefulObservation": false,
             "eventYield": 0
           },
@@ -1040,8 +1043,8 @@
             "refreshMode": "poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-31T19:56:47.457Z",
-            "lastUsefulObservationAt": "2026-12-31T19:56:47.457Z",
+            "lastSuccessAt": "2027-01-01T01:50:05.854Z",
+            "lastUsefulObservationAt": "2027-01-01T01:50:05.854Z",
             "usefulObservation": true,
             "eventYield": 2
           },
@@ -1050,12 +1053,11 @@
             "sourceId": "vllm-kv-offloading",
             "latencyClass": "knowledge",
             "refreshMode": "poll",
-            "transportStatus": "fetched",
-            "attempts": 1,
-            "lastSuccessAt": "2026-12-31T19:56:47.457Z",
-            "lastUsefulObservationAt": "2026-12-31T19:56:47.457Z",
+            "transportStatus": "unavailable",
+            "attempts": 0,
+            "lastUsefulObservationAt": "2027-01-01T01:50:11.219Z",
             "usefulObservation": true,
-            "eventYield": 1
+            "eventYield": 0
           },
           {
             "id": "llm-serving-systems-research",
@@ -1064,8 +1066,8 @@
             "refreshMode": "poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-31T19:56:47.457Z",
-            "lastUsefulObservationAt": "2026-12-31T19:56:47.457Z",
+            "lastSuccessAt": "2027-01-01T01:50:05.854Z",
+            "lastUsefulObservationAt": "2027-01-01T01:50:05.854Z",
             "usefulObservation": true,
             "eventYield": 0
           },
@@ -1076,8 +1078,8 @@
             "refreshMode": "poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-31T19:56:47.457Z",
-            "lastUsefulObservationAt": "2026-12-31T19:56:47.457Z",
+            "lastSuccessAt": "2027-01-01T01:50:05.854Z",
+            "lastUsefulObservationAt": "2027-01-01T01:50:05.854Z",
             "usefulObservation": true,
             "eventYield": 0
           },
@@ -1088,8 +1090,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-31T19:56:47.457Z",
-            "lastUsefulObservationAt": "2026-12-31T19:56:47.457Z",
+            "lastSuccessAt": "2027-01-01T01:50:05.854Z",
+            "lastUsefulObservationAt": "2027-01-01T01:50:05.854Z",
             "usefulObservation": true,
             "eventYield": 1
           },
@@ -1100,8 +1102,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-31T19:56:47.457Z",
-            "lastUsefulObservationAt": "2026-12-31T19:56:47.457Z",
+            "lastSuccessAt": "2027-01-01T01:50:05.854Z",
+            "lastUsefulObservationAt": "2027-01-01T01:50:05.854Z",
             "usefulObservation": true,
             "eventYield": 1
           },
@@ -1112,7 +1114,7 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-31T19:56:47.457Z",
+            "lastSuccessAt": "2027-01-01T01:50:05.854Z",
             "usefulObservation": false,
             "eventYield": 0
           },
@@ -1123,8 +1125,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-31T19:56:47.457Z",
-            "lastUsefulObservationAt": "2026-12-31T19:56:47.457Z",
+            "lastSuccessAt": "2027-01-01T01:50:05.854Z",
+            "lastUsefulObservationAt": "2027-01-01T01:50:05.854Z",
             "usefulObservation": true,
             "eventYield": 1
           },
@@ -1135,8 +1137,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-31T19:56:47.457Z",
-            "lastUsefulObservationAt": "2026-12-31T19:56:47.457Z",
+            "lastSuccessAt": "2027-01-01T01:50:05.854Z",
+            "lastUsefulObservationAt": "2027-01-01T01:50:05.854Z",
             "usefulObservation": true,
             "eventYield": 1
           },
@@ -1157,8 +1159,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-31T19:56:47.457Z",
-            "lastUsefulObservationAt": "2026-12-31T19:56:47.457Z",
+            "lastSuccessAt": "2027-01-01T01:50:05.854Z",
+            "lastUsefulObservationAt": "2027-01-01T01:50:05.854Z",
             "usefulObservation": true,
             "eventYield": 1
           },
@@ -1169,7 +1171,7 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched-metadata",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-31T19:56:47.457Z",
+            "lastSuccessAt": "2027-01-01T01:50:05.854Z",
             "usefulObservation": false,
             "eventYield": 0
           },
@@ -1180,8 +1182,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-31T19:56:47.457Z",
-            "lastUsefulObservationAt": "2026-12-31T19:56:47.457Z",
+            "lastSuccessAt": "2027-01-01T01:50:05.854Z",
+            "lastUsefulObservationAt": "2027-01-01T01:50:05.854Z",
             "usefulObservation": true,
             "eventYield": 1
           },
@@ -1192,7 +1194,7 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-31T19:56:47.457Z",
+            "lastSuccessAt": "2027-01-01T01:50:05.854Z",
             "usefulObservation": false,
             "eventYield": 0
           },
@@ -1203,8 +1205,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-31T19:56:47.457Z",
-            "lastUsefulObservationAt": "2026-12-31T19:56:47.457Z",
+            "lastSuccessAt": "2027-01-01T01:50:05.854Z",
+            "lastUsefulObservationAt": "2027-01-01T01:50:05.854Z",
             "usefulObservation": true,
             "eventYield": 1
           },
@@ -1215,8 +1217,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-31T19:56:47.457Z",
-            "lastUsefulObservationAt": "2026-12-31T19:56:47.457Z",
+            "lastSuccessAt": "2027-01-01T01:50:05.854Z",
+            "lastUsefulObservationAt": "2027-01-01T01:50:05.854Z",
             "usefulObservation": true,
             "eventYield": 1
           },
@@ -1227,8 +1229,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-31T19:56:47.457Z",
-            "lastUsefulObservationAt": "2026-12-31T19:56:47.457Z",
+            "lastSuccessAt": "2027-01-01T01:50:05.854Z",
+            "lastUsefulObservationAt": "2027-01-01T01:50:05.854Z",
             "usefulObservation": true,
             "eventYield": 0
           },
@@ -1237,11 +1239,12 @@
             "sourceId": "marvell-custom-hbm",
             "latencyClass": "technology-validation",
             "refreshMode": "event+poll",
-            "transportStatus": "unavailable",
-            "attempts": 0,
-            "lastUsefulObservationAt": "2026-12-31T19:56:50.219Z",
+            "transportStatus": "fetched",
+            "attempts": 1,
+            "lastSuccessAt": "2027-01-01T01:50:05.854Z",
+            "lastUsefulObservationAt": "2027-01-01T01:50:05.854Z",
             "usefulObservation": true,
-            "eventYield": 0
+            "eventYield": 1
           },
           {
             "id": "openai-jalapeno-2026",
@@ -1250,8 +1253,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-31T19:56:47.457Z",
-            "lastUsefulObservationAt": "2026-12-31T19:56:47.457Z",
+            "lastSuccessAt": "2027-01-01T01:50:05.854Z",
+            "lastUsefulObservationAt": "2027-01-01T01:50:05.854Z",
             "usefulObservation": true,
             "eventYield": 0
           },
@@ -1262,8 +1265,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-31T19:56:47.457Z",
-            "lastUsefulObservationAt": "2026-12-31T19:56:47.457Z",
+            "lastSuccessAt": "2027-01-01T01:50:05.854Z",
+            "lastUsefulObservationAt": "2027-01-01T01:50:05.854Z",
             "usefulObservation": true,
             "eventYield": 1
           },
@@ -1274,8 +1277,8 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-31T19:56:47.457Z",
-            "lastUsefulObservationAt": "2026-12-31T19:56:47.457Z",
+            "lastSuccessAt": "2027-01-01T01:50:05.854Z",
+            "lastUsefulObservationAt": "2027-01-01T01:50:05.854Z",
             "usefulObservation": true,
             "eventYield": 2
           },
@@ -1286,7 +1289,7 @@
             "refreshMode": "event+poll",
             "transportStatus": "fetched",
             "attempts": 1,
-            "lastSuccessAt": "2026-12-31T19:56:47.457Z",
+            "lastSuccessAt": "2027-01-01T01:50:05.854Z",
             "usefulObservation": false,
             "eventYield": 0
           },
@@ -1321,7 +1324,7 @@
           "decisionStage": "CUSTOMER_QUALIFICATION",
           "deliverable": "Customer Fact Base · Pain Map · Requirement Matrix · Memory Proposal",
           "status": "DECISION_READY",
-          "updatedAt": "2026-12-31T19:56:50.219Z",
+          "updatedAt": "2027-01-01T01:50:11.219Z",
           "whatChanged": "HBM4 상업화 신호를 고객별 Custom Qualification·계약 Gate로 전환할 것인가",
           "latestSignal": "Memory industry · AI Memory · ROADMAP",
           "sourceStage": "ROADMAP",
@@ -1447,7 +1450,7 @@
           "decisionStage": "ARCHITECTURE_BENCHMARK",
           "deliverable": "Workload Trace · Bottleneck Tree · Architecture Benchmark · TCO",
           "status": "DECISION_READY",
-          "updatedAt": "2026-12-31T19:56:50.219Z",
+          "updatedAt": "2027-01-01T01:50:11.219Z",
           "whatChanged": "KV Cache 지배 병목을 HBM·Host DRAM/CXL·eSSD 계층화로 낮출 것인가",
           "latestSignal": "뉴스 아카이브 | 솔리다임 뉴스룸",
           "sourceStage": "COMMERCIAL_SHIPMENT",
@@ -1508,15 +1511,15 @@
               "score": 2.75,
               "chunkId": "8fe2b3792c4756c7aade",
               "title": "Samsung Semiconductor Global Newsroom - Samsung Semiconductor Global Newsroom",
-              "excerpt": "L, Korea – Oct. 29, 2026 – Samsung Electronics Co., Ltd. today reported... Technology 2026.10.29 Part 2. zHBM: Next-Generation Memory for the Data Movement Era Part 1 explored how HBM has evolved to supply data to AI chips. Today, as inference, reasoning, long-context processing, and agentic AI expand, AI systems... T…",
+              "excerpt": "L, Korea – Oct. 29, 2026 – Samsung Electronics Co., Ltd. today reported... Technology 2026.10.29 Part 2. zHBM: Next-Generation Memory for the Data Movement Era Part 1 explored how HBM has evolved to supply data to AI chips. Today, as inference, reasoning, long-context processing, and agentic A",
               "sourceId": "samsung-semiconductor",
               "feedId": "samsung-hbm4-stage",
               "source": "Samsung Semiconductor",
               "sourceClass": "official",
               "url": "https://semiconductor.samsung.com/news-events/news/samsung-ships-industry-first-commercial-hbm4-with-ultimate-performance-for-ai-computing",
               "publishedAt": "2026-12-22",
-              "indexedAt": "2026-12-23T12:36:07.224Z",
-              "sourceChangeDetectedAt": "2026-12-23T12:36:02.874Z",
+              "indexedAt": "2027-01-01T01:50:11.219Z",
+              "sourceChangeDetectedAt": "2027-01-01T01:50:05.854Z",
               "freshnessDays": 365,
               "documentStatus": "current"
             },
@@ -1575,7 +1578,7 @@
           "decisionStage": "BUSINESS_CASE",
           "deliverable": "Tech/Market Insight · Opportunity Thesis · Partner Screen · Business Case",
           "status": "DECISION_READY",
-          "updatedAt": "2026-12-31T19:56:50.219Z",
+          "updatedAt": "2027-01-01T01:50:11.219Z",
           "whatChanged": "RAG·Agentic AI의 Memory Tier를 CXL Pool·AI-N/HBF 서비스로 확장할 것인가",
           "latestSignal": "Solidigm Storage Tool™: SSD 관리 소프트웨어 다운로드",
           "sourceStage": "DISCLOSED",
@@ -1628,7 +1631,7 @@
               "indexedAt": "2026-12-04T13:05:12.294Z",
               "sourceChangeDetectedAt": "2026-12-04T13:03:33.758Z",
               "freshnessDays": 180,
-              "documentStatus": "current"
+              "documentStatus": "retained-last-verified"
             },
             {
               "score": 1.75,
@@ -1701,7 +1704,7 @@
           "decisionStage": "SCALE_GATE",
           "deliverable": "Partner Model · Execution Roadmap · RACI · KPI/Trigger/Kill Dashboard",
           "status": "DECISION_READY",
-          "updatedAt": "2026-12-31T19:56:50.219Z",
+          "updatedAt": "2027-01-01T01:50:11.219Z",
           "whatChanged": "전력·냉각·Fabric·Storage Gate를 통과한 Rack Cell만 파트너와 확장할 것인가",
           "latestSignal": "OpenAI and Broadcom unveil LLM-optimized inference chip | OpenAI",
           "sourceStage": "ANNOUNCED",
@@ -1827,11 +1830,11 @@
       "catalogCoverage": {
         "configured": 147,
         "observed": 8,
-        "fresh": 6,
+        "fresh": 3,
         "observationRatePct": 5.4,
         "officialConfigured": 123,
-        "officialObserved": 2,
-        "officialFresh": 2,
+        "officialObserved": 1,
+        "officialFresh": 1,
         "targetPct": 90
       }
     },
@@ -1948,7 +1951,7 @@
         "id": "vllm-kv-offloading",
         "sourceId": "vllm-kv-offloading",
         "kind": "knowledge",
-        "status": "fetched"
+        "status": "unavailable"
       },
       {
         "id": "llm-serving-systems-research",
@@ -2044,7 +2047,7 @@
         "id": "marvell-cmm-ax-pnm-2026",
         "sourceId": "marvell-custom-hbm",
         "kind": "event",
-        "status": "unavailable"
+        "status": "fetched"
       },
       {
         "id": "openai-jalapeno-2026",
@@ -2088,11 +2091,11 @@
       "stats": {
         "documents": 181,
         "chunks": 626,
-        "added": 4,
-        "changed": 2,
-        "unchanged": 46,
-        "retained": 129,
-        "reindexed": 6
+        "added": 0,
+        "changed": 4,
+        "unchanged": 43,
+        "retained": 134,
+        "reindexed": 4
       },
       "packs": [
         {
@@ -2186,7 +2189,7 @@
               "publishedAt": "2026-08-05",
               "indexedAt": "2026-12-08T17:18:08.978Z",
               "sourceChangeDetectedAt": "2026-12-08T17:18:01.175Z",
-              "stale": true
+              "stale": false
             },
             {
               "title": "Accelerating AI Infrastructure with Marvell Structera A and SK hynix CXL Memory: Enabling Efficient Near-Memory Processing",
@@ -2196,7 +2199,7 @@
               "publishedAt": "2026-08-05",
               "indexedAt": "2026-12-08T17:18:08.978Z",
               "sourceChangeDetectedAt": "2026-12-08T17:18:01.175Z",
-              "stale": true
+              "stale": false
             }
           ]
         },
@@ -2288,8 +2291,8 @@
               "source": "LLM Serving Systems Research",
               "sourceClass": "research",
               "url": "https://arxiv.org/abs/2309.06180",
-              "indexedAt": "2026-12-31T19:56:50.219Z",
-              "sourceChangeDetectedAt": "2026-12-31T19:56:47.457Z",
+              "indexedAt": "2027-01-01T01:50:11.219Z",
+              "sourceChangeDetectedAt": "2027-01-01T01:50:05.854Z",
               "stale": false
             }
           ]
@@ -2309,7 +2312,7 @@
               "publishedAt": "2026-01-08",
               "indexedAt": "2026-12-31T02:15:37.163Z",
               "sourceChangeDetectedAt": "2026-12-31T02:15:31.297Z",
-              "stale": false
+              "stale": true
             },
             {
               "title": "Overview | NVIDIA Reference Architectures",
@@ -2328,7 +2331,7 @@
               "publishedAt": "2026-12-29",
               "indexedAt": "2026-12-04T13:05:12.294Z",
               "sourceChangeDetectedAt": "2026-12-04T13:03:33.758Z",
-              "stale": false
+              "stale": true
             }
           ]
         },
@@ -2355,8 +2358,8 @@
               "sourceClass": "official",
               "url": "https://semiconductor.samsung.com/news-events/news/samsung-ships-industry-first-commercial-hbm4-with-ultimate-performance-for-ai-computing",
               "publishedAt": "2026-12-22",
-              "indexedAt": "2026-12-23T12:36:07.224Z",
-              "sourceChangeDetectedAt": "2026-12-23T12:36:02.874Z",
+              "indexedAt": "2027-01-01T01:50:11.219Z",
+              "sourceChangeDetectedAt": "2027-01-01T01:50:05.854Z",
               "stale": false
             },
             {
@@ -2444,7 +2447,7 @@
               "publishedAt": "2026-01-08",
               "indexedAt": "2026-12-31T02:15:37.163Z",
               "sourceChangeDetectedAt": "2026-12-31T02:15:31.297Z",
-              "stale": false
+              "stale": true
             }
           ]
         }
@@ -2452,7 +2455,7 @@
     },
     "freshness": {
       "framework": "evidence-freshness-v1",
-      "score": 88.9,
+      "score": 88,
       "status": "current",
       "label": "최신",
       "revalidationRequired": false,
@@ -2469,11 +2472,11 @@
       "components": {
         "contentAge": 95.8,
         "embeddingLag": 100,
-        "staleRetrievalRate": 61.5,
+        "staleRetrievalRate": 57.7,
         "coverageDrift": 100
       },
       "diagnostics": {
-        "staleRetrievalRatePct": 38.5,
+        "staleRetrievalRatePct": 42.3,
         "feedCoveragePct": 85.4,
         "trackCoveragePct": 100,
         "metricCoveragePct": 100,
@@ -2485,10 +2488,10 @@
         "previousPct": 95.1
       },
       "timestamps": {
-        "sourceChangeDetectedAt": "2026-12-31T19:56:47.457Z",
-        "indexedAt": "2026-12-31T19:56:50.219Z"
+        "sourceChangeDetectedAt": "2027-01-01T01:50:05.854Z",
+        "indexedAt": "2027-01-01T01:50:11.219Z"
       },
-      "generatedAt": "2026-12-31T19:56:50.219Z"
+      "generatedAt": "2027-01-01T01:50:11.219Z"
     },
     "evaluation": {
       "framework": "grounded-retrieval-quality-loop",
@@ -2507,7 +2510,7 @@
   },
   "strategyBoard": {
     "schemaVersion": "1.0",
-    "generatedAt": "2026-12-31T19:57:20.680Z",
+    "generatedAt": "2027-01-01T01:51:40.334Z",
     "status": "evidence-connected",
     "tech": {
       "eyebrow": "TECH & MARKET INSIGHTS",
@@ -3648,9 +3651,9 @@
             },
             "servesAccounts": [],
             "buyingCriteria": [],
-            "mentions": 5,
-            "sourceCount": 3,
-            "officialEvidenceCount": 5,
+            "mentions": 1,
+            "sourceCount": 1,
+            "officialEvidenceCount": 1,
             "weekly": [
               {
                 "week": "2026-11-09",
@@ -3678,11 +3681,11 @@
               },
               {
                 "week": "2026-12-21",
-                "count": 1
+                "count": 0
               },
               {
                 "week": "2026-12-28",
-                "count": 4
+                "count": 1
               }
             ],
             "painAxes": [
@@ -3978,7 +3981,7 @@
                   "id": "5d477b5e44e2f20dfb3e",
                   "title": "NemesIIS 해결(CVE-2026-142748): 업그레이드 지침 및 Azure WAF ...",
                   "summary": "On December 8, 2026, CVE-2026-142748 , a critical remote code execution (RCE) vulnerability affecting ASP.NET on .NET Framework, was publicly disclosed. Under specific conditions, specially crafted characters in an HTTP request path can inject attacker-controlled code into the source that ASP.NET generates during dynamic compilation, potentially allowing unauthenticated attackers to execute arbitrary code",
-                  "text": "techcommunity.microsoft.com aidemand addressing nemesiis (cve-2026-142748): upgrade guidance and azure waf ... on december 8, 2026, cve-2026-142748 , a critical remote code execution (rce) vulnerability affecting asp.net on .net framework, was publicly disclosed. under specific conditions, specially crafted characters in an http request path can inject attacker-controlled code into the source that asp.net generates during dynamic compilation, potentially allowing unauthenticated attackers to execute arbitrary code. nemesiis 해결(cve-2026-142748): 업그레이드 지침 및 azure waf ... on december 8, 2026, cve-2026-142748 , a critical remote code execution (rce) vulnerability affecting asp.net on .net framework, was publicly disclosed. under specific conditions, specially crafted characters in an http request path can inject attacker-controlled code into the source that asp.net generates during dynamic compilation, potentially allowing unauthenticated attackers to execute arbitrary code",
+                  "text": "techcommunity.microsoft.com hbm addressing nemesiis (cve-2026-142748): upgrade guidance and azure waf ... on december 8, 2026, cve-2026-142748 , a critical remote code execution (rce) vulnerability affecting asp.net on .net framework, was publicly disclosed. under specific conditions, specially crafted characters in an http request path can inject attacker-controlled code into the source that asp.net generates during dynamic compilation, potentially allowing unauthenticated attackers to execute arbitrary code. nemesiis 해결(cve-2026-142748): 업그레이드 지침 및 azure waf ... on december 8, 2026, cve-2026-142748 , a critical remote code execution (rce) vulnerability affecting asp.net on .net framework, was publicly disclosed. under specific conditions, specially crafted characters in an http request path can inject attacker-controlled code into the source that asp.net generates during dynamic compilation, potentially allowing unauthenticated attackers to execute arbitrary code",
                   "source": "techcommunity.microsoft.com",
                   "sourceClass": "official",
                   "origin": "live-crawl",
@@ -4133,27 +4136,6 @@
                 "sourceClass": "official",
                 "url": "https://techcommunity.microsoft.com/blog/azurenetworksecurityblog/addressing-nemesiis-cve-2026-142748-upgrade-guidance-and-azure-waf-mitigations/4580359",
                 "date": "2026-12-31"
-              },
-              {
-                "title": "How do I fix a high memory/ram issue windows 11 - Microsoft Q&A",
-                "source": "learn.microsoft.com",
-                "sourceClass": "official",
-                "url": "https://learn.microsoft.com/en-us/answers/questions/3969772/how-do-i-fix-a-high-memory-ram-issue-windows-11",
-                "date": "2026-12-31"
-              },
-              {
-                "title": "how to clear memory - Microsoft Q&A",
-                "source": "learn.microsoft.com",
-                "sourceClass": "official",
-                "url": "https://learn.microsoft.com/en-us/answers/questions/5763421/how-to-clear-memory",
-                "date": "2026-12-30"
-              },
-              {
-                "title": "All about computer memory | Microsoft Support",
-                "source": "support.microsoft.com",
-                "sourceClass": "official",
-                "url": "https://support.microsoft.com/en-us/windows/experience/compatibility/all-about-computer-memory",
-                "date": "2026-12-30"
               }
             ],
             "chipStage": "Region 배포",
@@ -4920,8 +4902,8 @@
             },
             "servesAccounts": [],
             "buyingCriteria": [],
-            "mentions": 3,
-            "sourceCount": 2,
+            "mentions": 1,
+            "sourceCount": 1,
             "officialEvidenceCount": 0,
             "weekly": [
               {
@@ -4954,7 +4936,7 @@
               },
               {
                 "week": "2026-12-28",
-                "count": 3
+                "count": 1
               }
             ],
             "painAxes": [
@@ -5207,8 +5189,8 @@
                 "index": "1",
                 "label": "가격 정책",
                 "productIds": [],
-                "mentions": 1,
-                "sourceCount": 1,
+                "mentions": 0,
+                "sourceCount": 0,
                 "weekly": [
                   {
                     "week": "2026-11-09",
@@ -5240,22 +5222,12 @@
                   },
                   {
                     "week": "2026-12-28",
-                    "count": 1
+                    "count": 0
                   }
                 ],
-                "trend": "up",
-                "delta": 1,
-                "risingTwoWeeks": false,
-                "latest": {
-                  "id": "7aa98b84ed949db6da7b",
-                  "title": "삼성전자의 모바일 D램 가격 30% 인상이 애플의 승인을 받은 것으로 전해진다 · 아이폰과 맥은 2027년에도 다시 상승할 가능성이 높다",
-                  "summary": "애플의 메모리 조달비용이 다시 오를 수도 있음 · 서울경제는 시장조사업체 시그마인텔을 인용해 모바일 D램 공급 부족으로 인해 삼성전자가 애플에 공급가격을 약 30% 인상해 줄 것을 요청했고, 애플이 이를 받아들인 것으로 전해졌다 · 또 다른 주요 제조사인 SKHY도 현재 고객들과 모바일 D램 공급 계약을 협상 중이다 · 고객들이 가격 인상 요구에 열려 있는 것으로 전해졌다",
-                  "source": "technews.tw",
-                  "sourceClass": "authoritative-media",
-                  "origin": "live-crawl",
-                  "url": "https://technews.tw/2026/12/31/apple-accepts-samsung-dram-price-hike-ai-costs",
-                  "date": "2026-12-31"
-                }
+                "trend": "flat",
+                "delta": 0,
+                "risingTwoWeeks": false
               },
               {
                 "id": "one-stop",
@@ -5399,24 +5371,10 @@
             },
             "evidenceStream": [
               {
-                "title": "삼성전자의 모바일 D램 가격 30% 인상이 애플의 승인을 받은 것으로 전해진다 · 아이폰과 맥은 2027년에도 다시 상승할 가능성이 높다",
-                "source": "technews.tw",
-                "sourceClass": "authoritative-media",
-                "url": "https://technews.tw/2026/12/31/apple-accepts-samsung-dram-price-hike-ai-costs",
-                "date": "2026-12-31"
-              },
-              {
-                "title": "메모리 급증, 100달러 미만의 저렴한 휴대폰은 멸종 위기에 처해 있음",
-                "source": "technews.tw",
-                "sourceClass": "authoritative-media",
-                "url": "https://technews.tw/2026/12/31/the-cheap-smartphone-is-dead",
-                "date": "2026-12-31"
-              },
-              {
-                "title": "Pentagon removes Chinese RAM manufacturer CXMT from its blacklist",
-                "source": "engadget.com",
-                "sourceClass": "general-media",
-                "url": "https://www.engadget.com/2358525/pentagon-removes-cxmt-blacklist",
+                "title": "CXMT의 깜짝 국방부 상장 폐지: Apple에 미치는 영향, 글로벌 메모리 소싱 및 성장 전망",
+                "source": "TrendForce",
+                "sourceClass": "news",
+                "url": "https://www.trendforce.com/news/2026/12/29/news-cxmts-surprise-pentagon-delisting-implications-for-apple-global-memory-sourcing-and-its-growth-prospects",
                 "date": "2026-12-29"
               }
             ],
@@ -12963,9 +12921,9 @@
           },
           "servesAccounts": [],
           "buyingCriteria": [],
-          "mentions": 5,
-          "sourceCount": 3,
-          "officialEvidenceCount": 5,
+          "mentions": 1,
+          "sourceCount": 1,
+          "officialEvidenceCount": 1,
           "weekly": [
             {
               "week": "2026-11-09",
@@ -12993,11 +12951,11 @@
             },
             {
               "week": "2026-12-21",
-              "count": 1
+              "count": 0
             },
             {
               "week": "2026-12-28",
-              "count": 4
+              "count": 1
             }
           ],
           "painAxes": [
@@ -13293,7 +13251,7 @@
                 "id": "5d477b5e44e2f20dfb3e",
                 "title": "NemesIIS 해결(CVE-2026-142748): 업그레이드 지침 및 Azure WAF ...",
                 "summary": "On December 8, 2026, CVE-2026-142748 , a critical remote code execution (RCE) vulnerability affecting ASP.NET on .NET Framework, was publicly disclosed. Under specific conditions, specially crafted characters in an HTTP request path can inject attacker-controlled code into the source that ASP.NET generates during dynamic compilation, potentially allowing unauthenticated attackers to execute arbitrary code",
-                "text": "techcommunity.microsoft.com aidemand addressing nemesiis (cve-2026-142748): upgrade guidance and azure waf ... on december 8, 2026, cve-2026-142748 , a critical remote code execution (rce) vulnerability affecting asp.net on .net framework, was publicly disclosed. under specific conditions, specially crafted characters in an http request path can inject attacker-controlled code into the source that asp.net generates during dynamic compilation, potentially allowing unauthenticated attackers to execute arbitrary code. nemesiis 해결(cve-2026-142748): 업그레이드 지침 및 azure waf ... on december 8, 2026, cve-2026-142748 , a critical remote code execution (rce) vulnerability affecting asp.net on .net framework, was publicly disclosed. under specific conditions, specially crafted characters in an http request path can inject attacker-controlled code into the source that asp.net generates during dynamic compilation, potentially allowing unauthenticated attackers to execute arbitrary code",
+                "text": "techcommunity.microsoft.com hbm addressing nemesiis (cve-2026-142748): upgrade guidance and azure waf ... on december 8, 2026, cve-2026-142748 , a critical remote code execution (rce) vulnerability affecting asp.net on .net framework, was publicly disclosed. under specific conditions, specially crafted characters in an http request path can inject attacker-controlled code into the source that asp.net generates during dynamic compilation, potentially allowing unauthenticated attackers to execute arbitrary code. nemesiis 해결(cve-2026-142748): 업그레이드 지침 및 azure waf ... on december 8, 2026, cve-2026-142748 , a critical remote code execution (rce) vulnerability affecting asp.net on .net framework, was publicly disclosed. under specific conditions, specially crafted characters in an http request path can inject attacker-controlled code into the source that asp.net generates during dynamic compilation, potentially allowing unauthenticated attackers to execute arbitrary code",
                 "source": "techcommunity.microsoft.com",
                 "sourceClass": "official",
                 "origin": "live-crawl",
@@ -13448,27 +13406,6 @@
               "sourceClass": "official",
               "url": "https://techcommunity.microsoft.com/blog/azurenetworksecurityblog/addressing-nemesiis-cve-2026-142748-upgrade-guidance-and-azure-waf-mitigations/4580359",
               "date": "2026-12-31"
-            },
-            {
-              "title": "How do I fix a high memory/ram issue windows 11 - Microsoft Q&A",
-              "source": "learn.microsoft.com",
-              "sourceClass": "official",
-              "url": "https://learn.microsoft.com/en-us/answers/questions/3969772/how-do-i-fix-a-high-memory-ram-issue-windows-11",
-              "date": "2026-12-31"
-            },
-            {
-              "title": "how to clear memory - Microsoft Q&A",
-              "source": "learn.microsoft.com",
-              "sourceClass": "official",
-              "url": "https://learn.microsoft.com/en-us/answers/questions/5763421/how-to-clear-memory",
-              "date": "2026-12-30"
-            },
-            {
-              "title": "All about computer memory | Microsoft Support",
-              "source": "support.microsoft.com",
-              "sourceClass": "official",
-              "url": "https://support.microsoft.com/en-us/windows/experience/compatibility/all-about-computer-memory",
-              "date": "2026-12-30"
             }
           ],
           "chipStage": "Region 배포",
@@ -16569,8 +16506,8 @@
           },
           "servesAccounts": [],
           "buyingCriteria": [],
-          "mentions": 3,
-          "sourceCount": 2,
+          "mentions": 1,
+          "sourceCount": 1,
           "officialEvidenceCount": 0,
           "weekly": [
             {
@@ -16603,7 +16540,7 @@
             },
             {
               "week": "2026-12-28",
-              "count": 3
+              "count": 1
             }
           ],
           "painAxes": [
@@ -16856,8 +16793,8 @@
               "index": "1",
               "label": "가격 정책",
               "productIds": [],
-              "mentions": 1,
-              "sourceCount": 1,
+              "mentions": 0,
+              "sourceCount": 0,
               "weekly": [
                 {
                   "week": "2026-11-09",
@@ -16889,22 +16826,12 @@
                 },
                 {
                   "week": "2026-12-28",
-                  "count": 1
+                  "count": 0
                 }
               ],
-              "trend": "up",
-              "delta": 1,
-              "risingTwoWeeks": false,
-              "latest": {
-                "id": "7aa98b84ed949db6da7b",
-                "title": "삼성전자의 모바일 D램 가격 30% 인상이 애플의 승인을 받은 것으로 전해진다 · 아이폰과 맥은 2027년에도 다시 상승할 가능성이 높다",
-                "summary": "애플의 메모리 조달비용이 다시 오를 수도 있음 · 서울경제는 시장조사업체 시그마인텔을 인용해 모바일 D램 공급 부족으로 인해 삼성전자가 애플에 공급가격을 약 30% 인상해 줄 것을 요청했고, 애플이 이를 받아들인 것으로 전해졌다 · 또 다른 주요 제조사인 SKHY도 현재 고객들과 모바일 D램 공급 계약을 협상 중이다 · 고객들이 가격 인상 요구에 열려 있는 것으로 전해졌다",
-                "source": "technews.tw",
-                "sourceClass": "authoritative-media",
-                "origin": "live-crawl",
-                "url": "https://technews.tw/2026/12/31/apple-accepts-samsung-dram-price-hike-ai-costs",
-                "date": "2026-12-31"
-              }
+              "trend": "flat",
+              "delta": 0,
+              "risingTwoWeeks": false
             },
             {
               "id": "one-stop",
@@ -17048,24 +16975,10 @@
           },
           "evidenceStream": [
             {
-              "title": "삼성전자의 모바일 D램 가격 30% 인상이 애플의 승인을 받은 것으로 전해진다 · 아이폰과 맥은 2027년에도 다시 상승할 가능성이 높다",
-              "source": "technews.tw",
-              "sourceClass": "authoritative-media",
-              "url": "https://technews.tw/2026/12/31/apple-accepts-samsung-dram-price-hike-ai-costs",
-              "date": "2026-12-31"
-            },
-            {
-              "title": "메모리 급증, 100달러 미만의 저렴한 휴대폰은 멸종 위기에 처해 있음",
-              "source": "technews.tw",
-              "sourceClass": "authoritative-media",
-              "url": "https://technews.tw/2026/12/31/the-cheap-smartphone-is-dead",
-              "date": "2026-12-31"
-            },
-            {
-              "title": "Pentagon removes Chinese RAM manufacturer CXMT from its blacklist",
-              "source": "engadget.com",
-              "sourceClass": "general-media",
-              "url": "https://www.engadget.com/2358525/pentagon-removes-cxmt-blacklist",
+              "title": "CXMT의 깜짝 국방부 상장 폐지: Apple에 미치는 영향, 글로벌 메모리 소싱 및 성장 전망",
+              "source": "TrendForce",
+              "sourceClass": "news",
+              "url": "https://www.trendforce.com/news/2026/12/29/news-cxmts-surprise-pentagon-delisting-implications-for-apple-global-memory-sourcing-and-its-growth-prospects",
               "date": "2026-12-29"
             }
           ],
@@ -22554,7 +22467,7 @@
       "competitiveDynamics": {
         "eyebrow": "COMPETITIVE DYNAMICS · VALUE CHAIN",
         "description": "AI 수요 → 가속기 → ASIC → 파운드리·패키징 → 네트워크 → 메모리 → OEM/ODM · 공식 원문 관계만",
-        "updatedAt": "2026-12-31T19:57:20.680Z",
+        "updatedAt": "2027-01-01T01:51:40.334Z",
         "defaultView": "skhynixVerified",
         "views": {
           "skhynixVerified": {
@@ -22734,7 +22647,7 @@
               "requireDirectSource": true,
               "requireEffectiveAt": true,
               "historyWindowMonths": 36,
-              "historyCutoff": "2023-12-01",
+              "historyCutoff": "2024-01-01",
               "historyBoundary": "calendar-month-inclusive",
               "uniqueEdgePerCompanyPair": true,
               "representativePriority": [
@@ -23258,7 +23171,7 @@
                   "url": "https://techcommunity.microsoft.com/blog/azurenetworksecurityblog/addressing-nemesiis-cve-2026-142748-upgrade-guidance-and-azure-waf-mitigations/4580359",
                   "date": "2026-12-31"
                 },
-                "evidenceCount": 4,
+                "evidenceCount": 1,
                 "accent": "#3085A5",
                 "logo": "https://www.google.com/s2/favicons?domain_url=https%3A%2F%2Fmicrosoft.com&sz=128",
                 "source": {
@@ -23531,13 +23444,13 @@
                 "demandClass": "asic",
                 "servesAccounts": [],
                 "latestSignal": {
-                  "title": "삼성전자의 모바일 D램 가격 30% 인상이 애플의 승인을 받은 것으로 전해진다 · 아이폰과 맥은 2027년에도 다시 상승할 가능성이 높다",
-                  "source": "technews.tw",
-                  "sourceClass": "authoritative-media",
-                  "url": "https://technews.tw/2026/12/31/apple-accepts-samsung-dram-price-hike-ai-costs",
-                  "date": "2026-12-31"
+                  "title": "CXMT의 깜짝 국방부 상장 폐지: Apple에 미치는 영향, 글로벌 메모리 소싱 및 성장 전망",
+                  "source": "TrendForce",
+                  "sourceClass": "news",
+                  "url": "https://www.trendforce.com/news/2026/12/29/news-cxmts-surprise-pentagon-delisting-implications-for-apple-global-memory-sourcing-and-its-growth-prospects",
+                  "date": "2026-12-29"
                 },
-                "evidenceCount": 3,
+                "evidenceCount": 1,
                 "accent": "#647785",
                 "logo": "https://www.google.com/s2/favicons?domain_url=https%3A%2F%2Fapple.com&sz=128",
                 "source": {
@@ -24751,7 +24664,7 @@
               "url": "https://techcommunity.microsoft.com/blog/azurenetworksecurityblog/addressing-nemesiis-cve-2026-142748-upgrade-guidance-and-azure-waf-mitigations/4580359",
               "date": "2026-12-31"
             },
-            "evidenceCount": 4,
+            "evidenceCount": 1,
             "accent": "#3085A5",
             "logo": "https://www.google.com/s2/favicons?domain_url=https%3A%2F%2Fmicrosoft.com&sz=128",
             "source": {
@@ -25024,13 +24937,13 @@
             "demandClass": "asic",
             "servesAccounts": [],
             "latestSignal": {
-              "title": "삼성전자의 모바일 D램 가격 30% 인상이 애플의 승인을 받은 것으로 전해진다 · 아이폰과 맥은 2027년에도 다시 상승할 가능성이 높다",
-              "source": "technews.tw",
-              "sourceClass": "authoritative-media",
-              "url": "https://technews.tw/2026/12/31/apple-accepts-samsung-dram-price-hike-ai-costs",
-              "date": "2026-12-31"
+              "title": "CXMT의 깜짝 국방부 상장 폐지: Apple에 미치는 영향, 글로벌 메모리 소싱 및 성장 전망",
+              "source": "TrendForce",
+              "sourceClass": "news",
+              "url": "https://www.trendforce.com/news/2026/12/29/news-cxmts-surprise-pentagon-delisting-implications-for-apple-global-memory-sourcing-and-its-growth-prospects",
+              "date": "2026-12-29"
             },
-            "evidenceCount": 3,
+            "evidenceCount": 1,
             "accent": "#647785",
             "logo": "https://www.google.com/s2/favicons?domain_url=https%3A%2F%2Fapple.com&sz=128",
             "source": {
@@ -28057,7 +27970,7 @@
                 "id": "5d477b5e44e2f20dfb3e",
                 "title": "NemesIIS 해결(CVE-2026-142748): 업그레이드 지침 및 Azure WAF ...",
                 "summary": "On December 8, 2026, CVE-2026-142748 , a critical remote code execution (RCE) vulnerability affecting ASP.NET on .NET Framework, was publicly disclosed. Under specific conditions, specially crafted characters in an HTTP request path can inject attacker-controlled code into the source that ASP.NET generates during dynamic compilation, potentially allowing unauthenticated attackers to execute arbitrary code",
-                "text": "techcommunity.microsoft.com aidemand addressing nemesiis (cve-2026-142748): upgrade guidance and azure waf ... on december 8, 2026, cve-2026-142748 , a critical remote code execution (rce) vulnerability affecting asp.net on .net framework, was publicly disclosed. under specific conditions, specially crafted characters in an http request path can inject attacker-controlled code into the source that asp.net generates during dynamic compilation, potentially allowing unauthenticated attackers to execute arbitrary code. nemesiis 해결(cve-2026-142748): 업그레이드 지침 및 azure waf ... on december 8, 2026, cve-2026-142748 , a critical remote code execution (rce) vulnerability affecting asp.net on .net framework, was publicly disclosed. under specific conditions, specially crafted characters in an http request path can inject attacker-controlled code into the source that asp.net generates during dynamic compilation, potentially allowing unauthenticated attackers to execute arbitrary code",
+                "text": "techcommunity.microsoft.com hbm addressing nemesiis (cve-2026-142748): upgrade guidance and azure waf ... on december 8, 2026, cve-2026-142748 , a critical remote code execution (rce) vulnerability affecting asp.net on .net framework, was publicly disclosed. under specific conditions, specially crafted characters in an http request path can inject attacker-controlled code into the source that asp.net generates during dynamic compilation, potentially allowing unauthenticated attackers to execute arbitrary code. nemesiis 해결(cve-2026-142748): 업그레이드 지침 및 azure waf ... on december 8, 2026, cve-2026-142748 , a critical remote code execution (rce) vulnerability affecting asp.net on .net framework, was publicly disclosed. under specific conditions, specially crafted characters in an http request path can inject attacker-controlled code into the source that asp.net generates during dynamic compilation, potentially allowing unauthenticated attackers to execute arbitrary code",
                 "source": "techcommunity.microsoft.com",
                 "sourceClass": "official",
                 "origin": "live-crawl",
@@ -28081,27 +27994,6 @@
               "sourceClass": "official",
               "url": "https://techcommunity.microsoft.com/blog/azurenetworksecurityblog/addressing-nemesiis-cve-2026-142748-upgrade-guidance-and-azure-waf-mitigations/4580359",
               "date": "2026-12-31"
-            },
-            {
-              "title": "How do I fix a high memory/ram issue windows 11 - Microsoft Q&A",
-              "source": "learn.microsoft.com",
-              "sourceClass": "official",
-              "url": "https://learn.microsoft.com/en-us/answers/questions/3969772/how-do-i-fix-a-high-memory-ram-issue-windows-11",
-              "date": "2026-12-31"
-            },
-            {
-              "title": "how to clear memory - Microsoft Q&A",
-              "source": "learn.microsoft.com",
-              "sourceClass": "official",
-              "url": "https://learn.microsoft.com/en-us/answers/questions/5763421/how-to-clear-memory",
-              "date": "2026-12-30"
-            },
-            {
-              "title": "All about computer memory | Microsoft Support",
-              "source": "support.microsoft.com",
-              "sourceClass": "official",
-              "url": "https://support.microsoft.com/en-us/windows/experience/compatibility/all-about-computer-memory",
-              "date": "2026-12-30"
             }
           ]
         },
@@ -28261,63 +28153,7 @@
           "layer": "end-customer",
           "decisionQuestion": "Workload Placement · Energy/Task · Privacy · On-device 용량",
           "topPainAxes": [],
-          "whyLost": [
-            {
-              "id": "pricing",
-              "index": "1",
-              "label": "가격 정책",
-              "productIds": [],
-              "mentions": 1,
-              "sourceCount": 1,
-              "weekly": [
-                {
-                  "week": "2026-11-09",
-                  "count": 0
-                },
-                {
-                  "week": "2026-11-16",
-                  "count": 0
-                },
-                {
-                  "week": "2026-11-23",
-                  "count": 0
-                },
-                {
-                  "week": "2026-11-30",
-                  "count": 0
-                },
-                {
-                  "week": "2026-12-07",
-                  "count": 0
-                },
-                {
-                  "week": "2026-12-14",
-                  "count": 0
-                },
-                {
-                  "week": "2026-12-21",
-                  "count": 0
-                },
-                {
-                  "week": "2026-12-28",
-                  "count": 1
-                }
-              ],
-              "trend": "up",
-              "delta": 1,
-              "risingTwoWeeks": false,
-              "latest": {
-                "id": "7aa98b84ed949db6da7b",
-                "title": "삼성전자의 모바일 D램 가격 30% 인상이 애플의 승인을 받은 것으로 전해진다 · 아이폰과 맥은 2027년에도 다시 상승할 가능성이 높다",
-                "summary": "애플의 메모리 조달비용이 다시 오를 수도 있음 · 서울경제는 시장조사업체 시그마인텔을 인용해 모바일 D램 공급 부족으로 인해 삼성전자가 애플에 공급가격을 약 30% 인상해 줄 것을 요청했고, 애플이 이를 받아들인 것으로 전해졌다 · 또 다른 주요 제조사인 SKHY도 현재 고객들과 모바일 D램 공급 계약을 협상 중이다 · 고객들이 가격 인상 요구에 열려 있는 것으로 전해졌다",
-                "source": "technews.tw",
-                "sourceClass": "authoritative-media",
-                "origin": "live-crawl",
-                "url": "https://technews.tw/2026/12/31/apple-accepts-samsung-dram-price-hike-ai-costs",
-                "date": "2026-12-31"
-              }
-            }
-          ],
+          "whyLost": [],
           "generationProgression": {
             "status": "insufficient",
             "generations": []
@@ -28328,24 +28164,10 @@
           "whatChanged": [],
           "evidence": [
             {
-              "title": "삼성전자의 모바일 D램 가격 30% 인상이 애플의 승인을 받은 것으로 전해진다 · 아이폰과 맥은 2027년에도 다시 상승할 가능성이 높다",
-              "source": "technews.tw",
-              "sourceClass": "authoritative-media",
-              "url": "https://technews.tw/2026/12/31/apple-accepts-samsung-dram-price-hike-ai-costs",
-              "date": "2026-12-31"
-            },
-            {
-              "title": "메모리 급증, 100달러 미만의 저렴한 휴대폰은 멸종 위기에 처해 있음",
-              "source": "technews.tw",
-              "sourceClass": "authoritative-media",
-              "url": "https://technews.tw/2026/12/31/the-cheap-smartphone-is-dead",
-              "date": "2026-12-31"
-            },
-            {
-              "title": "Pentagon removes Chinese RAM manufacturer CXMT from its blacklist",
-              "source": "engadget.com",
-              "sourceClass": "general-media",
-              "url": "https://www.engadget.com/2358525/pentagon-removes-cxmt-blacklist",
+              "title": "CXMT의 깜짝 국방부 상장 폐지: Apple에 미치는 영향, 글로벌 메모리 소싱 및 성장 전망",
+              "source": "TrendForce",
+              "sourceClass": "news",
+              "url": "https://www.trendforce.com/news/2026/12/29/news-cxmts-surprise-pentagon-delisting-implications-for-apple-global-memory-sourcing-and-its-growth-prospects",
               "date": "2026-12-29"
             }
           ]
@@ -30482,9 +30304,9 @@
           },
           "servesAccounts": [],
           "buyingCriteria": [],
-          "mentions": 5,
-          "sourceCount": 3,
-          "officialEvidenceCount": 5,
+          "mentions": 1,
+          "sourceCount": 1,
+          "officialEvidenceCount": 1,
           "weekly": [
             {
               "week": "2026-11-09",
@@ -30512,11 +30334,11 @@
             },
             {
               "week": "2026-12-21",
-              "count": 1
+              "count": 0
             },
             {
               "week": "2026-12-28",
-              "count": 4
+              "count": 1
             }
           ],
           "painAxes": [
@@ -30812,7 +30634,7 @@
                 "id": "5d477b5e44e2f20dfb3e",
                 "title": "NemesIIS 해결(CVE-2026-142748): 업그레이드 지침 및 Azure WAF ...",
                 "summary": "On December 8, 2026, CVE-2026-142748 , a critical remote code execution (RCE) vulnerability affecting ASP.NET on .NET Framework, was publicly disclosed. Under specific conditions, specially crafted characters in an HTTP request path can inject attacker-controlled code into the source that ASP.NET generates during dynamic compilation, potentially allowing unauthenticated attackers to execute arbitrary code",
-                "text": "techcommunity.microsoft.com aidemand addressing nemesiis (cve-2026-142748): upgrade guidance and azure waf ... on december 8, 2026, cve-2026-142748 , a critical remote code execution (rce) vulnerability affecting asp.net on .net framework, was publicly disclosed. under specific conditions, specially crafted characters in an http request path can inject attacker-controlled code into the source that asp.net generates during dynamic compilation, potentially allowing unauthenticated attackers to execute arbitrary code. nemesiis 해결(cve-2026-142748): 업그레이드 지침 및 azure waf ... on december 8, 2026, cve-2026-142748 , a critical remote code execution (rce) vulnerability affecting asp.net on .net framework, was publicly disclosed. under specific conditions, specially crafted characters in an http request path can inject attacker-controlled code into the source that asp.net generates during dynamic compilation, potentially allowing unauthenticated attackers to execute arbitrary code",
+                "text": "techcommunity.microsoft.com hbm addressing nemesiis (cve-2026-142748): upgrade guidance and azure waf ... on december 8, 2026, cve-2026-142748 , a critical remote code execution (rce) vulnerability affecting asp.net on .net framework, was publicly disclosed. under specific conditions, specially crafted characters in an http request path can inject attacker-controlled code into the source that asp.net generates during dynamic compilation, potentially allowing unauthenticated attackers to execute arbitrary code. nemesiis 해결(cve-2026-142748): 업그레이드 지침 및 azure waf ... on december 8, 2026, cve-2026-142748 , a critical remote code execution (rce) vulnerability affecting asp.net on .net framework, was publicly disclosed. under specific conditions, specially crafted characters in an http request path can inject attacker-controlled code into the source that asp.net generates during dynamic compilation, potentially allowing unauthenticated attackers to execute arbitrary code",
                 "source": "techcommunity.microsoft.com",
                 "sourceClass": "official",
                 "origin": "live-crawl",
@@ -30967,27 +30789,6 @@
               "sourceClass": "official",
               "url": "https://techcommunity.microsoft.com/blog/azurenetworksecurityblog/addressing-nemesiis-cve-2026-142748-upgrade-guidance-and-azure-waf-mitigations/4580359",
               "date": "2026-12-31"
-            },
-            {
-              "title": "How do I fix a high memory/ram issue windows 11 - Microsoft Q&A",
-              "source": "learn.microsoft.com",
-              "sourceClass": "official",
-              "url": "https://learn.microsoft.com/en-us/answers/questions/3969772/how-do-i-fix-a-high-memory-ram-issue-windows-11",
-              "date": "2026-12-31"
-            },
-            {
-              "title": "how to clear memory - Microsoft Q&A",
-              "source": "learn.microsoft.com",
-              "sourceClass": "official",
-              "url": "https://learn.microsoft.com/en-us/answers/questions/5763421/how-to-clear-memory",
-              "date": "2026-12-30"
-            },
-            {
-              "title": "All about computer memory | Microsoft Support",
-              "source": "support.microsoft.com",
-              "sourceClass": "official",
-              "url": "https://support.microsoft.com/en-us/windows/experience/compatibility/all-about-computer-memory",
-              "date": "2026-12-30"
             }
           ],
           "chipStage": "Region 배포",
@@ -34088,8 +33889,8 @@
           },
           "servesAccounts": [],
           "buyingCriteria": [],
-          "mentions": 3,
-          "sourceCount": 2,
+          "mentions": 1,
+          "sourceCount": 1,
           "officialEvidenceCount": 0,
           "weekly": [
             {
@@ -34122,7 +33923,7 @@
             },
             {
               "week": "2026-12-28",
-              "count": 3
+              "count": 1
             }
           ],
           "painAxes": [
@@ -34375,8 +34176,8 @@
               "index": "1",
               "label": "가격 정책",
               "productIds": [],
-              "mentions": 1,
-              "sourceCount": 1,
+              "mentions": 0,
+              "sourceCount": 0,
               "weekly": [
                 {
                   "week": "2026-11-09",
@@ -34408,22 +34209,12 @@
                 },
                 {
                   "week": "2026-12-28",
-                  "count": 1
+                  "count": 0
                 }
               ],
-              "trend": "up",
-              "delta": 1,
-              "risingTwoWeeks": false,
-              "latest": {
-                "id": "7aa98b84ed949db6da7b",
-                "title": "삼성전자의 모바일 D램 가격 30% 인상이 애플의 승인을 받은 것으로 전해진다 · 아이폰과 맥은 2027년에도 다시 상승할 가능성이 높다",
-                "summary": "애플의 메모리 조달비용이 다시 오를 수도 있음 · 서울경제는 시장조사업체 시그마인텔을 인용해 모바일 D램 공급 부족으로 인해 삼성전자가 애플에 공급가격을 약 30% 인상해 줄 것을 요청했고, 애플이 이를 받아들인 것으로 전해졌다 · 또 다른 주요 제조사인 SKHY도 현재 고객들과 모바일 D램 공급 계약을 협상 중이다 · 고객들이 가격 인상 요구에 열려 있는 것으로 전해졌다",
-                "source": "technews.tw",
-                "sourceClass": "authoritative-media",
-                "origin": "live-crawl",
-                "url": "https://technews.tw/2026/12/31/apple-accepts-samsung-dram-price-hike-ai-costs",
-                "date": "2026-12-31"
-              }
+              "trend": "flat",
+              "delta": 0,
+              "risingTwoWeeks": false
             },
             {
               "id": "one-stop",
@@ -34567,24 +34358,10 @@
           },
           "evidenceStream": [
             {
-              "title": "삼성전자의 모바일 D램 가격 30% 인상이 애플의 승인을 받은 것으로 전해진다 · 아이폰과 맥은 2027년에도 다시 상승할 가능성이 높다",
-              "source": "technews.tw",
-              "sourceClass": "authoritative-media",
-              "url": "https://technews.tw/2026/12/31/apple-accepts-samsung-dram-price-hike-ai-costs",
-              "date": "2026-12-31"
-            },
-            {
-              "title": "메모리 급증, 100달러 미만의 저렴한 휴대폰은 멸종 위기에 처해 있음",
-              "source": "technews.tw",
-              "sourceClass": "authoritative-media",
-              "url": "https://technews.tw/2026/12/31/the-cheap-smartphone-is-dead",
-              "date": "2026-12-31"
-            },
-            {
-              "title": "Pentagon removes Chinese RAM manufacturer CXMT from its blacklist",
-              "source": "engadget.com",
-              "sourceClass": "general-media",
-              "url": "https://www.engadget.com/2358525/pentagon-removes-cxmt-blacklist",
+              "title": "CXMT의 깜짝 국방부 상장 폐지: Apple에 미치는 영향, 글로벌 메모리 소싱 및 성장 전망",
+              "source": "TrendForce",
+              "sourceClass": "news",
+              "url": "https://www.trendforce.com/news/2026/12/29/news-cxmts-surprise-pentagon-delisting-implications-for-apple-global-memory-sourcing-and-its-growth-prospects",
               "date": "2026-12-29"
             }
           ],
@@ -39944,7 +39721,7 @@
       ],
       "whatChanged": {
         "windowDays": 7,
-        "generatedAt": "2026-12-31T19:56:50.499Z",
+        "generatedAt": "2027-01-01T01:50:11.627Z",
         "items": [],
         "newItems": [],
         "newCount": 0,
@@ -40062,29 +39839,8 @@
     "disclosure": "전략 플레이북 · 실제 고객 성과가 아닌 공개 근거 기반 검증 가설",
     "reports": [
       {
-        "title": "Solidigm Storage Tool™: SSD 관리 소프트웨어 다운로드",
-        "summary": "Solidigm Storage Tool은 Solidigm SSD 관리를 지원",
-        "url": "https://www.solidigm.com/support-page/drivers-downloads/ka-00085.html",
-        "source": "solidigm.com",
-        "publishedAt": "2026-12-29",
-        "sourceClass": "official",
-        "evidenceLevel": "Watch",
-        "topics": [
-          {
-            "id": "rag",
-            "label": "RAG / VECTOR"
-          },
-          {
-            "id": "accelerator",
-            "label": "ACCELERATOR / MEMORY"
-          }
-        ],
-        "freshness": "fresh",
-        "ageDays": 3
-      },
-      {
         "title": "SK Hynix looks beyond bandwidth to improve AI inference efficiency",
-        "summary": "As the artificial intelligence (AI) inference market expands, faster memory access does not necessarily translate into greater energy efficiency. Semiconductor development is movi…",
+        "summary": "인공지능(AI) 추론 시장이 확대됨에 따라 메모리 액세스 속도가 빨라진다고 해서 반드시 에너지 효율성이 높아지는 것은 아님 · 반도체 개발은 설계-기술 공동 최적화(DTCO)를 넘어 시스템-기술 공동 최적화(STCO)로 이동하고 있음 · 미래의 고대역폭 메모리(HBM) 설계는 장치 재료 및 구조 설계의 초기 단계부터 응…",
         "url": "https://www.digitimes.com/news/a20261228PD212/ai-inference-efficiency-sk-hynix-bandwidth-market.html",
         "source": "digitimes.com",
         "publishedAt": "2026-12-31",
@@ -40104,8 +39860,61 @@
         "ageDays": 1
       },
       {
-        "title": "Lexar NQ780 2TB SSD review: Fast enough, but steep pricing",
-        "summary": "Sufficient for everyday use, held back by hardware",
+        "title": "Kioxia's orbital SSD: Storage physician, cure thyself",
+        "url": "https://www.blocksandfiles.com/flash/2026/12/21/kioxias-orbital-ssd-storage-physician-cure-thyself/5317899",
+        "source": "blocksandfiles.com",
+        "publishedAt": "2026-12-21",
+        "sourceClass": "authoritative-media",
+        "evidenceLevel": "Watch",
+        "topics": [
+          {
+            "id": "rag",
+            "label": "RAG / VECTOR"
+          },
+          {
+            "id": "accelerator",
+            "label": "ACCELERATOR / MEMORY"
+          }
+        ],
+        "freshness": "fresh",
+        "ageDays": 11
+      },
+      {
+        "title": "Huaqiangbei 메모리 시세 급락, Nanya, Winbond, ADATA 등이 시장 전망에 압박을 받고 있음",
+        "url": "https://finance.technews.tw/2027/01/01/huaqiangbei-memory-prices-plunge-nanya-winbond-adata-pressure/",
+        "source": "finance.technews.tw",
+        "publishedAt": "2027-01-01",
+        "sourceClass": "authoritative-media",
+        "evidenceLevel": "Watch",
+        "topics": [
+          {
+            "id": "accelerator",
+            "label": "ACCELERATOR / MEMORY"
+          }
+        ],
+        "freshness": "fresh",
+        "ageDays": 0
+      },
+      {
+        "title": "전 세계 31개 장비 제조업체가 284억 달러의 손실을 입을 수 있음! 미국과 새로운 법률로 인해 유럽과 일본이 150일 이내에 어느 한쪽의 입장을 취하게 되어 중국의 첨단 패키징 및 메모리 사업 기회가 차단",
+        "summary": "“수출통제현대화법은 불필요하고 중국과의 관계에 심각한 해를 끼칠 것이기 때문에 서명하지 않겠다”고 말했다 · 미국 시간 2026년 12월 27일 이날 트럼프 미국 대통령은 자신의 개인 SNS에 장문의 글을 올려 미 상하원이 압도적 표차로 통과된 법안이 미국의 국익을 심각하게 훼손할 것이라고 비판 · 그는 또한 한때 미중…",
+        "url": "https://technews.tw/2027/01/01/accton-technology-among-victims-of-us-chip-export-controls/",
+        "source": "technews.tw",
+        "publishedAt": "2027-01-01",
+        "sourceClass": "authoritative-media",
+        "evidenceLevel": "Watch",
+        "topics": [
+          {
+            "id": "accelerator",
+            "label": "ACCELERATOR / MEMORY"
+          }
+        ],
+        "freshness": "fresh",
+        "ageDays": 0
+      },
+      {
+        "title": "Lexar NQ780 2TB SSD 리뷰: 충분히 빠르지만 가격이 가파르다",
+        "summary": "일상적인 사용에 충분하며 하드웨어로 보호",
         "url": "https://www.tomshardware.com/pc-components/ssds/lexar-nq780-2tb-ssd-review",
         "source": "tomshardware.com",
         "publishedAt": "2026-12-31",
@@ -40125,40 +39934,6 @@
         "summary": "소비자로서의 권리를 주장하는 교훈",
         "url": "https://www.tomshardware.com/pc-components/storage/micron-swaps-eight-year-old-2tb-sata-ssd-for-a-4tb-pcie-5-0-crucial-t710-worth-usd794-customer-endures-57-day-rma-ordeal-and-contacts-regulators-to-get-warranty-honored",
         "source": "tomshardware.com",
-        "publishedAt": "2026-12-31",
-        "sourceClass": "authoritative-media",
-        "evidenceLevel": "Watch",
-        "topics": [
-          {
-            "id": "accelerator",
-            "label": "ACCELERATOR / MEMORY"
-          }
-        ],
-        "freshness": "fresh",
-        "ageDays": 1
-      },
-      {
-        "title": "품절시 구매 불가, 가격 인상 후 구매하는 사람 없음, 스팀덱 매출 76% 급감한 것으로 추정",
-        "summary": "메모리 가격 상승의 영향은 PC와 스마트폰 시장에서 게임 콘솔로 확산 · 밸브(Valve)의 휴대용 게임기 스팀덱(Steam Deck)은 올해 초 부품 부족으로 한때 품절 사태를 겪었다 · 드디어 공급을 재개했지만 가격 급등으로 매수심리가 얼어붙었다 · 2026년 매출은 전년 대비 약 76% 감소할 것으로 예상",
-        "url": "https://ccc.technews.tw/2026/12/31/steam-deck-sales-figures/",
-        "source": "ccc.technews.tw",
-        "publishedAt": "2026-12-31",
-        "sourceClass": "authoritative-media",
-        "evidenceLevel": "Watch",
-        "topics": [
-          {
-            "id": "accelerator",
-            "label": "ACCELERATOR / MEMORY"
-          }
-        ],
-        "freshness": "fresh",
-        "ageDays": 1
-      },
-      {
-        "title": "삼성·SKHY, 3D D램 경쟁에서 우위 점할 듯",
-        "summary": "카운터포인트리서치(Counterpoint Research)에 따르면, 삼성전자와 SKHY는 차세대 메모리 칩을 뒷받침할 수 있는 산화물 트랜지스터 개발에 앞서 있으며, 수직으로 적층된 메모리 셀을 갖춘 최초의 3D DRAM이 2029년경에 등장할 것으로 예상",
-        "url": "https://www.digitimes.com/news/a20261231VL219/dram-samsung-sk-hynix-3d-hbm.html",
-        "source": "digitimes.com",
         "publishedAt": "2026-12-31",
         "sourceClass": "authoritative-media",
         "evidenceLevel": "Watch",
@@ -40314,12 +40089,12 @@
           "microsoft-ai-infra"
         ],
         "currentSignal": {
-          "title": "SK hynix Starts Mass Production of 8-High HBM4E",
-          "decision": "고객 인증·공급 일정·베이스 다이·패키징 병목을 함께 확인한 뒤 프리미엄 캐파를 배분",
-          "source": "servethehome.com",
-          "url": "https://www.servethehome.com/sk-hynix-starts-mass-production-of-8-high-hbm4e/",
-          "publishedAt": "2026-12-29",
-          "evidenceLevel": "Watch"
+          "title": "SK Hynix looks beyond bandwidth to improve AI inference efficiency",
+          "decision": "출하량과 대당 탑재량을 분리하고 고객 CapEx·전력·패키징 제약을 반영해 제품군 시나리오를 갱신",
+          "source": "digitimes.com",
+          "url": "https://www.digitimes.com/news/a20261228PD212/ai-inference-efficiency-sk-hynix-bandwidth-market.html",
+          "publishedAt": "2026-12-31",
+          "evidenceLevel": "Reported"
         }
       },
       {
@@ -40361,12 +40136,12 @@
           "marvell-custom-hbm"
         ],
         "currentSignal": {
-          "title": "SK hynix Newsroom · 공식 Baseline",
-          "decision": "AI Application/HW/SW 변화를 Custom HBM·AI-DRAM·AI-NAND/eSSD 제품 조합과 신규 Memory Business로 번역",
-          "source": "SK hynix Newsroom",
-          "url": "https://news.skhynix.com/",
-          "publishedAt": "2026-12-31T19:57:20.680Z",
-          "evidenceLevel": "Official baseline"
+          "title": "Kioxia adds lower-cost PCIe 5 client SSD with QLC flash",
+          "decision": "NAND 계약가·웨이퍼 가격·eSSD 고객 신호를 분리해 Dalian/Solidigm의 제품 믹스와 가격 방어를 결정",
+          "source": "blocksandfiles.com",
+          "url": "https://www.blocksandfiles.com/flash/2026/12/16/kioxia-adds-lower-cost-pcie-5-client-ssd-with-qlc-flash/5316981",
+          "publishedAt": "2026-12-16",
+          "evidenceLevel": "Watch"
         }
       },
       {
@@ -40409,12 +40184,12 @@
           "microsoft-ai-infra"
         ],
         "currentSignal": {
-          "title": "Broadcom × Meta MTIA · 공식 Baseline",
-          "decision": "GSM·HBM Business·MSR과 외부 파트너의 결정을 LTA·Qualification·Capacity·90일 실행으로 연결",
-          "source": "Broadcom × Meta MTIA",
-          "url": "https://investors.broadcom.com/node/64236/pdf",
-          "publishedAt": "2026-12-31T19:57:20.680Z",
-          "evidenceLevel": "Official baseline"
+          "title": "SK hynix Starts Mass Production of 8-High HBM4E",
+          "decision": "고객 인증·공급 일정·베이스 다이·패키징 병목을 함께 확인한 뒤 프리미엄 캐파를 배분",
+          "source": "servethehome.com",
+          "url": "https://www.servethehome.com/sk-hynix-starts-mass-production-of-8-high-hbm4e/",
+          "publishedAt": "2026-12-29",
+          "evidenceLevel": "Watch"
         }
       }
     ],
@@ -40456,8 +40231,8 @@
       },
       "enabled": true
     },
-    "runId": "53026152760",
-    "generatedAt": "2026-12-31T19:57:20.680Z",
+    "runId": "53069279522",
+    "generatedAt": "2027-01-01T01:51:40.334Z",
     "liveEvidenceCount": 3,
     "automation": {
       "taxonomy": "three-pillar-mece",
@@ -40795,8 +40570,8 @@
         "gate": "Thermal · Reliability · Density · Supply · Commercial Ramp"
       }
     ],
-    "runId": "53026152760",
-    "generatedAt": "2026-12-31T19:57:20.680Z",
+    "runId": "53069279522",
+    "generatedAt": "2027-01-01T01:51:40.334Z",
     "sources": [
       {
         "id": "skhynix-dtf-2026",
@@ -41568,8 +41343,8 @@
       "scheduleHours": 6,
       "failClosed": true
     },
-    "generatedAt": "2026-12-31T19:57:20.680Z",
-    "runId": "53026152760"
+    "generatedAt": "2027-01-01T01:51:40.334Z",
+    "runId": "53069279522"
   },
   "workloadOptimization": {
     "title": "Data Center Workload Optimization · Bottleneck-to-PoC",
@@ -41810,12 +41585,12 @@
         "근거 없는 답변율"
       ],
       "liveControl": {
-        "freshnessScore": 88.9,
+        "freshnessScore": 88,
         "freshnessStatus": "current",
         "retrievalStatus": "pass",
         "citationCoveragePct": 100,
         "trackCoveragePct": 100,
-        "indexedAt": "2026-12-31T19:56:50.219Z"
+        "indexedAt": "2027-01-01T01:50:11.219Z"
       }
     },
     "sources": [
@@ -41952,8 +41727,8 @@
       }
     ],
     "currentSignals": [],
-    "generatedAt": "2026-12-31T19:57:20.680Z",
-    "runId": "53026152760"
+    "generatedAt": "2027-01-01T01:51:40.334Z",
+    "runId": "53069279522"
   },
   "agentCouncil": {
     "title": "AI Infra Planning Agent Council",
@@ -41988,7 +41763,7 @@
           "evidenceLevel": "Watch",
           "sourceClass": "authoritative-media"
         },
-        "evidenceCount": 5,
+        "evidenceCount": 7,
         "signals": [
           [
             "Watch · AUTHORITATIVE-MEDIA",
@@ -42105,6 +41880,7 @@
         "phase": "NEXT",
         "tabLabel": "Agentic Inference",
         "title": "Data Center Workload Optimization · Agentic AI",
+        "subtitle": "digitimes.com · 2026-12-31",
         "answerTitle": "Agentic Inference를 Serving SW × Data Placement로 판단",
         "recommendation": "BOTTLENECK-FIRST PoC",
         "question": "Compute·Memory·Network·Serving SW 가운데 무엇이 SLO-constrained Goodput을 제한하며, 어떤 조합이 고객 경제성을 개선하는가?",
@@ -42116,13 +41892,22 @@
         },
         "stop": "공식 출하 전망 또는 고객 CapEx가 기준 시나리오 대비 10% 이상 변경",
         "latest": {
-          "pending": true,
-          "title": "Agentic Inference를 Serving SW × Data Placement로 판단",
-          "summary": "Compute·Memory·Network·Serving SW 가운데 무엇이 SLO-constrained Goodput을 제한하며, 어떤 조합이 고객 경제성을 개선하는가?",
-          "publishedAt": "2026-12-31T19:57:20.680Z"
+          "pending": false,
+          "title": "SK Hynix looks beyond bandwidth to improve AI inference efficiency",
+          "summary": "인공지능(AI) 추론 시장이 확대됨에 따라 메모리 액세스 속도가 빨라진다고 해서 반드시 에너지 효율성이 높아지는 것은 아님 · 반도체 개발은 설계-기술 공동 최적화(DTCO)를 넘어 시스템-기술 공동 최적화(STCO)로 이동하고 있음 · 미래의 고대역폭 메모리(HBM) 설계는 장치 재료 및 구조 설계의 초기 단계부터 응답 시간, 동시 처리 용량 등 AI 서비스 요구 사항을 고려필요",
+          "source": "digitimes.com",
+          "url": "https://www.digitimes.com/news/a20261228PD212/ai-inference-efficiency-sk-hynix-bandwidth-market.html",
+          "publishedAt": "2026-12-31",
+          "evidenceLevel": "Reported",
+          "sourceClass": "authoritative-media"
         },
-        "evidenceCount": 2,
+        "evidenceCount": 3,
         "signals": [
+          [
+            "Reported · AUTHORITATIVE-MEDIA",
+            "SK Hynix looks beyond bandwidth to improve AI inference efficiency",
+            "인공지능(AI) 추론 시장이 확대됨에 따라 메모리 액세스 속도가 빨라진다고 해서 반드시 에너지 효율성이 높아지는 것은 아님 · 반도체 개발은 설계-기술 공동 최적화(DTCO)를 넘어 시스템-기술 공동 최적화(STCO)로 이동하고 있음 · 미래의 고대역폭 메모리(HBM) 설계는 장치 재료 및 구조 설계의 초기 단계부터 응답 시간, 동시 처리 용량 등 AI 서비스 요구 사항을 고려필요"
+          ],
           [
             "EXECUTIVE DECISION",
             "Agentic Inference를 Serving SW × Data Placement로 판단",
@@ -42207,6 +41992,11 @@
         "useCase": "MODELED STRATEGY CASE · Agentic AI Serving · Bottleneck Trace → SW/Placement PoC → Qualification Gate",
         "sources": [
           [
+            "Reported",
+            "digitimes.com · 2026-12-31",
+            "https://www.digitimes.com/news/a20261228PD212/ai-inference-efficiency-sk-hynix-bandwidth-market.html"
+          ],
+          [
             "CONTROL",
             "고객 Trace·계약·Qualification은 내부 검증 전 공개 원문과 분리",
             ""
@@ -42241,9 +42031,9 @@
           "pending": true,
           "title": "eSSD를 AI 추론의 독립 성장축으로 운영",
           "summary": "RAG의 Index·Cache·Document 경로에서 DRAM/CXL과 TLC/QLC eSSD를 어떻게 배치해야 P99 · 신뢰성·Cost/Query가 개선되는가?",
-          "publishedAt": "2026-12-31T19:57:20.680Z"
+          "publishedAt": "2027-01-01T01:51:40.334Z"
         },
-        "evidenceCount": 8,
+        "evidenceCount": 11,
         "signals": [
           [
             "EXECUTIVE DECISION",
@@ -42364,11 +42154,11 @@
           "pending": true,
           "title": "DRAM·범용 가격",
           "summary": "DDR4 16Gb (2Gx8) 3200의 누적 변동률은 관측 구간 또는 이상치 검증이 필요해 의사결정 수치로 사용하지 않음",
-          "publishedAt": "2026-12-31T19:57:20.680Z",
+          "publishedAt": "2027-01-01T01:51:40.334Z",
           "evidenceLevel": "Watch",
           "sourceClass": "unclassified"
         },
-        "evidenceCount": 7,
+        "evidenceCount": 8,
         "signals": [
           [
             "EXECUTIVE DECISION",
@@ -42473,6 +42263,7 @@
         "phase": "SCALE",
         "tabLabel": "AI Factory System",
         "title": "AI Factory · System Co-Optimization",
+        "subtitle": "digitimes.com · 2026-12-31",
         "answerTitle": "Useful AI Work/MW/원을 단일 North Star로 운영",
         "recommendation": "MODULAR CELL → SCALE",
         "question": "전력·냉각·Fabric·Storage·Scheduler·Serving·Memory 가운데 어느 병목을 먼저 제거해야 고객 SLO와 단위경제성이 동시에 개선되는가?",
@@ -42484,15 +42275,22 @@
         },
         "stop": "공식 출하 전망 또는 고객 CapEx가 기준 시나리오 대비 10% 이상 변경",
         "latest": {
-          "pending": true,
-          "title": "수요·고객",
-          "summary": "DDR5 RDIMM 32GB 4800/5600은 공개 누적 53개 관측에서 +225.00% 변동(직접 가격이 아닌 proxy)",
-          "publishedAt": "2026-12-31T19:57:20.680Z",
-          "evidenceLevel": "Watch",
-          "sourceClass": "unclassified"
+          "pending": false,
+          "title": "SK Hynix looks beyond bandwidth to improve AI inference efficiency",
+          "summary": "인공지능(AI) 추론 시장이 확대됨에 따라 메모리 액세스 속도가 빨라진다고 해서 반드시 에너지 효율성이 높아지는 것은 아님 · 반도체 개발은 설계-기술 공동 최적화(DTCO)를 넘어 시스템-기술 공동 최적화(STCO)로 이동하고 있음 · 미래의 고대역폭 메모리(HBM) 설계는 장치 재료 및 구조 설계의 초기 단계부터 응답 시간, 동시 처리 용량 등 AI 서비스 요구 사항을 고려필요",
+          "source": "digitimes.com",
+          "url": "https://www.digitimes.com/news/a20261228PD212/ai-inference-efficiency-sk-hynix-bandwidth-market.html",
+          "publishedAt": "2026-12-31",
+          "evidenceLevel": "Reported",
+          "sourceClass": "authoritative-media"
         },
-        "evidenceCount": 2,
+        "evidenceCount": 3,
         "signals": [
+          [
+            "Reported · AUTHORITATIVE-MEDIA",
+            "SK Hynix looks beyond bandwidth to improve AI inference efficiency",
+            "인공지능(AI) 추론 시장이 확대됨에 따라 메모리 액세스 속도가 빨라진다고 해서 반드시 에너지 효율성이 높아지는 것은 아님 · 반도체 개발은 설계-기술 공동 최적화(DTCO)를 넘어 시스템-기술 공동 최적화(STCO)로 이동하고 있음 · 미래의 고대역폭 메모리(HBM) 설계는 장치 재료 및 구조 설계의 초기 단계부터 응답 시간, 동시 처리 용량 등 AI 서비스 요구 사항을 고려필요"
+          ],
           [
             "EXECUTIVE DECISION",
             "Useful AI Work/MW/원을 단일 North Star로 운영",
@@ -42579,6 +42377,11 @@
         "useCase": "MODELED STRATEGY CASE · AI Factory · Physical Readiness → Workload Benchmark → Production Cell → Modular Scale-out",
         "sources": [
           [
+            "Reported",
+            "digitimes.com · 2026-12-31",
+            "https://www.digitimes.com/news/a20261228PD212/ai-inference-efficiency-sk-hynix-bandwidth-market.html"
+          ],
+          [
             "CONTROL",
             "고객 Trace·계약·Qualification은 내부 검증 전 공개 원문과 분리",
             ""
@@ -42613,9 +42416,9 @@
           "pending": true,
           "title": "검증 결과를 반복 가능한 공동사업 패키지로 전환",
           "summary": "AI 개발사·데이터센터·OEM·컨설팅 파트너를 어떤 RACI로 묶어 Pain 진단부터 Qualification·반복주문까지 연결할 것인가?",
-          "publishedAt": "2026-12-31T19:57:20.680Z"
+          "publishedAt": "2027-01-01T01:51:40.334Z"
         },
-        "evidenceCount": 2,
+        "evidenceCount": 3,
         "signals": [
           [
             "EXECUTIVE DECISION",
