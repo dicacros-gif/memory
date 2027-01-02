@@ -1,8 +1,8 @@
 {
   "schemaVersion": "1.0",
   "clientArtifact": true,
-  "runId": "53298890674",
-  "generatedAt": "2027-01-02T13:00:41.107Z",
+  "runId": "53339741293",
+  "generatedAt": "2027-01-02T18:50:26.233Z",
   "automation": {
     "registry": "data/accounts.json",
     "companyFacts": "data/company-intelligence.json",
@@ -5646,13 +5646,6 @@
           "sourceClass": "authoritative-media",
           "url": "https://www.digitimes.com/news/a20261231vl221/apple-samsung-price-dram-mobile-dram.html",
           "date": "2027-01-01"
-        },
-        {
-          "title": "미 국방부, 중국 RAM 제조사 CXMT를 회사에서 철수",
-          "source": "engadget.com",
-          "sourceClass": "general-media",
-          "url": "https://www.engadget.com/2358525/pentagon-removes-cxmt-blacklist",
-          "date": "2026-12-29"
         }
       ],
       "sources": [
@@ -7401,7 +7394,17 @@
             "sourceId": "microsoft-ai-infra"
           }
         ],
-        "painAxes": [],
+        "painAxes": [
+          {
+            "id": "package-foundry",
+            "label": "패키징·파운드리",
+            "mentions": 1,
+            "trend": "up",
+            "productIds": [
+              "custom-hbm"
+            ]
+          }
+        ],
         "supplierRelations": [
           {
             "supplierId": "skhynix",
@@ -7453,11 +7456,15 @@
       },
       "executiveLens": {
         "question": "Model Portability · Region Ramp · TCO",
-        "painSignals": [],
+        "painSignals": [
+          "패키징·파운드리"
+        ],
         "riskSignals": [
           "가격 정책"
         ],
-        "recommendedProducts": [],
+        "recommendedProducts": [
+          "custom-hbm"
+        ],
         "actions": [
           {
             "phase": "DIAGNOSE",
